@@ -55,10 +55,10 @@ function home() {
   <div class="subjects">
     ${SUBJ.map(s => `
       <article class="subj" style="--sc:${SUBJC[s.id] || "#1d4b8f"}">
-        <h3>${esc(s.nombre)}</h3>
+        <div class="shead"><h3>${esc(s.nombre)}</h3>${(m => m == null ? "" : `<span class="media${notaCls(m)}" title="Media de todos los temas con test hecho"><small>Media</small>${fmt(m)}</span>`)(mediaAsig(s))}</div>
         <p class="meta">${s.temas.length} temas preparados</p>
         ${s.temas.map(t => `
-          <div class="tema">
+          <div class="tema">${(m => m == null ? "" : `<span class="tmedia${notaCls(m)}" title="Media de tus tests de este tema">Media test ${fmt(m)}</span>`)(mediaTema(s.id, t.n))}
             <button class="num" data-go="${s.id}-${t.n}-mapa" aria-label="Abrir tema ${t.n}">${t.n}</button>
             <span><b>${esc(t.titulo)}</b><span>${esc(t.resumen)}</span>
               <span class="go3">
@@ -251,54 +251,110 @@ function resumen(view, s, t, r) {
 // Corrección inmediata. Nota con la fórmula de la UNED: aciertos − errores/(opciones − 1), sobre 10.
 const mezcla = a => { const r = [...a]; for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
 
+// Notas guardadas en el dispositivo: { "<asignatura>-<tema>": [{ n: nota, q: preguntas, d: fecha }, …] }
+const notas = () => store.get("notas", {});
+const fmt = n => n.toFixed(2).replace(".", ",");
+const media = a => a.length ? a.reduce((x, y) => x + y, 0) / a.length : null;
+const mediaTema = (sid, n) => media((notas()[sid + "-" + n] || []).map(r => r.n));
+const mediaAsig = s => media(s.temas.map(t => mediaTema(s.id, t.n)).filter(x => x != null));
+const notaCls = n => n == null ? "" : n >= 5 ? " aprob" : " susp";
+
 function test(view, s, t, banco) {
-  const qs = mezcla(banco).map(x => { const ord = mezcla(x.o.map((_, i) => i)); return { ...x, ord }; });
-  const resp = new Array(qs.length).fill(null);
-  const nota = () => {
-    const ok = resp.filter((r, i) => r != null && r === qs[i].a).length;
-    const ko = resp.filter((r, i) => r != null && r !== qs[i].a).length;
-    const n = qs[0].o.length;
-    const pts = Math.max(0, (ok - ko / (n - 1)) / qs.length * 10);
-    return { ok, ko, bl: qs.length - ok - ko, pts: pts.toFixed(2).replace(".", ",") };
+  const key = s.id + "-" + t.n;
+  const N = banco.length;
+  const opciones = [...new Set([10, 20, 30, 40, N].filter(x => x <= N))];
+  let ultima = store.get("tnum:" + key, Math.min(20, N));
+
+  const elegir = () => {
+    const prev = notas()[key] || [];
+    view.innerHTML = `
+    <div class="res tst">
+      <section class="esencial">
+        <h3>Test de práctica · ¿cuántas preguntas?</h3>
+        <p>Este tema tiene ${N} preguntas. Elige cuántas quieres hacer; salen al azar y en distinto orden cada vez. Al terminar verás tu nota y se guardará para la media del tema.</p>
+      </section>
+      <section class="rs setup">
+        <div class="nums">${opciones.map(x => `<button class="numq" data-n="${x}">${x === N ? `Todas (${N})` : x}</button>`).join("")}</div>
+        <label class="otro">Otro número: <input type="number" id="nq" min="1" max="${N}" value="${Math.min(ultima, N)}" inputmode="numeric"> <button class="tomap" id="go">Empezar</button></label>
+        ${prev.length ? `<p class="hist">Media del tema: <b class="nota${notaCls(media(prev.map(r => r.n)))}">${fmt(media(prev.map(r => r.n)))}</b> en ${prev.length} intento${prev.length > 1 ? "s" : ""}. Últimas notas: ${prev.slice(-5).map(r => `<span class="nota${notaCls(r.n)}">${fmt(r.n)}</span>`).join(" ")}</p>
+          <button class="borrar" id="borrar">Borrar las notas de este tema</button>` : ""}
+      </section>
+    </div>`;
+    view.onclick = e => {
+      const b = e.target.closest(".numq");
+      if (b) return empezar(+b.dataset.n);
+      if (e.target.closest("#go")) return empezar(Math.max(1, Math.min(N, parseInt(document.getElementById("nq").value) || ultima)));
+      if (e.target.closest("#borrar")) { const all = notas(); delete all[key]; store.set("notas", all); elegir(); }
+    };
   };
-  const marcador = () => { const r = nota(); return `<b>${r.ok}</b> aciertos · <b>${r.ko}</b> errores · ${r.bl} sin responder · nota <b>${r.pts}</b>/10`; };
-  view.innerHTML = `
-  <div class="res tst">
-    <section class="esencial">
-      <h3>Test de práctica · ${qs.length} preguntas</h3>
-      <p>Toca una opción y verás al momento si es correcta y por qué. Las preguntas y las opciones cambian de orden cada vez. La nota descuenta como en el examen: cada error resta ${qs[0].o.length === 3 ? "la mitad" : "un tercio"} de un acierto.</p>
-      <p class="score" id="score1">${marcador()}</p>
-    </section>
-    ${qs.map((x, i) => `
-      <section class="rs q" id="q${i}">
-        <h3><span class="n">${i + 1}</span>${esc(x.q)}</h3>
-        <div class="opts">${x.ord.map((k, j) => `<button class="opt" data-q="${i}" data-k="${k}"><span class="l">${"abcd"[j]}</span>${esc(x.o[k])}</button>`).join("")}</div>
-        <p class="exp" hidden></p>
-      </section>`).join("")}
-    <section class="examen">
-      <h3>Resultado</h3>
-      <p class="score" id="score2">${marcador()}</p>
-      <button class="tomap" id="again">↻ Repetir con otro orden</button>
-    </section>
-    <p class="note">Preguntas de práctica redactadas a partir del manual, los conocimientos mínimos y lo que más cae en los exámenes oficiales. No son preguntas literales de examen.</p>
-  </div>`;
-  view.addEventListener("click", e => {
-    if (e.target.closest("#again")) { render(); return; }
-    const b = e.target.closest(".opt"); if (!b) return;
-    const i = +b.dataset.q, k = +b.dataset.k, x = qs[i];
-    if (resp[i] != null) return;
-    resp[i] = k;
-    const sec = document.getElementById("q" + i);
-    sec.querySelectorAll(".opt").forEach(o => {
-      const kk = +o.dataset.k; o.disabled = true;
-      if (kk === x.a) o.classList.add("ok"); else if (kk === k) o.classList.add("ko");
-    });
-    const ex = sec.querySelector(".exp");
-    ex.hidden = false;
-    ex.innerHTML = `<b>${k === x.a ? "✓ Correcta." : "✗ Incorrecta. La buena es: " + esc(x.o[x.a]) + "."}</b> ${md(x.e || "")}`;
-    ex.className = "exp " + (k === x.a ? "bien" : "mal");
-    document.getElementById("score1").innerHTML = document.getElementById("score2").innerHTML = marcador();
-  });
+
+  const empezar = cuantas => {
+    ultima = cuantas; store.set("tnum:" + key, cuantas);
+    const qs = mezcla(banco).slice(0, cuantas).map(x => ({ ...x, ord: mezcla(x.o.map((_, i) => i)) }));
+    const resp = new Array(qs.length).fill(null);
+    let cerrado = false;
+    const nota = () => {
+      const ok = resp.filter((r, i) => r != null && r === qs[i].a).length;
+      const ko = resp.filter((r, i) => r != null && r !== qs[i].a).length;
+      const n = qs[0].o.length;
+      const pts = Math.max(0, (ok - ko / (n - 1)) / qs.length * 10);
+      return { ok, ko, bl: qs.length - ok - ko, pts };
+    };
+    const marcador = () => { const r = nota(); return `<b>${r.ok}</b> aciertos · <b>${r.ko}</b> errores · ${r.bl} sin responder`; };
+    view.innerHTML = `
+    <div class="res tst">
+      <section class="esencial">
+        <h3>Test de práctica · ${qs.length} preguntas</h3>
+        <p>Toca una opción y verás al momento si es correcta y por qué. La nota descuenta como en el examen: cada error resta ${qs[0].o.length === 3 ? "la mitad" : "un tercio"} de un acierto. Las preguntas sin responder ni suman ni restan.</p>
+        <p class="score" id="score1">${marcador()}</p>
+      </section>
+      ${qs.map((x, i) => `
+        <section class="rs q" id="q${i}">
+          <h3><span class="n">${i + 1}</span>${esc(x.q)}</h3>
+          <div class="opts">${x.ord.map((k, j) => `<button class="opt" data-q="${i}" data-k="${k}"><span class="l">${"abcd"[j]}</span>${esc(x.o[k])}</button>`).join("")}</div>
+          <p class="exp" hidden></p>
+        </section>`).join("")}
+      <section class="examen" id="fin">
+        <h3>Resultado</h3>
+        <p class="score" id="score2">${marcador()}</p>
+        <div id="final"><button class="tomap" id="terminar">Terminar y ver mi nota</button></div>
+      </section>
+      <p class="note">Preguntas de práctica redactadas a partir del manual, los conocimientos mínimos y lo que más cae en los exámenes oficiales. No son preguntas literales de examen.</p>
+    </div>`;
+    const terminar = () => {
+      if (cerrado) return; cerrado = true;
+      const r = nota();
+      const all = notas(); (all[key] = all[key] || []).push({ n: Math.round(r.pts * 100) / 100, q: qs.length, d: new Date().toISOString().slice(0, 10) }); store.set("notas", all);
+      const m = mediaTema(s.id, t.n);
+      view.querySelectorAll(".opt").forEach(o => o.disabled = true);
+      document.getElementById("final").innerHTML = `
+        <div class="bignota${notaCls(r.pts)}"><span>Tu nota</span><b>${fmt(r.pts)}</b><small>sobre 10</small></div>
+        <p>${r.ok} aciertos, ${r.ko} errores y ${r.bl} sin responder de ${qs.length} preguntas. Media del tema tras ${(notas()[key] || []).length} intento(s): <b>${fmt(m)}</b>.</p>
+        <button class="tomap" id="again">↻ Otro test igual (${qs.length} preguntas)</button> <button class="tomap alt" id="cambiar">Cambiar nº de preguntas</button>`;
+      document.getElementById("fin").scrollIntoView({ block: "start", behavior: "smooth" });
+    };
+    view.onclick = e => {
+      if (e.target.closest("#again")) { empezar(cuantas); scrollTo(0, 0); return; }
+      if (e.target.closest("#cambiar")) { elegir(); scrollTo(0, 0); return; }
+      if (e.target.closest("#terminar")) { terminar(); return; }
+      const b = e.target.closest(".opt"); if (!b || cerrado) return;
+      const i = +b.dataset.q, k = +b.dataset.k, x = qs[i];
+      if (resp[i] != null) return;
+      resp[i] = k;
+      const sec = document.getElementById("q" + i);
+      sec.querySelectorAll(".opt").forEach(o => {
+        const kk = +o.dataset.k; o.disabled = true;
+        if (kk === x.a) o.classList.add("ok"); else if (kk === k) o.classList.add("ko");
+      });
+      const ex = sec.querySelector(".exp");
+      ex.hidden = false;
+      ex.innerHTML = `<b>${k === x.a ? "✓ Correcta." : "✗ Incorrecta. La buena es: " + esc(x.o[x.a]) + "."}</b> ${md(x.e || "")}`;
+      ex.className = "exp " + (k === x.a ? "bien" : "mal");
+      document.getElementById("score1").innerHTML = document.getElementById("score2").innerHTML = marcador();
+      if (resp.every(r => r != null)) terminar();
+    };
+  };
+  elegir();
 }
 
 // ---------- línea de tiempo ----------
