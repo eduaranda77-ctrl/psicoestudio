@@ -22,10 +22,12 @@ let showAmp = store.get("amp", true);
 let zoom = store.get("zoom", 1);
 let sel = null;          // ruta del nodo seleccionado, p. ej. "0.2.1"
 let groupOff = new Set();
+let pendingSel = null;   // rama del mapa que hay que abrir al llegar desde el resumen
+const RES = window.RESUMENES || {};
 
 function route() {
   const h = location.hash.slice(1);
-  const m = h.match(/^([a-z]+)-(\d+)-(mapa|linea)$/);
+  const m = h.match(/^([a-z]+)-(\d+)-(mapa|linea|resumen)$/);
   if (!m) return { home: true };
   const s = SUBJ.find(x => x.id === m[1]);
   const t = s && s.temas.find(x => x.n === +m[2]);
@@ -41,12 +43,12 @@ function render() {
 
 function home() {
   hdr.classList.remove("inner");
-  crumb.textContent = "Mapas mentales y líneas de tiempo";
+  crumb.textContent = "Mapas, líneas de tiempo y resúmenes";
   document.title = "Psicoestudio";
   app.innerHTML = `
   <section class="hero">
     <h2>Estudia cada tema como un mapa</h2>
-    <p>Despliega las ideas rama a rama, toca cualquiera para leer su explicación y recorre la historia de cada tema en su línea de tiempo.</p>
+    <p>Despliega las ideas rama a rama, recorre la historia de cada tema en su línea de tiempo y léelo de corrido en su resumen.</p>
   </section>
   <div class="subjects">
     ${SUBJ.map(s => `
@@ -54,10 +56,16 @@ function home() {
         <h3>${esc(s.nombre)}</h3>
         <p class="meta">${s.temas.length} temas preparados</p>
         ${s.temas.map(t => `
-          <button class="tema" data-go="${s.id}-${t.n}-mapa">
-            <span class="num">${t.n}</span>
-            <span><b>${esc(t.titulo)}</b><span>${esc(t.resumen)}</span></span>
-          </button>`).join("")}
+          <div class="tema">
+            <button class="num" data-go="${s.id}-${t.n}-mapa" aria-label="Abrir tema ${t.n}">${t.n}</button>
+            <span><b>${esc(t.titulo)}</b><span>${esc(t.resumen)}</span>
+              <span class="go3">
+                <button data-go="${s.id}-${t.n}-mapa">Mapa mental</button>
+                <button data-go="${s.id}-${t.n}-linea">Línea de tiempo</button>
+                ${RES[s.id + "-" + t.n] ? `<button data-go="${s.id}-${t.n}-resumen">Resumen</button>` : ""}
+              </span>
+            </span>
+          </div>`).join("")}
       </article>`).join("")}
     ${PROX.map(p => `<article class="subj off"><h3>${esc(p.nombre)}</h3><p class="meta">${esc(p.meta)}</p></article>`).join("")}
   </div>`;
@@ -79,6 +87,7 @@ function tema(s, t, v) {
     <div class="tabs" role="tablist">
       <button role="tab" aria-selected="${v === "mapa"}" data-go="${s.id}-${t.n}-mapa">Mapa mental</button>
       <button role="tab" aria-selected="${v === "linea"}" data-go="${s.id}-${t.n}-linea">Línea de tiempo</button>
+      ${RES[s.id + "-" + t.n] ? `<button role="tab" aria-selected="${v === "resumen"}" data-go="${s.id}-${t.n}-resumen">Resumen</button>` : ""}
     </div>
   </div>
   <div id="view"></div>
@@ -87,8 +96,10 @@ function tema(s, t, v) {
     ${next ? `<button data-go="${s.id}-${next.n}-${v}">Tema ${next.n}: ${esc(next.titulo)} →</button>` : ""}
   </nav>`;
   const view = document.getElementById("view");
-  if (v === "mapa") mapa(view, s, t); else linea(view, t);
   scrollTo(0, 0);
+  if (v === "mapa") mapa(view, s, t);
+  else if (v === "resumen" && RES[s.id + "-" + t.n]) resumen(view, s, t, RES[s.id + "-" + t.n]);
+  else linea(view, t);
 }
 
 // ---------- mapa mental ----------
@@ -179,7 +190,52 @@ function mapa(view, s, t) {
   });
   draw(); intro();
   const pane = document.getElementById("pane"), root = tree.querySelector(".d0");
-  if (root) pane.scrollTop = root.offsetTop * zoom - pane.clientHeight / 2 + 30;
+  if (pendingSel) {
+    // viene del resumen: abre esa rama, la marca y la muestra
+    const p = pendingSel; pendingSel = null;
+    const parts = p.split("."); for (let k = 1; k <= parts.length; k++) open.add(parts.slice(0, k).join("."));
+    showDetail(p); draw();
+    const el = tree.querySelector(`[data-sel="${p}"]`);
+    if (el) { pane.scrollTop = el.offsetTop * zoom - pane.clientHeight / 3; pane.scrollLeft = Math.max(0, el.offsetLeft * zoom - 40); }
+    pane.scrollIntoView({ block: "start" });
+  } else if (root) pane.scrollTop = root.offsetTop * zoom - pane.clientHeight / 2 + 30;
+}
+
+// ---------- resumen ----------
+// Texto propio: se escapa y luego **negrita** pasa a <b>.
+const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+
+function resumen(view, s, t, r) {
+  view.innerHTML = `
+  <div class="res">
+    <section class="esencial">
+      <h3>Lo esencial del tema</h3>
+      <ul>${r.clave.map(c => `<li>${md(c)}</li>`).join("")}</ul>
+    </section>
+    <nav class="toc scroll" aria-label="Apartados">
+      ${r.secciones.map((x, i) => `<a href="#${s.id}-${t.n}-resumen" data-jump="r${i}">${i + 1}. ${esc(x.h)}</a>`).join("")}
+    </nav>
+    ${r.secciones.map((x, i) => `
+      <section class="rs" id="r${i}">
+        <h3><span class="n">${i + 1}</span>${esc(x.h)}</h3>
+        ${x.p.map(q => `<p>${md(q)}</p>`).join("")}
+        ${x.ojo ? `<p class="ojo"><b>Ojo:</b> ${md(x.ojo)}</p>` : ""}
+        <div class="rfoot">
+          ${x.k ? `<div class="kw">${x.k.map(k => `<span>${esc(k)}</span>`).join("")}</div>` : ""}
+          ${x.m ? `<button class="tomap" data-map="${esc(x.m)}">Ver en el mapa mental →</button>` : ""}
+        </div>
+      </section>`).join("")}
+    <section class="examen">
+      <h3>Para el examen</h3>
+      <ul>${r.examen.map(c => `<li>${md(c)}</li>`).join("")}</ul>
+    </section>
+    <p class="note">Resumen redactado a partir de las diapositivas y de los apuntes de clase.</p>
+  </div>`;
+  view.addEventListener("click", e => {
+    const j = e.target.closest("[data-jump]"), m = e.target.closest("[data-map]");
+    if (j) { e.preventDefault(); document.getElementById(j.dataset.jump)?.scrollIntoView({ block: "start", behavior: "smooth" }); }
+    if (m) { pendingSel = m.dataset.map; location.hash = `${s.id}-${t.n}-mapa`; }
+  });
 }
 
 // ---------- línea de tiempo ----------
