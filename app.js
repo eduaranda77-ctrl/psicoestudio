@@ -23,10 +23,11 @@ let sel = null;          // ruta del nodo seleccionado, p. ej. "0.2.1"
 let groupOff = new Set();
 let pendingSel = null;   // rama del mapa que hay que abrir al llegar desde el resumen
 const RES = window.RESUMENES || {};
+const TST = window.TESTS || {};
 
 function route() {
   const h = location.hash.slice(1);
-  const m = h.match(/^([a-z]+)-(\d+)-(mapa|linea|resumen)$/);
+  const m = h.match(/^([a-z]+)-(\d+)-(mapa|linea|resumen|test)$/);
   if (!m) return { home: true };
   const s = SUBJ.find(x => x.id === m[1]);
   const t = s && s.temas.find(x => x.n === +m[2]);
@@ -62,6 +63,7 @@ function home() {
                 <button data-go="${s.id}-${t.n}-mapa">Mapa mental</button>
                 <button data-go="${s.id}-${t.n}-linea">Línea de tiempo</button>
                 ${RES[s.id + "-" + t.n] ? `<button data-go="${s.id}-${t.n}-resumen">Resumen</button>` : ""}
+                ${TST[s.id + "-" + t.n] ? `<button data-go="${s.id}-${t.n}-test">Test</button>` : ""}
               </span>
             </span>
           </div>`).join("")}
@@ -90,6 +92,7 @@ function tema(s, t, v) {
       <button role="tab" aria-selected="${v === "mapa"}" data-go="${s.id}-${t.n}-mapa">Mapa mental</button>
       <button role="tab" aria-selected="${v === "linea"}" data-go="${s.id}-${t.n}-linea">Línea de tiempo</button>
       ${RES[s.id + "-" + t.n] ? `<button role="tab" aria-selected="${v === "resumen"}" data-go="${s.id}-${t.n}-resumen">Resumen</button>` : ""}
+      ${TST[s.id + "-" + t.n] ? `<button role="tab" aria-selected="${v === "test"}" data-go="${s.id}-${t.n}-test">Test</button>` : ""}
     </div>
   </div>
   <div id="view"></div>
@@ -101,6 +104,7 @@ function tema(s, t, v) {
   scrollTo(0, 0);
   if (v === "mapa") mapa(view, s, t);
   else if (v === "resumen" && RES[s.id + "-" + t.n]) resumen(view, s, t, RES[s.id + "-" + t.n]);
+  else if (v === "test" && TST[s.id + "-" + t.n]) test(view, s, t, TST[s.id + "-" + t.n]);
   else linea(view, s, t);
 }
 
@@ -238,6 +242,60 @@ function resumen(view, s, t, r) {
     const j = e.target.closest("[data-jump]"), m = e.target.closest("[data-map]");
     if (j) { e.preventDefault(); document.getElementById(j.dataset.jump)?.scrollIntoView({ block: "start", behavior: "smooth" }); }
     if (m) { pendingSel = m.dataset.map; location.hash = `${s.id}-${t.n}-mapa`; }
+  });
+}
+
+// ---------- test ----------
+// Corrección inmediata. Nota con la fórmula de la UNED: aciertos − errores/(opciones − 1), sobre 10.
+const mezcla = a => { const r = [...a]; for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
+
+function test(view, s, t, banco) {
+  const qs = mezcla(banco).map(x => { const ord = mezcla(x.o.map((_, i) => i)); return { ...x, ord }; });
+  const resp = new Array(qs.length).fill(null);
+  const nota = () => {
+    const ok = resp.filter((r, i) => r != null && r === qs[i].a).length;
+    const ko = resp.filter((r, i) => r != null && r !== qs[i].a).length;
+    const n = qs[0].o.length;
+    const pts = Math.max(0, (ok - ko / (n - 1)) / qs.length * 10);
+    return { ok, ko, bl: qs.length - ok - ko, pts: pts.toFixed(2).replace(".", ",") };
+  };
+  const marcador = () => { const r = nota(); return `<b>${r.ok}</b> aciertos · <b>${r.ko}</b> errores · ${r.bl} sin responder · nota <b>${r.pts}</b>/10`; };
+  view.innerHTML = `
+  <div class="res tst">
+    <section class="esencial">
+      <h3>Test de práctica · ${qs.length} preguntas</h3>
+      <p>Toca una opción y verás al momento si es correcta y por qué. Las preguntas y las opciones cambian de orden cada vez. La nota descuenta como en el examen: cada error resta ${qs[0].o.length === 3 ? "la mitad" : "un tercio"} de un acierto.</p>
+      <p class="score" id="score1">${marcador()}</p>
+    </section>
+    ${qs.map((x, i) => `
+      <section class="rs q" id="q${i}">
+        <h3><span class="n">${i + 1}</span>${esc(x.q)}</h3>
+        <div class="opts">${x.ord.map((k, j) => `<button class="opt" data-q="${i}" data-k="${k}"><span class="l">${"abcd"[j]}</span>${esc(x.o[k])}</button>`).join("")}</div>
+        <p class="exp" hidden></p>
+      </section>`).join("")}
+    <section class="examen">
+      <h3>Resultado</h3>
+      <p class="score" id="score2">${marcador()}</p>
+      <button class="tomap" id="again">↻ Repetir con otro orden</button>
+    </section>
+    <p class="note">Preguntas de práctica redactadas a partir del manual, los conocimientos mínimos y lo que más cae en los exámenes oficiales. No son preguntas literales de examen.</p>
+  </div>`;
+  view.addEventListener("click", e => {
+    if (e.target.closest("#again")) { render(); return; }
+    const b = e.target.closest(".opt"); if (!b) return;
+    const i = +b.dataset.q, k = +b.dataset.k, x = qs[i];
+    if (resp[i] != null) return;
+    resp[i] = k;
+    const sec = document.getElementById("q" + i);
+    sec.querySelectorAll(".opt").forEach(o => {
+      const kk = +o.dataset.k; o.disabled = true;
+      if (kk === x.a) o.classList.add("ok"); else if (kk === k) o.classList.add("ko");
+    });
+    const ex = sec.querySelector(".exp");
+    ex.hidden = false;
+    ex.innerHTML = `<b>${k === x.a ? "✓ Correcta." : "✗ Incorrecta. La buena es: " + esc(x.o[x.a]) + "."}</b> ${md(x.e || "")}`;
+    ex.className = "exp " + (k === x.a ? "bien" : "mal");
+    document.getElementById("score1").innerHTML = document.getElementById("score2").innerHTML = marcador();
   });
 }
 

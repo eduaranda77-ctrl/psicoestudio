@@ -146,6 +146,18 @@ button.num{border:0}
  .ev{grid-template-columns:62px 26px minmax(0,1fr)}
  .ev .yr{font-size:20px}
 }
+.opts{display:grid;gap:8px;margin:8px 0}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:start;border:2px solid var(--line);background:var(--card);border-radius:14px;min-height:48px;padding:10px 14px;font-size:15px;line-height:1.35}
+.opt:hover:not(:disabled){border-color:var(--brand2)}
+.opt:disabled{cursor:default}
+.opt .l{flex:none;width:26px;height:26px;border-radius:8px;background:var(--soft);display:grid;place-items:center;font-weight:800;text-transform:uppercase;font-size:13px}
+.opt.ok{border-color:#1f9d55;background:light-dark(#e3f6ea,#123522)}
+.opt.ko{border-color:#d63b2f;background:light-dark(#fde6e3,#3a1714)}
+.exp{border-radius:10px;padding:10px 14px;margin:6px 0}
+.exp.bien{background:light-dark(#e3f6ea,#123522)}
+.exp.mal{background:light-dark(#fde6e3,#3a1714)}
+.score{font-size:17px;margin:8px 0}
+.tst .examen .tomap{margin-top:6px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -160,6 +172,7 @@ button.num{border:0}
 <script src="data/psicobiologia-resumenes.js"></script>
 <script src="data/motivacion.js"></script>
 <script src="data/motivacion-resumenes.js"></script>
+<script src="data/motivacion-test.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
