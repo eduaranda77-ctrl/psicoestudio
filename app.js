@@ -1,12 +1,11 @@
 {
 const SUBJ = window.ASIGNATURAS || [];
 const PROX = [
-  { nombre: "Motivación", meta: "Próximamente" },
   { nombre: "Fundamentos de investigación", meta: "Próximamente" },
   { nombre: "Análisis de datos", meta: "Próximamente" }
 ];
 const BRANCH = ["#6d3bd0", "#e0483a", "#0f8f86", "#c26a00", "#2b6fd6", "#b8327a", "#4f7a12", "#7a5c3a", "#0e7490", "#a1338f"];
-const GROUPC = { "Evolución": "#0f8f86", "Sistema nervioso": "#e0483a", "Psicología": "#6d3bd0", "Aprendizaje": "#c26a00", "Psicobiología": "#b8327a", "Genética": "#2b6fd6", "Conducta": "#b8327a", "Molecular": "#e0483a" };
+const GROUPC = { "Evolución": "#0f8f86", "Sistema nervioso": "#e0483a", "Psicología": "#6d3bd0", "Aprendizaje": "#c26a00", "Psicobiología": "#b8327a", "Genética": "#2b6fd6", "Conducta": "#b8327a", "Molecular": "#e0483a", "Definición": "#b8327a", "Enfoques": "#e0483a", "Ciencia": "#0f8f86", "Psicología básica": "#c26a00", "Filosofía": "#2b6fd6", "Fisiología": "#e0483a", "Investigación": "#0f8f86" };
 
 const app = document.getElementById("app");
 const hdr = document.getElementById("hdr");
@@ -37,7 +36,7 @@ function route() {
 function render() {
   const r = route();
   sel = null;
-  if (r.home) return home();
+  if (r.home) { home(); return pintaInstalar(); }
   tema(r.s, r.t, r.v);
 }
 
@@ -68,7 +67,10 @@ function home() {
           </div>`).join("")}
       </article>`).join("")}
     ${PROX.map(p => `<article class="subj off"><h3>${esc(p.nombre)}</h3><p class="meta">${esc(p.meta)}</p></article>`).join("")}
-  </div>`;
+  </div>
+  <div class="pager"><button id="refresh">↻ Actualizar contenido</button><button id="install" hidden>📲 Instalar app</button></div>
+  <p class="note" id="installhint" hidden>Para instalarla: menú ⋮ de Chrome → «Instalar aplicación» o «Añadir a pantalla de inicio».</p>
+  <p class="note">Si no ves un tema nuevo, toca «Actualizar contenido»: borra la copia guardada y descarga la última versión.</p>`;
 }
 
 // ---------- tema ----------
@@ -99,13 +101,14 @@ function tema(s, t, v) {
   scrollTo(0, 0);
   if (v === "mapa") mapa(view, s, t);
   else if (v === "resumen" && RES[s.id + "-" + t.n]) resumen(view, s, t, RES[s.id + "-" + t.n]);
-  else linea(view, t);
+  else linea(view, s, t);
 }
 
 // ---------- mapa mental ----------
 function openKey(s, t) { return `open2:${s.id}-${t.n}`; }
 
 function mapa(view, s, t) {
+  const NA = s.marca || "A", NL = s.marcaLarga || "de los apuntes de clase", BASE = s.fuente || "de las diapositivas";
   const key = openKey(s, t);
   let open = new Set(store.get(key, ["0", "0.0", "0.1", "0.2", "0.3", "0.4", "0.5", "0.6", "0.7", "0.8", "0.9"]));
   const all = [];
@@ -120,7 +123,7 @@ function mapa(view, s, t) {
     <button class="chip" id="amp" aria-pressed="${showAmp}">Mostrar ampliaciones</button>
     <button class="chip" id="zout" aria-label="Alejar">Zoom −</button>
     <button class="chip" id="zin" aria-label="Acercar">Zoom +</button>
-    <span class="legend"><span class="nes">A</span> apuntes de clase · <span class="amp">amp.</span> ampliación</span>
+    <span class="legend"><span class="nes">${esc(NA)}</span> ${s.marcaLarga ? esc(NL) : "apuntes de clase"} · <span class="amp">amp.</span> ampliación</span>
   </div>
   <div class="mapwrap">
     <div class="pane" id="pane">
@@ -138,7 +141,7 @@ function mapa(view, s, t) {
     return `<li style="--bc:${bc}">
       <div class="${cls}">
         ${depth > 1 && !has ? '<span class="dot"></span>' : ""}
-        <button class="lab" data-sel="${p}">${esc(n.t)}${depth > 0 ? (n.x ? ' <span class="amp">amp.</span>' : n.n ? ' <span class="nes">A</span>' : "") : ""}</button>
+        <button class="lab" data-sel="${p}">${esc(n.t)}${depth > 0 ? (n.x ? ' <span class="amp">amp.</span>' : n.n ? ` <span class="nes">${esc(NA)}</span>` : "") : ""}</button>
         ${has ? `<button class="tog" data-tog="${p}" aria-expanded="${isOpen}" aria-label="${isOpen ? "Cerrar" : "Abrir"} ${esc(n.t)}">${isOpen ? "−" : "+"}</button>` : ""}
       </div>
       ${has && isOpen ? `<ul class="kids">${kids}</ul>` : ""}
@@ -157,7 +160,7 @@ function mapa(view, s, t) {
       <button class="close" id="dclose" aria-label="Cerrar">×</button>
       <p class="path">${names.slice(0, -1).map(esc).join(" › ") || "Tema " + t.n}</p>
       <h3>${esc(n.t)}</h3>
-      <p>${n.x ? '<span class="amp">ampliación · no viene ni en las diapositivas ni en los apuntes</span>' : n.n ? '<span class="nes">de los apuntes de clase</span>' : '<span class="dia">de las diapositivas</span>'}</p>
+      <p>${n.x ? '<span class="amp">ampliación · ${s.fuente ? "no viene en el manual" : "no viene ni en las diapositivas ni en los apuntes"}</span>' : n.n ? `<span class="nes">${esc(NL)}</span>` : `<span class="dia">${esc(BASE)}</span>`}</p>
       <p>${esc(n.d || (kids.length ? "Abre esta rama para ver sus ideas." : ""))}</p>
       ${kids.length ? `<p class="path">Contiene</p><div class="sub">${kids.map(k => `<button data-sel="${k.p}">${esc(k.c.t)}</button>`).join("")}</div>` : ""}`;
     detail.classList.add("open");
@@ -229,7 +232,7 @@ function resumen(view, s, t, r) {
       <h3>Para el examen</h3>
       <ul>${r.examen.map(c => `<li>${md(c)}</li>`).join("")}</ul>
     </section>
-    <p class="note">Resumen redactado a partir de las diapositivas y de los apuntes de clase.</p>
+    <p class="note">${esc(s.nota || "Resumen redactado a partir de las diapositivas y de los apuntes de clase.")}</p>
   </div>`;
   view.addEventListener("click", e => {
     const j = e.target.closest("[data-jump]"), m = e.target.closest("[data-map]");
@@ -239,18 +242,19 @@ function resumen(view, s, t, r) {
 }
 
 // ---------- línea de tiempo ----------
-function linea(view, t) {
+function linea(view, s, t) {
   groupOff = new Set();
   const ev = [...t.linea].sort((a, b) => a.y - b.y);
   const groups = [...new Set(ev.map(e => e.g))];
-  const min = ev[0].y, max = ev[ev.length - 1].y;
-  const pct = y => ((y - min) / Math.max(1, max - min));
-  const ticks = []; for (let y = Math.ceil(min / 20) * 20; y <= max; y += 20) ticks.push(y);
+  const max = ev[ev.length - 1].y, min = t.escalaDesde ?? ev[0].y;
+  const pct = y => Math.max(0, (y - min) / Math.max(1, max - min));
+  const step = max - min > 300 ? 100 : max - min > 120 ? 50 : 20;
+  const ticks = []; for (let y = Math.ceil(min / step) * step; y <= max; y += step) ticks.push(y);
 
   view.innerHTML = `
   <div class="bar" id="gbar">
     ${groups.map(g => `<button class="chip" data-g="${esc(g)}" aria-pressed="${!groupOff.has(g)}" style="--gc:${GROUPC[g] || "#6d3bd0"}"><span class="dot" style="display:inline-block;--bc:${GROUPC[g] || "#6d3bd0"};margin-right:6px"></span>${esc(g)}</button>`).join("")}
-    <span class="legend"><span class="nes">Apuntes</span> de los apuntes de clase · <span class="amp">ampliación</span> fecha o dato añadido</span>
+    <span class="legend"><span class="nes">${esc(s.marca || "Apuntes")}</span> ${esc(s.marcaLarga || "de los apuntes de clase")} · <span class="amp">ampliación</span> fecha o dato añadido</span>
   </div>
   <div class="scale" id="scale"><div class="axis"></div></div>
   <ol class="events" id="evs"></ol>
@@ -268,7 +272,7 @@ function linea(view, t) {
         <div class="yr">${esc(e.l || e.y)}</div>
         <div class="pin"></div>
         <div class="box">
-          <span class="g">${esc(e.g)}</span> ${e.n ? '<span class="nes">Apuntes</span>' : ""} ${e.x ? '<span class="amp">ampliación</span>' : ""}
+          <span class="g">${esc(e.g)}</span> ${e.n ? `<span class="nes">${esc(s.marca || "Apuntes")}</span>` : ""} ${e.x ? '<span class="amp">ampliación</span>' : ""}
           <h4>${esc(e.t)}</h4>
           <p>${esc(e.d)}</p>
         </div>
@@ -292,8 +296,32 @@ document.addEventListener("click", e => {
   if (go) { location.hash = go.dataset.go; }
 });
 document.getElementById("back").addEventListener("click", () => { location.hash = "inicio"; });
+async function actualizar(btn) {
+  if (btn) { btn.disabled = true; btn.textContent = "Actualizando…"; }
+  try { if (self.caches) for (const k of await caches.keys()) await caches.delete(k); } catch {}
+  try { if (navigator.serviceWorker) for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister(); } catch {}
+  const u = new URL(location.href); u.searchParams.set("v", Date.now()); location.replace(u.toString());
+}
+document.addEventListener("click", e => { const b = e.target.closest("#refresh"); if (b) actualizar(b); });
+let installEv = null;
+const enIframe = (() => { try { return self !== top; } catch { return true; } })();
+const instalada = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+function pintaInstalar() {
+  const b = document.getElementById("install"), h = document.getElementById("installhint");
+  if (!b) return;
+  b.hidden = !installEv;
+  if (h) h.hidden = !!installEv || enIframe || instalada();
+}
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEv = e; pintaInstalar(); });
+addEventListener("appinstalled", () => { installEv = null; pintaInstalar(); });
+document.addEventListener("click", async e => {
+  if (!e.target.closest("#install") || !installEv) return;
+  installEv.prompt(); try { await installEv.userChoice; } catch {}
+  installEv = null; pintaInstalar();
+});
 addEventListener("hashchange", render);
 render();
+pintaInstalar();
 
 // App instalable (solo cuando se sirve como web normal; dentro de Claude no hace nada)
 if ("serviceWorker" in navigator) {
