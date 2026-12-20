@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Psicoestudio</title>
 <meta name="claude:search" content="App de estudio para Psicología con mapas mentales desplegables, líneas de tiempo interactivas y resúmenes por tema. Se elige una asignatura y un tema, se abren y cierran las ramas del mapa y se toca cada idea para leer su explicación. La línea de tiempo filtra por áreas y marca qué viene de las diapositivas y qué es ampliación. Parecido a una libreta de repaso o a una app de esquemas.">
-<meta name="theme-color" content="#5b2a86">
+<meta name="theme-color" content="#163a78">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
@@ -13,26 +13,30 @@
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#16101d);--soft:light-dark(#f4effa,#221a2c);--ink:light-dark(#1d1424,#f2ecf8);--mute:light-dark(#5d536a,#b9aec6);
---line:light-dark(#d9cfe6,#3d3249);--brand:#5b2a86;--brand2:light-dark(#5b2a86,#b48ce8);--acc:#ff5a3c;--card:light-dark(#ffffff,#1e1627)}
+--bg:light-dark(#ffffff,#0f1520);--soft:light-dark(#eef4fb,#18222f);--ink:light-dark(#12192a,#eaf1f9);--mute:light-dark(#50607a,#a9b8cb);
+--line:light-dark(#cfdcec,#2f3d52);--brand:#1d4b8f;--brand2:light-dark(#1d4b8f,#8fbcec);--acc:#ff5a3c;--card:light-dark(#ffffff,#172131);
+--top:#163a78;--grad:linear-gradient(180deg,#163a78 0%,#2f69b0 100%)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
 button{font:inherit;color:inherit;cursor:pointer}
 button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 a{color:inherit}
-header{background:var(--brand);color:#fff;padding:14px max(16px,env(safe-area-inset-left)) 14px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:5}
-header .logo{width:36px;height:36px;flex:none;border-radius:9px}
-header h1{font-size:20px;margin:0;font-weight:800;letter-spacing:-.01em}
+header{background:var(--top);color:#fff;padding:14px max(16px,env(safe-area-inset-left)) 14px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:5}
+header .logo{width:54px;height:54px;flex:none;border-radius:13px;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+header h1{font-size:24px;margin:0;font-weight:800;letter-spacing:-.01em}
 header .crumb{font-size:14px;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 header .back{background:rgba(255,255,255,.14);border:0;border-radius:12px;min-width:44px;height:44px;font-size:22px;color:#fff;display:none}
 header.inner .back{display:block}
 main{max-width:1240px;margin:0 auto;padding:20px 16px 48px}
-.hero{background:var(--brand);color:#fff;margin:-20px -16px 24px;padding:8px 16px 36px}
+.hero{background:linear-gradient(180deg,#163a78 0%,#2f69b0 55%,light-dark(#bedef8,#0f1520) 100%);color:#fff;margin:-20px -16px 24px;padding:8px 16px 64px}
 .hero h2{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:8px 0 10px;font-weight:800;letter-spacing:-.02em;max-width:18ch}
 .hero p{margin:0;max-width:60ch;opacity:.9;font-size:17px}
 .subjects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
-.subj{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.subj{--sc:var(--brand);background:var(--card);border:1px solid var(--line);border-top:6px solid var(--sc);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.subj h3{color:var(--sc)}
+.subj .tema{background:color-mix(in srgb,var(--sc) 9%,var(--card))}
+.subj .tema .num{background:var(--sc)}
 .subj h3{margin:0;font-size:22px;line-height:1.15}
 .subj .meta{color:var(--mute);font-size:14px;margin:0}
 .subj.off{opacity:.6}
@@ -75,7 +79,7 @@ button.num{border:0}
 .res{max-width:820px}
 .res h3{font-size:22px;line-height:1.2;margin:0 0 10px}
 .res p{margin:0 0 12px}
-.esencial{background:var(--brand);color:#fff;border-radius:20px;padding:20px 24px;margin-bottom:16px}
+.esencial{background:var(--grad);color:#fff;border-radius:20px;padding:20px 24px;margin-bottom:16px}
 .esencial h3{font-size:24px}
 .esencial ul,.examen ul{margin:0;padding-left:20px}
 .esencial li,.examen li{margin:6px 0}
@@ -85,7 +89,7 @@ button.num{border:0}
 .rs{border-top:1px solid var(--line);padding:22px 0 10px;scroll-margin-top:84px}
 .rs h3{display:flex;gap:12px;align-items:flex-start}
 .rs h3 .n{flex:none;width:34px;height:34px;border-radius:10px;background:var(--soft);color:var(--brand2);display:grid;place-items:center;font-size:17px;font-weight:800}
-.rs b{color:light-dark(#3d1a5e,#d9c2f5)}
+.rs b{color:light-dark(#163a78,#c2dbf5)}
 .ojo{background:light-dark(#fff0d6,#3a2a0e);border-left:4px solid var(--acc);border-radius:10px;padding:10px 14px}
 .rfoot{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:4px 0 8px}
 .kw{display:flex;flex-wrap:wrap;gap:6px}
@@ -164,7 +168,7 @@ button.num{border:0}
 <body>
 <header id="hdr">
   <button class="back" id="back" aria-label="Volver">←</button>
-  <img class="logo" src="icons/icon-192.png" alt="" width="36" height="36">
+  <img class="logo" src="icons/icon-192.png" alt="" width="54" height="54">
   <div><h1>Psicoestudio</h1><div class="crumb" id="crumb">Mapas, líneas de tiempo y resúmenes</div></div>
 </header>
 <main id="app"><p>Cargando…</p></main>

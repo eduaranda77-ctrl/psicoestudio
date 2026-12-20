@@ -1,8 +1,10 @@
 {
 const SUBJ = window.ASIGNATURAS || [];
+// Color de cada asignatura (tarjetas de la portada)
+const SUBJC = { psicobiologia: "#c2416b", motivacion: "#d9731a", investigacion: "#0f8f6e", datos: "#7a4fc4" };
 const PROX = [
-  { nombre: "Fundamentos de investigación", meta: "Próximamente" },
-  { nombre: "Análisis de datos", meta: "Próximamente" }
+  { nombre: "Fundamentos de investigación", meta: "Próximamente", c: "#0f8f6e" },
+  { nombre: "Análisis de datos", meta: "Próximamente", c: "#7a4fc4" }
 ];
 const BRANCH = ["#6d3bd0", "#e0483a", "#0f8f86", "#c26a00", "#2b6fd6", "#b8327a", "#4f7a12", "#7a5c3a", "#0e7490", "#a1338f"];
 const GROUPC = { "Evolución": "#0f8f86", "Sistema nervioso": "#e0483a", "Psicología": "#6d3bd0", "Aprendizaje": "#c26a00", "Psicobiología": "#b8327a", "Genética": "#2b6fd6", "Conducta": "#b8327a", "Molecular": "#e0483a", "Definición": "#b8327a", "Enfoques": "#e0483a", "Ciencia": "#0f8f86", "Psicología básica": "#c26a00", "Filosofía": "#2b6fd6", "Fisiología": "#e0483a", "Investigación": "#0f8f86" };
@@ -52,7 +54,7 @@ function home() {
   </section>
   <div class="subjects">
     ${SUBJ.map(s => `
-      <article class="subj">
+      <article class="subj" style="--sc:${SUBJC[s.id] || "#1d4b8f"}">
         <h3>${esc(s.nombre)}</h3>
         <p class="meta">${s.temas.length} temas preparados</p>
         ${s.temas.map(t => `
@@ -68,7 +70,7 @@ function home() {
             </span>
           </div>`).join("")}
       </article>`).join("")}
-    ${PROX.map(p => `<article class="subj off"><h3>${esc(p.nombre)}</h3><p class="meta">${esc(p.meta)}</p></article>`).join("")}
+    ${PROX.map(p => `<article class="subj off" style="--sc:${p.c || "#1d4b8f"}"><h3>${esc(p.nombre)}</h3><p class="meta">${esc(p.meta)}</p></article>`).join("")}
   </div>
   <div class="pager"><button id="refresh">↻ Actualizar contenido</button><button id="install" hidden>📲 Instalar app</button></div>
   <p class="note" id="installhint" hidden>Para instalarla: menú ⋮ de Chrome → «Instalar aplicación» o «Añadir a pantalla de inicio».</p>
@@ -152,7 +154,7 @@ function mapa(view, s, t) {
     </li>`;
   }
   function draw() {
-    tree.innerHTML = nodeHTML(t.mapa, "0", 0, "#5b2a86");
+    tree.innerHTML = nodeHTML(t.mapa, "0", 0, "#1d4b8f");
     tree.style.zoom = zoom;
     store.set(key, [...open]);
   }
