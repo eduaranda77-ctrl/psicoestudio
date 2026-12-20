@@ -22,7 +22,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 a{color:inherit}
 header{background:var(--brand);color:#fff;padding:14px max(16px,env(safe-area-inset-left)) 14px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:5}
-header .logo{width:36px;height:36px;flex:none}
+header .logo{width:36px;height:36px;flex:none;border-radius:9px}
 header h1{font-size:20px;margin:0;font-weight:800;letter-spacing:-.01em}
 header .crumb{font-size:14px;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 header .back{background:rgba(255,255,255,.14);border:0;border-radius:12px;min-width:44px;height:44px;font-size:22px;color:#fff;display:none}
@@ -164,7 +164,7 @@ button.num{border:0}
 <body>
 <header id="hdr">
   <button class="back" id="back" aria-label="Volver">←</button>
-  <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#fff" fill-opacity=".14"/><circle cx="32" cy="32" r="7" fill="#ff5a3c"/><g stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M32 25V12M32 39v13M25 32H12M39 32h13M27 27l-8-8M37 37l8 8"/></g><g fill="#fff"><circle cx="32" cy="10" r="4"/><circle cx="32" cy="54" r="4"/><circle cx="10" cy="32" r="4"/><circle cx="54" cy="32" r="4"/><circle cx="17" cy="17" r="4"/><circle cx="47" cy="47" r="4"/></g></svg>
+  <img class="logo" src="icons/icon-192.png" alt="" width="36" height="36">
   <div><h1>Psicoestudio</h1><div class="crumb" id="crumb">Mapas, líneas de tiempo y resúmenes</div></div>
 </header>
 <main id="app"><p>Cargando…</p></main>
