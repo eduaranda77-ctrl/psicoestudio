@@ -119,6 +119,7 @@ function tema(s, t, v) {
 }
 
 // ---------- mapa mental ----------
+const esReal = x => /^\*\*Examen de /.test(x.e || "");
 function openKey(s, t) { return `open2:${s.id}-${t.n}`; }
 
 function mapa(view, s, t) {
@@ -279,7 +280,7 @@ const plural = (n, a, b) => `${n} ${n === 1 ? a : b}`;
 function test(view, s, t, banco) {
   prueba(view, {
     key: s.id + "-" + t.n, banco, titulo: "Test de práctica",
-    intro: n => `Este tema tiene ${n} preguntas. Elige cuántas quieres hacer; salen al azar y en distinto orden cada vez. Al terminar verás tu nota y se guardará para la media del tema.`,
+    intro: n => `Este tema tiene ${n} preguntas. Elige cuántas quieres hacer; salen al azar cada vez. Todas son preguntas reales de exámenes oficiales. Al terminar verás tu nota y se guardará para la media del tema.`,
     hist: notasTema(s.id, t.n), etiqueta: "del tema"
   });
 }
@@ -313,7 +314,8 @@ function prueba(view, cfg) {
 
   const empezar = cuantas => {
     ultima = cuantas; store.set("tnum:" + key, cuantas);
-    const qs = mezcla(banco).slice(0, cuantas).map(x => ({ ...x, ord: mezcla(x.o.map((_, i) => i)) }));
+    // Las preguntas reales de examen mantienen el orden de sus opciones (hay respuestas tipo «A y B son correctas»).
+    const qs = mezcla(banco).slice(0, cuantas).map(x => ({ ...x, ord: esReal(x) ? x.o.map((_, i) => i) : mezcla(x.o.map((_, i) => i)) }));
     const resp = new Array(qs.length).fill(null);
     let cerrado = false;
     const nota = () => {
@@ -335,6 +337,7 @@ function prueba(view, cfg) {
       ${qs.map((x, i) => `
         <section class="rs q" id="q${i}">
           <h3><span class="n">${i + 1}</span>${esc(x.q)}${x.tema ? ` <span class="qt">Tema ${x.tema}</span>` : ""}</h3>
+          ${x.tab ? `<div class="qtab">${x.tab}</div>` : ""}${(x.img || []).map(src => `<img class="qimg" src="${esc(src)}" alt="Figura del enunciado" loading="lazy">`).join("")}
           <div class="opts">${x.ord.map((k, j) => `<button class="opt" data-q="${i}" data-k="${k}"><span class="l">${"abcd"[j]}</span>${esc(x.o[k])}</button>`).join("")}</div>
           <p class="exp" hidden></p>
         </section>`).join("")}
@@ -343,7 +346,7 @@ function prueba(view, cfg) {
         <p class="score" id="score2">${marcador()}</p>
         <div id="final"><button class="tomap" id="terminar">Terminar y ver mi nota</button></div>
       </section>
-      <p class="note">Preguntas de práctica redactadas a partir del manual, los conocimientos mínimos y lo que más cae en los exámenes oficiales. No son preguntas literales de examen.</p>
+      <p class="note">${qs.every(esReal) ? "Preguntas literales de exámenes oficiales de la UNED, con la convocatoria de cada una. La respuesta correcta es la de la plantilla publicada en PsicotestUNED." : "Preguntas de práctica redactadas a partir del manual, los conocimientos mínimos y lo que más cae en los exámenes oficiales."}</p>
     </div>`;
     const terminar = () => {
       if (cerrado) return; cerrado = true;
