@@ -237,6 +237,7 @@ function resumen(view, s, t, r) {
       <section class="rs" id="r${i}">
         <h3><span class="n">${i + 1}</span>${esc(x.h)}</h3>
         ${x.p.map(q => `<p>${md(q)}</p>`).join("")}
+        ${(x.fig || []).map(f => `<figure class="esq"><a href="${esc(f)}" target="_blank" rel="noopener"><img src="${esc(f)}" alt="Esquema: ${esc(x.h)}" loading="lazy"></a><figcaption>Toca el esquema para verlo en grande</figcaption></figure>`).join("")}
         ${x.ojo ? `<p class="ojo"><b>Ojo:</b> ${md(x.ojo)}</p>` : ""}
         <div class="rfoot">
           ${x.k ? `<div class="kw">${x.k.map(k => `<span>${esc(k)}</span>`).join("")}</div>` : ""}
