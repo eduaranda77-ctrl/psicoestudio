@@ -6,7 +6,7 @@ const PROX = [
   { nombre: "Fundamentos de investigación", meta: "Próximamente", c: "#0f8f6e" }
 ];
 const BRANCH = ["#6d3bd0", "#e0483a", "#0f8f86", "#c26a00", "#2b6fd6", "#b8327a", "#4f7a12", "#7a5c3a", "#0e7490", "#a1338f"];
-const GROUPC = { "Evolución": "#0f8f86", "Sistema nervioso": "#e0483a", "Psicología": "#6d3bd0", "Aprendizaje": "#c26a00", "Psicobiología": "#b8327a", "Genética": "#2b6fd6", "Conducta": "#b8327a", "Molecular": "#e0483a", "Definición": "#b8327a", "Enfoques": "#e0483a", "Ciencia": "#0f8f86", "Psicología básica": "#c26a00", "Filosofía": "#2b6fd6", "Fisiología": "#e0483a", "Investigación": "#0f8f86" };
+const GROUPC = { "Evolución": "#0f8f86", "Sistema nervioso": "#e0483a", "Psicología": "#6d3bd0", "Aprendizaje": "#c26a00", "Psicobiología": "#b8327a", "Genética": "#2b6fd6", "Conducta": "#b8327a", "Molecular": "#e0483a", "Definición": "#b8327a", "Enfoques": "#e0483a", "Ciencia": "#0f8f86", "Psicología básica": "#c26a00", "Filosofía": "#2b6fd6", "Fisiología": "#e0483a", "Investigación": "#0f8f86", "Activación": "#e0483a", "Proceso": "#2b6fd6", "Motivos": "#b8327a", "Hambre": "#c26a00", "Sed": "#2b6fd6", "Sueño": "#6d3bd0", "Necesidades": "#0f8f86", "Logro": "#c26a00", "Poder": "#e0483a", "Afiliación": "#b8327a" };
 
 const app = document.getElementById("app");
 const hdr = document.getElementById("hdr");

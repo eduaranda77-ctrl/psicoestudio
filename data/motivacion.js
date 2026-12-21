@@ -231,6 +231,244 @@ window.ASIGNATURAS.push({
         { y: 2004, l: "2004", g: "Definición", n: true, t: "Petri y Govern; Locke y Latham; Steers et al.", d: "Cuatro dimensiones. Dirección, intensidad y duración. Hedonismo griego." },
         { y: 2010, l: "2010", g: "Definición", t: "Ferguson", d: "Instigación, persistencia, energización y dirección." }
       ]
+    },
+    {
+      n: 3,
+      titulo: "El proceso motivacional",
+      resumen: "Activación y dirección, los determinantes internos y externos de la motivación, el proceso motivacional según Reeve, Deckers, Fernández-Abascal y Palmero, y los componentes de la motivación.",
+      mapa: {
+        t: "El proceso motivacional",
+        d: "Capítulo 3 del manual. Lo que más cae: Yerkes-Dodson (U invertida), los tres niveles de Lacey, Thayer (energética y tensa), Petri y Govern (características de la activación), los determinantes y los modelos de Deckers, Fernández-Abascal y Palmero.",
+        c: [
+          { t: "Introducción", c: [
+            { t: "Fuente de energía", n: true, d: "La mayoría de autores admiten una fuerza que activa la conducta. La postura más extendida: la fuerza impulsora es específica en cada caso, cada conducta tiene su propia fuente de energía, y esa energía cumple también una función directiva (el hambre activa y dirige hacia la comida)." },
+            { t: "Proceso adaptativo y dinámico", d: "Ligado a la supervivencia y al crecimiento personal. Objetivo: aumentar la probabilidad de adaptación del organismo a las variaciones del medio." },
+            { t: "Ferguson (2000)", n: true, d: "La motivación es un proceso dinámico interno que energiza y dirige las tendencias de acción. Dinámico = cambio o variabilidad. La variabilidad se ve en la intensidad (activación: cuantitativa, fortaleza o debilidad) y en el tipo o calidad (dirección: cualitativa)." },
+            { t: "Activación = cantidad", n: true, d: "Aspecto energético, cuantitativo o de intensidad (Duffy, 1962; Malmo, 1959; Thayer, 1970). Otros nombres: arousal, tensión dinamogénica (Courts, 1942), movilización de energía (Duffy, 1951)." },
+            { t: "Dirección = calidad", n: true, d: "Variable cualitativa: hacia qué objetivo se dirige la acción. Dirección = forma selectiva en que se gasta la energía; activación = cantidad de esa energía." },
+            { t: "Conductismo y cognitivismo", n: true, d: "Con el conductismo la motivación fue sobre todo función energizante (lo único observable). Con la psicología cognitiva, sobre todo aspecto direccional." }
+          ]},
+          { t: "Activación", c: [
+            { t: "Qué es", n: true, d: "La característica energizante de la motivación. Responsable del inicio, mantenimiento, intensidad y finalización de la conducta motivada." },
+            { t: "Lacey: tres niveles", n: true, d: "La activación se manifiesta a nivel electrocortical, fisiológico y motor." },
+            { t: "Cannon (1929)", n: true, d: "Identificó la activación con los cambios fisiológicos del SNA. Función: preparar al organismo para actuar de forma adaptativa (movilizar recursos energéticos). Rama simpática: sube tasa cardiaca, presión y respiración (emociones y estados motivacionales). Rama parasimpática: las baja; conservación de la energía." },
+            { t: "Petri y Govern (2005)", n: true, c: [
+              { t: "1.ª: inicia la conducta", n: true, d: "Activa la conducta: la primera y principal característica. Un buen indicador es que se observe, pero la conducta activada no siempre es manifiesta (puede haber solo respuesta interna)." },
+              { t: "2.ª: persistencia", n: true, d: "La persistencia o insistencia es un índice de motivación: a mayor activación, mayor persistencia." },
+              { t: "3.ª: intensidad", d: "Fuerza o vigor. A mayor activación, mayor intensidad de la conducta. Interviene también el aprendizaje." }
+            ]},
+            { t: "Estudios: arousal", d: "Ferguson (2010): arousal = estado de alerta o vigilia en un momento dado. La activación va del sueño profundo a la máxima alerta. Alta activación (Horne, 1988): más alerta, más capacidad de respuesta y más excitación fisiológica." },
+            { t: "Medidas fisiológicas", n: true, d: "Conductual: más amplitud, frecuencia y duración de respuestas. Fisiológica: más actividad del SNA. ECG (la tasa cardiaca aumenta con privación o miedo; Krantz y Falconer, 1995), actividad electrodermal (SCR, SPR), EMG, respiración, temperatura, etc. Del SNC: EEG." },
+            { t: "Lacey (1967)", n: true, d: "Fraccionamiento direccional de respuestas: disociación entre respuestas fisiológicas y conductuales. Respuesta estereotipada: ante muchos estímulos, cada individuo tiene patrones fisiológicos estables y respuestas únicas." },
+            { t: "Autoinforme", d: "Medidas de autoinforme para cuantificar el estado o rasgo de activación en humanos." },
+            { t: "Thayer (1989, 1996)", n: true, d: "Activación energética: de máximo vigor a fatiga; ligada a pensamientos y sentimientos positivos. Activación tensa: de ansiedad o miedo a calma; ligada a situaciones negativas (amenaza, dolor)." },
+            { t: "Activación y rendimiento", c: [
+              { t: "Relación monotónica", d: "Al aumentar la activación aumentan la reactividad fisiológica y la actividad motora: relación directa monotónica (más motivación, mejor rendimiento). Con reactividad fisiológica, relación lineal. Brehm y Self: a mayor potencial de motivación, más energía dispuesta a movilizar." },
+              { t: "Ley de Yerkes-Dodson (1908)", n: true, d: "Relación curvilínea en U invertida: hay un nivel óptimo intermedio; muy poca o mucha activación empeoran el rendimiento. El óptimo está inversamente relacionado con la dificultad de la tarea." },
+              { t: "Hebb", n: true, d: "Su teoría de la activación coincide con Yerkes-Dodson (U invertida)." },
+              { t: "Falta de unanimidad", d: "La mayoría de estudios no distinguió entre activación tensa y energética." },
+              { t: "Necesaria, no suficiente", n: true, d: "La activación es condición necesaria pero no suficiente para la conducta motivada." }
+            ]}
+          ]},
+          { t: "Dirección", c: [
+            { t: "Qué es", n: true, d: "Sin dirección no se explica la conducta: hay que seleccionar objetos o metas. Es el aspecto cualitativo de acciones y tendencias. Es un índice fiable del estado motivacional." },
+            { t: "Predicción", n: true, d: "Con una sola alternativa la dirección no es relevante (es fácil predecir). Con varias opciones es más difícil predecir la conducta y la dirección adquiere importancia." },
+            { t: "Fernández-Abascal", n: true, d: "La direccionalidad abarca objetivos determinados genéticamente y metas típicas del comportamiento humano." },
+            { t: "Palmero: dos variables", n: true, d: "La expectativa de consecución (proximidad o lejanía del objetivo) y el grado de atracción (más atractivo, más motivación)." }
+          ]},
+          { t: "Determinantes", d: "Los factores causantes de que se produzca la motivación. Pueden actuar solos o juntos.", c: [
+            { t: "Internos", n: true, d: "Herencia, homeostasis, crecimiento potencial y procesos cognitivos.", c: [
+              { t: "Herencia", d: "El principal determinante interno. Enfoque instintivo: la energía se acumula y origina el estado motivado. Enfoque fisiológico: circuitos cerebrales vigilan el cuerpo y activan conductas. Ambos: un estímulo ambiental desencadena la motivación." },
+              { t: "Homeostasis", d: "Nivel óptimo y equilibrio fisiológico; autorregulación. Los receptores vigilan y motivan cuando hay desequilibrio." },
+              { t: "Crecimiento potencial", d: "Motivación para alcanzar el pleno potencial físico, psicológico y emocional. Motivación de efecto o causalidad personal: necesidad de controlar o influir en el ambiente." },
+              { t: "Procesos cognitivos", d: "La información que recibimos y cómo la procesamos (el pensamiento)." }
+            ]},
+            { t: "Externos", n: true, d: "Aprendizaje, hedonismo e interacción social.", c: [
+              { t: "Aprendizaje", d: "El principal determinante externo: muchas conductas motivadas se adquieren y mantienen por aprendizaje." },
+              { t: "Hedonismo", n: true, d: "El más aceptado por los investigadores: acercarse al placer y evitar el dolor, por estímulos externos. No explica bien las conductas autodestructivas." },
+              { t: "Interacción social", d: "La interacción entre personas tiene un efecto motivador." }
+            ]},
+            { t: "Por tipo de motivo", n: true, d: "Motivos innatos: herencia, homeostasis y hedonismo. Motivos adquiridos: aprendizaje, interacción social, crecimiento potencial y procesos cognitivos." }
+          ]},
+          { t: "El proceso motivacional", c: [
+            { t: "Reeve: cuatro fases", n: true, d: "1) Anticipación: expectativas de emergencia o satisfacción de un motivo. 2) Activación y dirección: un estímulo activa el motivo y lo dirige a un objetivo. 3) Conducta activa y retroalimentación del rendimiento. 4) Resultado: se sienten las consecuencias de la satisfacción." },
+            { t: "Denominador común", n: true, d: "Es un proceso dinámico cuya función principal es aumentar la probabilidad de adaptación del organismo a su entorno." },
+            { t: "Deckers", n: true, c: [
+              { t: "1. Elección del motivo", d: "Depende de la intensidad del motivo, el atractivo de los incentivos, la probabilidad de éxito y el esfuerzo estimado." },
+              { t: "2. Conducta instrumental", n: true, d: "Duración (persistencia: tiempo dedicado), frecuencia (nº de veces que se inicia la actividad) e intensidad (esfuerzo; relación directa con la motivación)." },
+              { t: "3. Conducta consumatoria", n: true, d: "Finaliza la secuencia. Hay que mirar las propiedades físicas del objetivo (cantidad, calidad, valor), la conducta consumatoria y los sentimientos subjetivos. Después, la atribución causal decide si repetir o cambiar." }
+            ]},
+            { t: "Fernández-Abascal (2001)", n: true, c: [
+              { t: "Inicio", d: "Comienza cuando los determinantes provocan las condiciones para que surja la intención de iniciar una conducta." },
+              { t: "La intención", n: true, d: "El factor que más influye en la conducta. Determinada por la actitud hacia la conducta, las normas subjetivas (presión social percibida) y el control voluntario. Cuanto más fuerte, más probable la conducta." },
+              { t: "Internos y externos", n: true, d: "Los determinantes internos tiran o arrastran; los externos dan fuerza o impulsan." },
+              { t: "Retroalimentación", n: true, d: "El proceso se autorregula con un sistema de retroalimentación que actúa sobre el entorno según la información del progreso." },
+              { t: "Activación y dirección", d: "Activación: inicio, mantenimiento y finalización. Dirección: tendencia a acercarse o evitar un objetivo." }
+            ]},
+            { t: "Palmero", n: true, c: [
+              { t: "1.er momento: decisión", n: true, d: "1) Aparece el estímulo: externo (deseo) o interno (necesidad); puede no estar presente (alucinación). 2) Percepción consciente o no consciente. 3) Evaluación y valoración. 4) Decisión y elección (valor y expectativa). 5) Conducta motivada (ensayo-error)." },
+              { t: "Activación y dirección", n: true, d: "La activación empieza al detectar la necesidad y se vuelve específica al elegir objetivo. La dirección empieza con la evaluación y valoración: elige el objetivo y las conductas." },
+              { t: "2.º momento: control del resultado", n: true, d: "Verificación de la congruencia (balance entre lo que hace y el objetivo), atribución de causas y generalización de resultados." }
+            ]}
+          ]},
+          { t: "Componentes", n: true, d: "Biológicos, aprendidos y cognitivos. Las teorías explican la conducta desde la biología, el aprendizaje o la cognición. No hay una única teoría general." }
+        ]
+      },
+      linea: [
+        { y: 1908, l: "1908", g: "Activación", n: true, t: "Ley de Yerkes-Dodson", d: "U invertida entre activación y rendimiento; el óptimo depende inversamente de la dificultad de la tarea." },
+        { y: 1929, l: "1929", g: "Activación", n: true, t: "Cannon: activación del SNA", d: "Simpático (movilizar energía) y parasimpático (conservarla)." },
+        { y: 1942, l: "1942", g: "Activación", t: "Courts: tensión dinamogénica", d: "Otro nombre del aspecto energético." },
+        { y: 1951, l: "1951", g: "Activación", t: "Duffy: movilización de energía", d: "Durante el conductismo, la motivación como función energizante (Duffy, 1951; Malmo, 1957)." },
+        { y: 1955, l: "1955", g: "Activación", n: true, t: "Hebb: teoría de la activación", d: "Coincide con Yerkes-Dodson en la U invertida." },
+        { y: 1962, l: "1959-1962", g: "Activación", t: "Malmo y Duffy: «activación»", d: "El término genérico para el aspecto energético (Malmo, 1959; Duffy, 1962; Thayer, 1970)." },
+        { y: 1967, l: "1967", g: "Activación", n: true, t: "Lacey: fraccionamiento direccional", d: "Disociación entre respuestas fisiológicas y conductuales. Tres niveles: electrocortical, fisiológico y motor." },
+        { y: 1988, l: "1988", g: "Activación", t: "Horne", d: "Alta activación: más alerta, más capacidad de respuesta y más excitación fisiológica." },
+        { y: 1989, l: "1989", g: "Activación", n: true, t: "Thayer: energética y tensa", d: "Dos estados de activación (1989; desarrollado en 1996). Brehm y Self (1989): intensidad de la motivación." },
+        { y: 1995, l: "1995", g: "Activación", t: "Krantz y Falconer", d: "Los cambios cardiovasculares se deben a más simpático o menos parasimpático." },
+        { y: 2000, l: "2000", g: "Proceso", n: true, t: "Ferguson", d: "Proceso dinámico interno que energiza y dirige; intensidad y dirección." },
+        { y: 2001, l: "2001", g: "Proceso", n: true, t: "Fernández-Abascal: la intención", d: "El factor que más influye; actitud, normas subjetivas y control voluntario." },
+        { y: 2005, l: "2005", g: "Activación", n: true, t: "Petri y Govern", d: "Tres características de la activación: inicia, persistencia e intensidad." },
+        { y: 2010, l: "2010", g: "Activación", t: "Ferguson: arousal", d: "Arousal = estado de alerta o vigilia en un momento dado." }
+      ]
+    },
+    {
+      n: 4,
+      titulo: "Los motivos innatos",
+      resumen: "Qué son los motivos innatos y sus criterios, y los cuatro más estudiados: hambre, sed, sueño y sexo, con sus bases fisiológicas, el papel del aprendizaje y de los factores sociales.",
+      mapa: {
+        t: "Los motivos innatos",
+        d: "Capítulo 4 del manual. Lo que más cae: criterios de Madsen, características comunes (propositivas), glucostática/lipostática, hipotálamo lateral, saciedad sensorial específica, sed volémica y osmótica, fases y tipos de sueño, privación de sueño (rebote) y efectos organizador y activador de las hormonas.",
+        c: [
+          { t: "Introducción", c: [
+            { t: "Motivo", d: "«Una fuerza interna impulsora (necesidad o deseo específico) que activa el organismo y dirige sus acciones hacia una meta». Identificar y explicar los motivos fue una pretensión inicial y fundamental." },
+            { t: "Innatos y adquiridos", n: true, d: "Innatos (biológicos, primarios): desde el nacimiento, ligados a la subsistencia del individuo y la especie; comunes a todas las especies. Adquiridos: aprendidos. Los innatos se explican sobre todo por la homeostasis." },
+            { t: "Homeostasis", n: true, d: "El organismo se autorregula para mantener el equilibrio del medio interno. Actúa por feedback negativo (retroalimentación negativa): una desviación en una dirección provoca una reacción en la contraria." },
+            { t: "Madsen (1973): criterios", n: true, d: "Fisiológico (base orgánica), comparativo-psicológico (actos universales), de señal (fijados por señales innatas) y de supervivencia (relevantes para conservar la vida)." },
+            { t: "Los cuatro más estudiados", d: "Hambre, sed, sueño y sexo. Para Deckers, imprescindibles para la supervivencia del individuo y/o la especie." }
+          ]},
+          { t: "Aspectos comunes", n: true, d: "Hambre, sed y sueño son regulatorios; el sexo no (no hay mecanismos homeostáticos a corto plazo). Las cuatro conductas son propositivas (buscan objetivos), persistentes, espontáneas (pueden iniciarse sin estímulos discriminativos), no reflejas, moduladas por múltiples factores y orientadas a objetivos concretos." },
+          { t: "Hambre", c: [
+            { t: "Qué es", d: "Común a humanos y animales. Ligado a la supervivencia. Regula el aporte energético y nutritivo. Controlan la conducta de comer las señales de hambre y de saciedad." },
+            { t: "Privación de comida", d: "La variable más usada para motivar en laboratorio. Antecedentes: Pavlov (clásico), Thorndike y Skinner (operante)." },
+            { t: "Alimentación", d: "Objetivo: energía para funciones vitales, reparación del desgaste y crecimiento. Etapas: captura, digestión y distribución por tejidos. Salivación, jugos gástricos e insulina: respuestas preparatorias para absorber nutrientes." },
+            { t: "Glucostática y lipostática", n: true, d: "Glucostática (Mayer): regulación a corto plazo. Lipostática: a largo plazo. Señales como la insulina llegan al cerebro y afectan al apetito." },
+            { t: "Grelina", n: true, d: "Mithieux (2016): la segrega el estómago antes de las comidas habituales y aumenta el apetito." },
+            { t: "Hipotálamo", n: true, d: "El cerebro controla el estado interno a través del hipotálamo. Hipotálamo lateral (HL): induce hambre; su lesión causa afagia (dejar de comer) y altera la palatabilidad; ayuda a mantener el peso en el punto de ajuste. Ventromedial (HVM): su lesión, ingesta excesiva y obesidad. Hoy, un tercer centro: núcleo paraventricular (NPV)." },
+            { t: "Leptina", n: true, d: "Hormona del tejido adiposo; indica las reservas energéticas y modula el gasto. Misión: adaptar el cuerpo a los estados de hambre." },
+            { t: "Aprendizaje", n: true, d: "Preferencias aprendidas por las consecuencias de comer. Aversión condicionada al sabor: rechazo a un sabor emparejado con malestar, aun con intervalo largo. Valor adaptativo: evitar tóxicos. Papel decisivo del aprendizaje temprano." },
+            { t: "Estímulo y cultura", n: true, d: "Palatabilidad: valor hedónico (olor, aspecto, sabor, textura, temperatura); estimula el apetito. Variedad y cantidad aumentan la ingesta. Saciedad sensorial específica: se come menos con un solo alimento (reduce su valor motivacional); responde a la necesidad de tomar distintos nutrientes. Factores sociales y culturales: horarios, forma de cocinar." }
+          ]},
+          { t: "Sed", c: [
+            { t: "Qué es", n: true, d: "Sed primaria o biológica: cuando disminuye el volumen o la concentración de los fluidos corporales. Estado motivacional: conciencia de reponer el déficit de agua. En laboratorio: privación de líquido." },
+            { t: "Balance hídrico", d: "Ganancias: agua ingerida y metabólica (de grasas y carbohidratos). Pérdidas: evaporación (respiración), transpiración (sudor) y secreción (heces, orina). Interviene también el sodio, en el líquido extracelular." },
+            { t: "Compartimentos", d: "Intracelular y extracelular (intersticial, intravascular o plasma y cefalorraquídeo), separados por barreras semipermeables. Normalmente el intersticial es isotónico (Carlson, 2002)." },
+            { t: "Hipertonía e hipotonía", d: "Si el líquido extracelular es hipertónico, el agua sale de las células; si es hipotónico, entra. Hay un punto de ajuste que regula la ingesta de agua." },
+            { t: "Volémica y osmótica", n: true, d: "Sed volémica: disminuye el volumen intravascular (hipovolemia); se pierde agua y sodio, por eso hay apetito de sal. Sed osmótica: aumenta la concentración del líquido intersticial y se reduce el volumen intracelular (deshidratación)." },
+            { t: "Riñones y hormonas", n: true, d: "Aldosterona (suprarrenales) y vasopresina (neurohipófisis). Aldosterona: si es baja, el sodio se va en la orina; si es alta, se retiene en los riñones. La vasopresina no se segrega cuando hay mucha agua." },
+            { t: "Saciedad", d: "De líquidos: receptores en hígado e intestino delgado. De sodio: receptores en los riñones. La ingesta espontánea ocurre sin déficit; la median el aprendizaje, lo social y las características del líquido (sabor)." }
+          ]},
+          { t: "Sueño", c: [
+            { t: "Qué es", n: true, d: "Motivo innato; proceso activo que restaura el desgaste fisiológico y psíquico. Dos factores: ritmos circadianos y tiempo sin dormir (proceso homeostático)." },
+            { t: "Cinco fases", n: true, d: "I, II, III, IV y MOR. Criterios: EEG (el más usado), electrooculograma, tono muscular y respiración.", c: [
+              { t: "Fase I", n: true, d: "Ondas theta de baja amplitud (3,5-7,5 Hz). Transición vigilia-sueño. Responde con respuestas verbales; movimientos oculares lentos. Poco reparador." },
+              { t: "Fase II", n: true, d: "Disminuye el ritmo del EEG; husos del sueño (12-14 Hz) y complejos K. El SN bloquea la entrada sensorial; sin movimientos oculares." },
+              { t: "Fases III y IV", d: "III: ondas delta. IV: mayor profundidad." },
+              { t: "MOR (REM)", d: "Movimientos oculares rápidos, respiración irregular, ritmo cardiaco alto; ondas beta y theta." }
+            ]},
+            { t: "Lento y paradójico", n: true, d: "Lento (NMOR): ojos quietos o lentos, EEG sincronizado, tono moderado, parasimpático, ensoñaciones racionales. Paradójico (MOR): movimientos rápidos, EEG desincronizado, sin tono muscular, simpático, activa la amígdala, ensoñaciones perceptuales y emocionales." },
+            { t: "Hobson y Maquet", d: "Hobson: sueños MOR visuales, extraños, delirantes, sin autocrítica, discontinuos, muy emocionales, sin control voluntario. Maquet et al. (1996): en MOR se activa la amígdala y el sistema límbico (memoria emocional)." },
+            { t: "Funciones", d: "Restauradora y de supervivencia y adaptación (quedarse inmóvil ante depredadores). El sueño favorece el recuerdo, sobre todo de imágenes emocionales." },
+            { t: "Privación total", n: true, d: "24 h: sueño imperioso, fatiga, ojos secos. 2-5 días: alteraciones visuales, sueños en vigilia, problemas de lectura y escritura. 5 días: más sueños en vigilia, aparente recuperación de la fatiga, alucinaciones. Cognitivo: más tiempo de reacción, déficit psicomotor, cálculo más lento." },
+            { t: "Privación selectiva", n: true, d: "Ruido que saca de la fase sin despertar. Fase IV y MOR: fenómeno de rebote. MOR además: menos acceso a recuerdos emocionales, peor retención y, tras 3 días, entrada directa en MOR." },
+            { t: "Stickgold (2015)", d: "No dormir afecta al SNC (apetito, emociones, memoria), al sistema inmunitario y al endocrino (menos sensibilidad a la insulina: riesgo de obesidad). Palmero et al. (2008) y Wagner y Diekelmann (2012): función adaptativa y de reestructuración." }
+          ]},
+          { t: "Sexo", c: [
+            { t: "Qué es", n: true, d: "Motivo innato, no regulatorio, vital para la supervivencia de la especie. Estudiado en ratas: controlado por hormonas y ligado al ciclo de la hembra. Al subir en la escala filogenética, menos dependencia hormonal. Es un reforzador muy potente." },
+            { t: "Efectos de las hormonas", n: true, d: "Organizador: prenatal e irreversible. Activador: en el organismo maduro, reversible y temporal; es el relevante para la motivación." },
+            { t: "Estructuras", d: "Hipotálamo. La conducta consumatoria depende de la médula espinal, aunque el cerebro influye en los reflejos." },
+            { t: "Aprendizaje y cultura", d: "En humanos la median valores, hábitos y preferencias aprendidas. Condicionamiento sexual clásico y preferencia condicionada de lugar en animales. Los factores sociales y culturales determinan qué conductas se aprueban." }
+          ]}
+        ]
+      },
+      linea: [
+        { y: 1902, l: "Principios s. XX", g: "Hambre", t: "Pavlov, Thorndike y Skinner", d: "La privación de comida como motivación experimental." },
+        { y: 1953, l: "Mitad s. XX", g: "Hambre", n: true, x: true, t: "Mayer: hipótesis glucostática", d: "Regulación a corto plazo de la alimentación. La fecha es ampliación." },
+        { y: 1973, l: "1973", g: "Motivos", n: true, t: "Madsen: cuatro criterios", d: "Fisiológico, comparativo-psicológico, de señal y de supervivencia." },
+        { y: 1996, l: "1996", g: "Sueño", t: "Maquet et al.", d: "En sueño MOR se activan la amígdala y el sistema límbico." },
+        { y: 2002, l: "2002", g: "Sed", t: "Carlson", d: "El líquido intersticial es isotónico respecto al intracelular." },
+        { y: 2005, l: "2005", g: "Motivos", t: "Aguado: homeostasis", d: "Los mecanismos autorreguladores actúan por feedback negativo." },
+        { y: 2008, l: "2008", g: "Sueño", t: "Palmero et al.", d: "El sueño recupera y estabiliza las potencialidades físicas y mentales." },
+        { y: 2012, l: "2012", g: "Sueño", t: "Wagner y Diekelmann", d: "Dormir poco es una estrategia errónea." },
+        { y: 2015, l: "2015", g: "Sueño", t: "Stickgold", d: "Efectos de la privación de sueño en SNC, sistema inmunitario y endocrino." },
+        { y: 2016, l: "2016", g: "Hambre", n: true, t: "Mithieux: grelina", d: "El estómago la segrega antes de las comidas y aumenta el apetito." }
+      ]
+    },
+    {
+      n: 5,
+      titulo: "Los motivos adquiridos",
+      resumen: "Qué son los motivos adquiridos, las teorías de necesidades (Maslow, Alderfer, McClelland) y los motivos de logro, afiliación e intimidad, poder y autorrealización.",
+      mapa: {
+        t: "Los motivos adquiridos",
+        d: "Capítulo 5 del manual. Lo que más cae: pirámide de Maslow, ERC de Alderfer, las tres necesidades de McClelland, Atkinson, estilos de logro, intimidad de McAdams, etapas de Franken, líderes de Chóliz y relaciones del poder con la agresión y con otros motivos.",
+        c: [
+          { t: "Introducción", c: [
+            { t: "Qué son", n: true, d: "Motivaciones que, tras un aprendizaje, se relacionan con el crecimiento potencial. Origen social; determinadas por el ambiente y la cultura. También llamadas sociales o secundarias. Hay una necesidad que impulsa a conseguir algo que no se tiene o mantener lo que se tiene." },
+            { t: "Los principales", n: true, d: "Logro, afiliación y poder." },
+            { t: "Tres niveles", d: "Necesidades biológicas, psicológicas y sociales. Nivel biológico: supervivencia. Psicológico: relación de los objetos con las necesidades. Social: conciencia social y cultura; ahí está la diferencia cualitativa entre psiquismo animal y humano. La motivación humana es principalmente social." }
+          ]},
+          { t: "Teorías de necesidades", c: [
+            { t: "Maslow", n: true, c: [
+              { t: "Pirámide", n: true, d: "Jerarquía ascendente según su importancia para la supervivencia y su capacidad motivadora: fisiológicas (primera prioridad), seguridad, sociales (afiliación), estima («del ego»: factores internos y externos) y autorrealización." },
+              { t: "Orden inferior y superior", n: true, d: "Inferior: fisiológicas y de seguridad. Superior: sociales, estima y autorrealización." },
+              { t: "Pirámide rectificada (1970)", n: true, d: "Añadió necesidades estéticas, cognitivas y de autotrascendencia (contribuir a la humanidad)." },
+              { t: "Valoración", d: "Se usó en psicología clínica y forma parte del paradigma educativo humanista. No hay respaldo para la organización jerárquica propuesta." }
+            ]},
+            { t: "Alderfer: ERC", n: true, d: "Remodeló a Maslow. Existencia (fisiológicas y seguridad), Relación (afiliación y estima externa) y Crecimiento (estima interna y autorrealización). Pueden actuar varias a la vez y en otro orden: evitó la jerarquía estricta. No funciona en todas las culturas." },
+            { t: "McClelland", n: true, d: "Tres necesidades dominantes: logro (sobresalir y triunfar), afiliación (relaciones amistosas) y poder (influir y controlar). Todos las tenemos en distinto grado, y condicionan cómo actuamos." }
+          ]},
+          { t: "Logro", c: [
+            { t: "Definición", n: true, d: "McClelland: afán por lograr un estándar o norma de excelencia. McClelland (1961): impulso de superación en situaciones de rendimiento. McClelland et al. (1985): hacer las cosas lo mejor posible por la propia satisfacción. Chóliz (2004): buscar el éxito y evitar el fracaso cuando se evalúa el desempeño. Heckhausen: demostrar la capacidad ante lo difícil." },
+            { t: "Murray", n: true, d: "El primero en hablar de necesidad de logro: hacer algo difícil, dominar, superar obstáculos, rivalizar. La concibió como necesidad generalizada. Creó el TAT (Test de Apercepción Temática)." },
+            { t: "McClelland", n: true, d: "Su aportación clave: la conducta dirigida a la meta. Se aprende en la infancia por las prácticas de socialización: entrenamiento temprano en la independencia, nivel de aspiración de los padres y autoestima que transmiten. Correlación positiva con el desarrollo económico de los países; programas de entrenamiento con Winter." },
+            { t: "Atkinson (1964)", n: true, d: "Modelo de afán de logro de preferencias de riesgo, teoría matemática. Conflicto entre esperanza de éxito (orgullo) y temor al fracaso (vergüenza). El orgullo se relaciona inversamente con la dificultad subjetiva. Quien busca el éxito prefiere tareas intermedias; quien teme el fracaso, muy fáciles o muy difíciles." },
+            { t: "Adquisición", n: true, d: "Winterbottom: enseñar independencia pronto aumenta el logro. McClelland et al. (1972): se adquiere en la infancia y es estable. Chóliz: entre los 3 y 4 años, en la familia. Mateo y Arana: al entrar en la escuela. La mayoría: primera infancia, entrenamiento en la independencia." },
+            { t: "Estilos de logro", n: true, d: "Lipman-Blumen, Handley-Isaksen y Leavitt (1983). Directo: por sus propios medios (intrínseco, competitivo y orientado al poder). Instrumental: manipulando a otros (personal, social y basado en la confianza). Relacional: a partir de la relación con otros (colaboración, contribución y vicario)." },
+            { t: "Personalidad", d: "Morán y Menezes (2016): neuroticismo, extraversión, apertura, amabilidad y responsabilidad. Komarraju y Karau (2005): responsabilidad, neuroticismo y apertura." }
+          ]},
+          { t: "Afiliación e intimidad", c: [
+            { t: "Definiciones", n: true, d: "Palmero: tendencia a asociarse, buscar contacto y formar grupos estables. Reeve: establecer, mantener o restaurar una relación afectiva positiva. McAdams: afiliación = necesidad de aprobación, aceptación y seguridad; intimidad = disposición a un intercambio cálido, cercano y comunicativo." },
+            { t: "Diferencias", n: true, d: "Afiliación: surge de la privación de interacción social; a menudo deseo de no estar solo y miedo al rechazo. Intimidad: relación cálida sin miedos; las personas con alta intimidad mantienen más contacto visual y sonríen más." },
+            { t: "Adquisición", n: true, d: "Desde el nacimiento, con la conducta de apego (aprendida por condicionamiento clásico). Los padres fomentan relaciones; en la adolescencia el grupo de iguales es necesario. Es imprescindible para entender cómo se forman los grupos." }
+          ]},
+          { t: "Poder", c: [
+            { t: "Definiciones", n: true, d: "Interés por controlar la conducta de otros. Murray lo mencionó primero, con dos acepciones: miedo a perder o sufrir el poder, y atracción hacia el poder. Winter (1973): preocupación por influir en los demás (no correlaciona con logro ni afiliación). De Santamaría: deseo de controlar los medios para influir." },
+            { t: "McClelland", n: true, d: "Funciones energizante, orientadora y selectiva. Poder personal y poder social. Correlato fisiológico (McClelland, Maddocks y McAdams, 1985): activación crónica del simpático, presión alta y catecolaminas." },
+            { t: "Adquisición", n: true, d: "Se aprende: empieza en la familia y después en la escuela. Franken (2002): etapas de adquisición (metas materiales), autonomía, asertividad (configura el liderazgo; control de la ira) y pertenencia." },
+            { t: "Liderazgo", n: true, d: "Chóliz: líder socioemocional (clima de armonía) y líder de tarea (que las actividades se hagan bien). Reeve: el motivo de liderazgo es una variante del de poder: alto poder, baja afiliación y alta inhibición de actividad. Así son muchos políticos y directivos." },
+            { t: "Agresión", n: true, d: "Relación comprobada. Boyatzis: más impulsos agresivos, agresión verbal y negociación explotadora. Mason y Blankenship (1987): los varones con alto poder, ante el estrés, abusan de su pareja. El poder correlaciona débil y negativamente con la afiliación y no significativamente con el logro." }
+          ]},
+          { t: "Autorrealización", n: true, d: "Maslow: el motivo más elevado; «la realización de las potencialidades de la persona, para llegar a ser todo lo que uno puede». Goldstein: el único motivo real del organismo. Es difícil de describir. Incluye creatividad, altruismo, verdad, belleza, justicia. El nivel máximo es la trascendencia." }
+        ]
+      },
+      linea: [
+        { y: 1938, l: "1938", g: "Logro", n: true, x: true, t: "Murray: necesidad de logro y TAT", d: "Primero en hablar de necesidad de logro y de poder. La fecha es ampliación." },
+        { y: 1943, l: "1943", g: "Necesidades", n: true, t: "Maslow: pirámide de necesidades", d: "Fisiológicas, seguridad, sociales, estima y autorrealización." },
+        { y: 1953, l: "1953", g: "Logro", t: "McClelland, Atkinson, Clark y Lowell", d: "«The achievement motive»." },
+        { y: 1961, l: "1961", g: "Logro", n: true, t: "McClelland: logro y economía", d: "Impulso de superación; correlación con el desarrollo económico." },
+        { y: 1964, l: "1964", g: "Logro", n: true, t: "Atkinson: preferencias de riesgo", d: "Esperanza de éxito frente a temor al fracaso." },
+        { y: 1969, l: "1969", g: "Logro", t: "McClelland y Winter", d: "Programas de entrenamiento en motivación de logro." },
+        { y: 1970, l: "1970", g: "Necesidades", n: true, t: "Maslow: pirámide rectificada", d: "Estéticas, cognitivas y autotrascendencia." },
+        { y: 1972, l: "1972", g: "Necesidades", n: true, x: true, t: "Alderfer: teoría ERC", d: "Existencia, relación y crecimiento. La fecha es ampliación." },
+        { y: 1973, l: "1973", g: "Poder", n: true, t: "Winter: influir en los demás", d: "Y Boyatzis (1973) sobre la afiliación como rechazo." },
+        { y: 1980, l: "1980", g: "Afiliación", n: true, t: "McAdams: afiliación e intimidad", d: "Aprobación, aceptación y seguridad; intercambio cálido." },
+        { y: 1983, l: "1983", g: "Logro", n: true, t: "Lipman-Blumen et al.: estilos", d: "Directo, instrumental y relacional." },
+        { y: 1985, l: "1985", g: "Poder", t: "McClelland, Maddocks y McAdams", d: "Alto poder: activación crónica del simpático." },
+        { y: 1987, l: "1987", g: "Poder", n: true, t: "Mason y Blankenship", d: "Varones con alto poder abusan de su pareja ante el estrés." },
+        { y: 2002, l: "2002", g: "Poder", n: true, t: "Franken: cuatro etapas", d: "Adquisición, autonomía, asertividad y pertenencia." },
+        { y: 2004, l: "2004", g: "Logro", t: "Chóliz", d: "Logro: buscar el éxito y evitar el fracaso; dos tipos de líder." },
+        { y: 2005, l: "2005", g: "Logro", t: "Komarraju y Karau", d: "Logro y personalidad: responsabilidad, neuroticismo y apertura." },
+        { y: 2016, l: "2016", g: "Logro", t: "Morán y Menezes", d: "Logro y los cinco grandes factores." }
+      ]
     }
   ]
 });

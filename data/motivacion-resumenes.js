@@ -394,3 +394,445 @@ window.RESUMENES["motivacion-2"] = {
     "Hoy predomina el enfoque **nomotético**. No hay **una única teoría general**."
   ]
 };
+
+// Enlaces a OneDrive (solo abren con la cuenta de Edu). Págs. = páginas del PDF del manual.
+const MOT_MANUAL = "https://onedrive.live.com/?id=738d11a9-2aa9-469d-99a3-2fdc40f4794d&cid=204ee998e5610979";
+const MOT_RES = {
+  3: "https://onedrive.live.com/?id=dd62eaa8-b607-4acb-99cb-73dc69a460f3&cid=204ee998e5610979",
+  4: "https://onedrive.live.com/?id=dfd1fd44-6d92-465f-b969-b233dc191049&cid=204ee998e5610979",
+  5: "https://onedrive.live.com/?id=0d4689c1-bf84-4be7-8623-98bd4a4aad93&cid=204ee998e5610979"
+};
+
+window.RESUMENES["motivacion-3"] = {
+  clave: [
+    "El proceso motivacional tiene dos aspectos esenciales: la **activación** (aspecto **energético, cuantitativo o de intensidad**) y la **dirección** (aspecto **cualitativo**: hacia qué objetivo se dirige la acción). Su función es **aumentar la probabilidad de adaptación** del organismo a su entorno.",
+    "**Ferguson (2000)**: la motivación es un **proceso dinámico interno que energiza y dirige las tendencias de acción**. Dinámico = **cambio o variabilidad**.",
+    "Activación: **Lacey** (tres niveles: **electrocortical, fisiológico y motor**), **Cannon** (SNA), **Petri y Govern** (inicia, persistencia, intensidad), **Thayer** (**energética** y **tensa**) y **Yerkes-Dodson** (**U invertida**). Es **necesaria pero no suficiente**.",
+    "**Determinantes internos**: herencia, homeostasis, crecimiento potencial y procesos cognitivos. **Externos**: aprendizaje, **hedonismo** (el más aceptado) e interacción social.",
+    "El proceso según **Reeve** (4 fases), **Deckers** (elección, conducta instrumental, conducta consumatoria), **Fernández-Abascal** (la **intención**) y **Palmero** (decisión y control del resultado)."
+  ],
+  secciones: [
+    {
+      h: "Cada conducta tiene su propia fuente de energía, que también la dirige",
+      m: "0.0",
+      ref: [{ t: "Manual, cap. 3, págs. 54-56: introducción del proceso motivacional", u: MOT_MANUAL }, { t: "Tu resumen del Tema 3 (RESUMENES)", u: MOT_RES[3] }],
+      p: [
+        "La mayoría de investigadores admite **alguna fuerza o fuente de energía** responsable de activar el comportamiento. Una única fuente general para todos y en todas las situaciones **no se sostiene**. La postura **más extendida**: **la fuerza impulsora es específica en cada caso** y **cada conducta tiene su propia fuente de energía** (el hambre activa la conducta y la dirige solo a la comida). Por tanto, **la energía que activa la conducta cumple también una función directiva**.",
+        "La motivación es un **proceso adaptativo** ligado a la **supervivencia** y al **crecimiento personal**. Como proceso dinámico, su objetivo es **aumentar la probabilidad de adaptación** del organismo a las variaciones del medio: ayuda a conseguir metas para la propia existencia o para logros sociales.",
+        "**Ferguson (2000)**: «proceso **dinámico interno** que **energiza y dirige** las tendencias de acción». Dinámico implica **cambio o variabilidad** en la manera de actuar. La variabilidad se hace evidente de dos maneras: por la **activación** (intensidad o aspecto energético: la **fortaleza o debilidad** de la motivación) y por la **dirección** (tipo o **calidad** de la motivación)."
+      ],
+      k: ["Fuente específica", "Función directiva", "Ferguson (2000)", "Variabilidad"]
+    },
+    {
+      h: "Activación es cantidad de energía; dirección es hacia dónde se gasta",
+      m: "0.0.3",
+      p: [
+        "La **intensidad o aspecto energético** es una variable **cuantitativa**: cuando uno está muy motivado, está **más alerta y más sensible** y hace **más esfuerzo**. Va del letargo a la alerta intensa (ejemplo: al levantarnos por la mañana tenemos menos energía que unas horas después).",
+        "Ha tenido varios nombres: **arousal** (Brehm y Self, 1989; Thayer, 1989), **tensión dinamogénica** (**Courts, 1942**) y **movilización de energía** (**Duffy, 1951**). De forma genérica se usa el término **activación** (**Duffy, 1962; Malmo, 1959; Thayer, 1970**).",
+        "La **dirección** es la variable **cualitativa**: la **selección** del objetivo o los antecedentes a los que responde el individuo (comer si hay hambre, beber si hay sed, huir si hay miedo). En términos generales, **dirección = la forma selectiva en que la energía se gasta**; **activación = la cantidad o intensidad de esa energía**.",
+        "Según la época se ha estudiado una u otra: durante el **conductismo**, la motivación fue sobre todo **función energizante** (era lo único observable; Duffy, 1951; Malmo, 1957); durante el predominio de la **psicología cognitiva**, sobre todo **aspecto direccional**."
+      ],
+      k: ["Cuantitativa", "Cualitativa", "Arousal", "Duffy", "Conductismo: energizante"],
+      ojo: "Conductismo = función energizante. Cognitivismo = aspecto direccional. Lo preguntan así."
+    },
+    {
+      h: "La activación inicia, mantiene, da intensidad y finaliza la conducta",
+      m: "0.1.0",
+      p: [
+        "La característica **energizante** de la motivación se llama **activación**. Es responsable del **inicio, mantenimiento, intensidad y finalización** de la conducta motivada.",
+        "Según **Lacey**, la activación se manifiesta en **tres niveles**: **electrocortical, fisiológico y motor**.",
+        "El concepto viene de **Walter Bradford Cannon** (1872-1945), fisiólogo de **Harvard**. Cannon (**1929**) identificó la activación con los **cambios fisiológicos del SNA**. Su función motivacional: **preparar al organismo para actuar de forma adaptativa** según las demandas de movilización de recursos energéticos.",
+        "El **SNA** regula los órganos que funcionan con independencia de la voluntad (el corazón). Tiene dos ramas antagónicas, cuya acción combinada controla la función energética. **Simpática**: **aumenta** la tasa cardiaca, la presión y la respiración; responsable de los cambios en **emociones y estados motivacionales**. **Parasimpática**: los **reduce**; su función es la **conservación de la energía**."
+      ],
+      k: ["Lacey: 3 niveles", "Cannon (1929)", "Simpática", "Parasimpática: conservar"],
+      ojo: "Cannon: simpático = movilizar energía; parasimpático = conservar energía."
+    },
+    {
+      h: "Petri y Govern: la activación inicia la conducta, la hace persistir y le da intensidad",
+      m: "0.1.3",
+      p: [
+        "**Primera y principal** característica (**Petri y Govern, 2005**): **activa la conducta**, es decir, **inicia la conducta motivada**. Un buen indicador es que la conducta se **observe públicamente**, pero la conducta activada **no siempre es manifiesta**: puede haber solo una respuesta interna.",
+        "**Segunda**: la **persistencia o insistencia** en el comportamiento, que es un **índice de motivación** (se relaciona con el **mantenimiento**). **A mayor activación, mayor persistencia**.",
+        "**Tercera**: la **intensidad** (fuerza o vigor). **A mayor intensidad de la activación, mayor intensidad de la conducta**. Junto a ella interviene también el **aprendizaje**."
+      ],
+      k: ["Inicia", "Persistencia", "Intensidad", "No siempre manifiesta"]
+    },
+    {
+      h: "La activación se mide en la conducta, en el SNA y en el cerebro",
+      m: "0.1.4",
+      p: [
+        "Interesaron la **movilización y el gasto de energía**. **Ferguson (2010)**: muchos estudios usan **arousal**, que significa exactamente **estado de alerta o vigilia** en un momento determinado. La activación varía **desde el sueño más profundo hasta la máxima alerta**. Hay alta activación cuando aumentan la **alerta**, la **capacidad de respuesta** y la **excitación fisiológica** (**Horne, 1988**).",
+        "En términos **conductuales**: mayor **amplitud, frecuencia y duración** de las respuestas. En términos **fisiológicos**: más actividad, sobre todo del **SNA**.",
+        "Medidas: el **electrocardiograma (ECG)**; la tasa cardiaca **aumenta** con la privación de comida o con eventos que dan miedo, por **más actividad simpática o menos parasimpática** (**Krantz y Falconer, 1995**). La **actividad electrodermal** (conductancia, **SCR**, y potencial, **SPR**, de la piel). También **EMG**, respiración, volumen sanguíneo, temperatura, motilidad digestiva y medidas neuroendocrinas. Del **SNC**: el **electroencefalograma (EEG)**.",
+        "**Lacey (1967)**: **fraccionamiento direccional de respuestas** = las **disociaciones** entre respuestas fisiológicas y conductuales. **Respuesta estereotipada**: ante muchos estímulos, cada individuo tiene **patrones fisiológicos estables y respuestas conductuales únicas**. En humanos se usan también **medidas de autoinforme** para cuantificar el estado o rasgo de activación."
+      ],
+      k: ["Arousal", "Horne (1988)", "ECG", "Electrodermal", "EEG", "Fraccionamiento direccional"],
+      ojo: "Fraccionamiento direccional = disociación fisiológico-conductual (Lacey, 1967). La medida del SNC es el EEG."
+    },
+    {
+      h: "Thayer distinguió la activación energética de la tensa",
+      m: "0.1.6",
+      p: [
+        "**Thayer (1989)** distinguió dos estados de activación.",
+        "**Activación energética** (Thayer, 1996): dimensión que va de la **máxima energía o vigor** a la **fatiga o cansancio**. Se relaciona con **pensamientos y sentimientos positivos** (sentirse vigoroso y animado).",
+        "**Activación tensa**: otra dimensión que va de la **ansiedad o miedo** a la **calma o quietud**. Se relaciona con **situaciones negativas** (amenaza, dolor, ansiedad).",
+        "Un aumento de activación energética produce **mejoras lineales** del rendimiento; un aumento de la tensa **empeora** su calidad."
+      ],
+      k: ["Energética: positiva", "Tensa: negativa", "Thayer (1989)"]
+    },
+    {
+      h: "Activación y rendimiento: de la relación directa a la U invertida",
+      m: "0.1.7",
+      ref: [{ t: "Manual, págs. 60-61: figura 3.1, ley de Yerkes-Dodson (U invertida)", u: MOT_MANUAL }],
+      p: [
+        "Cuando aumenta la activación aumentan la **reactividad fisiológica** y la **actividad motora**: se postuló una **relación directa monotónica** (a más motivación, mejor rendimiento). En animales, alta activación = más **velocidad, persistencia y esfuerzo**; la activación inducida aumenta la actividad. **Brehm y Self**: a mayor potencial de motivación, **más energía** se está dispuesto a movilizar. Con la reactividad fisiológica la relación es **lineal**.",
+        "Con el **rendimiento** algunos teóricos vieron una **relación curvilínea en U invertida**. **Ley de Yerkes-Dodson (1908)**: hay un **punto óptimo en los valores intermedios** de activación; un nivel excesivamente alto o bajo **empeora** el rendimiento. Medio siglo después, la **teoría de la activación de Hebb (1955)** coincidió con ella.",
+        "Yerkes y Dodson: el **nivel óptimo de activación está inversamente relacionado con la dificultad de la tarea**: activación alta para tareas **simples**, baja para tareas **complejas** (Morris y Maisto, 2005). Estudiar necesita poca activación; un deporte, más. El estudiante demasiado activado en un examen rinde peor.",
+        "Los estudios posteriores no fueron unánimes porque **no distinguieron entre activación tensa y energética**. Conclusión: la activación es **condición necesaria pero no suficiente** para la conducta motivada. **Birch et al. (1974)** y **Beck (2000)**: lo más relevante sería la **dirección**."
+      ],
+      k: ["Monotónica", "Yerkes-Dodson (1908)", "U invertida", "Hebb (1955)", "Necesaria, no suficiente"],
+      ojo: "A más dificultad, MENOR nivel óptimo de activación (relación inversa)."
+    },
+    {
+      h: "La dirección selecciona el objetivo y permite predecir la conducta",
+      m: "0.2",
+      p: [
+        "**No basta la activación**: el individuo tiene que **seleccionar los objetivos o metas** hacia los que dirigir su conducta. Hay que entender tanto los aspectos **energizantes** como los **direccionales**.",
+        "La dirección es la parte que **dirige la conducta motivada al lugar adecuado** para conseguir su meta. Se refiere al **aspecto cualitativo** de acciones y tendencias: las características **selectivas** por las que varía la clase de objetivos a los que se responde. Es un **índice fiable del estado motivacional**.",
+        "Cuando la dirección es **única** (una sola alternativa) no resulta relevante y es **fácil predecir** la conducta. Cuando hay **varias posibilidades de elección**, es **más difícil predecir** y la dirección adquiere una función importante: **predecir la conducta motivada**.",
+        "**Fernández-Abascal**: la **direccionalidad** abarca los **objetivos determinados genéticamente** y las **metas típicas del comportamiento humano**.",
+        "Conseguir un objetivo depende del **esfuerzo, la persistencia, la dedicación**, su **relevancia** y la disposición. **Palmero**: dos variables: la **expectativa de consecución** (según la proximidad o lejanía del objetivo) y el **grado de atracción** (cuanto más atractivo, más motivación)."
+      ],
+      k: ["Aspecto cualitativo", "Predecir", "Direccionalidad", "Expectativa", "Atracción"]
+    },
+    {
+      h: "Determinantes internos: herencia, homeostasis, crecimiento potencial y cognición",
+      m: "0.3.0",
+      p: [
+        "Los **determinantes** son **los factores o mecanismos causantes de que se produzca la motivación**. Hay dos grandes grupos: **internos** (dentro del organismo) y **externos**.",
+        "**Herencia**: el **principal** determinante interno; factores genéticos programados. **Enfoque instintivo**: la energía **se acumula** y origina un estado motivado. **Enfoque fisiológico**: **circuitos cerebrales vigilan** el estado del cuerpo y activan conductas al detectar cambios. Ambos coinciden en que **un estímulo ambiental desencadena** la motivación.",
+        "**Homeostasis**: hay un **nivel óptimo** ligado al **equilibrio fisiológico** (equilibrio homeostático); tendencia natural a buscar el equilibrio. Es **autorregulación** para mantener las constantes; la motivación nace de la **variación y la búsqueda del equilibrio**. Los **mecanismos receptores** vigilan y producen motivación ante el desequilibrio.",
+        "**Crecimiento potencial**: el ser humano está motivado para alcanzar su **pleno potencial** físico, psicológico y emocional. La **motivación de efecto o causalidad personal** es la necesidad de **controlar o influir en el ambiente**.",
+        "**Procesos cognitivos**: la **información que recibimos y cómo la procesamos** (el pensamiento)."
+      ],
+      k: ["Herencia", "Homeostasis", "Crecimiento potencial", "Motivación de efecto", "Procesos cognitivos"]
+    },
+    {
+      h: "Determinantes externos: aprendizaje, hedonismo e interacción social",
+      m: "0.3.1",
+      p: [
+        "Se originan **fuera del organismo**. **Aprendizaje**: el **principal** determinante externo; muchas conductas motivadas se adquieren, desarrollan y mantienen gracias a él (**Bandura**: algunos motivos se aprenden por **observación**).",
+        "**Hedonismo**: el **más aceptado** por los investigadores. **Placer y dolor** son dos potentes determinantes: tendencia a **acercarse a lo que da placer** y **evitar lo que da dolor**. Es externo porque lo producen estímulos del ambiente (comida, bebida; ruido, frío). No explica bien las **conductas autodestructivas**.",
+        "**Interacción social**: la interacción entre personas **tiene un efecto motivador**.",
+        "Los determinantes **actúan solos o juntos**. Sobre los motivos **innatos** influyen sobre todo **herencia, homeostasis y hedonismo**; sobre los **adquiridos (secundarios)**, **aprendizaje, interacción social, crecimiento potencial y procesos cognitivos**."
+      ],
+      k: ["Aprendizaje", "Hedonismo", "Interacción social", "Innatos vs adquiridos"],
+      ojo: "Principal interno = herencia. Principal externo = aprendizaje. Más aceptado = hedonismo."
+    },
+    {
+      h: "Reeve: anticipación, activación y dirección, conducta activa y resultado",
+      m: "0.4.0",
+      p: [
+        "**Denominador común** de todos los modelos: el proceso motivacional es **dinámico** y su función principal es **aumentar la probabilidad de adaptación del organismo a su entorno**. Es adaptativo porque se liga a la **supervivencia de la especie** y al **crecimiento potencial** del individuo, incluida su dimensión social.",
+        "**Reeve**, cuatro fases: 1) **Anticipación**: el individuo tiene **expectativas de la emergencia y/o satisfacción de un motivo**. 2) **Activación y dirección**: un **estímulo activa el motivo** y lo **dirige** hacia un objetivo. 3) **Conducta activa y retroalimentación del rendimiento**: hace conductas hacia el objetivo y se acerca o aleja según la información de sus resultados. 4) **Resultado**: se sienten las **consecuencias de la satisfacción** del motivo."
+      ],
+      k: ["Proceso dinámico", "Reeve: 4 fases", "Anticipación"]
+    },
+    {
+      h: "Deckers: elegir el motivo, la conducta instrumental y la consumatoria",
+      m: "0.4.2",
+      p: [
+        "1) **Elección del motivo**: seleccionar el objetivo o incentivo entre los que compiten. Depende de la **intensidad del motivo**, el **atractivo de los incentivos**, la **probabilidad de éxito** y el **esfuerzo** estimado.",
+        "2) **Ejecución de las conductas instrumentales**. Reflejan el nivel de motivación por tres aspectos: **duración o persistencia** (tiempo dedicado), **frecuencia** (tasa de participación: **número de veces que se inicia la actividad**; a más frecuencia, más motivación) e **intensidad** (magnitud del **esfuerzo**; relación **directa** con la motivación: a más dificultad, más intensa).",
+        "3) **Conducta consumatoria**: **finaliza** la secuencia, con la satisfacción o no del motivo. Para saber si alguien estaba motivado hay que mirar: las **propiedades físicas del objetivo** (cantidad, calidad o valor), la **conducta consumatoria** y los **sentimientos subjetivos** de satisfacción.",
+        "Después, los **procesos de atribución causal** permiten decidir en el futuro si repetir las mismas conductas instrumentales o cambiarlas (o cambiar de objetivo)."
+      ],
+      k: ["Elección", "Duración, frecuencia, intensidad", "Consumatoria", "Atribución causal"],
+      ojo: "La secuencia de Deckers termina con la realización de la conducta consumatoria."
+    },
+    {
+      h: "Fernández-Abascal: la intención es el factor que más influye",
+      m: "0.4.3",
+      p: [
+        "El proceso **comienza** cuando uno o varios **determinantes** provocan las condiciones para que el individuo **adquiera la intención de iniciar una conducta**.",
+        "La **activación** pone en marcha la conducta con una intensidad (y es responsable de su inicio, mantenimiento y finalización). La **intención** indica la **dirección**. La **dirección motivacional** es la tendencia a **acercarse o evitar** un objetivo.",
+        "La **intención** es **el factor motivacional que más influye** en la conducta: cuanto más fuerte, **más probable** es la conducta. La determinan la **actitud hacia la conducta**, las **normas subjetivas** (creencias sobre la **presión social** que inducen a hacer o no una conducta) y el **control voluntario**.",
+        "Los determinantes **internos tiran o arrastran** hacia la conducta; los **externos dan fuerza o impulsan**. El proceso se **autorregula** con un **sistema de retroalimentación** que actúa sobre el entorno según la información del progreso."
+      ],
+      k: ["Intención", "Actitud y normas subjetivas", "Tiran / impulsan", "Retroalimentación"]
+    },
+    {
+      h: "Palmero: tomar la decisión y controlar el resultado",
+      m: "0.4.4",
+      p: [
+        "**Primer momento: toma de decisiones y elección del objetivo**. 1) **Aparición del estímulo**: **externo = deseo** (atracción por una característica del estímulo) o **interno = necesidad** (carencia, como el hambre); no tiene por qué estar presente (puede ser una distorsión o alucinación). 2) **Percepción**, **consciente** (llama la atención) o **no consciente** (afecta a los receptores aunque no se atienda); requiere estímulo, receptores e intensidad suficiente. 3) **Evaluación y valoración**: expectativa, dificultad, recursos, esfuerzo y satisfacción. 4) **Decisión y elección**: además de la necesidad, el **valor del objetivo** y la **expectativa** de conseguirlo. 5) **Conducta motivada**: conductas instrumentales de **ensayo-error**.",
+        "La **activación** empieza **al detectar la necesidad** y se vuelve **más específica** al elegir el objetivo. La **dirección** empieza **en los procesos de evaluación y valoración** y actúa en la elección del objetivo y de las conductas.",
+        "**Segundo momento: control del resultado**: **verificación de la congruencia** (balance entre lo que hace y el objetivo; si es máxima, sigue), **atribución de causas** (lo apropiado de la meta y las conductas) y **generalización de resultados** (asociar las conductas a objetivos similares).",
+        "El proceso es imprescindible para entender la **relación del individuo con su medio** y la **supervivencia**. La mejor manera de entender la motivación humana es analizar sus **componentes**: **biológicos, aprendidos y cognitivos**. No hay una **única teoría general**."
+      ],
+      k: ["Deseo / necesidad", "Consciente / no consciente", "Control del resultado", "Componentes"],
+      ojo: "Palmero: estímulo externo = DESEO; interno = NECESIDAD."
+    }
+  ],
+  examen: [
+    "Lo más repetido: **Yerkes-Dodson** (U invertida; óptimo inversamente relacionado con la dificultad), **Lacey** (tres niveles y fraccionamiento direccional), **Thayer** (energética y tensa), **Petri y Govern** (inicia, persistencia), **Deckers** (consumatoria), **Fernández-Abascal** (intención) y **Palmero** (deseo/necesidad, control del resultado).",
+    "**Activación** = cuantitativa (energía). **Dirección** = cualitativa (objetivo).",
+    "**Cannon**: simpático moviliza, parasimpático conserva energía.",
+    "Determinantes internos (herencia, homeostasis, crecimiento, cognitivos) y externos (aprendizaje, hedonismo, interacción social).",
+    "La activación es **necesaria pero no suficiente**. Hebb coincide con Yerkes-Dodson."
+  ]
+};
+
+window.RESUMENES["motivacion-4"] = {
+  clave: [
+    "Los motivos **innatos** (biológicos, primarios) se relacionan desde el nacimiento con la **subsistencia del individuo y la especie** y se explican por la **homeostasis** (autorregulación por **feedback negativo**).",
+    "**Madsen (1973)**: criterios **fisiológico, comparativo-psicológico, de señal y de supervivencia**. Los cuatro más estudiados: **hambre, sed, sueño y sexo**; son **propositivos**, y todos menos el sexo son **regulatorios**.",
+    "**Hambre**: hipótesis **glucostática** (corto plazo) y **lipostática** (largo plazo); **grelina**, **leptina** e **hipotálamo** lateral (induce hambre) y ventromedial. **Sed**: **volémica** (volumen intravascular) y **osmótica** (concentración); aldosterona y vasopresina.",
+    "**Sueño**: cinco fases (I-IV y MOR); sueño **lento** (sincronizado, parasimpático) y **paradójico** (desincronizado, sin tono, simpático). Privación selectiva: **fenómeno de rebote**.",
+    "**Sexo**: hormonas con efecto **organizador** (prenatal, irreversible) y **activador** (adulto, reversible); el aprendizaje y la cultura lo modulan."
+  ],
+  secciones: [
+    {
+      h: "Los motivos innatos aseguran la supervivencia y se regulan por homeostasis",
+      m: "0.0",
+      ref: [{ t: "Manual, cap. 4, págs. 77-80: motivos innatos y criterios de Madsen", u: MOT_MANUAL }, { t: "Tu resumen del Tema 4 (RESUMENES)", u: MOT_RES[4] }],
+      p: [
+        "Los motivos **innatos o primarios** son uno de los campos **más importantes** de la psicología de la motivación. Una pretensión **inicial y fundamental** fue **identificar y explicar** los distintos motivos.",
+        "**Motivo**: «**una fuerza interna impulsora** (una necesidad o deseo específico) que **activa** el organismo y **dirige** sus acciones hacia una meta». Clasificación básica: **innatos o biológicos** (motivaciones centrales que **desde el nacimiento** se relacionan con la **subsistencia del individuo y de la especie**; comunes a todas las especies) y **adquiridos o aprendidos**.",
+        "Los innatos se explican sobre todo por la **homeostasis**: el organismo **se autorregula** para mantener el **equilibrio del medio interno**. Los mecanismos actúan mediante **feedback negativo** (retroalimentación negativa): si hay una desviación en una dirección, hay una reacción en la opuesta (Aguado, 2005).",
+        "**Madsen (1973)**, cuatro criterios diferenciadores: **fisiológico** (hay una **base orgánica**), **comparativo-psicológico** (determinan **actos universales**), **de señal** (fijados por **señales innatas**) y **de supervivencia** (relevantes para **conservar la vida**).",
+        "Los cuatro más estudiados: **hambre, sed, sueño y sexo**. Para **Deckers**, son imprescindibles para la supervivencia del individuo y/o de su especie."
+      ],
+      k: ["Motivo", "Homeostasis", "Feedback negativo", "Madsen (1973)"],
+      ojo: "Madsen: comparativo-psicológico = actos universales; fisiológico = base orgánica."
+    },
+    {
+      h: "Comer, beber, dormir y el sexo son conductas propositivas; solo el sexo no es regulatorio",
+      m: "0.1",
+      p: [
+        "Hambre, sed y sueño son **regulatorios**. La motivación **sexual no lo es**, porque **no hay mecanismos homeostáticos a corto plazo** que la regulen.",
+        "Características comunes de las cuatro conductas: son **propositivas** (encaminadas a objetivos), **persistentes**, **espontáneas** (pueden iniciarse **sin estímulos discriminativos**), **no reflejas**, **moduladas por múltiples factores** y **orientadas a objetivos concretos**."
+      ],
+      k: ["Propositivas", "Espontáneas", "No reflejas", "Sexo: no regulatorio"],
+      ojo: "Lo que NO comparten es ser regulatorias."
+    },
+    {
+      h: "El hambre: señales fisiológicas, grelina, leptina e hipotálamo",
+      m: "0.2",
+      ref: [{ t: "Manual, págs. 82-84: figura 4.4, hipotálamo y conducta de comer", u: MOT_MANUAL }],
+      p: [
+        "El hambre es común a **humanos y animales** y se liga a la **supervivencia**. Forma parte del sistema que regula el **aporte energético y nutritivo** del medio interno. La conducta de comer la controlan **señales de hambre** y **señales de saciedad**.",
+        "La **privación de comida** es la variable **más usada** para motivar en laboratorio (los animales adquieren rápido respuestas reforzadas con comida). Antecedentes: **Pavlov** (condicionamiento clásico) y **Skinner y Thorndike** (operante).",
+        "Objetivo de la alimentación: **energía** para las funciones vitales, **reparar el desgaste** y **crecer**. Etapas: **captura**, **digestión** y **distribución** por tejidos y células. **Salivación, jugos gástricos e insulina** son **respuestas fisiológicas preparatorias** para la absorción.",
+        "Hipótesis **glucostática** (**Mayer**): regulación a **corto plazo**. Hipótesis **lipostática**: a **largo plazo**. Ambas proponen señales fisiológicas, como la **insulina**, que el cerebro detecta y que afectan al apetito.",
+        "**Grelina** (**Mithieux, 2016**): la segrega el **estómago** justo antes de las comidas habituales y **aumenta el apetito**. **Leptina** (de *leptos*, delgado): la segrega el **tejido adiposo**, indica las **reservas energéticas** y modula el gasto; su misión es **adaptar el cuerpo a los estados de hambre**.",
+        "El cerebro controla el estado interno a través del **hipotálamo**. **Hipotálamo lateral (HL)**: **induce hambre**; su lesión produce **afagia** (deja de comer) y **altera la palatabilidad**; ayuda a mantener el **peso en el punto de ajuste**. **Hipotálamo ventromedial (HVM)**: su lesión produce **ingesta excesiva** y **obesidad**. Hoy se añade un tercer centro, el **núcleo paraventricular (NPV)**, y regiones de la corteza y la médula."
+      ],
+      k: ["Señales de hambre y saciedad", "Glucostática / lipostática", "Grelina", "Leptina", "HL: afagia", "HVM: obesidad"]
+    },
+    {
+      h: "Comemos también por aprendizaje, por el estímulo y por la cultura",
+      m: "0.2.7",
+      p: [
+        "Los **gustos y costumbres** dependen del **aprendizaje**. Las **preferencias aprendidas** dependen de las **consecuencias** de comer. La **aversión condicionada al sabor**: rechazo a un sabor que se emparejó con **malestar** corporal, **incluso con un intervalo largo**. Son **adaptativas**: sirven para **evitar venenos y tóxicos**. Juega un papel decisivo el **aprendizaje temprano**.",
+        "Las **características de la comida** influyen: los estímulos apetitosos hacen comer **sin necesidad orgánica**. La **palatabilidad** es el **valor hedónico** (olor, aspecto, sabor, textura, temperatura); una alta palatabilidad **estimula el apetito**. La **variedad y cantidad** aumentan la ingesta.",
+        "**Saciedad sensorial específica**: se **come menos cuando hay un solo alimento** (reduce su valor motivacional). Tiene que ver con la **necesidad de tomar distintos nutrientes**. Con líquidos: se bebe más si hay varios distintos.",
+        "**Factores sociales y culturales**: los horarios (normalmente tres comidas) y la forma de cocinar (mantequilla o aceite). En conclusión, comer depende del desequilibrio homeostático, pero también del aprendizaje, la comida y la cultura."
+      ],
+      k: ["Aversión al sabor", "Aprendizaje temprano", "Palatabilidad", "Saciedad sensorial específica"]
+    },
+    {
+      h: "La sed: balance hídrico, sed volémica y sed osmótica",
+      m: "0.3",
+      p: [
+        "**Sed primaria o biológica**: ocurre cuando **disminuye el volumen o la concentración de los fluidos corporales**. Es un estado motivacional: la **conciencia de preparar el cuerpo para reponer el déficit de agua**. En laboratorio se manipula **privando de líquido**.",
+        "**Balance hídrico**: equilibrio entre ganancias (agua **ingerida** y agua **metabólica**, al descomponer grasas y carbohidratos) y pérdidas (**evaporación**, **transpiración** y **secreción**). Interviene también el **sodio**, en el líquido extracelular. La necesidad de sed surge cuando el agua baja de un **nivel homeostático óptimo**, aunque se bebe también por aprendizaje, cultura y características del líquido.",
+        "Compartimentos: **intracelular** y **extracelular** (**intersticial**, **intravascular** o plasma y **cefalorraquídeo**), separados por barreras **semipermeables**. Normalmente el intersticial es **isotónico** (Carlson, 2002). Si el extracelular es **hipertónico**, el agua **sale** de las células; si es **hipotónico**, **entra**. Hay un **punto de ajuste** que regula la ingesta.",
+        "**Sed volémica**: **disminuye el volumen intravascular** (**hipovolemia**); se pierde agua y **sodio**, por eso hay **apetito de sal**. **Sed osmótica**: **aumenta la concentración del líquido intersticial** y se reduce el volumen intracelular (**deshidratación**).",
+        "Los **riñones** regulan agua y sodio con dos hormonas: **aldosterona** (suprarrenales) y **vasopresina** (neurohipófisis). Aldosterona **baja**: el sodio se va en la orina; **alta**: se **retiene sodio** en los riñones. La vasopresina **no se segrega** cuando hay mucha agua.",
+        "Saciedad de **líquidos**: receptores del **hígado y el intestino delgado**. De **sodio**: receptores de los **riñones**. La ingesta espontánea se da **sin déficit**, mediada por el aprendizaje y el **sabor**."
+      ],
+      k: ["Sed primaria", "Balance hídrico", "Volémica", "Osmótica", "Aldosterona", "Vasopresina"],
+      ojo: "Volémica = volumen intravascular (y sodio). Osmótica = concentración del intersticial."
+    },
+    {
+      h: "El sueño: cinco fases y dos tipos, lento y paradójico",
+      m: "0.4",
+      ref: [{ t: "Manual, págs. 92-94: figura 4.11, fases del sueño en el EEG", u: MOT_MANUAL }],
+      p: [
+        "Es un **motivo innato** y un **proceso activo** que **restaura el desgaste fisiológico y psíquico**. Dos factores relevantes: los **ritmos circadianos** (oscilación diaria) y el **tiempo transcurrido sin dormir** (proceso homeostático).",
+        "**Cinco fases**: I, II, III, IV y **MOR**. Criterios: **EEG** (el más usado), **electrooculograma**, tono muscular y respiración.",
+        "**Fase I**: ondas **theta** de baja amplitud (3,5-7,5 Hz); **transición** vigilia-sueño; la persona puede **responder con respuestas verbales**; ojos lentos; poco reparadora. **Fase II**: **disminuye el ritmo del EEG**; **husos del sueño** (12-14 Hz) y **complejos K**; el SN **bloquea las vías de entrada sensorial**. **Fase III**: ondas **delta**. **Fase IV**: **mayor profundidad**. **MOR**: movimientos oculares rápidos, respiración irregular, más ritmo cardiaco; ondas beta y theta.",
+        "**Sueño lento (NMOR)**: ojos quietos o lentos, **EEG sincronizado**, tono muscular moderado, **parasimpático**, ensoñaciones **racionales y conceptuales**. **Sueño paradójico (MOR)**: movimientos oculares rápidos, **EEG desincronizado**, **desaparece el tono muscular**, **simpático**, varía con la edad, **activa la amígdala**, ensoñaciones **perceptuales y emocionales**.",
+        "**Hobson**: los sueños MOR son sobre todo visuales y motores, extraños, **delirantes**, **sin autorreflexión**, discontinuos en tiempo y lugar, **muy emocionales** y **sin control voluntario**. **Maquet et al. (1996)**: en MOR algunas regiones gastan mucha energía por la **activación de la amígdala y el sistema límbico**, que controla la **memoria emocional**."
+      ],
+      k: ["Ritmos circadianos", "Fase I: verbal", "Fase II: husos y complejos K", "Lento: sincronizado", "Paradójico: desincronizado"],
+      ojo: "Lento = sincronizado y parasimpático. Paradójico = desincronizado, sin tono y simpático."
+    },
+    {
+      h: "El sueño restaura y protege; su privación produce efecto rebote",
+      m: "0.4.4",
+      p: [
+        "Funciones principales: **restauradora** (repara el desgaste físico y psíquico) y de **supervivencia y adaptación** (inmóviles, los animales pasan desapercibidos; no responder cuando no hace falta). Investigaciones recientes: **sueño y recuerdo**; se recuerdan mejor las imágenes **emocionales** tras dormir.",
+        "**Privación total**: **24 h**: necesidad imperiosa de dormir, fatiga, ardor y sequedad de ojos. **2-5 días**: alteraciones de la visión, sueños en vigilia, problemas de lectura y escritura. **5 días**: más sueños en vigilia, **aparente recuperación de la fatiga**, posibles alucinaciones y delirios paranoides. Cognitivamente: **más tiempo de reacción**, **déficit en tareas psicomotoras** y cálculo más lento.",
+        "**Privación selectiva**: un **ruido** saca de la fase **sin despertar**, cuando el EEG anuncia esa fase. **Fase IV**: **fenómeno de rebote** (se entra más y antes en esa fase), malestar físico, a veces cansancio y depresión. **MOR**: **rebote**, menos acceso a recuerdos emocionales, peor adaptación a estímulos ansiosos, **peor retención** de lo aprendido y, tras **tres días**, se entra **directamente en MOR**.",
+        "**Stickgold (2015)**: no dormir afecta al **SNC** (apetito, emociones, memoria), al **sistema inmunitario** y al **endocrino** (menos sensibilidad a la **insulina**: riesgo de obesidad); quien no duerme acaba «enfermo, obeso, desmemoriado y deprimido». **Palmero et al. (2008)** y **Wagner y Diekelmann (2012)**: función adaptativa y de reestructuración física y psíquica."
+      ],
+      k: ["Restauradora", "Privación total", "Fenómeno de rebote", "Stickgold (2015)"],
+      ojo: "El efecto común a la privación de fase IV y de MOR es el fenómeno de rebote."
+    },
+    {
+      h: "El sexo: hormonas organizadoras y activadoras, aprendizaje y cultura",
+      m: "0.5",
+      p: [
+        "Es un **motivo innato** estudiado sobre todo en **ratas**: la actividad sexual la controlan las **hormonas sexuales** y está ligada al **ciclo reproductivo de las hembras**. Al **subir en la escala filogenética**, la **dependencia hormonal es menor**. Biológicamente garantiza la **reproducción**: es **vital para la supervivencia de la especie**. Es un **reforzador muy potente**, no explicable como sistema autorregulador.",
+        "Dos efectos de las hormonas: **organizador**, durante el **periodo prenatal** e **irreversible**; y **activador**, sobre el **organismo maduro**, **reversible y temporal**. El activador es el que más interesa a la motivación.",
+        "Interviene el **hipotálamo**; la **conducta consumatoria** depende de la **médula espinal**, aunque el cerebro influye en esos reflejos. En humanos hay cierta **independencia del control hormonal**.",
+        "La motivación sexual humana la median **valores, hábitos y preferencias aprendidas**. Hay **condicionamiento sexual clásico** y **preferencia condicionada de lugar** en animales. Los **factores sociales y culturales** determinan qué conductas se aprueban."
+      ],
+      k: ["Hormonas sexuales", "Organizador: prenatal", "Activador: reversible", "Médula espinal"],
+      ojo: "Organizador = prenatal e irreversible. Activador = adulto, reversible y temporal."
+    }
+  ],
+  examen: [
+    "Lo más repetido: **criterios de Madsen**, **conductas propositivas**, **glucostática** (corto plazo), **hipotálamo lateral** (induce hambre, afagia), **saciedad sensorial específica**, **sed volémica**, **sueño lento vs paradójico**, **fenómeno de rebote** y **efectos organizador y activador**.",
+    "**Grelina** = hambre antes de comer (Mithieux, 2016). **Leptina** = tejido adiposo, reservas.",
+    "**Aldosterona alta** = se retiene sodio.",
+    "Fase I: respuestas verbales. Fase II: husos y complejos K, bloqueo sensorial.",
+    "Privación total, 5 días: aparente recuperación de la fatiga."
+  ]
+};
+
+window.RESUMENES["motivacion-5"] = {
+  clave: [
+    "Los motivos **adquiridos** (sociales o **secundarios**) se **aprenden** y se relacionan con el **crecimiento potencial**. Los principales: **logro, afiliación y poder**.",
+    "**Maslow**: pirámide de necesidades (fisiológicas, seguridad, sociales, estima, autorrealización); en **1970** añadió estéticas, cognitivas y autotrascendencia. **Alderfer**: **ERC** sin jerarquía estricta. **McClelland**: **logro, afiliación y poder**.",
+    "**Logro**: Murray (TAT), McClelland (estándar de excelencia; entrenamiento temprano en la independencia), **Atkinson** (esperanza de éxito y temor al fracaso) y los **estilos directo, instrumental y relacional**.",
+    "**Afiliación e intimidad** (McAdams). **Poder**: Winter, McClelland (activación simpática), etapas de **Franken**, líderes de **Chóliz**, agresión. **Autorrealización**: Maslow y Goldstein."
+  ],
+  secciones: [
+    {
+      h: "Los motivos adquiridos son sociales y se aprenden",
+      m: "0.0",
+      ref: [{ t: "Manual, cap. 5, págs. 106-108: motivos adquiridos", u: MOT_MANUAL }, { t: "Tu resumen del Tema 5 (RESUMENES)", u: MOT_RES[5] }],
+      p: [
+        "Los **innatos** cubren necesidades **biológicas**; los **adquiridos** satisfacen otras necesidades **aprendidas**. Son motivaciones que, **tras un aprendizaje**, se relacionan con el **crecimiento potencial**. El ser humano **no se realiza solo cubriendo necesidades básicas**.",
+        "Tienen **origen social** y los determinan el **ambiente y la cultura**: se llaman también **motivaciones sociales** (o secundarias). Común a todos: una **necesidad** impulsa a conseguir algo que **no se tiene** o a **mantener** lo que se tiene. Los principales: **logro, afiliación y poder**.",
+        "El ser humano requiere necesidades **biológicas, psicológicas y sociales**, que surgen de tres niveles del desarrollo filogenético y ontogenético. **Biológico**: responder a lo que afecta a la **supervivencia**. **Psicológico**: relación entre los **objetos del medio** y las **necesidades**. **Social**: asimila la **conciencia social y la cultura**; ahí está la **diferencia cualitativa** entre el psiquismo animal y el humano. Los niveles se influyen entre sí; la motivación humana es **principalmente social**."
+      ],
+      k: ["Aprendidos", "Sociales", "Logro, afiliación, poder", "Nivel social"]
+    },
+    {
+      h: "Maslow ordenó las necesidades en una pirámide",
+      m: "0.1.0",
+      ref: [{ t: "Manual, págs. 108-110: figura 5.1, pirámide de Maslow", u: MOT_MANUAL }],
+      p: [
+        "La teoría **más conocida**. Las necesidades se ordenan en una **jerarquía ascendente** según su **importancia para la supervivencia** y su **capacidad de motivación**.",
+        "**Fisiológicas**: demandas ligadas a la supervivencia (la **primera prioridad**). **Seguridad**: lo que garantiza la vida frente al peligro. **Sociales** (afiliación): vivir en comunidad, pertenecer a un grupo y sentirse aceptado. **Estima** («**necesidades del ego**»): con **factores internos y externos**. **Autorrealización**: desarrollar al máximo el talento o potencial.",
+        "**Orden inferior**: **fisiológicas y de seguridad**. **Orden superior**: **sociales, de estima y de autorrealización**.",
+        "En la **pirámide rectificada (1970)** añadió necesidades **estéticas**, **cognitivas** y de **autotrascendencia** (contribuir a la humanidad con sentido de comunidad).",
+        "Se usó en **psicología clínica** y forma parte del **paradigma educativo humanista**. **No hay respaldo** empírico para la organización propuesta."
+      ],
+      k: ["Jerarquía ascendente", "Orden inferior", "Necesidades del ego", "1970: estéticas, cognitivas, trascendencia"]
+    },
+    {
+      h: "Alderfer: existencia, relación y crecimiento, sin jerarquía estricta",
+      m: "0.1.1",
+      p: [
+        "**Clayton Alderfer** remodeló a Maslow con la **teoría ERC**: **Existencia** (requerimientos materiales y fisiológicos; equivale a las **fisiológicas y de seguridad**), **Relación** (mantener relaciones interpersonales; equivale a **afiliación y estima externa**) y **Crecimiento** (el **componente interno de la estima** y la **autorrealización**).",
+        "Pueden actuar **varias necesidades a la vez** y en un **orden distinto**. Principal diferencia con Maslow: **evitó la jerarquización estricta**. **No funciona en todas las culturas** y organizaciones."
+      ],
+      k: ["ERC", "Existencia", "Relación", "Crecimiento", "Sin jerarquía estricta"]
+    },
+    {
+      h: "McClelland: logro, afiliación y poder",
+      m: "0.1.2",
+      p: [
+        "**David McClelland** popularizó la clasificación de necesidades adquiridas. Tres **necesidades dominantes**: **logro** (sobresalir y luchar por el éxito personal), **afiliación** (relacionarse y tener relaciones amistosas y cercanas) y **poder** (influir y controlar a los demás).",
+        "**Todos las tenemos en mayor o menor medida**. La satisfacción depende de las tres y de su intensidad, y **condicionan nuestra forma de actuar**."
+      ],
+      k: ["Logro", "Afiliación", "Poder"]
+    },
+    {
+      h: "El motivo de logro: de Murray a McClelland",
+      m: "0.2.0",
+      p: [
+        "Destaca por su importancia como **factor de adaptación** y por el **rigor** con que se ha estudiado. **McClelland** lo definió como **«el afán o interés por lograr un estándar o norma de excelencia»**; en **1961**, como **impulso de superación** en situaciones de rendimiento; **McClelland et al. (1985)**: hacer las cosas lo mejor posible **por la propia satisfacción**, no por la aprobación externa. **Chóliz (2004)**: **buscar el éxito y evitar el fracaso** cuando se evalúa el desempeño. **Heckhausen**: demostrar la capacidad ante situaciones difíciles.",
+        "**Henry A. Murray** fue el **primero** en señalar la **necesidad de logro**: realizar algo difícil, dominar, superar obstáculos, rivalizar y aumentar la autoconsideración. La concibió como una **necesidad generalizada**. Creó el **TAT (Test de Apercepción Temática)**.",
+        "**McClelland** es quien más lo ha investigado. Su aportación clave: el concepto de **conducta dirigida a la meta**. Se **aprende en la infancia** según las **prácticas de socialización de las madres**: **entrenamiento temprano en la independencia**, **nivel de aspiración de los padres** y **nivel de autoestima** que transmiten. Encontró **correlación positiva** entre motivo de logro y **desarrollo económico** de los países; con **Winter** creó **programas de entrenamiento** (eficacia dudosa según Weiner, 1984).",
+        "Alguien con alto logro **lucha por el éxito**, quiere mejorar y dominar sus destrezas, y **asume riesgos calculando sus capacidades reales**."
+      ],
+      k: ["Estándar de excelencia", "Murray: TAT", "Conducta dirigida a la meta", "Independencia temprana"]
+    },
+    {
+      h: "Atkinson: el logro es un conflicto entre esperanza de éxito y temor al fracaso",
+      m: "0.2.3",
+      p: [
+        "**Atkinson (1964)** creó una **teoría matemática**: el **modelo de afán de logro de preferencias de riesgo**, que permite **predecir** conductas. La conducta de logro es un **conflicto emocional entre las esperanzas de éxito (orgullo) y los temores al fracaso (vergüenza)**. Tendencia al logro = tendencia a alcanzar el éxito + tendencia a evitar el fracaso.",
+        "La **magnitud del orgullo** está **inversamente relacionada con la dificultad subjetiva** de la tarea. El **valor incentivo del éxito** depende de la **probabilidad de éxito**.",
+        "Quien tiene **alta tendencia al éxito** prefiere tareas de **dificultad intermedia**; quien se mueve por **evitar el fracaso** elige tareas **muy fáciles o muy difíciles**. La motivación de éxito es un **rasgo de personalidad** bastante estable."
+      ],
+      k: ["Preferencias de riesgo", "Orgullo / vergüenza", "Dificultad intermedia"]
+    },
+    {
+      h: "Cuándo se adquiere el logro y sus tres estilos",
+      m: "0.2.4",
+      p: [
+        "**McClelland et al. (1972)**: se adquiere en la **infancia** y es **estable** a lo largo de la vida. **Winterbottom** averiguó cómo: enseñar al niño **pronto a ser independiente** aumenta el logro futuro. **Chóliz**: empieza entre los **3 y 4 años**, en la **familia**. **Mateo y Arana**: al **entrar en la escuela**. La mayoría: en la **primera infancia**, por el **entrenamiento en la independencia**.",
+        "**Lipman-Blumen, Handley-Isaksen y Leavitt (1983)**: tres estilos. **Directo**: éxito por los **propios medios y esfuerzos**; variantes **intrínseco** (se compara con su modelo de excelencia), **competitivo** (con los demás) y **orientado al poder** (controla situaciones y personas).",
+        "**Instrumental**: éxito **manipulando a otras personas** y aprovechando su esfuerzo; variantes **personal**, **social** y **basado en la confianza**. **Relacional**: éxito **a partir de la relación con otros** que ya lo han conseguido; variantes **de colaboración**, **de contribución** y **vicario** (vivir como propio el éxito ajeno, como el seguidor de un equipo).",
+        "**Personalidad**: **Morán y Menezes (2016)**: neuroticismo, extraversión, apertura, amabilidad y responsabilidad. **Komarraju y Karau (2005)**: responsabilidad, neuroticismo y apertura."
+      ],
+      k: ["Winterbottom", "Chóliz: 3-4 años", "Directo", "Instrumental", "Relacional"]
+    },
+    {
+      h: "Afiliación e intimidad: estar con otros y relacionarse sin miedo",
+      m: "0.3",
+      p: [
+        "**Palmero**: afiliación = tendencia a **asociarse**, buscar el **contacto social** y formar **grupos estables**. **Reeve**: necesidad de **establecer, mantener o restaurar una relación afectiva positiva**. **McAdams (1980)** separó dos facetas: **afiliación** = necesidad de **aprobación, aceptación y seguridad**; **intimidad** = **disposición a experimentar un intercambio cálido, cercano y comunicativo** con otra persona (sin culpa ni obligación). Boyatzis (1973) había exagerado el aspecto de rechazo.",
+        "La **afiliación** se distingue por la **privación de interacción social**: a menudo es un deseo de **no estar solo** y **miedo al rechazo** (no suelen triunfar en puestos de mando). La **intimidad**, por la necesidad de relación desde el **afecto, la calidez y el compromiso**, sin miedos; quienes la tienen alta **mantienen más contacto visual y sonríen más**.",
+        "Se adquiere **desde el nacimiento** con la **conducta de apego** madre-recién nacido (aprendida por **condicionamiento clásico**). En la infancia los padres fomentan nuevas relaciones; la moldean los **patrones educativos, sociales y culturales**. En la **adolescencia**, el **grupo de iguales** es necesario. Es **imprescindible** para entender cómo se forman los grupos."
+      ],
+      k: ["McAdams", "Aprobación", "Intimidad", "Apego", "Grupo de iguales"]
+    },
+    {
+      h: "El motivo de poder: influir y controlar a los demás",
+      m: "0.4",
+      p: [
+        "**Poder**: relación en la que una persona **controla la conducta de otra**; interés por **dominar y controlar**. **Murray** lo mencionó primero, con dos acepciones: **miedo a perder o sufrir el poder** y **atracción hacia el poder**. **Winter (1973)**: **preocupación por influir en los demás** (con validez discriminante: no correlaciona con logro, afiliación ni intimidad). **De Santamaría**: **deseo de controlar los medios para influir**.",
+        "**McClelland**: funciones **energizante, orientadora y selectiva** de la conducta; distingue **poder personal** y **poder social**. Se manifiesta en la familia, el trabajo o incluso dominando países, y se relaciona con el **sexo**, la **clase social** y la **maduración**. **Correlato fisiológico** (McClelland, Maddocks y McAdams, 1985): **activación crónica del simpático**, presión alta y **catecolaminas**. Recuerdan más experiencias de impacto emocional.",
+        "**Debe ser aprendido**: primero la **familia**, después la **escuela**. **Franken (2002)**, cuatro etapas: **adquisición** (metas materiales), **autonomía**, **asertividad** (controlar la emotividad; **configura el liderazgo**) y **pertenencia** (aportar a la sociedad)."
+      ],
+      k: ["Murray", "Winter (1973)", "Simpático", "Franken: 4 etapas", "Asertividad"]
+    },
+    {
+      h: "Poder, liderazgo y agresión",
+      m: "0.4.3",
+      p: [
+        "**Chóliz**: el líder descubre objetivos, dirige, pone normas y busca el beneficio del grupo. Dos tipos: **líder socioemocional** (**clima de armonía**) y **líder de tarea** (que las actividades **se realicen adecuadamente**).",
+        "**Reeve**: el **motivo de liderazgo** es una **variante del poder**: patrón triple de **alta necesidad de poder**, **baja afiliación** y **alta inhibición de actividad**. Lo cumplen muchos **políticos y directivos**.",
+        "La relación con la **agresión** está **comprobada**: al poder controlar a otros, se tiende a ejercer la autoridad con agresión. **Boyatzis**: más **impulsos agresivos**, agresión verbal y negociación explotadora; tanto hombres como mujeres discuten más y hacen deportes competitivos. El poder se aumenta con **reputación, prestigio y liderazgo**.",
+        "**Mason y Blankenship (1987)**: los **varones** con alto poder, ante el **estrés**, **abusan de las personas cercanas**, sobre todo de la pareja. El poder **correlaciona débil y negativamente con la afiliación** y **no significativamente con el logro**."
+      ],
+      k: ["Socioemocional / de tarea", "Motivo de liderazgo", "Agresión", "Mason y Blankenship"],
+      ojo: "Poder-afiliación: débil y negativa. Poder-logro: no significativa."
+    },
+    {
+      h: "La autorrealización es el motivo más elevado",
+      m: "0.5",
+      p: [
+        "**Maslow**: el motivo **más elevado**; la tendencia a **convertirse en lo que uno puede llegar a ser**. Lo definió como **«la realización de las potencialidades de la persona, para llegar a ser todo lo que uno puede conseguir»**, para ser plenamente humano.",
+        "**Goldstein**: el **motivo principal**, el **único real y verdadero** del organismo: el impulso a **realizarse a sí mismo** tanto como sea posible.",
+        "Es **difícil de describir** porque varía mucho entre personas. Incluye desarrollar las propias capacidades y motivos como **creatividad, altruismo, verdad, belleza, orden y justicia**. El máximo nivel es la **necesidad de trascendencia**."
+      ],
+      k: ["Maslow", "Goldstein", "Trascendencia"]
+    }
+  ],
+  examen: [
+    "Lo más repetido: **Maslow** (orden inferior/superior, 1970), **Alderfer ERC**, las **tres necesidades de McClelland**, **estilos de logro** y sus variantes, **Franken** (asertividad = liderazgo), **Chóliz** (dos líderes), **McAdams** (intimidad) y la relación **poder-agresión**.",
+    "**Atkinson**: quien busca el éxito elige tareas **intermedias**; quien teme el fracaso, **extremas**.",
+    "**Winterbottom**: independencia temprana. **Murray**: TAT y primera mención de logro y poder.",
+    "Poder: **activación simpática** crónica; correlación **débil y negativa** con afiliación.",
+    "Algunas preguntas del banco de este tema son de otros capítulos (Herzberg, Locke, Elliot): están en el test por cómo las etiqueta la web."
+  ]
+};
