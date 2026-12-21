@@ -181,6 +181,22 @@ button.num{border:0}
 .bignota.aprob{background:#1f8a4c}.bignota.susp{background:#c8372b}
 .bignota b{font-size:52px;line-height:1}.bignota span,.bignota small{font-size:13px;font-weight:700;opacity:.9}
 .tomap.alt{background:var(--soft);color:var(--ink)}
+.buscar{position:sticky;top:var(--hh,82px);z-index:4;background:var(--bg);padding:8px 0;margin:-4px 0 12px;border-bottom:1px solid var(--line)}
+.bfila{display:flex;align-items:center;gap:6px;border:2px solid var(--line);border-radius:14px;background:var(--card);padding:0 4px 0 10px;min-height:48px}
+.bfila:focus-within{border-color:var(--brand2)}
+.buscar.vacia .bfila{border-color:#c8372b}
+.lupa{font-size:16px;opacity:.7}
+#bq{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:16px;color:var(--ink);min-height:44px;outline:none}
+.bcnt{font-size:13px;font-weight:700;color:var(--mute);white-space:nowrap}
+.bfila button{flex:none;width:40px;height:40px;border:0;border-radius:10px;background:var(--soft);font-size:15px}
+.bfila button:disabled{opacity:.35;cursor:default}
+.blista{list-style:none;margin:8px 0 0;padding:0;max-height:min(50vh,420px);overflow:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.blista li+li{border-top:1px solid var(--line)}
+.blista button{display:block;width:100%;text-align:start;border:0;background:none;padding:10px 12px;font-size:14px;line-height:1.4}
+.blista small{display:block;font-weight:700;color:var(--brand2);font-size:12px;margin-bottom:2px}
+mark.hit,.blista mark{background:#ffe066;color:#1d1400;border-radius:3px;padding:0 1px}
+mark.hit.cur{background:#ff9f1c;outline:2px solid #ff9f1c}
+@media(min-width:901px){.res .toc{top:calc(var(--hh,82px) + 66px)}}
 .sfoot{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
 .media small:last-child{text-transform:none;letter-spacing:0;font-weight:600}
 .esq{margin:12px 0}.esq img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid light-dark(#e5e7eb,#374151);background:#fff}.esq figcaption{font-size:.75rem;opacity:.65;text-align:center;margin-top:4px}

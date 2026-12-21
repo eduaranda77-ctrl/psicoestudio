@@ -226,6 +226,16 @@ const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
 function resumen(view, s, t, r) {
   view.innerHTML = `
   <div class="res">
+    <div class="buscar" role="search">
+      <div class="bfila">
+        <span class="lupa" aria-hidden="true">🔍</span>
+        <input id="bq" type="search" placeholder="Buscar una palabra en este resumen" autocomplete="off" enterkeyhint="search" aria-label="Buscar en el resumen">
+        <span class="bcnt" id="bcnt" aria-live="polite"></span>
+        <button id="bprev" aria-label="Anterior" disabled>▲</button><button id="bnext" aria-label="Siguiente" disabled>▼</button>
+        <button id="blist" aria-label="Ver la lista de resultados" aria-expanded="false" disabled>☰</button>
+      </div>
+      <ol class="blista" id="blista" hidden></ol>
+    </div>
     <section class="esencial">
       <h3>Lo esencial del tema</h3>
       <ul>${r.clave.map(c => `<li>${md(c)}</li>`).join("")}</ul>
@@ -235,7 +245,7 @@ function resumen(view, s, t, r) {
     </nav>
     ${r.secciones.map((x, i) => `
       <section class="rs" id="r${i}">
-        <h3><span class="n">${i + 1}</span>${esc(x.h)}</h3>
+        <h3><span class="n">${i + 1}</span><span>${esc(x.h)}</span></h3>
         ${x.p.map(q => `<p>${md(q)}</p>`).join("")}
         ${(x.fig || []).map(f => `<figure class="esq"><a href="${esc(f)}" target="_blank" rel="noopener"><img src="${esc(f)}" alt="Esquema: ${esc(x.h)}" loading="lazy"></a><figcaption>Toca el esquema para verlo en grande</figcaption></figure>`).join("")}
         ${(x.ref || []).map(f => `<a class="aref" href="${esc(f.u)}" target="_blank" rel="noopener">📎 Ver la imagen en tus apuntes · ${esc(f.t)}</a>`).join("")}
@@ -256,6 +266,91 @@ function resumen(view, s, t, r) {
     if (j) { e.preventDefault(); document.getElementById(j.dataset.jump)?.scrollIntoView({ block: "start", behavior: "smooth" }); }
     if (m) { pendingSel = m.dataset.map; location.hash = `${s.id}-${t.n}-mapa`; }
   });
+  buscador(view);
+}
+
+// ---------- buscador de palabras dentro del resumen ----------
+// Sin distinguir mayúsculas ni tildes: «genetica» encuentra «Genética».
+const plano = c => c.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")[0] || c;
+function buscador(view) {
+  const caja = view.querySelector(".buscar"), inp = view.querySelector("#bq"), cnt = view.querySelector("#bcnt");
+  const bprev = view.querySelector("#bprev"), bnext = view.querySelector("#bnext"), blist = view.querySelector("#blist"), lista = view.querySelector("#blista");
+  const zona = view.querySelector(".res");
+  let marcas = [], cur = -1, tmo = null;
+  const ajusta = () => document.documentElement.style.setProperty("--hh", hdr.offsetHeight + "px");
+  ajusta(); addEventListener("resize", ajusta);
+
+  const limpia = () => {
+    zona.querySelectorAll("mark.hit").forEach(mk => { const p = mk.parentNode; p.replaceChild(document.createTextNode(mk.textContent), mk); p.normalize(); });
+    marcas = []; cur = -1;
+  };
+  const textos = () => {
+    const out = [], w = document.createTreeWalker(zona, NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.parentElement.closest(".buscar, .toc, button, script, style") || !n.nodeValue.trim() ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+    });
+    while (w.nextNode()) out.push(w.currentNode);
+    return out;
+  };
+  const busca = q => {
+    limpia();
+    const qq = Array.prototype.map.call(q.trim(), plano).join("");
+    lista.innerHTML = "";
+    if (qq.length < 2) { pinta(); return; }
+    for (const nodo of textos()) {
+      const txt = nodo.nodeValue, pl = Array.prototype.map.call(txt, plano).join("");
+      if (pl.length !== txt.length) continue;
+      const pos = []; let i = pl.indexOf(qq);
+      while (i >= 0) { pos.push(i); i = pl.indexOf(qq, i + qq.length); }
+      if (!pos.length) continue;
+      const frag = document.createDocumentFragment(); let last = 0;
+      for (const p of pos) {
+        if (p > last) frag.append(txt.slice(last, p));
+        const mk = document.createElement("mark"); mk.className = "hit"; mk.textContent = txt.slice(p, p + qq.length);
+        frag.append(mk); last = p + qq.length;
+      }
+      if (last < txt.length) frag.append(txt.slice(last));
+      const enCaja = nodo.parentNode; enCaja.replaceChild(frag, nodo);
+    }
+    marcas = [...zona.querySelectorAll("mark.hit")];
+    lista.innerHTML = marcas.map((mk, i) => {
+      const sec = mk.closest(".rs, .esencial, .examen");
+      const nom = sec?.classList.contains("esencial") ? "Lo esencial" : sec?.classList.contains("examen") ? "Para el examen" : (sec?.querySelector("h3")?.textContent || "").replace(/^(\d+)/, "$1. ");
+      const bloque = mk.closest("p, li, figcaption, .kw span, h3") || mk.parentElement;
+      const t = bloque.textContent, off = textoAntes(bloque, mk);
+      const a = Math.max(0, off - 45), b = Math.min(t.length, off + mk.textContent.length + 45);
+      return `<li><button data-hit="${i}"><small>${esc(nom)}</small>${a > 0 ? "…" : ""}${esc(t.slice(a, off))}<mark>${esc(t.substr(off, mk.textContent.length))}</mark>${esc(t.slice(off + mk.textContent.length, b))}${b < t.length ? "…" : ""}</button></li>`;
+    }).join("");
+    if (marcas.length) ir(0, false); else pinta();
+  };
+  const textoAntes = (bloque, mk) => { const r = document.createRange(); r.setStart(bloque, 0); r.setEndBefore(mk); return r.toString().length; };
+  const pinta = () => {
+    const q = inp.value.trim();
+    cnt.textContent = !q || [...q].length < 2 ? "" : marcas.length ? `${cur + 1} de ${marcas.length}` : "No aparece";
+    bprev.disabled = bnext.disabled = blist.disabled = marcas.length === 0;
+    if (!marcas.length) { lista.hidden = true; blist.setAttribute("aria-expanded", "false"); }
+    caja.classList.toggle("vacia", !!q && [...q].length >= 2 && !marcas.length);
+  };
+  const ir = (i, mover = true) => {
+    if (!marcas.length) return;
+    marcas[cur]?.classList.remove("cur");
+    cur = (i + marcas.length) % marcas.length;
+    marcas[cur].classList.add("cur");
+    if (mover) {
+      const y = marcas[cur].getBoundingClientRect().top + scrollY - (hdr.offsetHeight + caja.offsetHeight + 24);
+      scrollTo({ top: y, behavior: "smooth" });
+    }
+    pinta();
+  };
+  inp.addEventListener("input", () => { clearTimeout(tmo); tmo = setTimeout(() => busca(inp.value), 220); });
+  inp.addEventListener("keydown", e => {
+    if (e.key === "Enter") { e.preventDefault(); clearTimeout(tmo); if (!marcas.length || inp.dataset.q !== inp.value) { inp.dataset.q = inp.value; busca(inp.value); ir(0); } else ir(cur + (e.shiftKey ? -1 : 1)); }
+    if (e.key === "Escape") { inp.value = ""; busca(""); }
+  });
+  inp.addEventListener("search", () => { if (!inp.value) busca(""); });
+  bnext.onclick = () => ir(cur + 1);
+  bprev.onclick = () => ir(cur - 1);
+  blist.onclick = () => { lista.hidden = !lista.hidden; blist.setAttribute("aria-expanded", String(!lista.hidden)); };
+  lista.onclick = e => { const b = e.target.closest("[data-hit]"); if (!b) return; lista.hidden = true; blist.setAttribute("aria-expanded", "false"); ir(+b.dataset.hit); };
 }
 
 // ---------- test ----------
