@@ -1,7 +1,7 @@
 // Resúmenes de Fundamentos de Investigación, redactados a partir del manual (Quintanilla et al., 2.ª ed., 2020),
 // los apuntes de Nessa T. (2021/22) y las preguntas de exámenes oficiales (2017-2026).
 // Norma: cubrir TODOS los conocimientos mínimos del tema y todos los datos que han salido en exámenes oficiales (definiciones literales, autores, fechas, ejemplos).
-// Clave: "<asignatura>-<tema>". Cada sección: h (título que dice la idea), m (rama del mapa mental), p (párrafos), k (términos clave), ojo (aviso), fig (esquemas propios).
+// Clave: "<asignatura>-<tema>". Cada sección: h (título que dice la idea), m (rama del mapa mental), p (párrafos), k (términos clave), ojo (aviso), ref (enlaces a las imágenes de los apuntes NESA en OneDrive).
 // En el texto, **así** se muestra en negrita.
 window.RESUMENES = window.RESUMENES || {};
 
@@ -31,7 +31,7 @@ window.RESUMENES["investigacion-1"] = {
     {
       h: "La investigación es un ciclo: la pregunta guía todo y las conclusiones abren nuevas preguntas",
       m: "0.0",
-      fig: ["img/esq/fi1-ciclo.svg"],
+      ref: [{ t: "Apuntes NESA, Tema 1, pág. 2: ciclo investigador y sus fases (Figura 1.1)", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }],
       p: [
         "La investigación científica es un proceso **sistemático y dinámico** con fases secuenciales (Figura 1.1): **pregunta de investigación → planificación del estudio empírico → realización del estudio / recogida de datos → análisis de datos y conclusiones → conocimiento / teoría**. Las fases son interdependientes: los **primeros pasos** (identificar el problema) determinan en buena medida todos los siguientes. Es un proceso de pasos ordenados pero **global e integrado**, y se representa **circular** porque las conclusiones mejoran el conocimiento del problema y generan nuevas preguntas.",
         "Según el razonamiento que se use se distingue entre **método inductivo** y **método hipotético-deductivo**. En el **inductivo**, «de la observación repetida de los hechos particulares se extraen conclusiones generales para todos los objetos o eventos de esa misma naturaleza».",
@@ -81,7 +81,7 @@ window.RESUMENES["investigacion-1"] = {
     {
       h: "El método abarca todo el proceso, la técnica una etapa, y el diseño está en medio",
       m: "0.3",
-      fig: ["img/esq/fi1-metodo-diseno-tecnica.svg"],
+      ref: [{ t: "Apuntes NESA, Tema 1, pág. 5: relación inclusiva de métodos, diseños y técnicas (Figura 1.2)", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }],
       p: [
         "Los **métodos particulares** son «expresiones concretas del procedimiento general que constituye el método científico» (**Moreno, 1983**, p. 11). **Los métodos hacen referencia a todo el proceso de investigación**, adoptando una estrategia general que condiciona el desarrollo de cada etapa, para mantener su **coherencia interna**.",
         "Las **técnicas** son «modos específicos o procedimientos para realizar diferentes **etapas particulares** que, como dispositivos auxiliares, posibilitan la aplicación de los métodos»: técnicas de **documentación, muestreo, control, recogida de datos y análisis de datos**. La diferencia con los métodos está en su **amplitud**, y su relación es de **parte-todo** (Figura 1.2). Un método se apoya en varias técnicas, y una técnica (un muestreo, un cuestionario, un test) puede servir en métodos distintos. Por eso los procedimientos para **seleccionar a los participantes** son **técnicas**.",
@@ -109,7 +109,7 @@ window.RESUMENES["investigacion-1"] = {
     {
       h: "En las estrategias manipulativas el investigador introduce la causa y controla lo demás",
       m: "0.5",
-      fig: ["img/esq/fi1-estrategias.svg"],
+      ref: [{ t: "Apuntes NESA, Tema 1, pág. 8: estrategias manipulativas y no manipulativas", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }],
       p: [
         "La estrategia más potente de la investigación cuantitativa es la **experimentación**, cuyo objetivo fundamental es estudiar **relaciones causales**. **John Stuart Mill** (1806-1873), en su sistematización de la lógica inductiva y deductiva (**Mill, 1843/1912**), estableció que hay relación causa-efecto si: **a) la causa precede al efecto**, **b) el efecto está relacionado con la causa** y **c) se pueden desechar otras posibles explicaciones** del efecto distintas de la causa. Un estudio sacará mejores conclusiones causales cuanto mejor garantice estas condiciones.",
         "En un experimento: **a) manipulamos** (introducimos y variamos) lo que suponemos causa, la **variable independiente (VI)**; **b) observamos** cómo sus variaciones se asocian (**covarían**) con cambios en el efecto, la **variable dependiente (VD)**; **c) controlamos** que no interfieran **variables extrañas** cuya influencia podría confundirse con la de la causa (explicaciones alternativas). La característica fundamental es estudiar relaciones causales mediante la **manipulación directa de las VI**, la **medida de sus efectos en las VD** y el **control de las variables extrañas**.",
