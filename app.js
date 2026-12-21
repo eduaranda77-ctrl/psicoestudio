@@ -28,6 +28,8 @@ const TST = window.TESTS || {};
 
 function route() {
   const h = location.hash.slice(1);
+  const p = h.match(/^([a-z]+)-(acum|notas)$/);
+  if (p) { const s = SUBJ.find(x => x.id === p[1]); return s ? { s, pag: p[2] } : { home: true }; }
   const m = h.match(/^([a-z]+)-(\d+)-(mapa|linea|resumen|test)$/);
   if (!m) return { home: true };
   const s = SUBJ.find(x => x.id === m[1]);
@@ -39,6 +41,9 @@ function render() {
   const r = route();
   sel = null;
   if (r.home) { home(); return pintaInstalar(); }
+  app.onclick = null;
+  if (r.pag === "acum") return acumulativo(r.s);
+  if (r.pag === "notas") return misNotas(r.s);
   tema(r.s, r.t, r.v);
 }
 
@@ -54,10 +59,10 @@ function home() {
   <div class="subjects">
     ${SUBJ.map(s => `
       <article class="subj" style="--sc:${SUBJC[s.id] || "#1d4b8f"}">
-        <div class="shead"><h3>${esc(s.nombre)}</h3>${(m => m == null ? "" : `<span class="media${notaCls(m)}" title="Media de todos los temas con test hecho"><small>Media</small>${fmt(m)}</span>`)(mediaAsig(s))}</div>
+        <div class="shead"><h3>${esc(s.nombre)}</h3>${(m => m == null ? "" : `<span class="media${notaCls(m)}" title="Media de todos tus test de la asignatura"><small>Media</small>${fmt(m)}<small>${plural(notasAsig(s).length, "test", "test")}</small></span>`)(mediaAsig(s))}</div>
         <p class="meta">${s.temas.length} temas preparados</p>
         ${s.temas.map(t => `
-          <div class="tema">${(m => m == null ? "" : `<span class="tmedia${notaCls(m)}" title="Media de tus tests de este tema">Media test ${fmt(m)}</span>`)(mediaTema(s.id, t.n))}
+          <div class="tema">${(m => m == null ? "" : `<span class="tmedia${notaCls(m)}" title="Media de tus test de este tema">Media ${fmt(m)} · ${plural(notasTema(s.id, t.n).length, "test", "test")}</span>`)(mediaTema(s.id, t.n))}
             <button class="num" data-go="${s.id}-${t.n}-mapa" aria-label="Abrir tema ${t.n}">${t.n}</button>
             <span><b>${esc(t.titulo)}</b><span>${esc(t.resumen)}</span>
               <span class="go3">
@@ -68,6 +73,10 @@ function home() {
               </span>
             </span>
           </div>`).join("")}
+        <div class="sfoot">
+          ${temasConTest(s).length > 1 ? `<button class="tomap" data-go="${s.id}-acum">Test acumulativo</button>` : ""}
+          <button class="tomap alt" data-go="${s.id}-notas">Mis notas y Psicomagnum</button>
+        </div>
       </article>`).join("")}
     ${PROX.map(p => `<article class="subj off" style="--sc:${p.c || "#1d4b8f"}"><h3>${esc(p.nombre)}</h3><p class="meta">${esc(p.meta)}</p></article>`).join("")}
   </div>
@@ -250,40 +259,55 @@ function resumen(view, s, t, r) {
 // Corrección inmediata. Nota con la fórmula de la UNED: aciertos − errores/(opciones − 1), sobre 10.
 const mezcla = a => { const r = [...a]; for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
 
-// Notas guardadas en el dispositivo: { "<asignatura>-<tema>": [{ n: nota, q: preguntas, d: fecha }, …] }
+// ---------- notas ----------
+// Guardadas en el dispositivo: { "<asig>-<tema>": [...], "<asig>-acum": [...] }
+// Cada nota: n (sobre 10), q (preguntas), d (fecha), src ("app" o "psicomagnum"), t (temas, solo en acumulativos).
 const notas = () => store.get("notas", {});
+const guardaNota = (key, r) => { const all = notas(); (all[key] = all[key] || []).push(r); store.set("notas", all); };
 const fmt = n => n.toFixed(2).replace(".", ",");
 const media = a => a.length ? a.reduce((x, y) => x + y, 0) / a.length : null;
-const mediaTema = (sid, n) => media((notas()[sid + "-" + n] || []).map(r => r.n));
-const mediaAsig = s => media(s.temas.map(t => mediaTema(s.id, t.n)).filter(x => x != null));
+const hoy = () => new Date().toISOString().slice(0, 10);
+const notasTema = (sid, n) => notas()[sid + "-" + n] || [];
+const notasAsig = s => [...s.temas.flatMap(t => notasTema(s.id, t.n)), ...(notas()[s.id + "-acum"] || [])];
+const mediaTema = (sid, n) => media(notasTema(sid, n).map(r => r.n));
+const mediaAsig = s => media(notasAsig(s).map(r => r.n));
 const notaCls = n => n == null ? "" : n >= 5 ? " aprob" : " susp";
+const plural = (n, a, b) => `${n} ${n === 1 ? a : b}`;
 
+// ---------- test ----------
+// Corrección inmediata. Nota con la fórmula de la UNED: aciertos − errores/(opciones − 1), sobre 10.
 function test(view, s, t, banco) {
-  const key = s.id + "-" + t.n;
+  prueba(view, {
+    key: s.id + "-" + t.n, banco, titulo: "Test de práctica",
+    intro: n => `Este tema tiene ${n} preguntas. Elige cuántas quieres hacer; salen al azar y en distinto orden cada vez. Al terminar verás tu nota y se guardará para la media del tema.`,
+    hist: notasTema(s.id, t.n), etiqueta: "del tema"
+  });
+}
+
+function prueba(view, cfg) {
+  const { key, banco, temas } = cfg;
   const N = banco.length;
   const opciones = [...new Set([10, 20, 30, 40, N].filter(x => x <= N))];
   let ultima = store.get("tnum:" + key, Math.min(20, N));
 
   const elegir = () => {
-    const prev = notas()[key] || [];
+    const prev = cfg.hist;
     view.innerHTML = `
     <div class="res tst">
       <section class="esencial">
-        <h3>Test de práctica · ¿cuántas preguntas?</h3>
-        <p>Este tema tiene ${N} preguntas. Elige cuántas quieres hacer; salen al azar y en distinto orden cada vez. Al terminar verás tu nota y se guardará para la media del tema.</p>
+        <h3>${esc(cfg.titulo)} · ¿cuántas preguntas?</h3>
+        <p>${cfg.intro(N)}</p>
       </section>
       <section class="rs setup">
         <div class="nums">${opciones.map(x => `<button class="numq" data-n="${x}">${x === N ? `Todas (${N})` : x}</button>`).join("")}</div>
         <label class="otro">Otro número: <input type="number" id="nq" min="1" max="${N}" value="${Math.min(ultima, N)}" inputmode="numeric"> <button class="tomap" id="go">Empezar</button></label>
-        ${prev.length ? `<p class="hist">Media del tema: <b class="nota${notaCls(media(prev.map(r => r.n)))}">${fmt(media(prev.map(r => r.n)))}</b> en ${prev.length} intento${prev.length > 1 ? "s" : ""}. Últimas notas: ${prev.slice(-5).map(r => `<span class="nota${notaCls(r.n)}">${fmt(r.n)}</span>`).join(" ")}</p>
-          <button class="borrar" id="borrar">Borrar las notas de este tema</button>` : ""}
+        ${prev.length ? `<p class="hist">Media ${cfg.etiqueta}: <b class="nota${notaCls(media(prev.map(r => r.n)))}">${fmt(media(prev.map(r => r.n)))}</b> · ${plural(prev.length, "test hecho", "test hechos")}. Últimas notas: ${prev.slice(-5).map(r => `<span class="nota${notaCls(r.n)}">${fmt(r.n)}</span>`).join(" ")}</p>` : ""}
       </section>
     </div>`;
     view.onclick = e => {
       const b = e.target.closest(".numq");
       if (b) return empezar(+b.dataset.n);
       if (e.target.closest("#go")) return empezar(Math.max(1, Math.min(N, parseInt(document.getElementById("nq").value) || ultima)));
-      if (e.target.closest("#borrar")) { const all = notas(); delete all[key]; store.set("notas", all); elegir(); }
     };
   };
 
@@ -295,21 +319,22 @@ function test(view, s, t, banco) {
     const nota = () => {
       const ok = resp.filter((r, i) => r != null && r === qs[i].a).length;
       const ko = resp.filter((r, i) => r != null && r !== qs[i].a).length;
-      const n = qs[0].o.length;
-      const pts = Math.max(0, (ok - ko / (n - 1)) / qs.length * 10);
+      // Cada pregunta descuenta según sus propias opciones (3 en el examen; por si alguna tuviera 4).
+      const resta = resp.reduce((acc, r, i) => acc + (r != null && r !== qs[i].a ? 1 / (qs[i].o.length - 1) : 0), 0);
+      const pts = Math.max(0, (ok - resta) / qs.length * 10);
       return { ok, ko, bl: qs.length - ok - ko, pts };
     };
     const marcador = () => { const r = nota(); return `<b>${r.ok}</b> aciertos · <b>${r.ko}</b> errores · ${r.bl} sin responder`; };
     view.innerHTML = `
     <div class="res tst">
       <section class="esencial">
-        <h3>Test de práctica · ${qs.length} preguntas</h3>
+        <h3>${esc(cfg.titulo)} · ${qs.length} preguntas</h3>
         <p>Toca una opción y verás al momento si es correcta y por qué. La nota descuenta como en el examen: cada error resta ${qs[0].o.length === 3 ? "la mitad" : "un tercio"} de un acierto. Las preguntas sin responder ni suman ni restan.</p>
         <p class="score" id="score1">${marcador()}</p>
       </section>
       ${qs.map((x, i) => `
         <section class="rs q" id="q${i}">
-          <h3><span class="n">${i + 1}</span>${esc(x.q)}</h3>
+          <h3><span class="n">${i + 1}</span>${esc(x.q)}${x.tema ? ` <span class="qt">Tema ${x.tema}</span>` : ""}</h3>
           <div class="opts">${x.ord.map((k, j) => `<button class="opt" data-q="${i}" data-k="${k}"><span class="l">${"abcd"[j]}</span>${esc(x.o[k])}</button>`).join("")}</div>
           <p class="exp" hidden></p>
         </section>`).join("")}
@@ -323,12 +348,15 @@ function test(view, s, t, banco) {
     const terminar = () => {
       if (cerrado) return; cerrado = true;
       const r = nota();
-      const all = notas(); (all[key] = all[key] || []).push({ n: Math.round(r.pts * 100) / 100, q: qs.length, d: new Date().toISOString().slice(0, 10) }); store.set("notas", all);
-      const m = mediaTema(s.id, t.n);
+      const reg = { n: Math.round(r.pts * 100) / 100, q: qs.length, d: hoy(), src: "app" };
+      if (temas) reg.t = temas;
+      guardaNota(key, reg);
+      cfg.hist = notas()[key] || [];
+      const m = media(cfg.hist.map(x => x.n));
       view.querySelectorAll(".opt").forEach(o => o.disabled = true);
       document.getElementById("final").innerHTML = `
         <div class="bignota${notaCls(r.pts)}"><span>Tu nota</span><b>${fmt(r.pts)}</b><small>sobre 10</small></div>
-        <p>${r.ok} aciertos, ${r.ko} errores y ${r.bl} sin responder de ${qs.length} preguntas. Media del tema tras ${(notas()[key] || []).length} intento(s): <b>${fmt(m)}</b>.</p>
+        <p>${r.ok} aciertos, ${r.ko} errores y ${r.bl} sin responder de ${qs.length} preguntas. Media ${cfg.etiqueta}: <b>${fmt(m)}</b> (${plural(cfg.hist.length, "test", "test")}).</p>
         <button class="tomap" id="again">↻ Otro test igual (${qs.length} preguntas)</button> <button class="tomap alt" id="cambiar">Cambiar nº de preguntas</button>`;
       document.getElementById("fin").scrollIntoView({ block: "start", behavior: "smooth" });
     };
@@ -354,6 +382,107 @@ function test(view, s, t, banco) {
     };
   };
   elegir();
+}
+
+// ---------- páginas de asignatura: test acumulativo y notas ----------
+function cabAsig(s, que) {
+  hdr.classList.add("inner");
+  crumb.textContent = `${s.corto || s.nombre} · ${que}`;
+  document.title = `${que} · ${s.nombre} · Psicoestudio`;
+  scrollTo(0, 0);
+}
+const temasConTest = s => s.temas.filter(t => TST[s.id + "-" + t.n]);
+
+function acumulativo(s) {
+  cabAsig(s, "Test acumulativo");
+  const todos = temasConTest(s);
+  let marcados = new Set(store.get("acumsel:" + s.id, todos.map(t => t.n)).filter(n => todos.some(t => t.n === n)));
+  if (!marcados.size) marcados = new Set(todos.map(t => t.n));
+  app.innerHTML = `
+  <div class="thead" style="--sc:${SUBJC[s.id] || "#1d4b8f"}">
+    <div style="flex:1 1 420px">
+      <span class="k">${esc(s.nombre)}</span>
+      <h2>Test acumulativo</h2>
+      <p>Marca los temas que ya has estudiado. Las preguntas se mezclan de todos ellos. La nota cuenta en la media de la asignatura.</p>
+    </div>
+  </div>
+  <section class="rs setup">
+    <div class="temasel">${todos.map(t => `<label class="chk"><input type="checkbox" value="${t.n}"${marcados.has(t.n) ? " checked" : ""}> <b>Tema ${t.n}</b> ${esc(t.titulo)} <small>(${TST[s.id + "-" + t.n].length})</small></label>`).join("")}</div>
+    <p><button class="tomap alt" id="todos">Marcar todos</button> <button class="tomap" id="seguir">Continuar →</button></p>
+  </section>
+  <div id="view"></div>`;
+  const view = document.getElementById("view");
+  const lee = () => [...app.querySelectorAll(".temasel input:checked")].map(i => +i.value);
+  app.querySelector("#todos").onclick = () => app.querySelectorAll(".temasel input").forEach(i => i.checked = true);
+  app.querySelector("#seguir").onclick = () => {
+    const sel = lee();
+    if (!sel.length) { view.innerHTML = `<p class="note">Marca al menos un tema.</p>`; return; }
+    store.set("acumsel:" + s.id, sel);
+    const banco = sel.flatMap(n => TST[s.id + "-" + n].map(q => ({ ...q, tema: n })));
+    prueba(view, {
+      key: s.id + "-acum", banco, temas: sel, titulo: `Acumulativo (temas ${sel.join(", ")})`,
+      intro: n => `Hay ${n} preguntas de los temas ${sel.join(", ")}. Elige cuántas quieres; salen mezcladas al azar.`,
+      hist: notas()[s.id + "-acum"] || [], etiqueta: "de los acumulativos"
+    });
+    view.scrollIntoView({ block: "start", behavior: "smooth" });
+  };
+}
+
+function misNotas(s) {
+  cabAsig(s, "Mis notas");
+  const pinta = () => {
+    const all = notas();
+    const filas = [...s.temas.map(t => ({ key: s.id + "-" + t.n, nom: `Tema ${t.n}: ${t.titulo}` })), { key: s.id + "-acum", nom: "Acumulativos (varios temas)" }];
+    const tot = notasAsig(s), m = mediaAsig(s);
+    const psm = tot.filter(r => r.src === "psicomagnum").length;
+    app.innerHTML = `
+    <div class="thead">
+      <div style="flex:1 1 420px">
+        <span class="k">${esc(s.nombre)}</span>
+        <h2>Mis notas</h2>
+        <p>${tot.length ? `Media total <b class="nota${notaCls(m)}">${fmt(m)}</b> · ${plural(tot.length, "test hecho", "test hechos")} (${tot.length - psm} en la app, ${psm} de Psicomagnum).` : "Aún no hay notas en esta asignatura."}</p>
+      </div>
+    </div>
+    <section class="rs psm">
+      <h3>Añadir una nota de Psicomagnum</h3>
+      <div class="psmf">
+        <label>Tema <select id="pt">${s.temas.map(t => `<option value="${t.n}">Tema ${t.n}</option>`).join("")}<option value="acum">Varios temas</option></select></label>
+        <label>Nota (0-10) <input id="pn" type="text" inputmode="decimal" placeholder="p. ej. 7,5"></label>
+        <label>Preguntas <input id="pq" type="number" min="1" inputmode="numeric" placeholder="opcional"></label>
+        <label>Fecha <input id="pd" type="date" value="${hoy()}"></label>
+        <button class="tomap" id="padd">Añadir</button>
+      </div>
+      <p class="note" id="pmsg"></p>
+    </section>
+    <table class="ntab">
+      <thead><tr><th>Tema</th><th>Test</th><th>Media</th><th>Notas</th></tr></thead>
+      <tbody>${filas.map(f => { const a = all[f.key] || [], mm = media(a.map(r => r.n)); return `
+        <tr><td>${esc(f.nom)}</td><td class="c">${a.length}</td><td class="c">${mm == null ? "—" : `<b class="nota${notaCls(mm)}">${fmt(mm)}</b>`}</td>
+        <td>${a.map((r, i) => `<span class="ch${notaCls(r.n)}" title="${esc(r.d)}${r.q ? " · " + r.q + " preguntas" : ""}${r.t ? " · temas " + r.t.join(", ") : ""}">${fmt(r.n)}${r.src === "psicomagnum" ? " <i>PM</i>" : ""}<button data-del="${f.key}|${i}" aria-label="Borrar esta nota">×</button></span>`).join("")}</td></tr>`; }).join("")}</tbody>
+    </table>
+    <p class="note">PM = nota de Psicomagnum. Las notas se guardan en este dispositivo. Toca × para borrar una nota.</p>`;
+  };
+  pinta();
+  app.onclick = e => {
+    if (e.target.closest("#padd")) {
+      const n = parseFloat(String(document.getElementById("pn").value).replace(",", "."));
+      const msg = document.getElementById("pmsg");
+      if (!(n >= 0 && n <= 10)) { msg.textContent = "Escribe una nota entre 0 y 10."; return; }
+      const tv = document.getElementById("pt").value, q = parseInt(document.getElementById("pq").value);
+      const reg = { n: Math.round(n * 100) / 100, d: document.getElementById("pd").value || hoy(), src: "psicomagnum" };
+      if (q > 0) reg.q = q;
+      guardaNota(s.id + "-" + tv, reg);
+      pinta();
+      document.getElementById("pmsg").textContent = `Añadida: ${fmt(reg.n)} en ${tv === "acum" ? "varios temas" : "el tema " + tv}.`;
+      return;
+    }
+    const d = e.target.closest("[data-del]");
+    if (d) {
+      const [k, i] = d.dataset.del.split("|"); const all = notas();
+      (all[k] || []).splice(+i, 1); if (all[k] && !all[k].length) delete all[k];
+      store.set("notas", all); pinta();
+    }
+  };
 }
 
 // ---------- línea de tiempo ----------
