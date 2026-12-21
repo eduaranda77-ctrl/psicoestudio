@@ -334,6 +334,660 @@ window.ASIGNATURAS.push({
         { y: 1966, l: "1961–66", t: "Se descifra el código genético", d: "Nirenberg, Khorana y otros: codones de tres nucleótidos, 64 combinaciones. Ampliación.", g: "Molecular", x: true },
         { y: 1969, t: "Ratones obesos ob y db", d: "Coleman: a los ob/ob les falta una hormona (la leptina) y a los db/db, su receptor.", g: "Conducta", n: true }
       ]
+    },
+    {
+      n: 3,
+      titulo: "Genética cuantitativa de la conducta",
+      resumen: "Rasgos poligénicos y continuos, alelos aditivos, heredabilidad (amplia y estricta), cría selectiva, estudios de gemelos y familias (Falconer) y genética cuantitativa de la inteligencia y la psicopatología.",
+      mapa: {
+        t: "Genética cuantitativa de la conducta",
+        d: "Estudia los rasgos continuos (casi siempre poligénicos) y trata de averiguar qué parte de las diferencias entre los individuos de una población se debe a diferencias genéticas y qué parte a diferencias ambientales.",
+        c: [
+          {
+            t: "1. Rasgos cualitativos y cuantitativos",
+            c: [
+              { t: "Rasgos mendelianos (cualitativos)", d: "Monogénicos (un solo gen, que puede tener varios alelos), discretos (sin valores intermedios) y cualitativos (categorías). Mendel, guisantes de tallo largo × enano: F1 toda alta; F2 3:1 (787 altas y 277 enanas, 2,84:1).", n: true },
+              { t: "Rasgos cuantitativos (continuos)", d: "Casi siempre poligénicos: varios genes, cada uno aporta una cantidad al fenotipo. Se distribuyen según la curva normal (campana de Gauss). Kolreuter, tabaco alto × enano: F1 de altura intermedia; F2 distribuida en campana.", n: true },
+              { t: "Excepción: el dondiego de noche", d: "Rasgo monogénico con fenotipo intermedio: herencia intermedia o dominancia incompleta (roja × blanca → rosa).", n: true },
+              { t: "Galton, fundador", d: "Primo de Darwin. No solo se heredan rasgos físicos, también la conducta. Pionero en estudiar la herencia de la inteligencia. La genética cuantitativa estudia causas próximas: factores ontogenéticos (diferencias entre individuos de la misma especie).", n: true },
+              { t: "Plomin: tres enfoques", d: "La genética de la conducta puede centrarse en el gen, en la fisiología o partir de la conducta para averiguar sus influencias genéticas o ambientales (pregunta de examen, feb 2026).", x: true },
+              { t: "Identificar los genes (QTL)", d: "Loci de rasgos cuantitativos estudiados con asociación genómica amplia (GWAS). Problema: cada alelo explica solo una pequeña parte de la variación. Color de la piel: al menos 3 genes, entre ellos MC1R (receptor de melanocortina 1) y MATP.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "2. Alelos aditivos",
+            c: [
+              { t: "Nilsson-Ehle (1908)", d: "Trigo rojo (AABB) × blanco (aabb): F1 rosa; F2 1/16 blanco y 15/16 coloreado. El color dependía de 2 genes con 2 alelos: A y B aportan una unidad de pigmento, a y b no.", n: true },
+              { t: "Alelos aditivos", d: "Alelos cuyo valor se suma al de otros para explicar el fenotipo.", n: true },
+              { t: "Dosis génica", d: "Número de veces que está un alelo en el genotipo: 0, 1 (heterocigoto) o 2 (homocigoto).", n: true },
+              { t: "Valor aditivo, genotípico y fenotípico", d: "Valor aditivo: lo que aporta cada alelo. Valor genotípico de un alelo = dosis × valor aditivo. Valor fenotípico (total) = suma de todos los alelos.", n: true },
+              { t: "Cuántos fenotipos salen", d: "Cruce de heterocigotos: 1 gen → 3 fenotipos (1:2:1); 2 genes → 4 gametos, 16 combinaciones, 5 fenotipos (1:4:6:4:1); 3 genes → 8 gametos, 64 combinaciones, 7 fenotipos. Regla: 2n + 1 fenotipos.", n: true },
+              { t: "Efecto de dominancia", d: "Si la dominancia es completa, basta una copia del alelo dominante para el efecto máximo: el heterocigoto vale lo mismo que el homocigoto dominante y los valores no siguen la dosis génica.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "3. Heredabilidad",
+            c: [
+              { t: "Varianza fenotípica", d: "La varianza mide las diferencias. VT (varianza total o fenotípica) = VG (genética) + VA (ambiental). Galton: natura (genes) y nurtura (ambiente).", n: true },
+              { t: "Definición", d: "Heredabilidad: proporción de la variabilidad fenotípica de una población atribuible a diferencias genéticas. Número entre 0 y 1. H² = VG / VT. Ambientalidad = VA / VT.", n: true },
+              { t: "East (1920): Nicotiana longiflora", d: "Longitud de la corola. Las líneas puras (P) y la F1 son genéticamente homogéneas: su varianza (8,76) es solo ambiental. F2: VT = 40,96. VG = 40,96 − 8,76 = 32,2. H² = 32,2 / 40,96 = 0,79. No significa que el 79 % de la flor se deba a los genes.", n: true },
+              { t: "Sentido amplio y estricto", d: "VG = VGa (aditiva) + VGd (dominancia) + VGi (epistasia). Amplio: H² = (VGa + VGd + VGi) / VT. Estricto: h² = VGa / VT, la que explica el éxito de la cría selectiva.", n: true },
+              { t: "Intralocus e interloci", d: "Dominancia = interacción intralocus (alelos del mismo gen). Epistasia = interacción interloci (un gen afecta a la expresión de otro de distinto locus): ratón albino, fenotipo Bombay.", n: true },
+              { t: "Qué estudio da qué heredabilidad", d: "Entre hermanos (MZ, DZ, hermanos completos) → sentido amplio. Entre padres e hijos, medio hermanos y cría selectiva → sentido estricto. La epistasia solo la comparten al 100 % los MZ; la dominancia no se comparte entre padres e hijos.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "4. Cría selectiva",
+            c: [
+              { t: "Selección artificial", d: "Se eligen como reproductores los mejores ejemplares. Funciona con rasgos anatómicos, fisiológicos y conductuales. Requiere variabilidad genética y alta heredabilidad: sin variabilidad genética no hay heredabilidad.", n: true },
+              { t: "Tolman y Tryon: ratas listas y torpes", d: "Cría selectiva por la eficacia para aprender un laberinto con comida como refuerzo: la capacidad de aprendizaje está muy influida por los genes.", n: true },
+              { t: "Campo abierto", d: "Ratones seleccionados por su actividad en campo abierto, que mide la ansiedad: más actividad ambulatoria = menos ansiedad. Indica muchos genes aditivos.", n: true },
+              { t: "Johannsen: alubias Phaseolus", d: "Peso de las semillas. M = 403,5; M' (seleccionadas) = 691,7; M'' (descendencia) = 609,1. S = M' − M = 288,2. R = M'' − M = 205,6. h² = R / S = 0,71.", n: true },
+              { t: "Fórmulas", d: "Diferencial de selección S = M' − M. Respuesta a la selección R = M'' − M. h² = R / S, y por tanto R = h² × S. Es heredabilidad en sentido estricto.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "5. Gemelos y familias",
+            c: [
+              { t: "Parentesco genético", d: "MZ 1; DZ, hermanos completos y padres-hijos 0,5; medio hermanos, abuelos-nietos y tíos-sobrinos 0,25; primos 0,125. h² = correlación / parentesco (entre MZ, h² = r; con 0,5, multiplica por 2; con 0,25, por 4).", n: true },
+              { t: "Falconer (1996)", d: "Sin gemelos criados por separado: H² = 2 (rMZ − rDZ), que elimina el ambiente compartido. Ambiente compartido c² = 2 rDZ − rMZ. Ambiente no compartido e² = 1 − rMZ.", n: true },
+              { t: "Cómo se interpreta", d: "rMZ > rDZ → los genes importan. rMZ = rDZ → importa el ambiente.", n: true },
+              { t: "Supuestos", d: "El ambiente no correlaciona ni interactúa con los genes, y las correlaciones genes-ambiente son iguales en todos los parentescos (por ejemplo, que los MZ no se tratan de forma más parecida). Por eso los valores son aproximados.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "6. Limitaciones",
+            c: [
+              { t: "Población y momento", d: "La heredabilidad solo vale para la población estudiada y en el momento estudiado.", n: true },
+              { t: "Cooper y Zubek (1958)", d: "Ratas listas y torpes de Tryon criadas en ambiente normal, enriquecido o empobrecido. Las diferencias solo se mantuvieron en el normal: el enriquecido suple la desventaja de las torpes y el empobrecido anula la ventaja de las listas. Interacción genotipo-ambiente.", n: true },
+              { t: "Conclusiones", d: "Una heredabilidad alta no significa que el ambiente no influya. Puede ser r = 0 con padres adoptivos y r = 1 con los biológicos y, aun así, la media del rasgo ser igual a la de los adoptivos.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "7. Conducta humana",
+            c: [
+              { t: "Inteligencia", d: "El factor g correlaciona con casi todos los test cognitivos. El CI solo indica la posición en la población (percentil). Heredabilidad alta, sobre todo aditiva; ambiente compartido (c²) casi nulo. Capacidades específicas (verbal, espacial, memoria): h² ≈ 0,5.", n: true },
+              { t: "Aumenta con la edad", d: "rMZ = 0,68 ≈ rDZ a los 3-6 meses; rMZ = 0,83 y rDZ = 0,54 a los 15 años. Sube la heredabilidad y baja el peso del ambiente: cada uno busca el ambiente que encaja con sus genes. También es mayor cuanto mayor es el estatus.", n: true },
+              { t: "Esquizofrenia", d: "Alucinaciones, falsas creencias, no distingue lo real de lo imaginario; paranoia. Incidencia del 1 %. Concordancia gemelar. Cuatrillizas que la desarrollaron todas entre los 22 y 24 años.", n: true },
+              { t: "Trastornos del humor", d: "Bipolar: 1 %. Depresión unipolar: 5 %, el doble en mujeres; el 15-20 % acaba en suicidio.", n: true },
+              { t: "Ansiedad", d: "TOC, ataques de pánico y fobias (agorafobia) también tienen influencia genética.", n: true },
+              { t: "Personalidad y otros rasgos", d: "Rasgos y trastornos de personalidad, orientación sexual, tendencias políticas y religiosidad: heredabilidad en torno al 40 %.", n: true },
+              { t: "El más heredable: autismo", d: "En el examen de febrero de 2024 se preguntó qué trastorno tiene la heredabilidad de riesgo más alta: autismo, frente a depresión, TOC o pánico.", x: true }
+            ],
+            n: true
+          }
+        ]
+      },
+      linea: [
+        { y: 1761, l: "1761-66", t: "Kolreuter: tabaco", d: "Josef Gottlieb Kolreuter cruza tabaco alto y enano: F1 intermedia y F2 en campana. Fecha: ampliación.", g: "Genética", x: true },
+        { y: 1866, t: "Mendel", d: "Rasgos discretos del guisante: F2 3:1 (787 altas y 277 enanas).", g: "Genética", n: true },
+        { y: 1869, t: "Galton: Hereditary Genius", d: "Fundador de la genética cuantitativa: también se hereda la conducta. Fecha: ampliación.", g: "Conducta", x: true },
+        { y: 1903, t: "Johannsen: alubias", d: "Selección por el peso de las semillas de Phaseolus: h² = R / S = 0,71. Fecha: ampliación.", g: "Genética", x: true },
+        { y: 1908, t: "Nilsson-Ehle: trigo", d: "Color del grano debido a 2 genes con alelos aditivos: F2 1/16 blanco.", g: "Genética", n: true },
+        { y: 1920, t: "East: Nicotiana longiflora", d: "Varianzas de la corola: VA 8,76, VT 40,96, H² 0,79.", g: "Genética", n: true },
+        { y: 1940, t: "Tolman y Tryon: ratas listas y torpes", d: "Cría selectiva por aprendizaje de laberintos. Tolman empezó en 1924 y Tryon lo completó. Fechas: ampliación.", g: "Conducta", x: true },
+        { y: 1958, t: "Cooper y Zubek", d: "Ambiente enriquecido y empobrecido borran las diferencias: interacción genotipo-ambiente.", g: "Conducta", n: true },
+        { y: 1996, t: "Fórmulas de Falconer", d: "H² = 2 (rMZ − rDZ), c² = 2 rDZ − rMZ, e² = 1 − rMZ.", g: "Genética", n: true }
+      ]
+    },
+    {
+      n: 4,
+      titulo: "La evolución",
+      resumen: "De Lamarck a Darwin y la teoría sintética; genética de poblaciones y Hardy-Weinberg; variabilidad, mutación, migración y deriva; eficacia biológica y tipos de selección; especiación, tipos de evolución y extinción.",
+      mapa: {
+        t: "La evolución",
+        d: "Cambio en la diversidad y la adaptación de las poblaciones de organismos, o transformación de unas especies en otras. La teoría sintética es el único marco para comprender el comportamiento humano.",
+        c: [
+          {
+            t: "1. Antecedentes",
+            c: [
+              { t: "Antes de Darwin", d: "Transformismo radical (generación espontánea) y creacionismo (diseño divino, concepción estática).", n: true },
+              { t: "Pilares del siglo XIX", d: "Antigüedad de la Tierra (cientos de millones de años), fósiles (continuidad de la vida), las especies no son inmutables y presentan parecidos que permiten relacionarlas.", n: true },
+              { t: "Lamarck (1809)", d: "«Philosophie Zoologique». Dos principios falsos: la función crea el órgano (uso y desuso, el cuello de la jirafa) y la herencia de los caracteres adquiridos. La evolución parte de la necesidad (besoin) del organismo, es determinista y busca la perfección.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "2. Darwin",
+            c: [
+              { t: "El Beagle (1831-1836)", d: "Galápagos: 13 especies de pinzones con picos distintos (semillas o insectos) y tortugas con caparazón distinto en cada isla. Divergencia de una población colonizadora y aislamiento geográfico.", n: true },
+              { t: "Wallace", d: "Llegó a la misma conclusión de forma independiente; Darwin lo documentó y explicó exhaustivamente.", n: true },
+              { t: "Influencias", d: "Los naturalistas, la cría selectiva de agricultores y ganaderos, «Principios de Geología» de Lyell (cambios lentos y graduales por leyes constantes) y el «Ensayo sobre el principio de la población» de Malthus (las poblaciones crecen más que los recursos).", n: true },
+              { t: "El origen de las especies (1859)", d: "Seis ideas: crecimiento exponencial de la población, límite de recursos, gran variabilidad, gran parte heredada, lucha por la existencia y selección natural con éxito reproductivo desigual.", n: true },
+              { t: "Contra Lamarck", d: "Relación de parentesco entre especies; las diferencias se deben a la selección natural, no a la voluntad ni a la generación espontánea; la evolución no busca la perfección sino la adaptación.", n: true },
+              { t: "Pilares", d: "Variabilidad, herencia y selección natural. Darwin no supo explicar la variabilidad ni la herencia: Mendel ya había publicado, pero no se conocía.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "3. Teoría sintética (neodarwinismo)",
+            c: [
+              { t: "Genética", d: "La variabilidad viene de la recombinación y las mutaciones. La selección cambia las frecuencias alélicas y genotípicas. Destierra la herencia de los caracteres adquiridos y la tendencia a la perfección.", n: true },
+              { t: "Sistemática: Mayr (1942)", d: "«Systematics and the origin of species»: concepto biológico de especie. La especie es un conjunto de variedades geográficas adaptadas a ambientes locales.", n: true },
+              { t: "Paleontología", d: "El registro fósil muestra cambios pequeños que se extienden poco a poco: aparición gradual de especies.", n: true },
+              { t: "Micro y macroevolución", d: "Microevolución: genética de poblaciones, variabilidad y selección (necesaria pero no suficiente). Macroevolución: especiación y extinción.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "4. Genética de poblaciones",
+            c: [
+              { t: "Conceptos", d: "Población: individuos que se reproducen entre sí en el mismo espacio y tiempo. Acervo génico: todos los alelos de todos los genes de todos los individuos.", n: true },
+              { t: "Frecuencias genotípicas", d: "D = d/N, H = h/N, R = r/N. D + H + R = 1.", n: true },
+              { t: "Frecuencias alélicas", d: "p = D + H/2; q = R + H/2; p + q = 1. Ejemplo: 500 personas, 250 AA, 100 aa → 150 Aa; D 0,5, H 0,3, R 0,2; p 0,65, q 0,35.", n: true },
+              { t: "Hardy-Weinberg (1908)", d: "Hardy y Weinberg, de forma independiente: las frecuencias se mantienen constantes si la población es grande, hay apareamiento al azar, no hay migración, todos los genotipos son igual de fértiles y viables y no hay mutación. p² + 2pq + q² = 1.", n: true },
+              { t: "Qué permite", d: "En equilibrio, a unas frecuencias alélicas solo les corresponden unas genotípicas y viceversa. Fuera del equilibrio no se pueden calcular unas a partir de otras.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "5. Variabilidad genética",
+            c: [
+              { t: "Fuentes", d: "Recombinación en la meiosis (origen de la variabilidad) y mutación (crea alelos nuevos, al azar). Sin variabilidad no hay evolución.", n: true },
+              { t: "Datos", d: "Entre un 33 y un 50 % de los genes que codifican proteínas tienen más de un alelo; 4-15 % de loci en heterocigosis por individuo; unos 2^1330 gametos posibles por persona; una diferencia cada 1250 pb entre dos personas.", n: true },
+              { t: "CCR5 Δ32 y el sida", d: "Deleción de 32 pb que da una proteína más corta e impide que el VIH se ancle a los linfocitos T. +/+ susceptibles; +/Δ32 progresión más lenta; Δ32/Δ32 bastante resistentes (no inmunes).", n: true },
+              { t: "Polimorfismo", d: "Alelos con frecuencia > 1 % que persisten largo tiempo. SNP: polimorfismo de nucleótido simple, por mutación puntual. Seleccionistas frente a teoría neutralista de Kimura (se mantienen por azar).", n: true },
+              { t: "Sesgo de codón", d: "Los codones sinónimos no se usan al azar: unos son más eficientes. Indica que la selección actúa también ahí.", n: true },
+              { t: "Mutación preadaptativa", d: "La mutación ocurre antes y al margen de la necesidad; el ambiente decide si es buena o mala (técnica de la placa replicada). Lamarck la creía postadaptativa.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "6. Migración y deriva",
+            c: [
+              { t: "Migración", d: "Flujo de genes hacia dentro o fuera de una población. Puede introducir alelos nuevos. Ejemplo: grupos sanguíneos AB0 y Rh.", n: true },
+              { t: "Deriva genética", d: "Cambio de las frecuencias alélicas por azar, sobre todo en poblaciones pequeñas.", n: true },
+              { t: "Efecto fundador (Mayr)", d: "De pocos a muchos: una población nueva fundada por muy pocos individuos (islas). Los cambios son más rápidos.", n: true },
+              { t: "Cuello de botella", d: "De muchos a pocos: un cambio brusco reduce la población. Pierde variabilidad: más endogamia y homocigosis (riesgo de extinción) o cambio evolutivo por deriva.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "7. Selección natural",
+            c: [
+              { t: "Eficacia biológica (w)", d: "Fitness o valor adaptativo: proporción de descendientes en la siguiente generación. w = n / N (descendientes del grupo / del grupo que más tiene). Acondroplasia: 0,25 / 1,27 = 0,2.", n: true },
+              { t: "Coeficiente de selección (s)", d: "s = 1 − w. Relación inversa con w. Acondroplasia: s = 0,8.", n: true },
+              { t: "Sobre alelos", d: "Negativa o depuradora: elimina alelos dañinos. Positiva o diversificadora: preserva los beneficiosos.", n: true },
+              { t: "Sobre genotipos", d: "Codominante: elimina alelos recesivos dañinos. Sobredominancia: favorece al heterocigoto. Subdominancia: va contra el heterocigoto.", n: true },
+              { t: "Direccional", d: "Elimina un extremo y la media se desplaza. Melanismo industrial de las mariposas.", n: true },
+              { t: "Estabilizadora", d: "Elimina ambos extremos y favorece los intermedios. Peso al nacer.", n: true },
+              { t: "Disruptiva", d: "Favorece ambos extremos y va contra los intermedios. Enzimas de Drosophila con temperaturas óptimas distintas.", n: true },
+              { t: "Selección sexual", d: "Cualquier desviación del apareamiento al azar. Causa el dimorfismo sexual. Chimpancés: cuerpo y caninos grandes (competencia por la cópula), testículos y pene grandes (por la fecundación).", n: true },
+              { t: "Polimorfismo equilibrado", d: "La selección mantiene la variabilidad. 1) Superioridad del heterocigoto: anemia falciforme (HbA HbS) y malaria. 2) Selección dependiente de frecuencia: complejo mayor de histocompatibilidad (cromosoma 6), Drosophila de ojos raros, depredador-presa.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "8. Especiación",
+            c: [
+              { t: "Concepto biológico de especie", d: "Poblaciones naturales reproductivamente aisladas cuyos miembros se cruzan y tienen descendencia fértil. Requiere divergencia genética y aislamiento reproductor.", n: true },
+              { t: "Anagénesis y cladogénesis", d: "Anagénesis (evolución filética): una especie se transforma poco a poco en otra (selección direccional). Cladogénesis: una población se divide en ramas (selección disruptiva).", n: true },
+              { t: "Alopátrica (Mayr, 1942)", d: "La más común: barreras geográficas. Australia: marsupiales frente a placentarios.", n: true },
+              { t: "Aislamiento postcigótico", d: "Inviabilidad del híbrido (cabra × oveja), esterilidad (mula) o menor viabilidad en la F2 (Drosophila pseudoobscura × persimilis). Derrocha recursos.", n: true },
+              { t: "Aislamiento precigótico", d: "Etológico (cortejo, el más fuerte), estacional, mecánico, ecológico y gamético.", n: true },
+              { t: "Simpátrica", d: "Sin separación física, más frecuente en plantas. Poliploidía: gametos 2n, autofecundación, individuo 4n aislado.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "9. El hecho de la evolución",
+            c: [
+              { t: "Antecesor común", d: "Hace unos 3500 millones de años: todos usamos ácidos nucleicos y un código genético similar.", n: true },
+              { t: "Cantidad de ADN", d: "Su aumento crea genes nuevos (poliploidía o duplicación). Genes homólogos: parálogos (duplicación y nueva función, hemoglobina) y ortólogos (especiación y misma función). No hay relación entre cantidad de ADN y tamaño o posición filogenética.", n: true },
+              { t: "Homología y analogía", d: "Homología: parecido por antepasado común. Analogía: parecido funcional sin herencia común.", n: true },
+              { t: "Evolución convergente", d: "Soluciones parecidas e independientes a problemas parecidos. Marsupiales y placentarios (también llamada evolución paralela).", n: true },
+              { t: "Coevolución", d: "Presiones selectivas recíprocas entre especies: depredador-presa, flores e insectos polinizadores, mimetismo (Eristalis tenax).", n: true },
+              { t: "Ritmo evolutivo", d: "Radiación adaptativa: diversificación rápida al ocupar nichos vacíos (pinzones, mamíferos tras los dinosaurios). Rápido para los paleontólogos, lento para los genetistas (cambios desde 200 generaciones).", n: true },
+              { t: "Extinción", d: "El 99,9 % de las especies se ha extinguido; sin extinción no habría evolución. En 300 años los humanos han multiplicado la extinción por 1000.", n: true }
+            ],
+            n: true
+          }
+        ]
+      },
+      linea: [
+        { y: 1798, t: "Malthus: Ensayo sobre la población", d: "Las poblaciones crecen más que los recursos. Fecha: ampliación.", g: "Evolución", x: true },
+        { y: 1809, t: "Lamarck: Philosophie Zoologique", d: "Uso y desuso y herencia de los caracteres adquiridos.", g: "Evolución", n: true },
+        { y: 1830, t: "Lyell: Principios de Geología", d: "Cambios lentos y graduales por leyes constantes. Fecha: ampliación.", g: "Evolución", x: true },
+        { y: 1831, l: "1831-36", t: "Viaje del Beagle", d: "Darwin observa los pinzones y las tortugas de las Galápagos.", g: "Evolución", n: true },
+        { y: 1859, t: "El origen de las especies", d: "Darwin: variabilidad, herencia y selección natural. Wallace llegó a lo mismo de forma independiente.", g: "Evolución", n: true },
+        { y: 1908, t: "Equilibrio de Hardy-Weinberg", d: "Godfrey H. Hardy (Cambridge) y Wilhelm Weinberg (Stuttgart), de forma independiente.", g: "Genética", n: true },
+        { y: 1942, t: "Mayr: Systematics and the origin of species", d: "Concepto biológico de especie y especiación alopátrica. Teoría sintética.", g: "Evolución", n: true },
+        { y: 1968, t: "Teoría neutralista", d: "Motoo Kimura: los polimorfismos se mantienen por azar. Fecha: ampliación.", g: "Genética", x: true }
+      ]
+    },
+    {
+      n: 5,
+      titulo: "Ecología del comportamiento",
+      resumen: "Etología clásica y psicología comparada, pautas de acción fija y estímulos desencadenantes, las cuatro preguntas de Tinbergen, impronta, sociobiología y psicología evolucionista, optimización y teoría de juegos, sistemas de apareamiento, altruismo y conflictos familiares.",
+      mapa: {
+        t: "Ecología del comportamiento",
+        d: "Estrategia evolucionista para estudiar la conducta: establece hasta qué punto la conducta de los organismos maximiza su aptitud inclusiva y sigue estrategias óptimas.",
+        c: [
+          {
+            t: "1. Historia",
+            c: [
+              { t: "Del funcionalismo a la ecología", d: "Tras Darwin, William James propuso estudiar mente y conducta como procesos adaptativos. La psicología comparada (Bitterman) y la etología confluyeron en la ecología del comportamiento.", n: true },
+              { t: "Etología clásica", d: "Europa, formación zoológica (Lorenz y Tinbergen). Pájaros, peces e insectos. Énfasis en el instinto (innato). Observación en el medio natural y experimentos de campo.", n: true },
+              { t: "Psicología comparada", d: "Estados Unidos, formación psicológica (Bitterman). Ratas y palomas. Énfasis en el aprendizaje. Laboratorio, control de variables y estadística.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "2. El instinto",
+            c: [
+              { t: "Origen de la etología (1930)", d: "Los etólogos ven en el medio natural conductas innatas y sofisticadas (nidos, cortejo, comunicación) que no dependen de la experiencia.", n: true },
+              { t: "Lorenz", d: "La conducta instintiva es un despliegue coordinado de reflejos ordenados en secuencia y provocados por estímulos biológicamente significativos. Detrás hay mecanismos neurales específicos. Los patrones típicos de especie sirven, como la anatomía, para trazar la filogenia.", n: true },
+              { t: "Disciplinas afines", d: "La etología comparte campo con la endocrinología conductual. Neuroetología = etología + neurociencia.", n: true },
+              { t: "Instinto y aprendizaje", d: "Los patrones innatos pueden cambiar con la experiencia y el aprendizaje no es generalista. La impronta es un aprendizaje biológicamente preparado.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "3. Las cuatro preguntas de Tinbergen",
+            c: [
+              { t: "On the aims and methods of ethology (1963)", d: "Tinbergen, Nobel en 1973. Para explicar del todo una conducta hay que responder cuatro preguntas.", n: true },
+              { t: "Causación", d: "¿Qué mecanismos la explican? Causa próxima.", n: true },
+              { t: "Ontogenia", d: "¿Cómo se desarrolla en el individuo? Causa próxima.", n: true },
+              { t: "Función", d: "¿Cómo favorece la supervivencia y la reproducción? Causa última.", n: true },
+              { t: "Evolución", d: "¿Cuál es su historia filogenética? Causa última.", n: true },
+              { t: "Quién estudia qué", d: "Causas últimas (por qué): sociobiología y psicología evolucionista. Causas próximas (cómo): etología, neuroetología, conductismo, psicobiología del desarrollo, neuroendocrinología, neuropsicología y psicología fisiológica.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "4. Pautas de acción fija (PAF)",
+            c: [
+              { t: "Definición", d: "Patrones conductuales típicos de especie: conductas complejas que se ejecutan sin retroalimentación sensorial.", n: true },
+              { t: "Características", d: "Estereotipadas, complejas (secuencia ordenada de reflejos), típicas de la especie, provocadas por un estímulo muy específico (EDI), autoinhibidas, autorreguladas, independientes de la experiencia, con carácter consumatorio y base genética.", n: true },
+              { t: "Ganso y el huevo", d: "El ganso recupera el huevo que rueda fuera del nido con el pico; si el huevo se escapa, sigue el movimiento hasta el nido (autorregulada). Un huevo más grande (supernormal) provoca más respuesta.", n: true },
+              { t: "Dónde aparecen", d: "Sobre todo en interacciones sociales: comunicación, cortejo, apareamiento, crianza y agresión.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "5. Causas próximas",
+            c: [
+              { t: "Estímulo desencadenador innato (EDI)", d: "Estímulo-signo muy específico que dispara una PAF. Petirrojo: el pecho rojo. Pez espinoso: vientre rojo (territorio) o rojo e hinchado (cortejo). Gaviota arenquera: pico largo y fino, amarillo con mancha roja, contraste y movimiento hacia abajo.", n: true },
+              { t: "Estímulos supernormales", d: "Exagerados: provocan respuestas más intensas y frecuentes que los reales. Prueba de los EDI, pero no son adaptativos. Cuco: pico muy abierto. Bebés de 2 meses sonríen a una máscara con dos puntos.", n: true },
+              { t: "Mecanismo desencadenador innato (MDI)", d: "Lorenz y Tinbergen: circuito neural que procesa el EDI y coordina la PAF (EDI → MDI → PAF). Lo estudia la neuroetología.", n: true },
+              { t: "Lordosis de la rata", d: "PAF de la hembra receptiva. Necesita estrógenos (estro cada 4-5 días o estrógenos y progesterona) y estimulación táctil de flancos, base de la cola y perineo (EDI). Integra el hipotálamo (medial anterior y ventromedial); en el área preóptica los estrógenos inhiben.", n: true },
+              { t: "Motivación y emoción", d: "Cambios del medio interno. Temporales y reversibles: motivacionales (hambre, sed, sueño); favorecen unas respuestas, inhiben otras y cambian la sensibilidad. Poco reversibles: genéticos, ontogenéticos o de aprendizaje. Las emociones facilitan conductas biológicamente significativas.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "6. Ontogenia: la impronta",
+            c: [
+              { t: "Natura-nurtura", d: "La etología mostró que toda conducta resulta de la interacción entre herencia y ambiente.", n: true },
+              { t: "Impronta o troquelado", d: "Lorenz (Prägung): un individuo adquiere preferencia por interactuar social o sexualmente con un tipo de individuos por la experiencia.", n: true },
+              { t: "Impronta filial", d: "Los gansos siguieron a Lorenz. Ocurre en un periodo crítico tras nacer y es irreversible. Su función es adaptativa.", n: true },
+              { t: "Impronta sexual", d: "Temprana, antes de la madurez; se expresa en la madurez; quien actúa de estímulo no es el objeto sexual; mecanismo de aislamiento reproductivo (los machos dependen más); apareamiento selectivo.", n: true },
+              { t: "Canto de las aves", d: "Desde innato (cuco) hasta muy aprendido (loro). Pinzón: aprende en la pubertad y a los 10 meses ya no puede aprender más. Gorrión de corona blanca: cristaliza antes de la pubertad; necesita oír a otros y oírse; ya cristalizado no cambia aunque quede sordo.", n: true },
+              { t: "Efectos de la testosterona", d: "Organizacional: en el periodo crítico temprano organiza el cerebro. Activacional: en el adulto activa la conducta (monta). Sin organización masculina, la testosterona adulta no provoca monta y aparece lordosis.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "7. Sociobiología y psicología evolucionista",
+            c: [
+              { t: "Adaptacionismo", d: "La conducta es fruto de la selección natural y forma parte de las adaptaciones de la especie. Adaptación como aptitud inclusiva (sociobiología) o como órgano diseñado para una función (psicología evolucionista).", n: true },
+              { t: "Sociobiología", d: "Teoría sintética + sociología. Crawford: «estudio sistemático de las bases biológicas de todas las conductas sociales». Los organismos son máquinas que maximizan su aptitud.", n: true },
+              { t: "Hamilton (1964)", d: "El altruismo reproductivo solo se explica por parentesco. Aptitud inclusiva = directa (hijos) + indirecta (ayudando a parientes). Selección por parentesco.", n: true },
+              { t: "Altruismo recíproco", d: "El que no se basa en el parentesco (Trivers).", n: true },
+              { t: "Psicología evolucionista", d: "Los organismos ejecutan adaptaciones. Teoría modular: la mente son módulos (algoritmos darwinianos) independientes y específicos. Ejemplo: autistas superdotados (módulo de teoría de la mente débil).", n: true },
+              { t: "Ambiente de adaptación evolutiva (AAE)", d: "Explica conductas universales hoy no adaptativas (fobias a arañas o alturas): fueron útiles en el ambiente original, que ha cambiado más rápido que los módulos. La tolerancia a la lactosa en adultos (ganadería, menos de 7000 años) muestra que la evolución puede ser rápida.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "8. Optimización y forrajeo",
+            c: [
+              { t: "Optimización", d: "Estrategias para obtener el máximo beneficio con el mínimo coste. Teoría de optimización: un individuo frente al mundo. Teoría de juegos: un individuo frente a otro.", n: true },
+              { t: "Forrajeo óptimo", d: "Se valora el beneficio neto (energía obtenida − gastada) según la calidad de la comida, el tiempo de búsqueda y el de preparación, y las limitaciones de la especie.", n: true },
+              { t: "Estorninos", d: "Hasta 400 viajes al nido. Tasa = energía / (tiempo de viaje + manipulación). Teorema de los rendimientos decrecientes: cuanto más largo el viaje, más larvas por viaje.", n: true },
+              { t: "Mosca del estiércol", d: "Scathophaga stercoraria: copula más tiempo con la hembra cuanto más le costó encontrarla.", n: true },
+              { t: "La dieta del alce", d: "Necesita sodio (plantas acuáticas, poco calóricas) y energía (plantas terrestres). Come plantas acuáticas solo lo imprescindible para el sodio.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "9. Teoría de juegos",
+            c: [
+              { t: "Jugadores", d: "Egoístas racionales que siguen la estrategia que les da más utilidad. La aptitud depende de lo que hagan los demás. Si la conducta real no coincide con la óptima: factores olvidados o un AAE distinto.", n: true },
+              { t: "Estrategia evolutivamente estable (EEE)", d: "Si la adopta la mayoría, ninguna otra puede invadirla. E(K1,K1) > E(K2,K1); o bien, si son iguales, E(K1,K2) > E(K2,K2).", n: true },
+              { t: "Halcones y palomas", d: "H contra P: V y 0. P contra P: V/2. H contra H: (V − C)/2. Si V > C, halcón es EEE. Paloma nunca lo es. Si C > V, población mixta con V/C de halcones (V = 2, C = 10 → 20 %).", n: true },
+              { t: "Dilema del prisionero", d: "Callar los dos: 1 año cada uno; confesar los dos: 5; uno confiesa: libre y 20 el otro. Confesar (defraudar) es la EEE aunque cooperar sería mejor para ambos.", n: true },
+              { t: "Tragedia de los comunes", d: "Sobreexplotar un recurso común: restringirse voluntariamente no es evolutivamente estable.", n: true },
+              { t: "Conducir por la izquierda", d: "Una estrategia no es mejor que otra; una vez implantada por la mayoría, no puede ser desplazada.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "10. Reproducción",
+            c: [
+              { t: "Historia vital", d: "Esfuerzo somático (crecimiento, desarrollo, mantenimiento: selección natural) y esfuerzo reproductivo (apareamiento: selección sexual; conducta parental y nepotismo: selección por parentesco).", n: true },
+              { t: "¿Por qué sexo?", d: "Teoría de la reparación genética: una mutación dañina tiene un 50 % de no pasar a cada hijo. Teoría de la reina roja: nuevas combinaciones de alelos del sistema inmune frente a parásitos que cambian rápido.", n: true },
+              { t: "Ley de Bateman", d: "Anisogamia: óvulos grandes, caros y escasos; espermatozoides pequeños, baratos y abundantes. La aptitud del macho depende de cuántas hembras fecunda; la de la hembra, de cuántas crías cría. La variabilidad del éxito es mucho mayor en machos.", n: true },
+              { t: "Fecundación y desarrollo", d: "Fecundación externa en territorio del macho: cuida el macho (peces). Gestación (mamíferos): cuidado monoparental. Incubación (aves): cuidado biparental.", n: true },
+              { t: "Poliginia", d: "Un macho y varias hembras. 95 % de los mamíferos. Dimorfismo máximo. Crían las hembras. Elefante marino (acapara); pavo real (selección desenfrenada de Fisher). Hipótesis del hijo sexy y umbral de poliginia.", n: true },
+              { t: "Promiscuidad y poliginandria", d: "Varios machos y varias hembras. Chimpancés. Competencia por la fecundación. Acentor común (promiscuidad condicionada por los recursos). Leones: grupo de machos (poliginandria) e infanticidio al conquistar el grupo.", n: true },
+              { t: "Poliandria", d: "Una hembra y varios machos. Aves (jacana): la hembra es mayor, compite e incluso comete infanticidio; el macho cría solo.", n: true },
+              { t: "Monogamia", d: "Un macho y una hembra; la genética es un mito. Hasta el 90 % de las aves es socialmente monógamo, sobre todo con crías altriciales. Poco dimorfismo. Crían ambos. Anula la ley de Bateman.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "11. Altruismo y conflictos",
+            c: [
+              { t: "Regla de Hamilton", d: "B × r > C: el beneficio para el receptor por el parentesco debe superar el coste para el altruista. Haldane: daría su vida por dos hijos u ocho primos.", n: true },
+              { t: "Himenópteros", d: "Haplodiploidía: machos haploides y hembras diploides. Las hermanas comparten un 75 %, más que con sus hijas (50 %): a las obreras les compensa criar hermanas.", n: true },
+              { t: "Rata topo lampiña", d: "Mamífero diploide eusocial: colonias de 10 a 290 con una sola hembra reproductora. La endogamia sube el parentesco hasta 0,8.", n: true },
+              { t: "Conflicto padres-hijos (Trivers)", d: "Cada uno tiene parentesco 1 consigo y 0,5 con padres y hermanos: los hijos piden el doble y los padres dan la mitad. Favoritismo parental (pico rojo de las golondrinas). Hipótesis de Trivers-Willard: hembras en buena condición crían más machos en especies poligínicas.", n: true },
+              { t: "Conflicto prenatal", d: "Diabetes gestacional (la placenta degrada la insulina), preeclampsia (más presión, más peso del bebé), impresión genómica de IGF2 (se expresa el paterno), aborto espontáneo (80 % de embarazos, 62 % por anomalías genéticas; el feto libera gonadotropina coriónica).", n: true },
+              { t: "Infanticidio y valor reproductivo", d: "Lo cometen sobre todo los padres biológicos, más la madre; disminuye con la edad de la madre y es más probable cuanto más pequeña es la cría. Valor reproductivo: probabilidad de que una cría llegue a dar nietos a sus padres; aumenta con la edad de la cría.", n: true }
+            ],
+            n: true
+          }
+        ]
+      },
+      linea: [
+        { y: 1930, t: "Nace la etología clásica", d: "Redescubrimiento del instinto: Lorenz y Tinbergen en Europa.", g: "Conducta", n: true },
+        { y: 1935, t: "Lorenz y la impronta", d: "Los gansos recién nacidos le siguen como a su madre. Fecha: ampliación.", g: "Conducta", x: true },
+        { y: 1959, t: "Phoenix y colaboradores", d: "Testosterona prenatal en cobayas hembra: efecto organizacional sobre la conducta sexual adulta.", g: "Fisiología", x: true },
+        { y: 1963, t: "Las cuatro preguntas", d: "Tinbergen, «On the aims and methods of ethology»: causación, ontogenia, función y evolución.", g: "Conducta", n: true },
+        { y: 1964, t: "Regla de Hamilton", d: "El altruismo reproductivo se explica por el parentesco: aptitud inclusiva.", g: "Evolución", n: true },
+        { y: 1971, t: "Trivers: altruismo recíproco", d: "Altruismo sin parentesco; en 1974, el conflicto padres-hijos. Fechas: ampliación.", g: "Evolución", x: true },
+        { y: 1973, t: "Nobel para Tinbergen", d: "Compartido con Lorenz y von Frisch.", g: "Conducta", n: true },
+        { y: 1975, t: "Sociobiología: la nueva síntesis", d: "Edward O. Wilson. Fecha: ampliación.", g: "Evolución", x: true }
+      ]
+    },
+    {
+      n: 6,
+      titulo: "Organización general del sistema nervioso",
+      resumen: "Golgi y Cajal, la neurona y sus partes, el transporte axónico, tipos de neuronas y de glía, SNC y SNP, ejes, planos y cortes, divisiones del encéfalo, nervios craneales y espinales, meninges, ventrículos y LCR, circulación cerebral y barrera hematoencefálica.",
+      mapa: {
+        t: "Organización general del sistema nervioso",
+        d: "El SN capta información del medio, la analiza, almacena e integra, y organiza respuestas adecuadas. Está formado por neuronas y células gliales y se divide en SNC y SNP.",
+        c: [
+          {
+            t: "1. Golgi y Cajal",
+            c: [
+              { t: "Camillo Golgi (1843-1926)", d: "Método de tinción (dicromato y nitrato de plata) que permitió ver el axón y las dendritas, sin explicar su función. Teoría reticular: las neuronas forman una red continua. Descubrió el aparato de Golgi.", n: true },
+              { t: "Santiago Ramón y Cajal (1852-1934)", d: "Con los tintes de Golgi: cada neurona es independiente (teoría neuronal) y se comunica por sinapsis, con una hendidura entre ellas. La información va en una dirección: de axón a dendritas o soma (polarización dinámica).", n: true },
+              { t: "Confirmación", d: "Ambos recibieron el Nobel; Golgi nunca aceptó la individualidad de la neurona. El microscopio electrónico (mediados del siglo XX) dio la razón a Cajal.", n: true },
+              { t: "Plasticidad neural", d: "Capacidad del SN (neuronas y glía) de cambiar continuamente con la experiencia: el desarrollo no lo dictan solo los genes. Máxima en las primeras etapas, pero sigue en el adulto (aprendizaje, memoria, lesiones). Hipótesis de Cajal.", n: true },
+              { t: "Neurogénesis adulta", d: "Nacen neuronas nuevas (sobre todo interneuronas) en el hipocampo, implicado en aprendizaje y memoria.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "2. La neurona",
+            c: [
+              { t: "Función", d: "Recibir, procesar y transmitir información (transmisión sináptica), a otras neuronas y a otras células. El encéfalo tiene unos cien mil millones.", n: true },
+              { t: "Membrana", d: "Doble capa de fosfolípidos con proteínas insertadas que regulan el paso de sustancias. Na+, K+ y Cl- repartidos de forma desigual a ambos lados.", n: true },
+              { t: "Soma", d: "Centro metabólico. Lisosomas, mitocondrias (energía, ATP), retículo endoplasmático liso y rugoso (síntesis de proteínas; muy grande; se ve con la tinción de Nissl), aparato de Golgi (empaqueta proteínas) y citoesqueleto.", n: true },
+              { t: "Citoesqueleto", d: "Neurofilamentos (los más abundantes; implicados en el Alzheimer) y microtúbulos (los más grandes; transporte interno).", n: true },
+              { t: "Dendritas", d: "Prolongaciones en forma de árbol: principal zona receptora (membrana postsináptica con receptores). Ramificarse aumenta la superficie. Espinas dendríticas: protuberancias donde hay sinapsis; cambian con el ambiente.", n: true },
+              { t: "Axón", d: "Una sola por neurona, más delgado y largo. Cono axónico (segmento inicial, integra la información), cuerpo del axón (colaterales, se ramifica al final) y botones terminales (elemento presináptico con vesículas de neurotransmisor).", n: true },
+              { t: "Transporte axónico rápido", d: "Unos 400 mm/día, en ambos sentidos. Anterógrado (soma → terminal): mitocondrias y vesículas. Retrógrado (terminal → soma): material para degradar o reutilizar y factores de crecimiento nervioso.", n: true },
+              { t: "Transporte axónico lento", d: "Unos 14 mm/día, solo anterógrado: componentes del citoesqueleto y proteínas solubles. Clave en el crecimiento y la regeneración (alrededor de 1 mm/día).", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "3. Tipos de neuronas",
+            c: [
+              { t: "Multipolar", d: "Un axón y varias dendritas. La más común. Piramidales de la corteza (motoras) y de Purkinje del cerebelo.", n: true },
+              { t: "Bipolar", d: "Un axón y una dendrita en polos opuestos. Sistemas sensoriales: bipolares de la retina.", n: true },
+              { t: "Unipolar y pseudounipolar", d: "Una sola prolongación. Las pseudounipolares la dividen en una parte receptora y otra conductora: somatosensoriales (tacto, temperatura, dolor).", n: true },
+              { t: "Según su función", d: "Sensoriales (de los sentidos al SNC), motoras o motoneuronas (del SNC a los músculos), interneuronas o de circuito local (no salen de su estructura) y de proyección (comunican estructuras lejanas del SNC).", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "4. La glía",
+            c: [
+              { t: "Qué es", d: "Glía significa pegamento. Casi el 90 % del tejido nervioso. Descrita por Virchow; Pío del Río Hortega distinguió sus tipos. SNC: astrocitos, oligodendrocitos y microglía. SNP: células de Schwann.", n: true },
+              {
+                t: "Astrocitos (SNC)",
+                d: "Los más abundantes, en estrella. Fibrosos (sustancia blanca, con GFAP) y protoplasmáticos (sustancia gris). Soporte; modulan la sinapsis (la aíslan, recaptan neurotransmisores, regulan el K+ extracelular, liberan glutamato: sinapsis tripartita); reparan (fagocitosis, gliosis reactiva, factores de crecimiento); recubren los vasos y la barrera hematoencefálica; nutren a las neuronas y aumentan el flujo sanguíneo local.",
+                n: true
+              },
+              { t: "Oligodendrocitos (SNC)", d: "Forman la mielina del SNC. Uno solo mieliniza segmentos de varios axones. La mielina se interrumpe en los nódulos de Ranvier (cada milímetro, de una micra).", n: true },
+              { t: "Células de Schwann (SNP)", d: "Las únicas gliales del SNP. Fagocitan, ayudan a la regeneración con factores neurotróficos y guía, y forman mielina: cada una mieliniza un solo segmento de un solo axón. También rodean axones amielínicos.", n: true },
+              { t: "Microglía (SNC)", d: "Pequeña y escasa en reposo. Ante una lesión o infección se activa, se vuelve ameboide, fagocita y repara. Defensa inmunitaria (citocinas). Implicada en el Alzheimer.", n: true },
+              { t: "Mielinización", d: "Desde el segundo trimestre fetal hasta la pubertad. Esclerosis múltiple: pérdida de mielina del SNC, posiblemente autoinmune contra una proteína de los oligodendrocitos.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "5. SNC y SNP",
+            c: [
+              { t: "SNC", d: "Encéfalo (dentro del cráneo: hemisferios, diencéfalo, mesencéfalo, puente, bulbo y cerebelo) y médula espinal (dentro de la columna). Toma las decisiones.", n: true },
+              { t: "SNP", d: "Ganglios (somas fuera del SNC) y nervios (haces de axones): 12 pares craneales y 31 espinales. Comunica el SNC con el resto del cuerpo.", n: true },
+              { t: "Somático", d: "Interacción con el mundo. Aferentes: de piel, músculos esqueléticos y sentidos al SNC; sus somas están en ganglios. Eferentes: del SNC a la musculatura esquelética (estriada); sus somas están en el SNC.", n: true },
+              { t: "Autónomo (visceral)", d: "Regula el medio interno: glándulas, musculatura lisa y cardíaca. Aferentes y eferentes. Simpático y parasimpático. Está bajo control del SNC.", n: true },
+              { t: "Sistemas funcionales", d: "Sensoriales, motores y de asociación (funciones complejas: pensar, sentir, hablar, memoria).", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "6. Ejes, planos y términos",
+            c: [
+              { t: "Ejes", d: "Rostro-caudal (neuroeje) y dorso-ventral. En la rata el neuroeje es recto. En humanos forma un ángulo de unos 60° entre tronco-médula y encéfalo anterior.", n: true },
+              { t: "Humanos", d: "En médula y tronco: dorsal = posterior, ventral = anterior, caudal = inferior. En el encéfalo anterior: dorsal = superior, ventral = inferior, rostral = anterior, caudal = posterior (igual que en la rata).", n: true },
+              { t: "Medial y lateral", d: "Medial: hacia la línea media. Lateral: hacia fuera.", n: true },
+              { t: "Cortes", d: "Sagital (vertical; el mediosagital divide en mitades simétricas; parasagitales los paralelos), horizontal (paralelo al suelo: superior e inferior) y coronal o frontal (plano de la cara; también llamado transversal).", n: true },
+              { t: "Aferente y eferente", d: "Aferente: hacia el SNC (sensorial). Eferente: desde el SNC (motor).", n: true },
+              { t: "Ipsi, contra y bilateral", d: "Ipsilateral: mismo lado. Contralateral: lado opuesto. Bilateral: en ambos hemisferios. Principio de simetría bilateral.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "7. Encéfalo anterior",
+            c: [
+              { t: "Sustancia gris y blanca", d: "Gris: somas y dendritas. Blanca: vías de axones, blanca por la mielina.", n: true },
+              { t: "Hemisferios cerebrales", d: "La corteza está tan plegada que casi 2/3 quedan ocultos. Giros o circunvoluciones y cisuras o surcos. La cisura longitudinal separa los hemisferios.", n: true },
+              { t: "Lóbulos visibles", d: "Frontal (delante de la cisura central o de Rolando), parietal (detrás), occipital (tras la parietooccipital) y temporal (bajo la cisura lateral o de Silvio).", n: true },
+              { t: "Lóbulos ocultos", d: "Ínsula (en la profundidad de la cisura lateral) y límbico (cara medial, rodea el cuerpo calloso; giro del cíngulo). En la cara medial del temporal: giro del hipocampo y giro dentado.", n: true },
+              { t: "Comisuras", d: "Unen los hemisferios. La mayor es el cuerpo calloso. En la cara ventral, bulbos olfatorios.", n: true },
+              { t: "Diencéfalo", d: "Bajo los ventrículos laterales y alrededor del III ventrículo. Tálamo (dorsal, dos ovoides unidos por la masa intermedia), hipotálamo (ventral; tuber cinereum, eminencia media, tallo hipofisario e hipófisis; quiasma óptico), epitálamo (glándula pineal) y subtálamo.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "8. Tronco y cerebelo",
+            c: [
+              { t: "Tronco del encéfalo", d: "Funciones vitales (ritmo respiratorio) y centro de comunicación. Visible solo en la cara ventral. Tres partes: mesencéfalo, puente y bulbo raquídeo.", n: true },
+              { t: "Mesencéfalo", d: "La división más pequeña. Ventral: pedúnculos cerebrales. Dorsal: colículos superiores e inferiores (tubérculos cuadrigéminos).", n: true },
+              { t: "Puente o protuberancia", d: "Abultamiento transversal en la cara ventral. Dorsal: bajo el IV ventrículo. Unido al cerebelo por los pedúnculos cerebelosos.", n: true },
+              { t: "Bulbo raquídeo", d: "Ventral: dos pirámides (sustancia blanca; decusación piramidal) y dos olivas (sustancia gris). Dorsal: columnas dorsales (fascículos delgado y cuneiforme) y sus núcleos.", n: true },
+              { t: "Cerebelo", d: "Un 10 % del volumen del encéfalo. Dos hemisferios, folia y tres pedúnculos (superior, medio e inferior). Tres lóbulos: anterior, posterior y floculonodular. Zonas: vermis (medial), intermedia y lateral.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "9. Nervios",
+            c: [
+              { t: "Nervios craneales", d: "12 pares que salen del encéfalo, casi todos del tronco. Sensoriales, motores o mixtos; somáticos o con componente autónomo. El I llega al bulbo olfatorio y el II al diencéfalo (tálamo, tras el quiasma óptico).", n: true },
+              { t: "I a VI", d: "I olfatorio (sensorial), II óptico (sensorial), III oculomotor (motor), IV troclear (motor), V trigémino (mixto: sensibilidad de la cara y masticación), VI abducens (motor).", n: true },
+              { t: "VII a XII", d: "VII facial (mixto: músculos de la cara, gusto y glándulas), VIII vestibulococlear (sensorial: oído y equilibrio), IX glosofaríngeo (mixto), X vago (mixto: vísceras, deglución y secreción gástrica), XI accesorio (motor: cuello y hombros), XII hipogloso (motor: lengua).", n: true },
+              { t: "Médula espinal", d: "Del grosor de un lápiz, con ensanchamientos cervical y lumbar. Llega hasta la segunda vértebra lumbar. 31 segmentos. Integra reflejos sin el encéfalo.", n: true },
+              { t: "Nervios espinales", d: "31 pares: 8 cervicales, 12 torácicos, 5 lumbares, 5 sacros y 1 coccígeo. Salen por los agujeros intervertebrales. Todos mixtos.", n: true },
+              { t: "Raíces", d: "Dorsal (posterior): aferente o sensorial, de músculos, piel y vísceras; sus somas están en el ganglio de la raíz dorsal. Ventral (anterior): eferente o motora, hacia músculos esqueléticos (somática) y musculatura lisa y glándulas (autónoma).", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "10. Protección y riego",
+            c: [
+              { t: "Meninges", d: "Duramadre (externa, dura; senos durales; espacio epidural en las vértebras), aracnoides (trabéculas, tela de araña) y piamadre (pegada al tejido). Espacio subaracnoideo con LCR y grandes vasos.", n: true },
+              { t: "Ventrículos", d: "Dos laterales (en los hemisferios), III (entre los tálamos) y IV (dorsal al puente y bulbo, delante del cerebelo). Agujeros interventriculares de Monro (laterales → III) y acueducto de Silvio (III → IV).", n: true },
+              { t: "Líquido cefalorraquídeo", d: "Lo secretan sobre todo los plexos coroideos (red de capilares en los ventrículos laterales). Sale del IV al espacio subaracnoideo y pasa a la sangre por las granulaciones aracnoideas. Se renueva 6-7 veces al día. Amortigua y elimina desechos. Hidrocefalia.", n: true },
+              { t: "Consumo", d: "El encéfalo es el 2 % de la masa y consume el 20 % del oxígeno. Sin riego 1 segundo se agota el oxígeno; 5 segundos, pérdida de consciencia; minutos, daño permanente.", n: true },
+              { t: "Circulación", d: "Anterior: carótidas internas → cerebral anterior (frontal y parte del parietal) y cerebral media (cara lateral). Posterior: vertebrales → basilar → cerebrales posteriores; irrigan bulbo, puente, cerebelo y diencéfalo caudal.", n: true },
+              { t: "Polígono de Willis", d: "Las comunicantes posteriores unen la circulación vertebrobasilar y la carotídea; la comunicante anterior une las dos cerebrales anteriores. Protege frente a obstrucciones. Ictus.", n: true },
+              {
+                t: "Barrera hematoencefálica",
+                d: "Uniones estrechas de las células endoteliales de los capilares del encéfalo y la médula, más los pies de los astrocitos. Pasan gases y moléculas pequeñas liposolubles (alcohol, nicotina, éxtasis). Glucosa, aminoácidos y vitaminas, por transportadores. Bombas exportadoras. Falta en los órganos circunventriculares (neurohipófisis, eminencia media, pineal).",
+                n: true
+              }
+            ],
+            n: true
+          }
+        ]
+      },
+      linea: [
+        { y: 1858, t: "Virchow describe la glía", d: "Rudolf Virchow. Fecha: ampliación.", g: "Sistema nervioso", x: true },
+        { y: 1873, t: "Tinción de Golgi", d: "Camillo Golgi ve el axón y las dendritas; defiende la teoría reticular. Fecha: ampliación.", g: "Sistema nervioso", x: true },
+        { y: 1888, t: "Teoría neuronal", d: "Ramón y Cajal: neuronas independientes que se comunican por sinapsis.", g: "Sistema nervioso", n: true },
+        { y: 1906, t: "Nobel para Golgi y Cajal", d: "Compartido. Golgi nunca aceptó la individualidad de la neurona. Fecha: ampliación.", g: "Sistema nervioso", x: true },
+        { y: 1920, t: "Río Hortega: tipos de glía", d: "Pío del Río Hortega distingue microglía y oligodendroglía. Fecha: ampliación.", g: "Sistema nervioso", x: true },
+        { y: 1955, l: "Mitad del s. XX", t: "Microscopio electrónico", d: "Confirma la hendidura sináptica y la teoría de Cajal.", g: "Sistema nervioso", n: true },
+        { y: 1998, t: "Neurogénesis adulta en humanos", d: "Nacen neuronas nuevas en el hipocampo adulto. Fecha: ampliación.", g: "Sistema nervioso", x: true }
+      ]
+    },
+    {
+      n: 7,
+      titulo: "Bases de la comunicación neuronal",
+      resumen: "Potencial de membrana y de reposo, bomba de sodio-potasio, potencial de acción y periodos refractarios, conducción saltatoria, sinapsis eléctricas y químicas, potenciales postsinápticos e integración, receptores y segundos mensajeros, neurotransmisores y farmacología de la sinapsis.",
+      mapa: {
+        t: "Bases de la comunicación neuronal",
+        d: "Las neuronas traducen toda la información a un código de dos tipos de señales: eléctricas (por las propiedades de su membrana) y químicas (neurotransmisores que median la transmisión a otras células).",
+        c: [
+          {
+            t: "1. Señales y excitabilidad",
+            c: [
+              { t: "Excitabilidad", d: "Capacidad de responder con señales eléctricas. La tienen neuronas, células cardíacas y musculares, pero solo las neuronas la usan para comunicarse.", n: true },
+              { t: "Señales eléctricas", d: "Se originan sobre todo en dendritas y soma; la del axón viaja hasta los botones terminales y provoca la liberación química.", n: true },
+              { t: "Señales químicas", d: "Median la transmisión a otras células. Cada neurona hace entre mil y diez mil contactos; las de Purkinje reciben hasta 150.000.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "2. Potencial de membrana",
+            c: [
+              { t: "Distribución de iones", d: "Dentro predominan K+ y aniones orgánicos (A-: aspartato, acetato, piruvato). Fuera predominan Na+ y Cl-.", n: true },
+              { t: "Potencial de membrana (Vm)", d: "Diferencia de potencial entre dentro y fuera por la distribución desigual de cargas. Se mide en milivoltios con microelectrodo y osciloscopio.", n: true },
+              { t: "Fuerzas", d: "Química o de difusión: de más a menos concentración, sin mirar la carga. Eléctrica o electrostática: atrae cargas opuestas. Juntas forman el gradiente electroquímico.", n: true },
+              { t: "Permeabilidad", d: "La bicapa lipídica es hidrofóbica y no deja pasar iones. Los mueven proteínas: canales iónicos (poros, a favor de gradiente) y bombas iónicas (contra gradiente, con ATP).", n: true },
+              { t: "Capacitancia", d: "Propiedad de la membrana de acumular cargas opuestas a cada lado.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "3. Potencial de reposo",
+            c: [
+              { t: "Valor", d: "Entre -60 y -70 mV: exceso de cargas negativas dentro y positivas fuera. Según el tipo celular, de -7 a -100 mV.", n: true },
+              { t: "Permeabilidad en reposo", d: "La membrana es 30-40 veces más permeable al K+ que al Na+; al Cl-, intermedia; a los aniones orgánicos (A-), impermeable.", n: true },
+              { t: "Causa", d: "Sobre todo el K+: sale a favor de su gradiente de concentración y deja cargas negativas dentro, hasta que la fuerza eléctrica lo frena y no hay flujo neto.", n: true },
+              { t: "Bomba de sodio-potasio", d: "ATPasa Na+/K+: saca 3 Na+ y mete 2 K+ contra gradiente gastando ATP (consume el 70 % del ATP del encéfalo). Es electrogénica: deja una carga negativa más dentro. Mantiene el reposo y restablece las concentraciones tras los potenciales de acción.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "4. Potencial de acción",
+            c: [
+              { t: "Hiperpolarización y despolarización", d: "Hiperpolarizar: más negativo (-80, -90 mV); la neurona responde peor. Despolarizar: menos negativo (-50, -20 mV); más probable que responda.", n: true },
+              { t: "Hodgkin y Huxley (1940-1950)", d: "Con el axón gigante del calamar formularon las ecuaciones del potencial de acción: base de la electrofisiología.", n: true },
+              { t: "Umbral y todo o nada", d: "Se origina en el cono axónico. Hace falta despolarizar unos 15 mV, de -70 al umbral de -55 mV. Si se alcanza, se dispara completo (+50 mV); si no, no se dispara.", n: true },
+              { t: "Fase ascendente", d: "Despolarización: se abren los canales de Na+ dependientes de voltaje; entra Na+, lo que despolariza más (retroalimentación positiva) hasta +50 mV.", n: true },
+              { t: "Fase descendente", d: "Repolarización: los canales de Na+ se inactivan y los de K+ (que se abren más tarde y necesitan más despolarización) siguen abiertos; sale K+. Hiperpolarización hasta unos -90 mV y vuelta a -70 mV.", n: true },
+              { t: "Secuencia de canales", d: "Reposo: Na+ y K+ cerrados. Umbral: se abren los de Na+. Después, los de K+. En el pico, Na+ inactivos y K+ abiertos. Hiperpolarización. Reposo: se cierran los de K+.", n: true },
+              { t: "Periodo refractario absoluto", d: "Al inicio de la fase descendente: los canales de Na+ están inactivados y no puede haber otro potencial.", n: true },
+              { t: "Periodo refractario relativo", d: "Durante la hiperpolarización: puede haber otro potencial, pero hace falta despolarizar unos 35 mV (de -90 a -55).", n: true },
+              { t: "Vuelta al reposo", d: "La hiperpolarización se debe a la mayor salida de K+; los astrocitos captan ese K+ y la membrana vuelve a -70 mV.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "5. Propagación",
+            c: [
+              { t: "Propiedades", d: "Del cono axónico a los botones terminales. Sin cambiar de valor (+50 mV, todo o nada). Se regenera punto a punto (forma activa), con un retraso. Solo hacia delante por el periodo refractario (1,5 ms).", n: true },
+              { t: "Axones amielínicos", d: "Toda la membrana toca el fluido extracelular: el potencial se regenera punto por punto.", n: true },
+              { t: "Axones mielínicos", d: "El potencial solo se dispara en los nódulos de Ranvier (allí están los canales de Na+), separados en promedio 1 mm (0,2-2 mm; más separados en axones gruesos).", n: true },
+              { t: "Potenciales locales", d: "En los segmentos con mielina: no se regeneran, se propagan de forma pasiva y decrecen con la distancia, pero llegan con fuerza suficiente al siguiente nódulo.", n: true },
+              { t: "Conducción saltatoria", d: "Ventajas: más velocidad; ahorro de energía (menos canales y menos trabajo de bombas); axones más finos. Gracias a la mielina el cerebro es diez veces más pequeño y gasta diez veces menos.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "6. Sinapsis",
+            c: [
+              { t: "Sinapsis eléctricas", d: "Uniones hendidas: canales de ambas membranas se juntan y pasan iones. Sin retraso; sincronizan neuronas; a menudo bidireccionales. Hay hendidura, pero las proteínas de los canales mantienen la unión.", n: true },
+              { t: "Sinapsis químicas", d: "Las más habituales. La neurona presináptica libera un neurotransmisor desde sus botones terminales a la hendidura sináptica; actúa sobre receptores de la membrana postsináptica.", n: true },
+              { t: "Síntesis y almacenamiento", d: "En el soma o en los botones terminales; se guarda en vesículas sinápticas, agrupadas en zonas activas.", n: true },
+              { t: "Liberación", d: "El potencial de acción despolariza el terminal y abre canales de Ca2+ dependientes de voltaje (tipo L, de inactivación lenta; tipos N y P, que se inactivan rápido y son los más importantes). Entra Ca2+, que hace que las vesículas se fusionen con la membrana y viertan su contenido (exocitosis).", n: true },
+              { t: "Receptores postsinápticos", d: "Específicos para cada neurotransmisor. Su activación abre canales iónicos y cambia la permeabilidad.", n: true },
+              { t: "Inactivación", d: "Degradación enzimática o recaptación por proteínas transportadoras del propio botón terminal (necesita Na+); lo recaptado se reutiliza.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "7. Potenciales postsinápticos",
+            c: [
+              { t: "PEP (excitador)", d: "Despolariza. Abre canales de Na+ o Ca2+. Facilita el potencial de acción, pero no lo garantiza.", n: true },
+              { t: "PIP (inhibidor)", d: "Hiperpolariza. Abre canales de K+ o Cl-. Dificulta el potencial de acción, pero no lo impide.", n: true },
+              { t: "Un mismo neurotransmisor, efectos distintos", d: "Depende del receptor y del canal: la acetilcolina excita en la unión neuromuscular (Na+) e inhibe el músculo cardíaco (K+).", n: true },
+              { t: "Potenciales locales", d: "Graduados y decrecientes, se propagan de forma pasiva: no siguen la ley del todo o nada.", n: true },
+              { t: "Integración neural", d: "En el cono axónico se suman todos los potenciales locales, excitadores e inhibidores: sumación espacial y temporal.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "8. Receptores y segundos mensajeros",
+            c: [
+              { t: "Ionotrópicos", d: "Son el propio canal iónico: apertura directa y rápida. Cinco subunidades.", n: true },
+              { t: "Metabotrópicos", d: "Acoplados a proteínas G: abren canales de forma indirecta mediante segundos mensajeros (el neurotransmisor es el primero).", n: true },
+              { t: "Autorreceptores", d: "Presinápticos, acoplados a proteínas G. El neurotransmisor se une a ellos después de actuar y frena su propia síntesis: autorregulación.", n: true },
+              { t: "Adenilato ciclasa", d: "Proteína G + adenilato ciclasa: ATP → AMPc, que activa quinasas (fosforilan) en núcleo (transcripción), citoplasma (síntesis de proteínas) y membrana (iones).", n: true },
+              { t: "Fosfolipasa C", d: "Separa el fosfatidilinositol en diacilglicerol (activa la proteína quinasa C) e inositol trifosfato (IP3, libera Ca2+, que activa la calmodulina). El litio actúa aquí.", n: true },
+              { t: "Fosfolipasa A2", d: "Libera ácido araquidónico, que se transforma en eicosanoides (ciclooxigenasas, citocromo P450, lipooxigenasas): mensajeros retrógrados transcelulares.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "9. Neurotransmisores",
+            c: [
+              { t: "Acetilcolina", d: "El primero identificado. Suele excitar. Se sintetiza en núcleos del encéfalo anterior: septales y basal de Meynert. Unión neuromuscular, ganglios autónomos y todo el parasimpático. Receptores nicotínicos y muscarínicos (estructura conocida por el pez torpedo).", n: true },
+              { t: "Catecolaminas", d: "Dopamina (área tegmental ventral y sustancia negra; poca: Parkinson; mucha: esquizofrenia), noradrenalina (locus coeruleus) y adrenalina (a partir de la noradrenalina; también en la médula adrenal).", n: true },
+              { t: "Serotonina (5-HT)", d: "Núcleos del rafe del tronco del encéfalo.", n: true },
+              { t: "Receptores de aminas", d: "Casi todos metabotrópicos: 5 dopaminérgicos (D1-D5), 5 noradrenérgicos (α1, α2, β1, β2, β3) y 7 serotoninérgicos (5-HT1 a 5-HT7). Rafe y locus coeruleus: sistema activador ascendente (vigilia).", n: true },
+              { t: "Aminoácidos", d: "Los más abundantes. Excitadores: glutamato (más del 50 % de las sinapsis) y aspartato. Inhibidores: GABA (más del 25 %; el único que solo es neurotransmisor) y glicina. Receptores ionotrópicos: NMDA y AMPA (glutamato; aprendizaje, memoria, muerte neuronal) y GABA-A y GABA-B.", n: true },
+              { t: "Neuropéptidos", d: "Cadenas de 3 a 40 aminoácidos; muchos son hormonas; receptores metabotrópicos; coexisten con otros transmisores. Opioides endógenos (encefalinas, β-endorfinas, dinorfinas, endomorfinas) sobre receptores mu, delta y kappa.", n: true },
+              { t: "Gases solubles", d: "Óxido nítrico y monóxido de carbono: atraviesan membranas sin receptores (mensajeros transcelulares) y estimulan el GMPc. El NO dilata vasos, interviene en la erección y la plasticidad.", n: true },
+              { t: "Endocannabinoides", d: "Receptores CB1 (el más numeroso; SNC, SNP, corazón, testículos) y CB2 (sistema inmune, poco en el SNC). Ligando endógeno: anandamida. THC de la marihuana.", n: true }
+            ],
+            n: true
+          },
+          {
+            t: "10. Farmacología de la sinapsis",
+            c: [
+              { t: "Síntesis y almacenamiento", d: "L-DOPA (precursor de la dopamina en el Parkinson), AMPT (bloquea la tirosina hidroxilasa y la síntesis de catecolaminas) y reserpina (impide guardar las aminas en vesículas; las degrada la MAO).", n: true },
+              { t: "Liberación", d: "Magnesio o cobalto compiten con el Ca2+. Veneno de la viuda negra: libera toda la acetilcolina (convulsiones y luego parálisis).", n: true },
+              { t: "Receptores", d: "Antagonistas (bloquean): atropina (muscarínicos), haloperidol (dopamina). Agonistas (imitan): muscarina y nicotina.", n: true },
+              { t: "Inactivación", d: "Inhibidores de la acetilcolinesterasa: irreversibles (insecticidas organofosforados, gases nerviosos) y reversibles (eserina). Cocaína: bloquea la recaptación de DA, NA y 5-HT. Anfetamina: bloquea la recaptación y expulsa DA de las vesículas.", n: true },
+              { t: "Adicciones", d: "DA y 5-HT median los efectos agradables; la NA, el malestar. El consumo crónico baja la dopamina. Cannabinoides: más transportadores de DA en el estriado. MDMA: libera 5-HT y DA; crónica, degenera los terminales.", n: true },
+              { t: "Autoadministración de cocaína", d: "Las ratas que se la autoadministran tienen más transportadores de dopamina en el estriado que las que la reciben de forma pasiva, incluso tras 10 días de abstinencia (autorradiografía).", n: true }
+            ],
+            n: true
+          }
+        ]
+      },
+      linea: [
+        { y: 1914, t: "Acetilcolina", d: "Primer neurotransmisor identificado. Henry Dale (1914) y Otto Loewi (1921). Fechas: ampliación.", g: "Molecular", x: true },
+        { y: 1945, l: "1940-1950", t: "Hodgkin y Huxley", d: "Axón gigante de calamar: ecuaciones del potencial de acción.", g: "Fisiología", n: true },
+        { y: 1952, t: "Modelo de Hodgkin-Huxley publicado", d: "Nobel en 1963. Fechas: ampliación.", g: "Fisiología", x: true },
+        { y: 1951, l: "Mitad del s. XX", t: "Sinapsis químicas", d: "Hasta la primera mitad del siglo XX se pensaba que la comunicación era solo eléctrica.", g: "Sistema nervioso", n: true },
+        { y: 1975, l: "Años 70", t: "Opioides endógenos", d: "Encefalinas y endorfinas. Fecha: ampliación.", g: "Molecular", x: true },
+        { y: 1992, l: "Años 90", t: "Sistema cannabinoide endógeno", d: "Receptores CB1 y CB2 y anandamida.", g: "Molecular", n: true }
+      ]
     }
   ]
 });

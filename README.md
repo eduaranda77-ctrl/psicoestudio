@@ -2,7 +2,7 @@
 
 App web para estudiar Psicología con **mapas mentales desplegables** y **líneas de tiempo interactivas** y **resúmenes** por tema.
 
-- Asignatura disponible: Fundamentos de Psicobiología (temas 1 y 2).
+- Asignatura disponible: Fundamentos de Psicobiología (temas 1 a 7).
 - Funciona sin conexión e instalable en Android (Chrome → ⋮ → «Instalar aplicación»).
 
 ## Estructura
