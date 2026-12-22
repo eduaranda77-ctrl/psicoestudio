@@ -5,16 +5,17 @@ const SUBJC = { psicobiologia: "#c2416b", motivacion: "#d9731a", investigacion: 
 // Carpetas de la portada: copian la estructura de OneDrive (Psicologia → año → cuatrimestre → asignatura).
 // Las asignaturas anuales están sueltas dentro de su año en OneDrive; aquí van en «Anuales».
 // Para una asignatura nueva con contenido, pon su id (el de data/<id>.js) en su sitio. Las que no tienen id salen como «sin contenido todavía».
+// Créditos ECTS: 6 por asignatura salvo las anuales (cr: 9). Cada curso son 60 y el grado 240.
 const CARPETAS = [
   { id: "c1", n: "1º curso", sub: [
     { id: "c1q1", n: "1º cuatrimestre", a: [{ id: "investigacion", n: "Fundamentos de la investigación" }, { id: "datos", n: "Introducción al análisis de datos" }, { id: "motivacion", n: "Psicología de la motivación" }] },
     { id: "c1q2", n: "2º cuatrimestre", a: [{ n: "Historia de la psicología", ap: "2025-26" }, { n: "Psicología de la atención" }, { n: "Psicología de la emoción", ap: "2025-26" }, { n: "Psicología del aprendizaje" }] },
-    { id: "c1an", n: "Anuales", a: [{ id: "psicobiologia", n: "Fundamentos de Psicobiología" }, { n: "Psicología social" }] }
+    { id: "c1an", n: "Anuales", a: [{ id: "psicobiologia", n: "Fundamentos de Psicobiología", cr: 9 }, { n: "Psicología social", cr: 9 }] }
   ] },
   { id: "c2", n: "2º curso", sub: [
     { id: "c2q1", n: "1º cuatrimestre", a: [{ n: "Diseño de investigación y análisis de datos" }, { n: "Psicología de la memoria" }, { n: "Psicología fisiológica" }] },
     { id: "c2q2", n: "2º cuatrimestre", a: [{ n: "Psicología de la percepción" }, { n: "Psicología de las diferencias individuales" }, { n: "Psicología del pensamiento" }, { n: "Psicometría" }] },
-    { id: "c2an", n: "Anuales", a: [{ n: "Psicología del desarrollo I" }, { n: "Psicopatología" }] }
+    { id: "c2an", n: "Anuales", a: [{ n: "Psicología del desarrollo I", cr: 9 }, { n: "Psicopatología", cr: 9 }] }
   ] },
   { id: "c3", n: "3º curso", sub: [
     { id: "c3q1", n: "1º cuatrimestre", a: [{ n: "Evaluación psicológica" }, { n: "Psicofarmacología" }, { n: "Psicología de grupos" }, { n: "Psicología del desarrollo II" }] },
@@ -199,19 +200,23 @@ function tarjeta(s) {
         </div>
       </details>`;
 }
+const crAprobados = c => c.sub.flatMap(q => q.a).filter(x => x.ap).reduce((t, x) => t + (x.cr || 6), 0);
+const barraPct = p => { const r = Math.round(p); return `<span class="pct" title="${r} % aprobado"><span class="pbar"><i style="width:${Math.min(100, p)}%"></i></span><b>${r} %</b></span>`; };
 function carpetasHTML() {
   const puestas = new Set(CARPETAS.flatMap(c => c.sub.flatMap(q => q.a.map(x => x.id).filter(Boolean))));
   const otras = SUBJ.filter(s => !puestas.has(s.id));
   const asig = x => { const s = x.id && SUBJ.find(y => y.id === x.id); return s ? tarjeta(s) : x.ap ? aprobadaHTML(x) : `<div class="vacia-asig">${esc(x.n)}<small>sin contenido todavía</small></div>`; };
   const cuenta = l => { const n = l.filter(x => x.id && SUBJ.some(s => s.id === x.id)).length, ap = l.filter(x => x.ap).length; return `${plural(l.length, "asignatura", "asignaturas")}${n ? ` · ${n} con temas` : ""}${ap ? ` · ${plural(ap, "aprobada", "aprobadas")}` : ""}`; };
-  const carpeta = (id, nombre, info, cuerpo, nivel, porDefecto) => `
+  const carpeta = (id, nombre, info, cuerpo, nivel, porDefecto, pct) => `
     <details class="fold f${nivel}" data-f="${id}"${abierta(id, porDefecto) ? " open" : ""}>
-      <summary><span class="ico" aria-hidden="true">${icono(id)}</span><span class="fn">${esc(nombre)}</span><span class="fi">${info}</span></summary>
+      <summary><span class="ico" aria-hidden="true">${icono(id)}</span><span class="fn">${esc(nombre)}${pct == null ? "" : barraPct(pct)}</span><span class="fi">${info}</span></summary>
       <div class="fbody">${cuerpo}</div>
     </details>`;
-  return CARPETAS.map(c => carpeta(c.id, c.n, c.sub.length ? cuenta(c.sub.flatMap(q => q.a)) : "vacía",
+  const tot = CARPETAS.reduce((t, c) => t + crAprobados(c), 0);
+  return `<div class="grado"><span>Grado aprobado</span>${barraPct(tot / (60 * CARPETAS.length) * 100)}<small>${tot} de ${60 * CARPETAS.length} cr.</small></div>`
+    + CARPETAS.map(c => carpeta(c.id, c.n, c.sub.length ? cuenta(c.sub.flatMap(q => q.a)) : "vacía",
       c.sub.length ? c.sub.map(q => carpeta(q.id, q.n, cuenta(q.a), `<div class="subjects">${q.a.map(asig).join("")}</div>`, 2, tieneContenido(q))).join("") : `<p class="note">Todavía no hay asignaturas de este curso en OneDrive.</p>`,
-      1, tieneContenido(c))).join("")
+      1, tieneContenido(c), crAprobados(c) / 60 * 100)).join("")
     + (otras.length ? carpeta("otras", "Otras asignaturas", plural(otras.length, "asignatura", "asignaturas"), `<div class="subjects">${otras.map(tarjeta).join("")}</div>`, 1, true) : "");
 }
 // ---------- asignaturas ya aprobadas ----------
