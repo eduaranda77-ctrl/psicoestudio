@@ -29,6 +29,15 @@ const GROUPC = { "Evolución": "#0f8f86", "Sistema nervioso": "#e0483a", "Psicol
 const app = document.getElementById("app");
 const hdr = document.getElementById("hdr");
 const crumb = document.getElementById("crumb");
+// Modo claro u oscuro: «auto» sigue al móvil; el botón ☀️/🌙 lo fija a mano.
+const TEMAS = { auto: "🌗", light: "☀️", dark: "🌙" }, TNOM = { auto: "Automático (como el móvil)", light: "Modo claro", dark: "Modo oscuro" };
+function ponTema(t) {
+  if (t === "auto") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = t;
+  const b = document.getElementById("tema"); if (b) { b.textContent = TEMAS[t]; b.title = b.ariaLabel = TNOM[t] + ". Toca para cambiar"; }
+  try { localStorage.setItem("pe:tema", JSON.stringify(t)); } catch {}
+}
+document.getElementById("tema")?.addEventListener("click", () => { const o = ["auto", "light", "dark"], t = JSON.parse(localStorage.getItem("pe:tema") || '"auto"'); ponTema(o[(o.indexOf(t) + 1) % 3]); });
+try { ponTema(JSON.parse(localStorage.getItem("pe:tema") || '"auto"')); } catch { ponTema("auto"); }
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
 const store = {
@@ -392,9 +401,36 @@ function mapa(view, s, t) {
 
 // ---------- resumen ----------
 // Texto propio: se escapa y luego **negrita** pasa a <b>.
-const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/_\{(.+?)\}/g, "<sub>$1</sub>").replace(/\^\{(.+?)\}/g, "<sup>$1</sup>");
+const md = s => esc(s).replace(/@\{(.+?)\}/g, '<span class="au">$1</span>').replace(/«([^«»]+?)»/g, '<q class="def">$1</q>').replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/__(.+?)__/g, '<em class="sec">$1</em>').replace(/_\{(.+?)\}/g, "<sub>$1</sub>").replace(/\^\{(.+?)\}/g, "<sup>$1</sup>");
 
+// ---------- niveles de color en los resúmenes ----------
+// Rojo (b) = clave: lo que aparece en «Lo esencial», «Para el examen» o en los conceptos de la sección.
+// Azul (em.sec) = secundario: el resto de negritas. Naranja = autor y año. Morado = definición literal «…».
+const AUTOR = /^(?:[A-ZÁÉÍÓÚÑ][\p{L}'’\-]+\.?(?: (?:y|e|&amp;|de|von|van|del|et al\.) ?| |, )?){1,4}\s?(?:\(|, )(?:1[5-9]|20)\d\d[a-z]?\)?$/u;
+const normT = t => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/<[^>]+>/g, "").replace(/[^a-z0-9ñ ]+/g, " ").replace(/\s+/g, " ").trim();
+function clavesDe(r) {
+  const txt = [...(r.clave || []), ...(r.examen || [])].join(" ");
+  const set = new Set([...txt.matchAll(/\*\*(.+?)\*\*/g)].map(m => normT(m[1])).filter(x => x.length >= 3));
+  r.secciones.forEach(x => (x.k || []).forEach(k => k.split(/[\/:;,()]| y | o /).map(normT).filter(z => z.length >= 3).forEach(z => set.add(z))));
+  return [...set];
+}
+const esClave = (t, imp) => { const n = normT(t); if (n.length < 3) return false; return imp.some(k => k === n || (k.length >= 5 && n.includes(k)) || (n.length >= 5 && k.includes(n))); };
+const niveles = (html, imp) => html.replace(/<b>(.+?)<\/b>/g, (m, t) => AUTOR.test(t.trim()) ? `<span class="au">${t.replace(/\((\d{4}[a-z]?)\)/, ", $1").replace(/ ,/, ",")}</span>` : esClave(t, imp) ? m : `<em class="sec">${t}</em>`);
+const autoresDe = x => { const t = JSON.stringify(x.p); return [...new Set([...[...t.matchAll(/@\{(.+?)\}/g)].map(m => m[1]), ...[...t.matchAll(/\*\*(.+?)\*\*/g)].map(m => m[1].trim()).filter(a => AUTOR.test(a)).map(a => a.replace(/ ?\((\d{4}[a-z]?)\)/, ", $1"))])]; };
+// Columna de la derecha (en el móvil va debajo del texto): autores, conceptos que caen, ojo y enlaces al manual.
+function lateral(x) {
+  const au = autoresDe(x);
+  const caja = au.length || x.k || x.ojo || (x.ref || []).length;
+  if (!caja) return "";
+  return `<aside class="rlat">
+    ${x.ojo ? `<div class="lbox ojo2"><p class="lt">⚠️ Ojo</p><p>${md(x.ojo)}</p></div>` : ""}
+    ${x.k ? `<div class="lbox"><p class="lt">🔑 Conceptos que caen</p><ol class="lk">${x.k.map(k => `<li>${esc(k)}</li>`).join("")}</ol></div>` : ""}
+    ${au.length ? `<div class="lbox"><p class="lt">👤 Autores</p><div class="lchips">${au.map(a => `<span class="au">${esc(a)}</span>`).join("")}</div></div>` : ""}
+    ${(x.ref || []).map(f => `<a class="aref" href="${esc(f.u)}" target="_blank" rel="noopener">📎 Ver la imagen original · ${esc(f.t)}</a>`).join("")}
+  </aside>`;
+}
 function resumen(view, s, t, r) {
+  const imp = clavesDe(r);
   view.innerHTML = `
   <div class="res">
     <div class="buscar" role="search">
@@ -407,6 +443,7 @@ function resumen(view, s, t, r) {
       </div>
       <ol class="blista" id="blista" hidden></ol>
     </div>
+    <div class="leyenda" aria-hidden="true"><b>Clave</b><em class="sec">Secundario</em><span class="au">Autor, año</span><q class="def">Definición</q></div>
     <section class="esencial">
       <h3>Lo esencial del tema</h3>
       <ul>${r.clave.map(c => `<li>${md(c)}</li>`).join("")}</ul>
@@ -415,14 +452,12 @@ function resumen(view, s, t, r) {
       ${r.secciones.map((x, i) => `<a href="#${s.id}-${t.n}-resumen" data-jump="r${i}">${i + 1}. ${esc(x.h)}</a>`).join("")}
     </nav>
     ${r.secciones.map((x, i) => `
-      <section class="rs" id="r${i}">
+      <section class="rs" id="r${i}"><div class="rmain">
         <h3><span class="n">${i + 1}</span><span>${esc(x.h)}</span></h3>
-        ${x.p.map(q => typeof q === "string" ? `<p>${md(q)}</p>` : bloque(q)).join("")}
+        ${x.p.map((q, k) => typeof q === "string" ? `<p${k === 0 ? ' class="lead"' : ""}>${niveles(md(q), imp)}</p>` : bloque(q, imp)).join("")}
         ${(x.fig || []).map(f => `<figure class="esq"><a href="${esc(f)}" target="_blank" rel="noopener"><img src="${esc(f)}" alt="Esquema: ${esc(x.h)}" loading="lazy"></a><figcaption>Toca el esquema para verlo en grande</figcaption></figure>`).join("")}
-        ${(x.ref || []).map(f => `<a class="aref" href="${esc(f.u)}" target="_blank" rel="noopener">📎 Ver la imagen original · ${esc(f.t)}</a>`).join("")}
-        ${x.ojo ? `<p class="ojo"><b>Ojo:</b> ${md(x.ojo)}</p>` : ""}
+        </div>${lateral(x)}
         <div class="rfoot">
-          ${x.k ? `<div class="kw">${x.k.map(k => `<span>${esc(k)}</span>`).join("")}</div>` : ""}
           ${x.m ? `<button class="tomap" data-map="${esc(x.m)}">Ver en el mapa mental →</button>` : ""}
         </div>
       </section>`).join("")}
@@ -846,8 +881,13 @@ pintaInstalar();
 
 // ---------- bloques de resumen: tablas, gráficas, fórmulas y ejemplos resueltos ----------
 function nf(v) { return typeof v === "number" ? String(Math.round(v * 10000) / 10000).replace(".", ",").replace("-", "−") : String(v); }
-function bloque(q) {
+function bloque(q, imp = []) {
+  const m = x => niveles(md(x), imp);
   if (q.tabla) return tablaHTML(q.tabla);
+  if (q.vs) return `<div class="vs">${q.vs.map(c => `<div class="vsc" style="--c:${esc(c.c || "#2b6fd6")}"><p class="vst">${md(c.t)}</p><ul>${c.l.map(x => `<li>${m(x)}</li>`).join("")}</ul></div>`).join("")}</div>`;
+  if (q.pasos) return `<div class="flujo">${q.pasos.map((x, i) => `${i ? '<span class="fl" aria-hidden="true">→</span>' : ""}<span class="fp">${m(x)}</span>`).join("")}</div>`;
+  if (q.clave) return `<div class="caja"><span class="ci" aria-hidden="true">💡</span><p>${m(q.clave)}</p></div>`;
+  if (q.ojo) return `<div class="caja aviso"><span class="ci" aria-hidden="true">⚠️</span><p>${m(q.ojo)}</p></div>`;
   if (q.graf) return grafHTML(q.graf);
   if (q.f) return `<div class="fml">${md(q.f)}${q.fd ? `<small>${md(q.fd)}</small>` : ""}</div>`;
   if (q.ej) return `<div class="ejr"><p class="ejt">✏️ ${md(q.ej.t || "Ejemplo")}</p>${q.ej.d ? `<p>${md(q.ej.d)}</p>` : ""}${q.ej.tabla ? tablaHTML(q.ej.tabla) : ""}${q.ej.graf ? grafHTML(q.ej.graf) : ""}${q.ej.pasos ? `<ol>${q.ej.pasos.map(x => `<li>${md(x)}</li>`).join("")}</ol>` : ""}${q.ej.sol ? `<p class="ejs">${md(q.ej.sol)}</p>` : ""}</div>`;

@@ -684,13 +684,29 @@ window.RESUMENES["motivacion-4"] = {
       m: "0.2",
       ref: [{ t: "Manual, págs. 82-84: figura 4.4, hipotálamo y conducta de comer", u: MOT_MANUAL }],
       p: [
-        "El hambre es común a **humanos y animales** y se liga a la **supervivencia**. Forma parte del sistema que regula el **aporte energético y nutritivo** del medio interno. La conducta de comer la controlan **señales de hambre** y **señales de saciedad**.",
-        "La **privación de comida** es la variable **más usada** para motivar en laboratorio (los animales adquieren rápido respuestas reforzadas con comida). Antecedentes: **Pavlov** (condicionamiento clásico) y **Skinner y Thorndike** (operante).",
-        "Objetivo de la alimentación: **energía** para las funciones vitales, **reparar el desgaste** y **crecer**. Etapas: **captura**, **digestión** y **distribución** por tejidos y células. **Salivación, jugos gástricos e insulina** son **respuestas fisiológicas preparatorias** para la absorción.",
-        "Hipótesis **glucostática** (**Mayer**): regulación a **corto plazo**. Hipótesis **lipostática**: a **largo plazo**. Ambas proponen señales fisiológicas, como la **insulina**, que el cerebro detecta y que afectan al apetito.",
-        "**Grelina** (**Mithieux, 2016**): la segrega el **estómago** justo antes de las comidas habituales y **aumenta el apetito**. **Leptina** (de *leptos*, delgado): la segrega el **tejido adiposo**, indica las **reservas energéticas** y modula el gasto; su misión es **adaptar el cuerpo a los estados de hambre**.",
-        "El cerebro controla el estado interno a través del **hipotálamo**. **Hipotálamo lateral (HL)**: **induce hambre**; su lesión **suprime la conducta de comer** y produce **afagia**; ayuda a mantener el **peso en el punto de ajuste**. **Hipotálamo ventromedial (HVM)**: **deprime la sensación de hambre**; su lesión produce **hiperfagia** y **obesidad** y **altera la palatabilidad** (lo que sabe mal sabe peor y lo que sabe bien, mejor). Hoy se añade un tercer centro, el **núcleo paraventricular (NPV)**, y regiones de la corteza y la médula."
-      ],
+      "El hambre es común a __humanos y animales__ y se liga a la **supervivencia**: regula el __aporte energético y nutritivo__ del medio interno. La conducta de comer la controlan **señales de hambre** y **señales de saciedad**.",
+      "La **privación de comida** es la variable más usada para motivar en laboratorio, porque los animales aprenden rápido respuestas reforzadas con comida. Antecedentes: @{Pavlov} (condicionamiento __clásico__) y @{Skinner} y @{Thorndike} (__operante__).",
+      "Objetivo de la alimentación: obtener __energía__ para las funciones vitales, __reparar el desgaste__ y __crecer__. Pasa por tres etapas:",
+      { pasos: ["1. Captura", "2. Digestión", "3. Distribución a tejidos y células"] },
+      { clave: "**Salivación, jugos gástricos e insulina** son **respuestas fisiológicas preparatorias** para la absorción." },
+      "Dos hipótesis sobre las señales fisiológicas (como la __insulina__) que el cerebro detecta y que cambian el apetito:",
+      { vs: [
+        { c: "#d9731a", t: "Glucostática", l: ["@{Mayer}", "Regulación a **corto plazo**", "Señal: la glucosa"] },
+        { c: "#7a4fc4", t: "Lipostática", l: ["Regulación a **largo plazo**", "Señal: la grasa almacenada"] }
+      ] },
+      "Dos hormonas mandan mensajes opuestos:",
+      { vs: [
+        { c: "#c2416b", t: "Grelina", l: ["@{Mithieux, 2016}", "La segrega el **estómago**", "Justo antes de las comidas habituales", "**Aumenta el apetito**"] },
+        { c: "#0f8f6e", t: "Leptina", l: ["De __leptos__, «delgado»", "La segrega el **tejido adiposo**", "Indica las __reservas energéticas__ y modula el gasto", "**Adapta el cuerpo a los estados de hambre**"] }
+      ] },
+      "El cerebro controla el estado interno a través del **hipotálamo**:",
+      { tabla: { cab: ["Zona", "Qué hace", "Si se lesiona"], filas: [
+        ["**Hipotálamo lateral (HL)**", "**Induce hambre**; mantiene el peso en el __punto de ajuste__", "Deja de comer: **afagia**"],
+        ["**Hipotálamo ventromedial (HVM)**", "**Deprime** la sensación de hambre", "**Hiperfagia** y **obesidad**; altera la __palatabilidad__ (lo malo sabe peor y lo bueno, mejor)"],
+        ["__Núcleo paraventricular (NPV)__", "Tercer centro que se añade hoy, junto a zonas de la corteza y la médula", "—"]
+      ] } }
+  ],
+      ojo: "No confundas: lesión del **HL** = deja de comer (afagia); lesión del **HVM** = come de más (hiperfagia, obesidad).",
       k: ["Señales de hambre y saciedad", "Glucostática / lipostática", "Grelina", "Leptina", "HL: afagia", "HVM: obesidad"]
     },
     {
@@ -709,14 +725,26 @@ window.RESUMENES["motivacion-4"] = {
       h: "La sed: balance hídrico, sed volémica y sed osmótica",
       m: "0.3",
       p: [
-        "**Sed primaria o biológica**: ocurre cuando **disminuye el volumen o la concentración de los fluidos corporales**. **Reeve (2001)**: «la sed es un estado motivacional que se manifiesta como **la conciencia de que hay que preparar el cuerpo** para realizar las conductas necesarias para **reponer el déficit** de agua». En laboratorio se manipula **privando de líquido**.",
-        "**Balance hídrico**: equilibrio entre ganancias (agua **ingerida** y agua **metabólica**, al descomponer grasas y carbohidratos) y pérdidas (**evaporación**, **transpiración** y **secreción**). Interviene también el **sodio**, en el líquido extracelular. La necesidad de sed surge cuando el agua baja de un **nivel homeostático óptimo**, aunque se bebe también por aprendizaje, cultura y características del líquido.",
-        "Compartimentos: **intracelular** y **extracelular** (**intersticial**, **intravascular** o plasma y **cefalorraquídeo**), separados por barreras **semipermeables**. Normalmente el intersticial es **isotónico** (Carlson, 2002). Si el extracelular es **hipertónico**, el agua **sale** de las células; si es **hipotónico**, **entra**. Hay un **punto de ajuste** que regula la ingesta.",
-        "**Sed volémica**: **disminuye el volumen intravascular** (**hipovolemia**); se pierde agua y **sodio**, por eso hay **apetito de sal**. **Sed osmótica**: **aumenta la concentración del líquido intersticial** y se reduce el volumen intracelular (**deshidratación**).",
-        "Los **riñones** regulan agua y sodio con dos hormonas: **aldosterona** (suprarrenales) y **vasopresina** (neurohipófisis). Aldosterona **baja**: el sodio se va en la orina; **alta**: se **retiene sodio** en los riñones. La vasopresina **no se segrega** cuando hay mucha agua.",
-        "Saciedad de **líquidos**: receptores del **hígado y el intestino delgado**. De **sodio**: receptores de los **riñones**. La ingesta espontánea se da **sin déficit**, mediada por el aprendizaje y el **sabor**.",
-        "El **sodio** también se regula, pero **no puede pasar al interior de las células**. En la saciedad de líquidos es importante la estimulación del **duodeno**. La ingesta espontánea se da también por la **comida** (el agua es necesaria para digerir), la **publicidad**, el **aprendizaje** (conducta **anticipatoria**), lo **social** y lo **cultural** (costumbres, **clima**). Morimos **antes de sed que de hambre**: muestra el **valor biológico del agua**."
-      ],
+      "**Sed primaria o biológica**: aparece cuando **disminuye el volumen o la concentración de los fluidos corporales**. En laboratorio se manipula __privando de líquido__.",
+      { clave: "@{Reeve, 2001}: «la sed es un estado motivacional que se manifiesta como la conciencia de que hay que preparar el cuerpo para realizar las conductas necesarias para reponer el déficit de agua»." },
+      "**Balance hídrico**: equilibrio entre lo que se gana y lo que se pierde. La sed surge cuando el agua baja de un __nivel homeostático óptimo__, aunque también bebemos por aprendizaje, cultura y sabor del líquido.",
+      { vs: [
+        { c: "#0f8f6e", t: "Ganancias", l: ["Agua **ingerida**", "Agua **metabólica** (al descomponer grasas y carbohidratos)"] },
+        { c: "#c2416b", t: "Pérdidas", l: ["**Evaporación**", "**Transpiración**", "**Secreción**"] }
+      ] },
+      "Compartimentos: **intracelular** y **extracelular** (__intersticial__, __intravascular__ o plasma y __cefalorraquídeo__), separados por barreras __semipermeables__. Normalmente el intersticial es **isotónico** (@{Carlson, 2002}). Si el extracelular es **hipertónico**, el agua **sale** de las células; si es **hipotónico**, **entra**.",
+      { vs: [
+        { c: "#d9731a", t: "Sed volémica", l: ["**Baja el volumen intravascular** (__hipovolemia__)", "Se pierde agua **y sodio**", "Por eso hay **apetito de sal**"] },
+        { c: "#2b6fd6", t: "Sed osmótica", l: ["**Sube la concentración** del líquido intersticial", "Se reduce el volumen intracelular", "= **deshidratación**"] }
+      ] },
+      { tabla: { cab: ["Hormona", "Dónde", "Efecto"], filas: [
+        ["**Aldosterona**", "__Suprarrenales__", "Baja: el sodio se va en la orina. Alta: los riñones **retienen sodio**"],
+        ["**Vasopresina**", "__Neurohipófisis__", "**No se segrega** cuando hay mucha agua"]
+      ], cap: "Los **riñones** regulan el agua y el sodio con estas dos hormonas." } },
+      "Saciedad de **líquidos**: receptores del __hígado__ y del __intestino delgado__ (importa la estimulación del **duodeno**). Saciedad de **sodio**: receptores de los __riñones__. El sodio **no puede pasar al interior de las células**.",
+      "La **ingesta espontánea** se da **sin déficit**: por el sabor, la comida (el agua es necesaria para digerir), la publicidad, el __aprendizaje__ (conducta **anticipatoria**), lo social y lo cultural (costumbres, clima).",
+      { clave: "Morimos **antes de sed que de hambre**: muestra el **valor biológico del agua**." }
+  ],
       k: ["Sed primaria", "Balance hídrico", "Volémica", "Osmótica", "Aldosterona", "Vasopresina"],
       ojo: "Volémica = volumen intravascular (y sodio). Osmótica = concentración del intersticial."
     },

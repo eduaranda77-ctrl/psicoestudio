@@ -6,6 +6,7 @@
 <title>Psicoestudio</title>
 <meta name="claude:search" content="App de estudio para Psicología con mapas mentales desplegables, líneas de tiempo interactivas y resúmenes por tema. Se elige una asignatura y un tema, se abren y cierran las ramas del mapa y se toca cada idea para leer su explicación. La línea de tiempo filtra por áreas y marca qué viene de las diapositivas y qué es ampliación. Parecido a una libreta de repaso o a una app de esquemas.">
 <meta name="theme-color" content="#163a78">
+<script>try{const t=JSON.parse(localStorage.getItem("pe:tema")||'"auto"');if(t!=="auto")document.documentElement.dataset.theme=t}catch{}</script>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
@@ -261,13 +262,51 @@ mark.hit.cur{background:#ff9f1c;outline:2px solid #ff9f1c}
 .eacc{display:flex;flex-wrap:wrap;gap:8px}.mini{border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:13.5px}
 .epist{list-style:none;padding:0;margin:6px 0}.epist li{margin:4px 0;padding:8px 12px;border-radius:10px;background:light-dark(#fff7dc,#33290f)}
 .esol{margin-top:8px;padding:10px 14px;border-radius:12px;background:var(--soft)}.esol ol{margin:0;padding-inline-start:22px}.esol li{margin:4px 0}.eprog{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header .htxt{min-width:0;flex:1}
+header .tema{flex:none;background:rgba(255,255,255,.14);border:0;border-radius:12px;width:44px;height:44px;font-size:22px;line-height:1;cursor:pointer}
+/* --- resúmenes: niveles de color, bloques y columna derecha --- */
+.res p{font-size:17px;line-height:1.7;color:light-dark(#1b2333,#e6edf5)}
+.res .rs p.lead{font-size:18px;line-height:1.6;font-weight:500;color:light-dark(#0d1b33,#fff);border-left:5px solid var(--brand2);padding-left:12px}
+.res .rs b{color:light-dark(#b3261e,#ff9b8f);font-weight:800}
+.res em.sec{font-style:normal;font-weight:700;color:light-dark(#0b5fae,#8cc4ff)}
+.res .au{display:inline-block;font-size:.85em;font-weight:700;color:light-dark(#8a3b00,#ffc08a);background:light-dark(#fff1e4,#3a2410);border:1px solid light-dark(#f2c49c,#6a4320);border-radius:999px;padding:0 8px;white-space:nowrap}
+.res .au::before{content:"👤 "}
+.res q.def{quotes:none;font-style:italic;color:light-dark(#5b2bb5,#cdb5ff)}
+.res q.def::before{content:"«"}.res q.def::after{content:"»"}
+.leyenda{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:13px;margin:0 0 12px;padding:8px 12px;border-radius:12px;background:var(--soft)}
+.leyenda b{color:light-dark(#b3261e,#ff9b8f)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0 16px}
+.vsc{border:2px solid var(--c);border-radius:16px;padding:10px 12px;background:color-mix(in srgb,var(--c) 8%,var(--card))}
+.vsc .vst{font-weight:800;color:var(--c);margin:0 0 4px!important;font-size:16px!important}
+.vsc ul{margin:0;padding-left:18px;font-size:15px;line-height:1.5}
+@media(max-width:380px){.vs{grid-template-columns:1fr}}
+.flujo{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:4px 0 16px}
+.fp{background:light-dark(#e7f0ff,#1b2c48);border:1px solid light-dark(#b8cff5,#2f4a75);border-radius:12px;padding:6px 12px;font-weight:600;font-size:15px}
+.fl{color:var(--mute);font-weight:800}
+.caja{display:flex;gap:10px;align-items:flex-start;background:light-dark(#eafaf3,#10302a);border:1px solid light-dark(#9fdcc2,#2b6b58);border-radius:14px;padding:10px 14px;margin:4px 0 16px}
+.caja.aviso{background:light-dark(#fff0d6,#3a2a0e);border-color:light-dark(#f3c77a,#6a4a10)}
+.caja .ci{font-size:22px;line-height:1.4}.caja p{margin:0}
+.rlat{display:flex;flex-direction:column;gap:10px;margin:6px 0 8px}
+.lbox{border:1px solid var(--line);border-radius:16px;padding:10px 14px;background:var(--card)}
+.lbox .lt{margin:0 0 6px!important;font-size:13px!important;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)!important}
+.lchips{display:flex;flex-wrap:wrap;gap:6px}
+.lk{margin:0;padding-left:20px;font-weight:650;font-size:15px;line-height:1.5}.lk li::marker{color:var(--brand2);font-weight:800}
+.ojo2{background:light-dark(#fff0d6,#3a2a0e);border-color:light-dark(#f3c77a,#6a4a10)}.ojo2 p{font-size:15px!important;margin:0}
+.rlat .aref{margin:0}
+@media(min-width:1000px){
+  .res{max-width:1180px}
+  .rs{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start}
+  .rs>.rfoot{grid-column:1/-1}
+  .rs .rmain{grid-column:1;grid-row:1}.rs .rlat{grid-column:2;grid-row:1;position:sticky;top:calc(var(--hh,82px) + 70px);margin:0}
+}
 </style>
 </head>
 <body>
 <header id="hdr">
   <button class="back" id="back" aria-label="Volver">←</button>
   <img class="logo" src="icons/icon-192.png" alt="" width="54" height="54">
-  <div><h1>Psicoestudio</h1><div class="crumb" id="crumb">Mapas, líneas de tiempo y resúmenes</div></div>
+  <div class="htxt"><h1>Psicoestudio</h1><div class="crumb" id="crumb">Mapas, líneas de tiempo y resúmenes</div></div>
+  <button class="tema" id="tema" aria-label="Cambiar modo claro u oscuro">🌗</button>
 </header>
 <main id="app"><p>Cargando…</p></main>
 <script src="data/psicobiologia.js"></script>
