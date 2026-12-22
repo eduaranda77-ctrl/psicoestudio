@@ -100,10 +100,11 @@ window.RESUMENES["datos-1"] = {
    "h": "Medir es asignar números según reglas, y el nivel de medida dice qué operaciones tienen sentido",
    "m": "0.2",
    "p": [
-    "💡 **La idea:** medir no es solo poner números; es ponerlos siguiendo una regla. Además, según la regla que usemos, los números permiten unas operaciones u otras. Por ejemplo, con el número de la camiseta de un jugador no tiene sentido sacar la media, mientras que con su estatura sí.",
-    "**Variable**: «conjunto de valores resultantes de medir una característica de interés sobre cada elemento individual de una población o muestra». Se nombra con letras latinas mayúsculas: Xᵢ, i = 1, 2, …, n.",
-    "A continuación, **medición**: «proceso por el cual se asignan números a objetos o sucesos según determinadas reglas». Es previa al análisis. El reto de la Psicología es medir variables **no directamente observables** (la timidez frente a la estatura). **Escala de medida**: conjunto de reglas o modelos para asignar números (la escala centígrada: 0° congelación y 100° ebullición).",
-    "Por eso, **Stevens (1946)** distingue cuatro niveles según las relaciones matemáticas que se pueden verificar empíricamente: **nominal** (igualdad o desigualdad), **ordinal** (además orden), **de intervalo** (además unidad y diferencias) y **de razón** (además cociente)."
+     "💡 **La idea:** medir no es solo poner números; es ponerlos siguiendo una regla. Además, según la regla que usemos, los números permiten unas operaciones u otras. Por ejemplo, con el número de la camiseta de un jugador no tiene sentido sacar la media, mientras que con su estatura sí.",
+     "**Variable**: «conjunto de valores resultantes de medir una característica de interés sobre cada elemento individual de una población o muestra». Se nombra con letras latinas mayúsculas: Xᵢ, i = 1, 2, …, n.",
+     "A continuación, **medición**: «proceso por el cual se asignan números a objetos o sucesos según determinadas reglas». Es previa al análisis. El reto de la Psicología es medir variables **no directamente observables** (la timidez frente a la estatura). **Escala de medida**: conjunto de reglas o modelos para asignar números (la escala centígrada: 0° congelación y 100° ebullición).",
+     "Por eso, **Stevens (1946)** distingue cuatro niveles según las relaciones matemáticas que se pueden verificar empíricamente: **nominal** (igualdad o desigualdad), **ordinal** (además orden), **de intervalo** (además unidad y diferencias) y **de razón** (además cociente).",
+     {"pasos": ["**Nominal**: igualdad", "**Ordinal**: + orden", "**Intervalo**: + unidad y diferencias", "**Razón**: + cociente"]}
    ],
    "k": [
     "Variable",
@@ -697,8 +698,9 @@ window.RESUMENES["datos-2"] = {
    "h": "Los índices de tendencia central resumen la distribución en un valor",
    "m": "0.0",
    "p": [
-    "💡 **La idea:** un índice de tendencia central es **un solo número** que representa a todo el grupo. Hay tres: la **media** (el reparto equitativo), la **mediana** (el valor del centro) y la **moda** (el valor más repetido). Por tanto, la pregunta de examen suele ser cuál conviene en cada caso.",
-    "Cuando hay muchas observaciones se resume la tendencia central con un valor que represente al conjunto: las **medidas, índices o estadísticos de tendencia central**. Además permiten **comparar** grupos (autoestima de 100 niños y 100 niñas). Los tres principales son la **media aritmética**, la **mediana** y la **moda**."
+     "💡 **La idea:** un índice de tendencia central es **un solo número** que representa a todo el grupo. Hay tres: la **media** (el reparto equitativo), la **mediana** (el valor del centro) y la **moda** (el valor más repetido). Por tanto, la pregunta de examen suele ser cuál conviene en cada caso.",
+     "Cuando hay muchas observaciones se resume la tendencia central con un valor que represente al conjunto: las **medidas, índices o estadísticos de tendencia central**. Además permiten **comparar** grupos (autoestima de 100 niños y 100 niñas). Los tres principales son la **media aritmética**, la **mediana** y la **moda**.",
+     {"vs": [{"c": "#2b6fd6", "t": "Media", "l": ["El **reparto equitativo**", "Usa **todos** los valores"]}, {"c": "#0f8f6e", "t": "Mediana", "l": ["El valor del **centro**", "Deja el 50 % a cada lado"]}, {"c": "#d9731a", "t": "Moda", "l": ["El valor **más repetido**", "La única para **cualitativas**"]}]}
    ],
    "k": [
     "Tendencia central",
@@ -816,8 +818,9 @@ window.RESUMENES["datos-2"] = {
    "h": "La media no sirve con intervalos abiertos ni en distribuciones muy asimétricas",
    "m": "0.1",
    "p": [
-    "💡 **La idea:** la media tiene un punto débil: como usa todos los valores, un solo dato extremo la arrastra. Por ejemplo, con las notas 4, 6, 7, 7 y 9 la media es 6,6; en cambio, si el 9 fuese un 40 (un error al teclear), la media subiría a 12,8 aunque nadie haya cambiado de nota. Además, con un intervalo abierto («más de 50») no conocemos el punto medio, así que tampoco podemos calcularla.",
-    "**a)** Con datos agrupados, **no se puede calcular si el intervalo máximo no tiene límite superior y/o el mínimo no tiene límite inferior** (no hay punto medio). **b)** Es **sensible a unas pocas observaciones extremas**, típicas de distribuciones **marcadamente asimétricas**. Si los extremos son errores se eliminan; si aportan información, se usa un índice menos sensible como la **mediana**."
+     "💡 **La idea:** la media tiene un punto débil: como usa todos los valores, un solo dato extremo la arrastra. Por ejemplo, con las notas 4, 6, 7, 7 y 9 la media es 6,6; en cambio, si el 9 fuese un 40 (un error al teclear), la media subiría a 12,8 aunque nadie haya cambiado de nota. Además, con un intervalo abierto («más de 50») no conocemos el punto medio, así que tampoco podemos calcularla.",
+     "**a)** Con datos agrupados, **no se puede calcular si el intervalo máximo no tiene límite superior y/o el mínimo no tiene límite inferior** (no hay punto medio). **b)** Es **sensible a unas pocas observaciones extremas**, típicas de distribuciones **marcadamente asimétricas**. Si los extremos son errores se eliminan; si aportan información, se usa un índice menos sensible como la **mediana**.",
+     {"ojo": "La media **no se puede calcular** con un intervalo **abierto** en un extremo, y la arrastran los **valores extremos**: en ese caso, la **mediana**."}
    ],
    "k": [
     "Intervalo abierto",
@@ -857,10 +860,11 @@ window.RESUMENES["datos-2"] = {
    "h": "La moda es el valor más frecuente y la única para variables cualitativas",
    "m": "0.3",
    "p": [
-    "💡 **La idea:** la moda es el valor que más se repite; por eso es el único índice que sirve para variables nominales (¿qué carrera es la más elegida?). En intervalos, la moda es el punto medio del intervalo con más frecuencia: en la tabla de ansiedad, el 20-24, así que Mo = 22. Además, puede haber dos modas (bimodal) o más.",
-    "**Moda (Mo)**: «el valor o categoría de la variable con mayor frecuencia absoluta». Si hay un único valor con la frecuencia máxima la distribución es **unimodal**; con dos, **bimodal**; con tres, **trimodal**. Si todos tienen la misma frecuencia es **amodal** y no se calcula.",
-    "En cuanto a su cálculo, en una **cualitativa**, la categoría más frecuente (Humanidades, 21); en una **cuantitativa sin agrupar**, el valor más frecuente (notas de aprobados: Mo = 7; con todas las notas hay dos modas, 4 y 7); **agrupada en intervalos**, el **punto medio del intervalo modal** (1-5 con 13 casos → Mo = 3).",
-    "Por último, estas son sus características: **a)** cálculo sencillo y fácil interpretación; **b)** de los tres índices, **es el único que se puede calcular en variables cualitativas**; **c)** con intervalos abiertos se puede calcular, **salvo que el intervalo modal sea el abierto**."
+     "💡 **La idea:** la moda es el valor que más se repite; por eso es el único índice que sirve para variables nominales (¿qué carrera es la más elegida?). En intervalos, la moda es el punto medio del intervalo con más frecuencia: en la tabla de ansiedad, el 20-24, así que Mo = 22. Además, puede haber dos modas (bimodal) o más.",
+     "**Moda (Mo)**: «el valor o categoría de la variable con mayor frecuencia absoluta». Si hay un único valor con la frecuencia máxima la distribución es **unimodal**; con dos, **bimodal**; con tres, **trimodal**. Si todos tienen la misma frecuencia es **amodal** y no se calcula.",
+     "En cuanto a su cálculo, en una **cualitativa**, la categoría más frecuente (Humanidades, 21); en una **cuantitativa sin agrupar**, el valor más frecuente (notas de aprobados: Mo = 7; con todas las notas hay dos modas, 4 y 7); **agrupada en intervalos**, el **punto medio del intervalo modal** (1-5 con 13 casos → Mo = 3).",
+     "Por último, estas son sus características: **a)** cálculo sencillo y fácil interpretación; **b)** de los tres índices, **es el único que se puede calcular en variables cualitativas**; **c)** con intervalos abiertos se puede calcular, **salvo que el intervalo modal sea el abierto**.",
+     {"ojo": "Con intervalos abiertos la moda **sí** se calcula, **salvo** que el intervalo modal sea el abierto."}
    ],
    "ojo": "La moda es un índice de **tendencia central** (no de posición ni de variabilidad), y es el índice **para cualitativas**, pero no el único posible en otras variables.",
    "k": [
@@ -1068,8 +1072,9 @@ window.RESUMENES["datos-3"] = {
    "h": "La amplitud total solo mira los dos extremos",
    "m": "0.1",
    "p": [
-    "💡 **La idea:** la amplitud total es lo más sencillo: el mayor menos el menor. Por ejemplo, con 2, 4, 4, 6, 9 la AT = 9 − 2 = 7. Sin embargo, como solo mira dos datos, un único valor extremo la dispara.",
-    "**Amplitud total, rango o recorrido** (AT): distancia entre la puntuación máxima y la mínima, **AT = X_máx − X_mín** (notas de 1 a 10 → 9). Con intervalos: LSE del intervalo máximo menos LIE del mínimo. Es muy sencilla pero **usa muy poca información** y **solo es sensible a los valores extremos**; se recomienda como información complementaria."
+     "💡 **La idea:** la amplitud total es lo más sencillo: el mayor menos el menor. Por ejemplo, con 2, 4, 4, 6, 9 la AT = 9 − 2 = 7. Sin embargo, como solo mira dos datos, un único valor extremo la dispara.",
+     "**Amplitud total, rango o recorrido** (AT): distancia entre la puntuación máxima y la mínima, **AT = X_máx − X_mín** (notas de 1 a 10 → 9). Con intervalos: LSE del intervalo máximo menos LIE del mínimo. Es muy sencilla pero **usa muy poca información** y **solo es sensible a los valores extremos**; se recomienda como información complementaria.",
+     {"ojo": "La amplitud total usa **muy poca información** y solo es sensible a los **valores extremos**."}
    ],
    "k": [
     "AT = Xmáx − Xmín"
@@ -1079,8 +1084,9 @@ window.RESUMENES["datos-3"] = {
    "h": "La desviación media evita que las desviaciones se anulen con el valor absoluto",
    "m": "0.2",
    "p": [
-    "💡 **La idea:** si sumamos las distancias a la media, las positivas y las negativas se anulan y siempre sale 0. Por eso la desviación media toma las distancias en valor absoluto. Por ejemplo, con 2, 4, 4, 6, 9 (X̄ = 5) las distancias son 3, 1, 1, 1 y 4, y su promedio es 10/5 = 2.",
-    "El promedio de las desviaciones Σ(Xᵢ − X̄)/n no sirve porque **siempre vale 0**. Una solución es el valor absoluto: **desviación media DM = Σ|Xᵢ − X̄|/n**. Se usa muy poco porque el valor absoluto es **poco manejable matemáticamente**. La otra solución, elevar al cuadrado, da la varianza."
+     "💡 **La idea:** si sumamos las distancias a la media, las positivas y las negativas se anulan y siempre sale 0. Por eso la desviación media toma las distancias en valor absoluto. Por ejemplo, con 2, 4, 4, 6, 9 (X̄ = 5) las distancias son 3, 1, 1, 1 y 4, y su promedio es 10/5 = 2.",
+     "El promedio de las desviaciones Σ(Xᵢ − X̄)/n no sirve porque **siempre vale 0**. Una solución es el valor absoluto: **desviación media DM = Σ|Xᵢ − X̄|/n**. Se usa muy poco porque el valor absoluto es **poco manejable matemáticamente**. La otra solución, elevar al cuadrado, da la varianza.",
+     {"clave": "Σ(Xᵢ − X̄) **siempre vale 0**. Dos salidas: el **valor absoluto** (desviación media) o **elevar al cuadrado** (varianza)."}
    ],
    "k": [
     "DM = Σ|Xᵢ − X̄|/n"
@@ -1192,8 +1198,9 @@ window.RESUMENES["datos-3"] = {
    "h": "La amplitud intercuartil es la dispersión del 50 % central y va con la mediana",
    "m": "0.5",
    "p": [
-    "💡 **La idea:** la amplitud intercuartil (A_IQ = Q₃ − Q₁) mide la dispersión del 50 % central, de modo que ignora los extremos. Por eso acompaña a la mediana cuando la distribución es asimétrica. Por ejemplo, en la tabla de ansiedad Q₁ = 19,5 y Q₃ = 28,5, así que A_IQ = 9.",
-    "Cuando la distribución es **asimétrica** no se aconsejan la media ni la varianza. El **índice resistente** de dispersión que acompaña a la **mediana** es la **amplitud o rango intercuartil**: **A_IQ = Q₃ − Q₁ = P75 − P25**. No informa de todas las puntuaciones, sino del **50 % comprendido entre el P25 y el P75**. Ej.: 13,63 − 4,35 = **9,28**."
+     "💡 **La idea:** la amplitud intercuartil (A_IQ = Q₃ − Q₁) mide la dispersión del 50 % central, de modo que ignora los extremos. Por eso acompaña a la mediana cuando la distribución es asimétrica. Por ejemplo, en la tabla de ansiedad Q₁ = 19,5 y Q₃ = 28,5, así que A_IQ = 9.",
+     "Cuando la distribución es **asimétrica** no se aconsejan la media ni la varianza. El **índice resistente** de dispersión que acompaña a la **mediana** es la **amplitud o rango intercuartil**: **A_IQ = Q₃ − Q₁ = P75 − P25**. No informa de todas las puntuaciones, sino del **50 % comprendido entre el P25 y el P75**. Ej.: 13,63 − 4,35 = **9,28**.",
+     {"vs": [{"c": "#2b6fd6", "t": "Distribución simétrica", "l": ["Media", "Varianza / desviación típica"]}, {"c": "#d9731a", "t": "Distribución asimétrica", "l": ["Mediana", "**A_IQ = Q₃ − Q₁** (50 % central)"]}]}
    ],
    "k": [
     "A_IQ = Q₃ − Q₁",
@@ -1356,8 +1363,9 @@ window.RESUMENES["datos-4"] = {
    "h": "El tipo de las dos variables decide cómo se estudia su relación",
    "m": "0.0",
    "p": [
-    "💡 **La idea:** para estudiar si dos variables van juntas, primero hay que mirar de qué tipo son. Así, si las dos son cualitativas usamos χ² y sus coeficientes (C, V, φ); si son ordinales, Spearman; y si son cuantitativas, la covarianza y Pearson (tema 5).",
-    "**Dos cualitativas** (¿sexo y trastorno?): el estadístico **χ²** para ver si son independientes y coeficientes para la fuerza de la asociación. **Dos ordinales**: si tienen pocos valores, como las cualitativas; si tienen muchos, **Spearman**. **Dos cuantitativas** (motivación y rendimiento): **Pearson** y **regresión** para predecir (tema 5). **Una dicotómica y una cuantitativa** (una pregunta del examen y la nota total): **biserial puntual** (tema 5). Comparar dos terapias en ansiedad exige comparar medias o variabilidad entre grupos."
+     "💡 **La idea:** para estudiar si dos variables van juntas, primero hay que mirar de qué tipo son. Así, si las dos son cualitativas usamos χ² y sus coeficientes (C, V, φ); si son ordinales, Spearman; y si son cuantitativas, la covarianza y Pearson (tema 5).",
+     "**Dos cualitativas** (¿sexo y trastorno?): el estadístico **χ²** para ver si son independientes y coeficientes para la fuerza de la asociación. **Dos ordinales**: si tienen pocos valores, como las cualitativas; si tienen muchos, **Spearman**. **Dos cuantitativas** (motivación y rendimiento): **Pearson** y **regresión** para predecir (tema 5). **Una dicotómica y una cuantitativa** (una pregunta del examen y la nota total): **biserial puntual** (tema 5). Comparar dos terapias en ansiedad exige comparar medias o variabilidad entre grupos.",
+     {"tabla": {"cab": ["Las dos variables", "Qué se usa"], "filas": [["**Cualitativas**", "**χ²**, C, V, φ"], ["**Ordinales** (muchos valores)", "**Spearman**"], ["**Cuantitativas**", "**Covarianza**, **Pearson** y regresión (tema 5)"], ["**Dicotómica × cuantitativa**", "**Biserial puntual**"]]}}
    ],
    "k": [
     "χ²",
@@ -1558,8 +1566,9 @@ window.RESUMENES["datos-4"] = {
    "h": "La V de Cramer va de 0 a 1 y un 0,3 ya es un valor intermedio",
    "m": "0.6",
    "p": [
-    "💡 **La idea:** V de Cramer también va de 0 a 1, pero sí puede llegar a 1, así que es más fácil de interpretar: V = √[χ²/(n·(m − 1))], con m = el menor entre filas y columnas. Con las terapias (tabla 2×2, m = 2): V = √(9,09/100) = 0,30, una asociación moderada.",
-    "**V = √[χ²/(n·(m − 1))]**, donde **m es el menor entre el número de filas y de columnas**. Vale **0** con independencia perfecta y **1** con asociación perfecta. En la práctica es raro encontrar valores cercanos a 1 y pocas veces se alcanza **0,6**, que se toma como **máximo habitual**: un **0,3** se interpreta como **valor intermedio**, no bajo. Ej.: sexo × grupo, V = √(2,556/40) = **0,253**: bajo pero cerca de intermedio."
+     "💡 **La idea:** V de Cramer también va de 0 a 1, pero sí puede llegar a 1, así que es más fácil de interpretar: V = √[χ²/(n·(m − 1))], con m = el menor entre filas y columnas. Con las terapias (tabla 2×2, m = 2): V = √(9,09/100) = 0,30, una asociación moderada.",
+     "**V = √[χ²/(n·(m − 1))]**, donde **m es el menor entre el número de filas y de columnas**. Vale **0** con independencia perfecta y **1** con asociación perfecta. En la práctica es raro encontrar valores cercanos a 1 y pocas veces se alcanza **0,6**, que se toma como **máximo habitual**: un **0,3** se interpreta como **valor intermedio**, no bajo. Ej.: sexo × grupo, V = √(2,556/40) = **0,253**: bajo pero cerca de intermedio.",
+     {"vs": [{"c": "#2b6fd6", "t": "C de contingencia", "l": ["Entre 0 y **< 1**: **nunca llega a 1**", "Máximo conocido solo si filas = columnas: 2×2 → **0,707**; 3×3 → **0,816**"]}, {"c": "#0f8f6e", "t": "V de Cramer", "l": ["De **0 a 1**", "**0,3** ya es valor **intermedio** (0,6 = máximo habitual)"]}]}
    ],
    "k": [
     "V = √[χ²/(n(m − 1))]",
@@ -1902,11 +1911,13 @@ window.RESUMENES["datos-5"] = {
    "h": "Spearman, φ y la biserial puntual son casos particulares de Pearson",
    "m": "0.3",
    "p": [
-    "💡 **La idea:** Spearman, φ y la biserial puntual no son coeficientes «nuevos»: son el mismo Pearson aplicado a datos especiales (rangos, variables 0-1 o una variable 0-1 con otra cuantitativa). Simplemente, sus fórmulas eran más fáciles de calcular a mano.",
-    "Son fórmulas derivadas de Pearson que se desarrollaron porque eran **más rápidas de calcular**. **Ordinales**: Spearman es Pearson aplicado a **rangos**; sin empates dan lo mismo (−0,806); **con empates no coinciden** y hay que usar **Pearson sobre los rangos** (nivel de estudios de la madre y nota: r_s = 0,703 frente a **r = 0,683**, que es el bueno).",
-    "Así, con dos **dicotómicas**: **φ** es Pearson con las variables codificadas **0 y 1**; se calcula más rápido con la tabla de contingencia (0,253 con las dos fórmulas).",
-    "Del mismo modo, con una **dicotómica y cuantitativa**: **correlación biserial puntual**, **r_bp = [(X̄ₚ − X̄_q)/Sₓ]·√(p·q)**. **X̄ₚ** = media en X del grupo codificado con **1**; **X̄_q** = media del grupo con **0**; **Sₓ** = desviación típica de **todos**; **p** y **q** = proporciones de unos y de ceros. Muy usada en **Psicometría**. Ej.: sexo (chicas = 1) y horas de estudio: (13,75 − 7,833)/4,238·√(0,4·0,6) = **0,684**, igual que Pearson.",
-    "En cambio, si la variable es **dicotomizada** (hay un **continuo latente**, como el peso alto o bajo) se usa la **correlación biserial**, no la biserial puntual. El sexo es dicotómica (sin continuo latente)."
+     "💡 **La idea:** Spearman, φ y la biserial puntual no son coeficientes «nuevos»: son el mismo Pearson aplicado a datos especiales (rangos, variables 0-1 o una variable 0-1 con otra cuantitativa). Simplemente, sus fórmulas eran más fáciles de calcular a mano.",
+     "Son fórmulas derivadas de Pearson que se desarrollaron porque eran **más rápidas de calcular**. **Ordinales**: Spearman es Pearson aplicado a **rangos**; sin empates dan lo mismo (−0,806); **con empates no coinciden** y hay que usar **Pearson sobre los rangos** (nivel de estudios de la madre y nota: r_s = 0,703 frente a **r = 0,683**, que es el bueno).",
+     "Así, con dos **dicotómicas**: **φ** es Pearson con las variables codificadas **0 y 1**; se calcula más rápido con la tabla de contingencia (0,253 con las dos fórmulas).",
+     "Del mismo modo, con una **dicotómica y cuantitativa**: **correlación biserial puntual**, **r_bp = [(X̄ₚ − X̄_q)/Sₓ]·√(p·q)**. **X̄ₚ** = media en X del grupo codificado con **1**; **X̄_q** = media del grupo con **0**; **Sₓ** = desviación típica de **todos**; **p** y **q** = proporciones de unos y de ceros. Muy usada en **Psicometría**. Ej.: sexo (chicas = 1) y horas de estudio: (13,75 − 7,833)/4,238·√(0,4·0,6) = **0,684**, igual que Pearson.",
+     "En cambio, si la variable es **dicotomizada** (hay un **continuo latente**, como el peso alto o bajo) se usa la **correlación biserial**, no la biserial puntual. El sexo es dicotómica (sin continuo latente).",
+     {"ojo": "Variable **dicotomizada** (con un continuo latente, como peso alto/bajo) → **biserial**, no biserial puntual."},
+     {"tabla": {"cab": ["Coeficiente", "Es Pearson aplicado a…"], "filas": [["**Spearman**", "**Rangos** (con empates, mejor Pearson sobre los rangos)"], ["**φ**", "Dos **dicotómicas** codificadas 0 y 1"], ["**Biserial puntual**", "Una **dicotómica** y una **cuantitativa**"]]}}
    ],
    "ojo": "Pregunta acertada/fallada (1/0) frente a la nota del examen → **biserial puntual**. Con datos de un ejercicio del manual: 0,691.",
    "k": [
@@ -2030,9 +2041,10 @@ window.RESUMENES["datos-5"] = {
    "h": "Con dos predictoras la predicción mejora: regresión múltiple",
    "m": "0.7",
    "p": [
-    "💡 **La idea:** en la vida real casi nada depende de una sola causa. Por eso la regresión múltiple usa dos o más predictoras (Y' = a + b₁X₁ + b₂X₂) y, en general, predice mejor que la simple.",
-    "Los modelos con **varias predictoras** suelen ser más realistas: es raro que un criterio se prediga con una sola variable. El manual no da las fórmulas de los coeficientes (se calculan con software), pero sí la del **coeficiente de determinación con dos predictoras**: **R²ᵧ.ₓ₁ₓ₂ = (r²ᵧₓ₁ + r²ᵧₓ₂ − 2·rᵧₓ₁·rᵧₓ₂·rₓ₁ₓ₂)/(1 − r²ₓ₁ₓ₂)**. Se apoya en una **matriz de correlaciones** (tantas filas y columnas como variables).",
-    "Por ejemplo, calificación de la PAU con horas de estudio (r = 0,584 → r² = 0,341; Y' = 2,82 + 0,292X) y ansiedad (r = −0,793 → r² = 0,629; Y' = 8,36 − 0,239X), con r entre predictoras = −0,185: **R² = 0,799/0,966 = 0,827**. Juntas explican el **82,7 %**, mucho más que por separado. Y' = 5,714 + 0,226X₁ − 0,214X₂."
+     "💡 **La idea:** en la vida real casi nada depende de una sola causa. Por eso la regresión múltiple usa dos o más predictoras (Y' = a + b₁X₁ + b₂X₂) y, en general, predice mejor que la simple.",
+     "Los modelos con **varias predictoras** suelen ser más realistas: es raro que un criterio se prediga con una sola variable. El manual no da las fórmulas de los coeficientes (se calculan con software), pero sí la del **coeficiente de determinación con dos predictoras**: **R²ᵧ.ₓ₁ₓ₂ = (r²ᵧₓ₁ + r²ᵧₓ₂ − 2·rᵧₓ₁·rᵧₓ₂·rₓ₁ₓ₂)/(1 − r²ₓ₁ₓ₂)**. Se apoya en una **matriz de correlaciones** (tantas filas y columnas como variables).",
+     "Por ejemplo, calificación de la PAU con horas de estudio (r = 0,584 → r² = 0,341; Y' = 2,82 + 0,292X) y ansiedad (r = −0,793 → r² = 0,629; Y' = 8,36 − 0,239X), con r entre predictoras = −0,185: **R² = 0,799/0,966 = 0,827**. Juntas explican el **82,7 %**, mucho más que por separado. Y' = 5,714 + 0,226X₁ − 0,214X₂.",
+     {"clave": "Con dos predictoras la PAU se explica al **82,7 %** (R² = 0,827), mucho más que con cada una por separado (34,1 % y 62,9 %)."}
    ],
    "k": [
     "R² múltiple",
@@ -2682,8 +2694,9 @@ window.RESUMENES["datos-7"] = {
    "h": "Las variables aleatorias son discretas o continuas",
    "m": "0.1",
    "p": [
-    "💡 **La idea:** igual que en el tema 1, una variable es **discreta** si entre dos valores seguidos no cabe otro y **continua** si siempre cabe un valor intermedio.",
-    "Una v.a. es **discreta** cuando solo puede tomar un conjunto **finito** de valores o un conjunto **infinito y numerable** (por ejemplo, el número de caras: 0, 1, 2). En cambio, es **continua** cuando puede tomar **infinitos valores no numerables** (tiempo de reacción, estatura, cociente intelectual). Este tema trata las discretas; el tema 8, las continuas."
+     "💡 **La idea:** igual que en el tema 1, una variable es **discreta** si entre dos valores seguidos no cabe otro y **continua** si siempre cabe un valor intermedio.",
+     "Una v.a. es **discreta** cuando solo puede tomar un conjunto **finito** de valores o un conjunto **infinito y numerable** (por ejemplo, el número de caras: 0, 1, 2). En cambio, es **continua** cuando puede tomar **infinitos valores no numerables** (tiempo de reacción, estatura, cociente intelectual). Este tema trata las discretas; el tema 8, las continuas.",
+     {"vs": [{"c": "#2b6fd6", "t": "Discreta", "l": ["Valores **finitos** o **infinitos numerables**", "Nº de caras: 0, 1, 2", "Este tema"]}, {"c": "#0f8f6e", "t": "Continua", "l": ["**Infinitos no numerables**", "Tiempo de reacción, estatura, CI", "Tema 8"]}]}
    ],
    "k": [
     "Discreta",
@@ -3553,9 +3566,11 @@ window.RESUMENES["datos-9"] = {
    "h": "Como casi nunca se puede estudiar a toda la población, se estudia una muestra representativa",
    "m": "0.0",
    "p": [
-    "💡 **La idea:** preguntar a todos es caro, lento o imposible. Por eso se elige una parte (la muestra) de forma que se parezca a la población; así, lo que concluyamos en la muestra se podrá **generalizar**. El muestreo es precisamente el conjunto de reglas para elegir bien esa parte.",
-    "Una **población** es «una colección, finita o infinita, de elementos que comparten ciertas características comunes». Sus índices son **parámetros** y son **constantes**. Si se estudian todos sus elementos se hace un **censo**. Una **muestra** es una parte de la población, y es **representativa** cuando reúne sus mismas características. Sus índices son **estadísticos** y, a diferencia de los parámetros, son **variables aleatorias**, porque cambian de una muestra a otra.",
-    "El **muestreo** es «el conjunto de procedimientos y reglas que permiten extraer muestras de poblaciones garantizando su representatividad». Sus pasos son: **a)** definir los casos; **b)** delimitar la población; **c)** elegir el método de selección; **d)** calcular el tamaño de la muestra (tema 10); **e)** aplicar el procedimiento; y **f)** obtener la muestra. Por otro lado, generalizar siempre supone un error, que se controla con el **error máximo** y el **nivel de confianza** (tema 10)."
+     "💡 **La idea:** preguntar a todos es caro, lento o imposible. Por eso se elige una parte (la muestra) de forma que se parezca a la población; así, lo que concluyamos en la muestra se podrá **generalizar**. El muestreo es precisamente el conjunto de reglas para elegir bien esa parte.",
+     "Una **población** es «una colección, finita o infinita, de elementos que comparten ciertas características comunes». Sus índices son **parámetros** y son **constantes**. Si se estudian todos sus elementos se hace un **censo**. Una **muestra** es una parte de la población, y es **representativa** cuando reúne sus mismas características. Sus índices son **estadísticos** y, a diferencia de los parámetros, son **variables aleatorias**, porque cambian de una muestra a otra.",
+     {"vs": [{"c": "#2b6fd6", "t": "Población → parámetros", "l": ["Todos los elementos", "Sus índices son **constantes**"]}, {"c": "#0f8f6e", "t": "Muestra → estadísticos", "l": ["Una parte **representativa**", "Sus índices son **variables** (cambian de muestra en muestra)"]}]},
+     "El **muestreo** es «el conjunto de procedimientos y reglas que permiten extraer muestras de poblaciones garantizando su representatividad». Sus pasos son: **a)** definir los casos; **b)** delimitar la población; **c)** elegir el método de selección; **d)** calcular el tamaño de la muestra (tema 10); **e)** aplicar el procedimiento; y **f)** obtener la muestra. Por otro lado, generalizar siempre supone un error, que se controla con el **error máximo** y el **nivel de confianza** (tema 10).",
+     {"pasos": ["Definir los **casos**", "Delimitar la **población**", "Elegir el **método** de selección", "Calcular el **tamaño** (tema 10)", "**Aplicar** el procedimiento", "Obtener la **muestra**"]}
    ],
    "k": [
     "Población",
@@ -3906,9 +3921,10 @@ window.RESUMENES["datos-10"] = {
    "h": "La inferencia generaliza de la muestra a la población con un riesgo de error medible",
    "m": "0.0",
    "p": [
-    "💡 **La idea:** todo lo anterior (probabilidad, distribuciones, muestreo) servía para llegar aquí: usar una muestra para decir algo de la población **y saber cuánto nos podemos equivocar**. Para ello, la estadística paramétrica tiene dos herramientas: la **estimación** (¿cuánto vale el parámetro?) y el **contraste de hipótesis** (¿es cierto lo que suponemos del parámetro?). Este tema trata solo la primera.",
-    "La **inferencia estadística** es un conjunto de métodos y técnicas que permiten inducir, a partir de la información de la muestra, cómo se comportan las variables en la población, asumiendo un riesgo de error evaluable en probabilidad: va **de lo particular a lo general**. Tiene dos ramas: la **paramétrica** (distribución conocida en la población, muestreo aleatorio simple y datos al menos de intervalo) y la **no paramétrica** (la distribución no se ajusta a ninguna conocida o los datos están en una escala inferior a la de intervalo).",
-    "En la **estimación de parámetros** se parte de los datos de la muestra para responder una pregunta sobre la población; en cambio, en el **contraste de hipótesis** se hace una afirmación sobre la población y luego se comprueba con la muestra. Además, hay **cuatro tipos de estimación**: **puntual**, **por intervalos**, **bayesiana** (los parámetros son variables aleatorias con una distribución a priori que los datos transforman en a posteriori) y **bootstrap** (remuestreo de la propia muestra con ordenador). Solo se estudian las dos primeras."
+     "💡 **La idea:** todo lo anterior (probabilidad, distribuciones, muestreo) servía para llegar aquí: usar una muestra para decir algo de la población **y saber cuánto nos podemos equivocar**. Para ello, la estadística paramétrica tiene dos herramientas: la **estimación** (¿cuánto vale el parámetro?) y el **contraste de hipótesis** (¿es cierto lo que suponemos del parámetro?). Este tema trata solo la primera.",
+     "La **inferencia estadística** es un conjunto de métodos y técnicas que permiten inducir, a partir de la información de la muestra, cómo se comportan las variables en la población, asumiendo un riesgo de error evaluable en probabilidad: va **de lo particular a lo general**. Tiene dos ramas: la **paramétrica** (distribución conocida en la población, muestreo aleatorio simple y datos al menos de intervalo) y la **no paramétrica** (la distribución no se ajusta a ninguna conocida o los datos están en una escala inferior a la de intervalo).",
+     "En la **estimación de parámetros** se parte de los datos de la muestra para responder una pregunta sobre la población; en cambio, en el **contraste de hipótesis** se hace una afirmación sobre la población y luego se comprueba con la muestra. Además, hay **cuatro tipos de estimación**: **puntual**, **por intervalos**, **bayesiana** (los parámetros son variables aleatorias con una distribución a priori que los datos transforman en a posteriori) y **bootstrap** (remuestreo de la propia muestra con ordenador). Solo se estudian las dos primeras.",
+     {"vs": [{"c": "#2b6fd6", "t": "Estimación de parámetros", "l": ["Se parte de la **muestra**", "¿Cuánto vale el parámetro?", "Este tema"]}, {"c": "#7a4fc4", "t": "Contraste de hipótesis", "l": ["Se parte de una **afirmación** sobre la población", "Se comprueba con la muestra"]}]}
    ],
    "k": [
     "Inferencia",
