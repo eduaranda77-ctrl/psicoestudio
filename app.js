@@ -42,12 +42,13 @@ let groupOff = new Set();
 let pendingSel = null;   // rama del mapa que hay que abrir al llegar desde el resumen
 const RES = window.RESUMENES || {};
 const TST = window.TESTS || {};
+const EJ = window.EJERCICIOS || {};
 
 function route() {
   const h = location.hash.slice(1);
   const p = h.match(/^([a-z]+)-(acum|notas)$/);
   if (p) { const s = SUBJ.find(x => x.id === p[1]); return s ? { s, pag: p[2] } : { home: true }; }
-  const m = h.match(/^([a-z]+)-(\d+)-(mapa|linea|resumen|test)$/);
+  const m = h.match(/^([a-z]+)-(\d+)-(mapa|linea|resumen|test|ejercicios)$/);
   if (!m) return { home: true };
   const s = SUBJ.find(x => x.id === m[1]);
   const t = s && s.temas.find(x => x.n === +m[2]);
@@ -182,8 +183,9 @@ function tarjeta(s) {
             <span><b>${esc(t.titulo)}</b><span>${esc(t.resumen)}</span>
               <span class="go3">
                 <button data-go="${s.id}-${t.n}-mapa">Mapa mental</button>
-                <button data-go="${s.id}-${t.n}-linea">Línea de tiempo</button>
+                ${t.linea && t.linea.length ? `<button data-go="${s.id}-${t.n}-linea">Línea de tiempo</button>` : ""}
                 ${RES[s.id + "-" + t.n] ? `<button data-go="${s.id}-${t.n}-resumen">Resumen</button>` : ""}
+                ${EJ[s.id + "-" + t.n] ? `<button data-go="${s.id}-${t.n}-ejercicios">Ejercicios</button>` : ""}
                 ${TST[s.id + "-" + t.n] ? `<button data-go="${s.id}-${t.n}-test">Test</button>` : ""}
               </span>
             </span>
@@ -259,8 +261,9 @@ function tema(s, t, v) {
     </div>
     <div class="tabs" role="tablist">
       <button role="tab" aria-selected="${v === "mapa"}" data-go="${s.id}-${t.n}-mapa">Mapa mental</button>
-      <button role="tab" aria-selected="${v === "linea"}" data-go="${s.id}-${t.n}-linea">Línea de tiempo</button>
+      ${t.linea && t.linea.length ? `<button role="tab" aria-selected="${v === "linea"}" data-go="${s.id}-${t.n}-linea">Línea de tiempo</button>` : ""}
       ${RES[s.id + "-" + t.n] ? `<button role="tab" aria-selected="${v === "resumen"}" data-go="${s.id}-${t.n}-resumen">Resumen</button>` : ""}
+      ${EJ[s.id + "-" + t.n] ? `<button role="tab" aria-selected="${v === "ejercicios"}" data-go="${s.id}-${t.n}-ejercicios">Ejercicios</button>` : ""}
       ${TST[s.id + "-" + t.n] ? `<button role="tab" aria-selected="${v === "test"}" data-go="${s.id}-${t.n}-test">Test</button>` : ""}
     </div>
   </div>
@@ -274,7 +277,9 @@ function tema(s, t, v) {
   if (v === "mapa") mapa(view, s, t);
   else if (v === "resumen" && RES[s.id + "-" + t.n]) resumen(view, s, t, RES[s.id + "-" + t.n]);
   else if (v === "test" && TST[s.id + "-" + t.n]) test(view, s, t, TST[s.id + "-" + t.n]);
-  else linea(view, s, t);
+  else if (v === "ejercicios" && EJ[s.id + "-" + t.n]) ejercicios(view, s, t, EJ[s.id + "-" + t.n]);
+  else if (t.linea && t.linea.length) linea(view, s, t);
+  else mapa(view, s, t);
 }
 
 // ---------- mapa mental ----------
@@ -380,7 +385,7 @@ function mapa(view, s, t) {
 
 // ---------- resumen ----------
 // Texto propio: se escapa y luego **negrita** pasa a <b>.
-const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/_\{(.+?)\}/g, "<sub>$1</sub>").replace(/\^\{(.+?)\}/g, "<sup>$1</sup>");
 
 function resumen(view, s, t, r) {
   view.innerHTML = `
@@ -405,7 +410,7 @@ function resumen(view, s, t, r) {
     ${r.secciones.map((x, i) => `
       <section class="rs" id="r${i}">
         <h3><span class="n">${i + 1}</span><span>${esc(x.h)}</span></h3>
-        ${x.p.map(q => `<p>${md(q)}</p>`).join("")}
+        ${x.p.map(q => typeof q === "string" ? `<p>${md(q)}</p>` : bloque(q)).join("")}
         ${(x.fig || []).map(f => `<figure class="esq"><a href="${esc(f)}" target="_blank" rel="noopener"><img src="${esc(f)}" alt="Esquema: ${esc(x.h)}" loading="lazy"></a><figcaption>Toca el esquema para verlo en grande</figcaption></figure>`).join("")}
         ${(x.ref || []).map(f => `<a class="aref" href="${esc(f.u)}" target="_blank" rel="noopener">📎 Ver la imagen original · ${esc(f.t)}</a>`).join("")}
         ${x.ojo ? `<p class="ojo"><b>Ojo:</b> ${md(x.ojo)}</p>` : ""}
@@ -445,7 +450,7 @@ function buscador(view) {
   };
   const textos = () => {
     const out = [], w = document.createTreeWalker(zona, NodeFilter.SHOW_TEXT, {
-      acceptNode: n => n.parentElement.closest(".buscar, .toc, button, script, style") || !n.nodeValue.trim() ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+      acceptNode: n => n.parentElement.closest(".buscar, .toc, button, script, style, svg") || !n.nodeValue.trim() ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
     });
     while (w.nextNode()) out.push(w.currentNode);
     return out;
@@ -829,6 +834,159 @@ document.addEventListener("click", async e => {
 addEventListener("hashchange", render);
 render();
 pintaInstalar();
+
+// ---------- bloques de resumen: tablas, gráficas, fórmulas y ejemplos resueltos ----------
+function nf(v) { return typeof v === "number" ? String(Math.round(v * 10000) / 10000).replace(".", ",").replace("-", "−") : String(v); }
+function bloque(q) {
+  if (q.tabla) return tablaHTML(q.tabla);
+  if (q.graf) return grafHTML(q.graf);
+  if (q.f) return `<div class="fml">${md(q.f)}${q.fd ? `<small>${md(q.fd)}</small>` : ""}</div>`;
+  if (q.ej) return `<div class="ejr"><p class="ejt">✏️ ${md(q.ej.t || "Ejemplo")}</p>${q.ej.d ? `<p>${md(q.ej.d)}</p>` : ""}${q.ej.tabla ? tablaHTML(q.ej.tabla) : ""}${q.ej.graf ? grafHTML(q.ej.graf) : ""}${q.ej.pasos ? `<ol>${q.ej.pasos.map(x => `<li>${md(x)}</li>`).join("")}</ol>` : ""}${q.ej.sol ? `<p class="ejs">${md(q.ej.sol)}</p>` : ""}</div>`;
+  return "";
+}
+function tablaHTML(tb) {
+  return `<figure class="dtab"><div class="scroll"><table>
+    ${tb.cab ? `<thead><tr>${tb.cab.map(c => `<th>${md(c)}</th>`).join("")}</tr></thead>` : ""}
+    <tbody>${tb.filas.map(f => `<tr>${f.map(c => `<td>${md(nf(c))}</td>`).join("")}</tr>`).join("")}</tbody>
+    ${tb.pie ? `<tfoot><tr>${tb.pie.map(c => `<td>${md(nf(c))}</td>`).join("")}</tr></tfoot>` : ""}
+  </table></div>${tb.cap ? `<figcaption>${md(tb.cap)}</figcaption>` : ""}</figure>`;
+}
+function lgam(z) {
+  const g = 7, c = [0.99999999999980993, 676.5203681218851, -1259.1392167224028, 771.32342877765313, -176.61502916214059, 12.507343278686905, -0.13857109526572012, 9.9843695780195716e-6, 1.5056327351493116e-7];
+  if (z < 0.5) return Math.log(Math.PI / Math.sin(Math.PI * z)) - lgam(1 - z);
+  z -= 1; let x = c[0]; for (let i = 1; i < g + 2; i++) x += c[i] / (z + i);
+  const t = z + g + 0.5; return 0.5 * Math.log(2 * Math.PI) + (z + 0.5) * Math.log(t) - t + Math.log(x);
+}
+function dens(g, x) {
+  const k = g.gl || 1, k2 = g.gl2 || 1;
+  if (g.f === "t") return Math.exp(lgam((k + 1) / 2) - lgam(k / 2) - 0.5 * Math.log(k * Math.PI) - (k + 1) / 2 * Math.log(1 + x * x / k));
+  if (g.f === "chi2") return x <= 0 ? 0 : Math.exp((k / 2 - 1) * Math.log(x) - x / 2 - (k / 2) * Math.log(2) - lgam(k / 2));
+  if (g.f === "F") return x <= 0 ? 0 : Math.exp(lgam((k + k2) / 2) - lgam(k / 2) - lgam(k2 / 2) + (k / 2) * Math.log(k / k2) + (k / 2 - 1) * Math.log(x) - ((k + k2) / 2) * Math.log(1 + k * x / k2));
+  const mu = g.mu ?? 0, sd = g.sd ?? 1, z = (x - mu) / sd;
+  return Math.exp(-z * z / 2) / (sd * Math.sqrt(2 * Math.PI));
+}
+function ticks(lo, hi, n = 5) {
+  const r = hi - lo || 1, p = Math.pow(10, Math.floor(Math.log10(r / n))), st = [1, 2, 2.5, 5, 10].map(m => m * p).find(m => r / m <= n) || 10 * p;
+  const out = []; for (let v = Math.ceil(lo / st - 1e-9) * st; v <= hi + 1e-9; v += st) out.push(Math.round(v * 1e6) / 1e6);
+  return out;
+}
+function grafHTML(g) {
+  const W = 600, H = 290, L = 54, R = 14, T = 14, B = 46, w = W - L - R, h = H - T - B;
+  let xs = [], ys = [], body = "", xlab = null;
+  const cat = g.tipo === "barras" && g.x.some(v => typeof v !== "number");
+  if (g.tipo === "barras") { ys = g.y; xs = cat ? [0, g.x.length] : [Math.min(...g.x) - 0.5, Math.max(...g.x) + 0.5]; }
+  else if (g.tipo === "hist") { xs = [g.lim[0], g.lim[g.lim.length - 1]]; ys = g.y; }
+  else if (g.tipo === "linea") { xs = [Math.min(...g.x), Math.max(...g.x)]; ys = g.y; }
+  else if (g.tipo === "disp") { xs = g.p.map(p => p[0]); ys = g.p.map(p => p[1]); }
+  else if (g.tipo === "curva") {
+    const a = g.desde ?? (g.f === "chi2" || g.f === "F" ? 0 : (g.mu ?? 0) - 3.5 * (g.sd ?? 1)), b = g.hasta ?? (g.f === "chi2" ? Math.max(10, (g.gl || 1) * 3) : g.f === "F" ? 5 : (g.mu ?? 0) + 3.5 * (g.sd ?? 1));
+    xs = [a, b]; const pts = []; for (let i = 0; i <= 240; i++) { const x = a + (b - a) * i / 240; pts.push([x, dens(g, x)]); }
+    g._pts = pts; ys = pts.map(p => p[1]); ys.push(0);
+  }
+  else if (g.tipo === "caja") { xs = g.eje || [g.min, g.max]; ys = [0, 1]; }
+  let x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = g.tipo === "disp" ? Math.min(...ys) : 0, y1 = Math.max(...ys);
+  if (g.tipo === "disp") { const dx = (x1 - x0) * 0.08 || 1, dy = (y1 - y0) * 0.1 || 1; x0 -= dx; x1 += dx; y0 -= dy; y1 += dy; }
+  else y1 *= 1.1;
+  if (g.ymax) y1 = g.ymax;
+  const X = v => L + (v - x0) / (x1 - x0) * w, Y = v => T + h - (v - y0) / (y1 - y0) * h;
+  // ejes y rejilla
+  let ax = "";
+  if (g.tipo !== "caja" && g.tipo !== "curva") ticks(y0, y1).forEach(v => { ax += `<line class="grid" x1="${L}" x2="${L + w}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end">${nf(v)}</text>`; });
+  if (cat) g.x.forEach((v, i) => { ax += `<text x="${X(i + 0.5)}" y="${T + h + 18}" text-anchor="middle">${esc(v)}</text>`; });
+  else if (g.tipo === "barras") g.x.forEach(v => { ax += `<text x="${X(v)}" y="${T + h + 18}" text-anchor="middle">${nf(v)}</text>`; });
+  else if (g.tipo === "hist") g.lim.forEach(v => { ax += `<text x="${X(v)}" y="${T + h + 18}" text-anchor="middle">${nf(v)}</text>`; });
+  else (g.xt || ticks(x0, x1, 7)).forEach(v => { ax += `<line class="tk" x1="${X(v)}" x2="${X(v)}" y1="${T + h}" y2="${T + h + 5}"/><text x="${X(v)}" y="${T + h + 18}" text-anchor="middle">${nf(v)}</text>`; });
+  ax += `<line class="ax" x1="${L}" x2="${L + w}" y1="${T + h}" y2="${T + h}"/>`;
+  if (g.tipo !== "caja" && g.tipo !== "curva") ax += `<line class="ax" x1="${L}" x2="${L}" y1="${T}" y2="${T + h}"/>`;
+  if (g.tx) ax += `<text class="lab" x="${L + w / 2}" y="${H - 6}" text-anchor="middle">${esc(g.tx)}</text>`;
+  if (g.ty) ax += `<text class="lab" transform="translate(13 ${T + h / 2}) rotate(-90)" text-anchor="middle">${esc(g.ty)}</text>`;
+  // marcas de datos
+  if (g.tipo === "barras") {
+    const bw = cat ? w / g.x.length * 0.6 : Math.min(w / (x1 - x0) * (g.fino ? 0.12 : 0.6), 60);
+    g.y.forEach((v, i) => { const cx = cat ? X(i + 0.5) : X(g.x[i]); body += `<rect class="bar" x="${cx - bw / 2}" y="${Y(v)}" width="${bw}" height="${Y(0) - Y(v)}"/>${g.val !== false ? `<text class="val" x="${cx}" y="${Y(v) - 5}" text-anchor="middle">${nf(v)}</text>` : ""}`; });
+  } else if (g.tipo === "hist") {
+    g.y.forEach((v, i) => { body += `<rect class="bar hist" x="${X(g.lim[i])}" y="${Y(v)}" width="${X(g.lim[i + 1]) - X(g.lim[i])}" height="${Y(0) - Y(v)}"/><text class="val" x="${(X(g.lim[i]) + X(g.lim[i + 1])) / 2}" y="${Y(v) - 5}" text-anchor="middle">${nf(v)}</text>`; });
+    if (g.poli) { const pm = g.y.map((v, i) => [(g.lim[i] + g.lim[i + 1]) / 2, v]); body += `<polyline class="ln" points="${pm.map(p => `${X(p[0])},${Y(p[1])}`).join(" ")}"/>${pm.map(p => `<circle class="pt" cx="${X(p[0])}" cy="${Y(p[1])}" r="4"/>`).join("")}`; }
+  } else if (g.tipo === "linea") {
+    body += `<polyline class="ln" points="${g.x.map((x, i) => `${X(x)},${Y(g.y[i])}`).join(" ")}"/>${g.x.map((x, i) => `<circle class="pt" cx="${X(x)}" cy="${Y(g.y[i])}" r="4"/>`).join("")}`;
+  } else if (g.tipo === "disp") {
+    if (g.recta) { const [a, b] = g.recta; body += `<line class="ln" x1="${X(x0)}" y1="${Y(a + b * x0)}" x2="${X(x1)}" y2="${Y(a + b * x1)}"/>`; }
+    body += g.p.map(p => `<circle class="pt" cx="${X(p[0])}" cy="${Y(p[1])}" r="5"/>`).join("");
+  } else if (g.tipo === "curva") {
+    (g.sombra || []).forEach(([a, b]) => { const pp = g._pts.filter(p => p[0] >= a && p[0] <= b); if (pp.length) body += `<polygon class="area" points="${X(pp[0][0])},${Y(0)} ${pp.map(p => `${X(p[0])},${Y(p[1])}`).join(" ")} ${X(pp[pp.length - 1][0])},${Y(0)}"/>`; });
+    body += `<polyline class="ln" points="${g._pts.map(p => `${X(p[0])},${Y(p[1])}`).join(" ")}"/>`;
+    (g.marcas || []).forEach(m => { body += `<line class="mk" x1="${X(m.x)}" x2="${X(m.x)}" y1="${T + h}" y2="${T + 8}"/>${m.t ? `<text class="val" x="${X(m.x)}" y="${T + 6}" text-anchor="middle">${esc(m.t)}</text>` : ""}`; });
+    (g.textos || []).forEach(m => { body += `<text class="val" x="${X(m.x)}" y="${Y(m.y ?? (y1 * 0.35))}" text-anchor="middle">${esc(m.t)}</text>`; });
+  } else if (g.tipo === "caja") {
+    const yc = T + h / 2, bh = 60;
+    body += `<line class="ln" x1="${X(g.min)}" x2="${X(g.q1)}" y1="${yc}" y2="${yc}"/><line class="ln" x1="${X(g.q3)}" x2="${X(g.max)}" y1="${yc}" y2="${yc}"/>
+      <line class="ln" x1="${X(g.min)}" x2="${X(g.min)}" y1="${yc - 15}" y2="${yc + 15}"/><line class="ln" x1="${X(g.max)}" x2="${X(g.max)}" y1="${yc - 15}" y2="${yc + 15}"/>
+      <rect class="bar" x="${X(g.q1)}" y="${yc - bh / 2}" width="${X(g.q3) - X(g.q1)}" height="${bh}"/><line class="mk" x1="${X(g.md)}" x2="${X(g.md)}" y1="${yc - bh / 2}" y2="${yc + bh / 2}"/>
+      ${[["Mín", g.min], ["Q₁", g.q1], ["Md", g.md], ["Q₃", g.q3], ["Máx", g.max]].map(([t, v]) => `<text class="val" x="${X(v)}" y="${yc - bh / 2 - 8}" text-anchor="middle">${t}</text>`).join("")}
+      ${(g.atip || []).map(v => `<circle class="pt" cx="${X(v)}" cy="${yc}" r="5"/>`).join("")}`;
+  }
+  return `<figure class="graf"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(g.cap || "Gráfico")}">${ax}${body}</svg>${g.cap ? `<figcaption>${md(g.cap)}</figcaption>` : ""}</figure>`;
+}
+
+// ---------- ejercicios de práctica (de fácil a difícil) ----------
+function ejercicios(view, s, t, lista) {
+  const NIV = ["", "Nivel 1 · Básico", "Nivel 2 · Intermedio", "Nivel 3 · Tipo examen"];
+  const key = `ej:${s.id}-${t.n}`;
+  let hechos = new Set(store.get(key, []));
+  const num = v => { const x = parseFloat(String(v).trim().replace(/\s/g, "").replace("−", "-").replace(",", ".")); return isNaN(x) ? null : x; };
+  const pinta = () => {
+    view.innerHTML = `
+    <div class="res ejs">
+      <section class="esencial">
+        <h3>Ejercicios de práctica</h3>
+        <p>Van de fácil a difícil y siguen el orden del tema. Escribe el resultado (con coma o con punto) y pulsa «Comprobar». Si te atascas, pide una pista; y si no sale, mira la solución paso a paso. Son ejercicios para entender el tema, no preguntas de examen: esas están en la pestaña Test.</p>
+        <p class="eprog"><b>${hechos.size}</b> de ${lista.length} resueltos <button class="mini" id="ejreset">Empezar de cero</button></p>
+      </section>
+      ${lista.map((x, i) => `
+      ${i === 0 || lista[i - 1].niv !== x.niv ? `<h3 class="nivh">${NIV[x.niv] || ""}</h3>` : ""}
+      <article class="ej${hechos.has(i) ? " ok" : ""}" data-i="${i}">
+        <h4><span>Ejercicio ${i + 1}</span>${x.tit ? ` · ${esc(x.tit)}` : ""}<span class="tick">${hechos.has(i) ? "✓" : ""}</span></h4>
+        ${(Array.isArray(x.q) ? x.q : [x.q]).map(q => `<p>${md(q)}</p>`).join("")}
+        ${x.tabla ? tablaHTML(x.tabla) : ""}${x.graf ? grafHTML(x.graf) : ""}
+        ${x.o ? `<div class="eopc">${x.o.map((o, k) => `<button class="opt" data-k="${k}">${md(o)}</button>`).join("")}</div>`
+        : `<div class="eresp">${(Array.isArray(x.r) ? x.r : [x.r]).map((r, k) => `<label>${x.rl ? md(x.rl[k]) + " " : ""}<input inputmode="decimal" data-k="${k}" autocomplete="off" aria-label="Tu resultado"></label>`).join("")}<button class="chk">Comprobar</button></div>`}
+        <p class="efb" aria-live="polite"></p>
+        <div class="eacc">${x.pistas && x.pistas.length ? `<button class="mini pista" data-p="0">💡 Pista</button>` : ""}<button class="mini versol">Ver la solución paso a paso</button></div>
+        <ol class="epist"></ol>
+        <div class="esol" hidden><ol>${(x.sol || []).map(p => `<li>${md(p)}</li>`).join("")}</ol></div>
+      </article>`).join("")}
+    </div>`;
+  };
+  pinta();
+  const marca = (i, ok) => { if (ok) { hechos.add(i); store.set(key, [...hechos]); const a = view.querySelector(`.ej[data-i="${i}"]`); a.classList.add("ok"); a.querySelector(".tick").textContent = "✓"; view.querySelector(".eprog b").textContent = hechos.size; } };
+  view.onclick = e => {
+    const a = e.target.closest(".ej"), i = a ? +a.dataset.i : -1, x = lista[i];
+    if (e.target.id === "ejreset") { hechos = new Set(); store.set(key, []); return pinta(); }
+    if (!a) return;
+    const fb = a.querySelector(".efb");
+    if (e.target.closest(".opt")) {
+      const k = +e.target.closest(".opt").dataset.k, ok = k === x.a;
+      a.querySelectorAll(".opt").forEach((b, j) => { b.classList.toggle("bien", j === x.a && ok); b.classList.toggle("mal", j === k && !ok); });
+      fb.innerHTML = ok ? `✅ ¡Bien! ${x.exp ? md(x.exp) : ""}` : "❌ No es esa. Prueba otra vez o pide una pista.";
+      fb.className = "efb " + (ok ? "bien" : "mal"); marca(i, ok);
+    } else if (e.target.closest(".chk")) {
+      const rs = Array.isArray(x.r) ? x.r : [x.r], ins = [...a.querySelectorAll("input")];
+      const res = rs.map((r, k) => { const v = num(ins[k].value); const tol = x.tol ?? Math.max(0.011, Math.abs(r) * 0.006); return v != null && Math.abs(v - r) <= tol; });
+      const ok = res.every(Boolean), vacio = ins.some(n => num(n.value) == null);
+      ins.forEach((n, k) => n.classList.toggle("mal", !res[k] && num(n.value) != null));
+      fb.innerHTML = vacio ? "Escribe un número en cada casilla." : ok ? `✅ ¡Correcto! ${x.exp ? md(x.exp) : ""}` : `❌ Todavía no. ${rs.length > 1 ? "Revisa las casillas en rojo. " : ""}Comprueba las operaciones o pide una pista.`;
+      fb.className = "efb " + (vacio ? "" : ok ? "bien" : "mal"); marca(i, ok);
+    } else if (e.target.closest(".pista")) {
+      const b = e.target.closest(".pista"), p = +b.dataset.p;
+      a.querySelector(".epist").insertAdjacentHTML("beforeend", `<li>💡 ${md(x.pistas[p])}</li>`);
+      if (p + 1 < x.pistas.length) { b.dataset.p = p + 1; b.textContent = `💡 Otra pista (${p + 2}/${x.pistas.length})`; } else b.remove();
+    } else if (e.target.closest(".versol")) {
+      const so = a.querySelector(".esol"); so.hidden = !so.hidden;
+      e.target.textContent = so.hidden ? "Ver la solución paso a paso" : "Ocultar la solución";
+    }
+  };
+  view.onkeydown = e => { if (e.key === "Enter" && e.target.matches(".eresp input")) e.target.closest(".ej").querySelector(".chk").click(); };
+}
 
 // App instalable (solo cuando se sirve como web normal; dentro de Claude no hace nada)
 if ("serviceWorker" in navigator) {
