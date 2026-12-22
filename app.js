@@ -67,6 +67,7 @@ function route() {
 
 function render() {
   const r = route();
+  if (lectorParar && !(r.v === "resumen")) lectorParar();
   sel = null;
   if (r.home) { home(); return pintaInstalar(); }
   app.onclick = null;
@@ -473,6 +474,100 @@ function resumen(view, s, t, r) {
     if (m) { pendingSel = m.dataset.map; location.hash = `${s.id}-${t.n}-mapa`; }
   });
   buscador(view);
+  lector(view, `${s.id}-${t.n}`);
+}
+
+// ---------- lector en voz alta (Web Speech API del propio móvil) ----------
+// Lee el resumen apartado a apartado; recuerda voz, velocidad y por dónde ibas.
+const SIGLAS = [[/\bVVII\b/g, "variables independientes"], [/\bVI\b/g, "variable independiente"], [/\bVD\b/g, "variable dependiente"], [/\bVE\b/g, "variable extraña"],
+  [/\bLB\b/g, "línea base"], [/\bp\. ?ej\./g, "por ejemplo"], [/\bEj\.:?/g, "Ejemplo:"], [/\bene\. (\d{4})/g, "enero de $1"], [/\bfeb\. (\d{4})/g, "febrero de $1"],
+  [/\bsep\. (\d{4})/g, "septiembre de $1"], [/\bpág\./g, "página"], [/\bvs\.?/g, "frente a"], [/ ?→ ?/g, ": "], [/≠/g, " distinto de "], [/[«»]/g, ""], [/[⚠️💡🔑👤📎📗📝]/gu, ""]];
+const habla = t => SIGLAS.reduce((a, [r, v]) => a.replace(r, v), t).replace(/\s+/g, " ").trim();
+function trozos(t) { // frases de ≤ 220 caracteres (algunas voces cortan las largas)
+  const out = []; let cur = "";
+  for (const f of t.match(/[^.;:!?]+[.;:!?]*\s*/g) || [t]) {
+    if ((cur + f).length > 220 && cur) { out.push(cur); cur = ""; }
+    cur += f;
+  }
+  if (cur.trim()) out.push(cur);
+  return out;
+}
+let lectorParar = null;
+function lector(view, clave) {
+  lectorParar?.();
+  const ss = window.speechSynthesis;
+  if (!ss || !window.SpeechSynthesisUtterance) return;
+  const secs = [...view.querySelectorAll(".rs")];
+  const unidades = []; // {el, sec, txt}
+  secs.forEach((sec, i) => {
+    const h = sec.querySelector("h3");
+    unidades.push({ el: h, sec: i, txt: `Apartado ${i + 1}. ${h.textContent.replace(/^\d+/, "")}` });
+    sec.querySelectorAll(".rmain > p, .rmain > .caja, .rmain > .vs, .rmain > .flujo, .rmain > .dtab, .rmain > .ejr, .rmain > .fml").forEach(el => {
+      let t = el.matches(".flujo") ? [...el.querySelectorAll(".fp")].map(x => x.textContent).join(". Después: ")
+        : el.matches(".vs") ? [...el.querySelectorAll(".vsc")].map(c => [...c.children].map(x => x.textContent).join(". ")).join(". En cambio, ")
+        : el.matches(".dtab") ? [...el.querySelectorAll("tr")].map(tr => [...tr.children].map(x => x.textContent).join(", ")).join(". ")
+        : el.textContent;
+      if (t.trim()) unidades.push({ el, sec: i, txt: t });
+    });
+  });
+  if (!unidades.length) return;
+  const bar = document.createElement("div");
+  bar.className = "lector"; bar.innerHTML = `
+    <button class="lbig" id="lplay" aria-label="Escuchar">🔊 Escuchar</button>
+    <button id="lprev" aria-label="Párrafo anterior">⏮</button><button id="lnext" aria-label="Párrafo siguiente">⏭</button><button id="lstop" aria-label="Parar">⏹</button>
+    <button id="lconf" aria-label="Voz y velocidad" aria-expanded="false">⚙️</button>
+    <div class="lconf" hidden>
+      <label>Empezar en <select id="lsec">${secs.map((x, i) => `<option value="${i}">${i + 1}. ${esc(x.querySelector("h3").textContent.replace(/^\d+/, "").slice(0, 60))}</option>`).join("")}</select></label>
+      <label>Voz <select id="lvoz"></select></label>
+      <label>Velocidad <select id="lvel">${[0.8, 0.9, 1, 1.1, 1.2, 1.35, 1.5].map(v => `<option value="${v}">${String(v).replace(".", ",")}×</option>`).join("")}</select></label>
+      <p class="lnota">Mantiene la pantalla encendida mientras lee: baja el brillo y bloquea los toques si lo llevas en el bolsillo.</p>
+    </div>`;
+  document.body.appendChild(bar);
+  const $ = id => bar.querySelector(id), play = $("#lplay"), lvoz = $("#lvoz"), lvel = $("#lvel"), lsec = $("#lsec");
+  const pos = store.get("lee:" + clave, 0);
+  let i = Math.min(pos, unidades.length - 1), k = 0, on = false, wake = null, gen = 0;
+  lvel.value = store.get("vel", 1); lsec.value = unidades[i].sec;
+  const voces = () => {
+    const vs = ss.getVoices().filter(v => /^es/i.test(v.lang)).sort((a, b) => (b.lang === "es-ES") - (a.lang === "es-ES"));
+    const g = store.get("voz", "");
+    lvoz.innerHTML = vs.map(v => `<option value="${esc(v.voiceURI)}">${esc(v.name.replace(/Microsoft |Google |Online \(Natural\)/g, ""))} · ${esc(v.lang)}</option>`).join("") || `<option value="">Voz del sistema</option>`;
+    if (vs.some(v => v.voiceURI === g)) lvoz.value = g;
+  };
+  voces(); ss.addEventListener?.("voiceschanged", voces);
+  const marca = () => {
+    view.querySelectorAll(".leyendo").forEach(x => x.classList.remove("leyendo"));
+    unidades[i]?.el.classList.add("leyendo");
+  };
+  const pantalla = async on => {
+    try { if (on && !wake && navigator.wakeLock) wake = await navigator.wakeLock.request("screen"); if (!on && wake) { wake.release(); wake = null; } } catch {}
+  };
+  const habla1 = () => {
+    if (!on) return;
+    if (i >= unidades.length) { parar(); i = 0; store.set("lee:" + clave, 0); play.textContent = "🔊 Escuchar"; return; }
+    const partes = trozos(habla(unidades[i].txt));
+    if (k === 0) { marca(); unidades[i].el.scrollIntoView({ block: "center", behavior: "smooth" }); store.set("lee:" + clave, i); lsec.value = unidades[i].sec; }
+    if (k >= partes.length) { i++; k = 0; return habla1(); }
+    const u = new SpeechSynthesisUtterance(partes[k]), v = ss.getVoices().find(x => x.voiceURI === lvoz.value);
+    if (v) u.voice = v; u.lang = v?.lang || "es-ES"; u.rate = +lvel.value;
+    const g = gen;
+    u.onend = () => { if (g !== gen) return; k++; habla1(); };
+    u.onerror = e => { if (g !== gen || e.error === "interrupted" || e.error === "canceled") return; k++; habla1(); };
+    ss.speak(u);
+  };
+  const empezar = () => { gen++; ss.cancel(); on = true; play.textContent = "⏸ Pausa"; pantalla(true); habla1(); };
+  const parar = () => { gen++; on = false; ss.cancel(); play.textContent = "▶️ Seguir"; pantalla(false); };
+  const salta = d => { i = Math.max(0, Math.min(unidades.length - 1, i + d)); k = 0; marca(); if (on) empezar(); else { unidades[i].el.scrollIntoView({ block: "center", behavior: "smooth" }); store.set("lee:" + clave, i); } };
+  play.onclick = () => on ? parar() : empezar();
+  $("#lprev").onclick = () => salta(-1);
+  $("#lnext").onclick = () => salta(1);
+  $("#lstop").onclick = () => { parar(); i = 0; k = 0; store.set("lee:" + clave, 0); play.textContent = "🔊 Escuchar"; view.querySelectorAll(".leyendo").forEach(x => x.classList.remove("leyendo")); };
+  $("#lconf").onclick = e => { const c = bar.querySelector(".lconf"); c.hidden = !c.hidden; e.currentTarget.setAttribute("aria-expanded", String(!c.hidden)); };
+  lvoz.onchange = () => { store.set("voz", lvoz.value); if (on) empezar(); };
+  lvel.onchange = () => { store.set("vel", +lvel.value); if (on) empezar(); };
+  lsec.onchange = () => { i = unidades.findIndex(u => u.sec === +lsec.value); k = 0; marca(); if (on) empezar(); else { unidades[i].el.scrollIntoView({ block: "center", behavior: "smooth" }); store.set("lee:" + clave, i); } };
+  document.addEventListener("visibilitychange", () => { if (on && document.visibilityState === "visible") pantalla(true); });
+  if (i > 0) play.textContent = "▶️ Seguir";
+  lectorParar = () => { gen++; on = false; ss.cancel(); pantalla(false); bar.remove(); lectorParar = null; };
 }
 
 // ---------- buscador de palabras dentro del resumen ----------
