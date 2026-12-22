@@ -79,6 +79,93 @@ function home() {
   <p class="note">Si no ves un tema nuevo, toca «Actualizar contenido»: borra la copia guardada y descarga la última versión.</p>`;
 }
 
+// ---------- iconos de curso (libro → pluma → tintero → birrete) ----------
+// Iconos de curso con volumen: degradados, sombras y objetos inclinados.
+// p = prefijo de ids, para que varios SVG en la misma página no choquen.
+const ico_D = p => `<defs>
+ <linearGradient id="${p}pg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fffdf7"/><stop offset=".85" stop-color="#f3ead6"/><stop offset="1" stop-color="#d9ccb0"/></linearGradient>
+ <linearGradient id="${p}pg2" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#fffdf7"/><stop offset=".85" stop-color="#efe5cf"/><stop offset="1" stop-color="#cdbf9f"/></linearGradient>
+ <linearGradient id="${p}cv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f69b0"/><stop offset="1" stop-color="#123266"/></linearGradient>
+ <linearGradient id="${p}cb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a4a66"/><stop offset=".5" stop-color="#1b2436"/><stop offset="1" stop-color="#0b1020"/></linearGradient>
+ <linearGradient id="${p}ck" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0e1424"/><stop offset=".5" stop-color="#2a3550"/><stop offset="1" stop-color="#0e1424"/></linearGradient>
+ <linearGradient id="${p}au" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#c98a12"/></linearGradient>
+ <linearGradient id="${p}fe" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#e9eef6"/><stop offset="1" stop-color="#b9c6d8"/></linearGradient>
+ <linearGradient id="${p}gl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d1b3a"/><stop offset=".35" stop-color="#3b5f99"/><stop offset=".55" stop-color="#9fbbe3"/><stop offset=".7" stop-color="#2b4a80"/><stop offset="1" stop-color="#0d1b3a"/></linearGradient>
+ <linearGradient id="${p}pa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff8e6"/><stop offset=".5" stop-color="#f6e3b5"/><stop offset="1" stop-color="#d9b870"/></linearGradient>
+ <radialGradient id="${p}se" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#e46a8f"/><stop offset="1" stop-color="#8e1d44"/></radialGradient>
+ <linearGradient id="${p}pp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4e6c4"/><stop offset=".55" stop-color="#ead2a0"/><stop offset="1" stop-color="#d8b47a"/></linearGradient>
+ <radialGradient id="${p}vg" cx=".5" cy=".48" r=".72"><stop offset=".55" stop-color="#7a4a12" stop-opacity="0"/><stop offset=".85" stop-color="#7a4a12" stop-opacity=".28"/><stop offset="1" stop-color="#5a320a" stop-opacity=".6"/></radialGradient>
+ <radialGradient id="${p}st" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9a6a2a" stop-opacity="0"/><stop offset=".75" stop-color="#9a6a2a" stop-opacity=".12"/><stop offset=".92" stop-color="#7a4a12" stop-opacity=".22"/><stop offset="1" stop-color="#7a4a12" stop-opacity="0"/></radialGradient>
+ <filter id="${p}nz" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="7"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .27  0 0 0 0 .08  0 0 0 .55 -.18"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+ <filter id="${p}fb" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035 .5" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .33  0 0 0 0 .12  0 0 0 .35 -.12"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+ <linearGradient id="${p}gu" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6b5a3a" stop-opacity="0"/><stop offset="1" stop-color="#6b5a3a" stop-opacity=".28"/></linearGradient>
+ <linearGradient id="${p}gu2" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#6b5a3a" stop-opacity="0"/><stop offset="1" stop-color="#6b5a3a" stop-opacity=".28"/></linearGradient>
+ <linearGradient id="${p}hi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <filter id="${p}sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="1.5" dy="3" stdDeviation="2" flood-color="#0b1a36" flood-opacity=".35"/></filter>
+</defs>`;
+const ico_book = p => `<g filter="url(#${p}sh)">
+ <path d="M4 20 32 24 60 20v30L32 55 4 50z" fill="url(#${p}cv)"/>
+ <path d="M7 17c9-3 17-2 25 3v31c-8-4-16-5-25-2z" fill="url(#${p}pg)" stroke="#a8946a" stroke-width=".8"/>
+ <path d="M57 17c-9-3-17-2-25 3v31c8-4 16-5 25-2z" fill="url(#${p}pg2)" stroke="#a8946a" stroke-width=".8"/>
+ <path d="M6 48c9-2.5 17-1.5 26 3.5M58 48c-9-2.5-17-1.5-26 3.5" stroke="#cdbb92" stroke-width="1" fill="none"/>
+ <g stroke="#8d9bb5" stroke-width="1.3" stroke-linecap="round" fill="none" opacity=".8">
+  <path d="M11 25c5-1.2 10-.8 16 1.2M11 30c5-1.2 10-.8 16 1.2M11 35c5-1.2 10-.8 16 1.2M11 40c5-1.2 8-.9 12 .4"/>
+  <path d="M37 26.2c6-2 11-2.4 16-1.2M37 31.2c6-2 11-2.4 16-1.2M37 36.2c6-2 11-2.4 16-1.2M41 41c4-1.3 8-1.4 12-.6"/></g>
+ <path d="M22 18.5c4 .8 7 2 10 3.5v29.5c-3-1.6-6-2.8-10-3.6z" fill="url(#${p}gu)"/>
+ <path d="M42 18.5c-4 .8-7 2-10 3.5v29.5c3-1.6 6-2.8 10-3.6z" fill="url(#${p}gu2)"/>
+ <path d="M5.5 49.5c9-2.3 17.5-1.3 26.5 3.6M58.5 49.5c-9-2.3-17.5-1.3-26.5 3.6M5 51c9-2.2 18-1.2 27 3.6M59 51c-9-2.2-18-1.2-27 3.6" stroke="#e8dcc0" stroke-width=".8" fill="none"/>
+ <path d="M32 20v31" stroke="#b8a37a" stroke-width="1.2"/>
+ <path d="M44 18.5c0 0 0 10 0 13l2.2-2 2.2 2.4v-13.6" fill="#c2416b"/></g>`;
+const ico_cap = p => `<g filter="url(#${p}sh)">
+ <path d="M17 29v12c0 4.5 6.8 8 15 8s15-3.5 15-8V29z" fill="url(#${p}ck)"/>
+ <ellipse cx="32" cy="41" rx="15" ry="4" fill="none" stroke="#3a4a66" stroke-width=".8" opacity=".6"/>
+ <path d="M32 11 3 24.5 32 38l29-13.5z" fill="url(#${p}cb)"/>
+ <path d="M3 24.5 32 38l29-13.5v2L32 40 3 26.5z" fill="#070b16"/>
+ <path d="M32 11 3 24.5 32 38" fill="none" stroke="#56688c" stroke-width=".8" opacity=".7"/>
+ <path d="M32 11 3 24.5 18 31.5 44 17z" fill="url(#${p}hi)"/>
+ <ellipse cx="32" cy="24.5" rx="3" ry="1.6" fill="url(#${p}au)"/>
+ <path d="M32 24.5c8 1 16 3 20.5 5.5V44" stroke="url(#${p}au)" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+ <path d="M50 43h5l1.5 9h-8z" fill="url(#${p}au)"/><path d="M50.5 46v6M52.5 46v6M54.5 46v6" stroke="#a46f0d" stroke-width=".7"/></g>`;
+const ico_feather = p => `<g filter="url(#${p}sh)">
+ <path d="M26 44C30 30 39 15 57 5c-1 15-10 29-26 39z" fill="url(#${p}fe)" stroke="#8b9ab3" stroke-width=".8"/>
+ <path d="M28 44C34 31 43 19 55 8" stroke="#7d8aa3" stroke-width="1.2" fill="none"/>
+ <g stroke="#b5c1d4" stroke-width=".7" fill="none"><path d="M33 34l-4-3M37 28l-5-3M41 22l-4-4M45 17l-3-4M38 32l3 3M42 26l4 2M46 20l4 1"/></g>
+ <path d="M27.5 42 24 52" stroke="#3a3a3a" stroke-width="1.6" stroke-linecap="round"/></g>`;
+const ico_well = p => `<g filter="url(#${p}sh)">
+ <path d="M13 46c0-2 4-3 11-3s11 1 11 3l2 10c0 2.5-5.5 4-13 4s-13-1.5-13-4z" fill="url(#${p}gl)"/>
+ <ellipse cx="24" cy="46" rx="11" ry="2.6" fill="#0a1226"/>
+ <path d="M16 49c1 3 1 6 0 9" stroke="#fff" stroke-width="1.3" opacity=".5" fill="none" stroke-linecap="round"/></g>`;
+const ico_quill = p => ico_well(p) + ico_feather(p);
+const ico_diploma = p => `<g filter="url(#${p}sh)">
+ <rect x="8" y="23" width="48" height="15" rx="7.5" fill="url(#${p}pa)" stroke="#b58d3c" stroke-width=".9"/>
+ <ellipse cx="12" cy="30.5" rx="4" ry="7.5" fill="#f7e7bd" stroke="#b58d3c" stroke-width=".9"/>
+ <path d="M12 26.5c1.5 1 1.5 7 0 8" stroke="#c9a55a" stroke-width=".9" fill="none"/>
+ <path d="M33 23v15" stroke="#a8204d" stroke-width="5"/>
+ <path d="M31 43l-2.5 10 4.5-3 3.5 3.5L35 43" fill="#a8204d"/>
+ <circle cx="33" cy="42" r="6" fill="url(#${p}se)"/><circle cx="33" cy="42" r="3.6" fill="none" stroke="#f3b6c8" stroke-width=".8"/></g>`;
+const ico_fondo = p => `<rect x="1" y="1" width="62" height="62" rx="13" fill="url(#${p}pp)"/>
+ <rect x="1" y="1" width="62" height="62" rx="13" fill="#000" filter="url(#${p}fb)"/>
+ <rect x="1" y="1" width="62" height="62" rx="13" fill="#000" filter="url(#${p}nz)"/>
+ <ellipse cx="47" cy="14" rx="9" ry="7" fill="url(#${p}st)"/><ellipse cx="14" cy="50" rx="7" ry="5.5" fill="url(#${p}st)"/>
+ <rect x="1" y="1" width="62" height="62" rx="13" fill="url(#${p}vg)"/>
+ <rect x="1.4" y="1.4" width="61.2" height="61.2" rx="12.6" fill="none" stroke="#8a5a1c" stroke-opacity=".45" stroke-width=".8"/>`;
+// «fuera» se dibuja sin recortar: la pluma puede salirse del marco.
+const ico_svg = (p, inner, fuera = "") => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" overflow="visible">${ico_D(p)}<clipPath id="${p}cl"><rect x="1" y="1" width="62" height="62" rx="13"/></clipPath>${ico_fondo(p)}<g clip-path="url(#${p}cl)"><g transform="translate(5.5 5.5) scale(.83)">${inner}</g></g><g transform="translate(5.5 5.5) scale(.83)">${fuera}</g></svg>`;
+const ico_tilt = (deg, inner, cx = 32, cy = 32) => `<g transform="rotate(${deg} ${cx} ${cy})">${inner}</g>`;
+const ico_at = (tx, ty, s, inner) => `<g transform="translate(${tx} ${ty}) scale(${s})">${inner}</g>`;
+const ico_cal = (p, inner) => ico_svg(p, `<g filter="url(#${p}sh)" transform="rotate(-6 32 32)"><rect x="7" y="10" width="50" height="46" rx="8" fill="#fff"/><path d="M7 18a8 8 0 0 1 8-8h34a8 8 0 0 1 8 8v6H7z" fill="url(#${p}cv)"/><rect x="7" y="10" width="50" height="46" rx="8" fill="none" stroke="#123266" stroke-width="1.2"/><rect x="17" y="5" width="5" height="11" rx="2.5" fill="#9aa7bd"/><rect x="42" y="5" width="5" height="11" rx="2.5" fill="#9aa7bd"/>${inner}</g>`);
+const ICOS = {
+  c1: p => ico_svg(p, ico_tilt(-10, ico_at(3.5, 3, .89, ico_book(p)))),
+  c2: p => ico_svg(p, ico_tilt(-8, ico_at(1, 12, .8, ico_book(p))) + ico_at(9, 1, .8, ico_tilt(8, ico_feather(p)))),
+  c3: p => ico_svg(p, ico_tilt(-8, ico_at(1, 20, .8, ico_book(p))), ico_at(36, -6, .6, ico_quill(p))),
+  c4: p => ico_svg(p, ico_tilt(-8, ico_at(1, 20, .8, ico_book(p))), ico_at(36, -6, .6, ico_quill(p)) + ico_tilt(-14, ico_at(-7, -4, .78, ico_cap(p)), 20, 18)),
+  q1: p => ico_cal(p, `<text x="32" y="48" font-family="Figtree,Arial" font-weight="800" font-size="21" text-anchor="middle" fill="#163a78">1º</text>`),
+  q2: p => ico_cal(p, `<text x="32" y="48" font-family="Figtree,Arial" font-weight="800" font-size="21" text-anchor="middle" fill="#163a78">2º</text>`),
+  an: p => ico_cal(p, `<path d="M32 30a9 9 0 1 1-8.6 6.4" fill="none" stroke="#163a78" stroke-width="3.2" stroke-linecap="round"/><path d="M19 33.5l4.5 4.5 4.6-3.8" fill="none" stroke="#163a78" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`)
+};
+let icoN = 0;
+const icono = id => { const k = /^c\d$/.test(id) ? id : id.endsWith("q1") ? "q1" : id.endsWith("q2") ? "q2" : id.endsWith("an") ? "an" : "c1"; return ICOS[k]("i" + (icoN++) + "_"); };
+
 // ---------- carpetas de la portada ----------
 const abiertas = () => store.get("abiertas", null);
 const tieneContenido = c => (c.sub || [c]).some(q => (q.a || []).some(x => x.id && SUBJ.some(s => s.id === x.id)));
@@ -115,7 +202,7 @@ function carpetasHTML() {
   const cuenta = l => { const n = l.filter(x => x.id && SUBJ.some(s => s.id === x.id)).length, ap = l.filter(x => x.ap).length; return `${plural(l.length, "asignatura", "asignaturas")}${n ? ` · ${n} con temas` : ""}${ap ? ` · ${plural(ap, "aprobada", "aprobadas")}` : ""}`; };
   const carpeta = (id, nombre, info, cuerpo, nivel, porDefecto) => `
     <details class="fold f${nivel}" data-f="${id}"${abierta(id, porDefecto) ? " open" : ""}>
-      <summary><span class="ico" aria-hidden="true"></span><span class="fn">${esc(nombre)}</span><span class="fi">${info}</span></summary>
+      <summary><span class="ico" aria-hidden="true">${icono(id)}</span><span class="fn">${esc(nombre)}</span><span class="fi">${info}</span></summary>
       <div class="fbody">${cuerpo}</div>
     </details>`;
   return CARPETAS.map(c => carpeta(c.id, c.n, c.sub.length ? cuenta(c.sub.flatMap(q => q.a)) : "vacía",
