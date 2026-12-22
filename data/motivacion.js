@@ -280,8 +280,8 @@ window.ASIGNATURAS.push({
             { t: "Internos", n: true, d: "Herencia, homeostasis, crecimiento potencial y procesos cognitivos.", c: [
               { t: "Herencia", d: "El principal determinante interno. Enfoque instintivo: la energía se acumula y origina el estado motivado. Enfoque fisiológico: circuitos cerebrales vigilan el cuerpo y activan conductas. Ambos: un estímulo ambiental desencadena la motivación." },
               { t: "Homeostasis", d: "Nivel óptimo y equilibrio fisiológico; autorregulación. Los receptores vigilan y motivan cuando hay desequilibrio." },
-              { t: "Crecimiento potencial", d: "Motivación para alcanzar el pleno potencial físico, psicológico y emocional. Motivación de efecto o causalidad personal: necesidad de controlar o influir en el ambiente." },
-              { t: "Procesos cognitivos", d: "La información que recibimos y cómo la procesamos (el pensamiento)." }
+              { t: "Crecimiento potencial (personal)", d: "En el manual nuevo (2026) se llama «crecimiento personal»: impulso natural a desarrollarse, aprender, superar desafíos y alcanzar el máximo potencial físico, psicológico y emocional. Motivación de efecto o causalidad personal: necesidad de controlar o influir en el ambiente." },
+              { t: "Procesos cognitivos", d: "La información que recibimos y cómo la procesamos (el pensamiento). Manual 2026: expectativas, atribuciones, autoeficacia, valor subjetivo de los objetivos y toma de decisiones." }
             ]},
             { t: "Externos", n: true, d: "Aprendizaje, hedonismo e interacción social.", c: [
               { t: "Aprendizaje", d: "El principal determinante externo: muchas conductas motivadas se adquieren y mantienen por aprendizaje." },

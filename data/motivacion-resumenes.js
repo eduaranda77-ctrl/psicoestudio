@@ -472,7 +472,8 @@ window.RESUMENES["motivacion-3"] = {
       p: [
         "La mayoría de investigadores admite **alguna fuerza o fuente de energía** responsable de activar el comportamiento. Una única fuente general para todos y en todas las situaciones **no se sostiene**. La postura **más extendida**: **la fuerza impulsora es específica en cada caso** y **cada conducta tiene su propia fuente de energía** (el hambre activa la conducta y la dirige solo a la comida). Por tanto, **la energía que activa la conducta cumple también una función directiva**.",
         "La motivación es un **proceso adaptativo** ligado a la **supervivencia** y al **crecimiento personal**. Como proceso dinámico, su objetivo es **aumentar la probabilidad de adaptación** del organismo a las variaciones del medio: ayuda a conseguir metas para la propia existencia o para logros sociales.",
-        "**Ferguson (2000)**: «proceso **dinámico interno** que **energiza y dirige** las tendencias de acción». Dinámico implica **cambio o variabilidad** en la manera de actuar. La variabilidad se hace evidente de dos maneras: por la **activación** (intensidad o aspecto energético: la **fortaleza o debilidad** de la motivación) y por la **dirección** (tipo o **calidad** de la motivación)."
+        "**Ferguson (2000)**: «proceso **dinámico interno** que **energiza y dirige** las tendencias de acción». Dinámico implica **cambio o variabilidad** en la manera de actuar. La variabilidad se hace evidente de dos maneras: por la **activación** (intensidad o aspecto energético: la **fortaleza o debilidad** de la motivación) y por la **dirección** (tipo o **calidad** de la motivación).",
+        "📗 Manual nuevo (2026): el **proceso motivacional** es el proceso **adaptativo y dinámico** que **energiza** la conducta, la **orienta hacia metas** y permite **ajustarse al entorno**: un **ciclo continuo** que explica cómo transformamos **necesidades y deseos en acciones** dirigidas a metas. La activación es el **impulso inicial**; la dirección, el componente que **orienta el rumbo** de la conducta."
       ],
       k: ["Fuente específica", "Función directiva", "Ferguson (2000)", "Variabilidad"]
     },
@@ -517,7 +518,8 @@ window.RESUMENES["motivacion-3"] = {
         "Interesaron la **movilización y el gasto de energía**. **Ferguson (2010)**: muchos estudios usan **arousal**, que significa exactamente **estado de alerta o vigilia** en un momento determinado. La activación varía **desde el sueño más profundo hasta la máxima alerta**. Hay alta activación cuando aumentan la **alerta**, la **capacidad de respuesta** y la **excitación fisiológica** (**Horne, 1988**).",
         "En términos **conductuales**: mayor **amplitud, frecuencia y duración** de las respuestas. En términos **fisiológicos**: más actividad, sobre todo del **SNA**.",
         "Medidas: el **electrocardiograma (ECG)**; la tasa cardiaca **aumenta** con la privación de comida o con eventos que dan miedo, por **más actividad simpática o menos parasimpática** (**Krantz y Falconer, 1995**). La **actividad electrodermal** (conductancia, **SCR**, y potencial, **SPR**, de la piel). También **EMG**, respiración, volumen sanguíneo, temperatura, motilidad digestiva y medidas neuroendocrinas. Del **SNC**: el **electroencefalograma (EEG)**.",
-        "**Lacey (1967)**: **fraccionamiento direccional de respuestas** = las **disociaciones** entre respuestas fisiológicas y conductuales. **Respuesta estereotipada**: ante muchos estímulos, cada individuo tiene **patrones fisiológicos estables y respuestas conductuales únicas**. En humanos se usan también **medidas de autoinforme** para cuantificar el estado o rasgo de activación."
+        "**Lacey (1967)**: **fraccionamiento direccional de respuestas** = las **disociaciones** entre respuestas fisiológicas y conductuales. **Respuesta estereotipada**: ante muchos estímulos, cada individuo tiene **patrones fisiológicos estables y respuestas conductuales únicas**. En humanos se usan también **medidas de autoinforme** para cuantificar el estado o rasgo de activación.",
+        "**Cannon**: el control energético se hace con la acción combinada del SNA: la rama **simpática moviliza** la energía y la **parasimpática la conserva**. Otras medidas fisiológicas: **electromiograma**, actividad electrodermal, respiración, temperatura, motilidad digestiva y medidas neuroendocrinas. El **autoinforme** mide el **estado** y el **rasgo** de activación."
       ],
       k: ["Arousal", "Horne (1988)", "ECG", "Electrodermal", "EEG", "Fraccionamiento direccional"],
       ojo: "Fraccionamiento direccional = disociación fisiológico-conductual (Lacey, 1967). La medida del SNC es el EEG."
@@ -541,7 +543,8 @@ window.RESUMENES["motivacion-3"] = {
         "Cuando aumenta la activación aumentan la **reactividad fisiológica** y la **actividad motora**: se postuló una **relación directa monotónica** (a más motivación, mejor rendimiento). En animales, alta activación = más **velocidad, persistencia y esfuerzo**; la activación inducida aumenta la actividad. **Brehm y Self**: a mayor potencial de motivación, **más energía** se está dispuesto a movilizar. Con la reactividad fisiológica la relación es **lineal**.",
         "Con el **rendimiento** algunos teóricos vieron una **relación curvilínea en U invertida**. **Ley de Yerkes-Dodson (1908)**: hay un **punto óptimo en los valores intermedios** de activación; un nivel excesivamente alto o bajo **empeora** el rendimiento. Medio siglo después, la **teoría de la activación de Hebb (1955)** coincidió con ella.",
         "Yerkes y Dodson: el **nivel óptimo de activación está inversamente relacionado con la dificultad de la tarea**: activación alta para tareas **simples**, baja para tareas **complejas** (Morris y Maisto, 2005). Estudiar necesita poca activación; un deporte, más. El estudiante demasiado activado en un examen rinde peor.",
-        "Los estudios posteriores no fueron unánimes porque **no distinguieron entre activación tensa y energética**. Conclusión: la activación es **condición necesaria pero no suficiente** para la conducta motivada. **Birch et al. (1974)** y **Beck (2000)**: lo más relevante sería la **dirección**."
+        "Los estudios posteriores no fueron unánimes porque **no distinguieron entre activación tensa y energética**. Conclusión: la activación es **condición necesaria pero no suficiente** para la conducta motivada. **Birch et al. (1974)** y **Beck (2000)**: lo más relevante sería la **dirección**.",
+        "Los niveles óptimos de activación son **específicos de cada tarea**; estudios posteriores (el óptimo varía con el **tipo** de tarea, no solo con su dificultad) **no adoptaron una postura unánime**."
       ],
       k: ["Monotónica", "Yerkes-Dodson (1908)", "U invertida", "Hebb (1955)", "Necesaria, no suficiente"],
       ojo: "A más dificultad, MENOR nivel óptimo de activación (relación inversa)."
@@ -554,19 +557,21 @@ window.RESUMENES["motivacion-3"] = {
         "La dirección es la parte que **dirige la conducta motivada al lugar adecuado** para conseguir su meta. Se refiere al **aspecto cualitativo** de acciones y tendencias: las características **selectivas** por las que varía la clase de objetivos a los que se responde. Es un **índice fiable del estado motivacional**.",
         "Cuando la dirección es **única** (una sola alternativa) no resulta relevante y es **fácil predecir** la conducta. Cuando hay **varias posibilidades de elección**, es **más difícil predecir** y la dirección adquiere una función importante: **predecir la conducta motivada**.",
         "**Fernández-Abascal**: la **direccionalidad** abarca los **objetivos determinados genéticamente** y las **metas típicas del comportamiento humano**.",
-        "Conseguir un objetivo depende del **esfuerzo, la persistencia, la dedicación**, su **relevancia** y la disposición. **Palmero**: dos variables: la **expectativa de consecución** (según la proximidad o lejanía del objetivo) y el **grado de atracción** (cuanto más atractivo, más motivación)."
+        "Conseguir un objetivo depende del **esfuerzo, la persistencia, la dedicación**, su **relevancia** y la disposición. **Palmero**: dos variables: la **expectativa de consecución** (según la proximidad o lejanía del objetivo) y el **grado de atracción** (cuanto más atractivo, más motivación).",
+        "Todos los organismos están en un estado de **continua motivación**. 📗 Manual nuevo (2026): conseguir un objetivo depende del **esfuerzo, la persistencia y la dedicación**, de su **relevancia** y de lo **dispuesto** que esté el individuo."
       ],
       k: ["Aspecto cualitativo", "Predecir", "Direccionalidad", "Expectativa", "Atracción"]
     },
     {
-      h: "Determinantes internos: herencia, homeostasis, crecimiento potencial y cognición",
+      h: "Determinantes internos: herencia, homeostasis, crecimiento potencial (personal) y cognición",
       m: "0.3.0",
       p: [
         "Los **determinantes** son **los factores o mecanismos causantes de que se produzca la motivación**. Hay dos grandes grupos: **internos** (dentro del organismo) y **externos**.",
         "**Herencia**: el **principal** determinante interno; factores genéticos programados. **Enfoque instintivo**: la energía **se acumula** y origina un estado motivado. **Enfoque fisiológico**: **circuitos cerebrales vigilan** el estado del cuerpo y activan conductas al detectar cambios. Ambos coinciden en que **un estímulo ambiental desencadena** la motivación.",
         "**Homeostasis**: hay un **nivel óptimo** ligado al **equilibrio fisiológico** (equilibrio homeostático); tendencia natural a buscar el equilibrio. Es **autorregulación** para mantener las constantes; la motivación nace de la **variación y la búsqueda del equilibrio**. Los **mecanismos receptores** vigilan y producen motivación ante el desequilibrio.",
         "**Crecimiento potencial**: el ser humano está motivado para alcanzar su **pleno potencial** físico, psicológico y emocional. La **motivación de efecto o causalidad personal** es la necesidad de **controlar o influir en el ambiente**.",
-        "**Procesos cognitivos**: la **información que recibimos y cómo la procesamos** (el pensamiento)."
+        "**Procesos cognitivos**: la **información que recibimos y cómo la procesamos** (el pensamiento).",
+        "📗 Manual nuevo (2026): el «crecimiento potencial» pasa a llamarse **crecimiento personal**: el **impulso natural** del ser humano por **desarrollarse, aprender, superar desafíos** y alcanzar su máximo potencial físico, psicológico y emocional. Los **procesos cognitivos** que nos motivan son las **expectativas, las atribuciones, la autoeficacia, el valor subjetivo de los objetivos** y los procesos de **toma de decisiones**; el procesamiento cognitivo influye en el **tipo y la forma** del comportamiento."
       ],
       k: ["Herencia", "Homeostasis", "Crecimiento potencial", "Motivación de efecto", "Procesos cognitivos"]
     },
@@ -577,7 +582,8 @@ window.RESUMENES["motivacion-3"] = {
         "Se originan **fuera del organismo**. **Aprendizaje**: el **principal** determinante externo; muchas conductas motivadas se adquieren, desarrollan y mantienen gracias a él. **Clark Hull (1943)** formuló una teoría sobre las **interrelaciones del aprendizaje y la motivación** en la producción de conductas. Intervienen el condicionamiento clásico, el operante y el aprendizaje observacional (**Bandura, 1977**: algunos motivos se aprenden por **observación**).",
         "**Hedonismo**: el **más aceptado** por los investigadores. **Placer y dolor** son dos potentes determinantes: tendencia a **acercarse a lo que da placer** y **evitar lo que da dolor**. Es externo porque lo producen estímulos del ambiente (comida, bebida; ruido, frío). No explica bien las **conductas autodestructivas**.",
         "**Interacción social**: la interacción entre personas **tiene un efecto motivador**.",
-        "Los determinantes **actúan solos o juntos**. Sobre los motivos **innatos** influyen sobre todo **herencia, homeostasis y hedonismo**; sobre los **adquiridos (secundarios)**, **aprendizaje, interacción social, crecimiento potencial y procesos cognitivos**."
+        "Los determinantes **actúan solos o juntos**. Sobre los motivos **innatos** influyen sobre todo **herencia, homeostasis y hedonismo**; sobre los **adquiridos (secundarios)**, **aprendizaje, interacción social, crecimiento potencial y procesos cognitivos**.",
+        "📗 Manual nuevo (2026): el aprendizaje funciona en la motivación porque está **mediado por factores sociales, institucionales y ambientales** que influyen en el deseo de aprender. Los determinantes **pueden actuar solos o conjuntamente**, pero no pesan igual: en los motivos **innatos** mandan **herencia, homeostasis y hedonismo**; en los **adquiridos**, **aprendizaje, interacción social, crecimiento personal y procesos cognitivos**."
       ],
       k: ["Aprendizaje", "Hedonismo", "Interacción social", "Innatos vs adquiridos"],
       ojo: "Principal interno = herencia. Principal externo = aprendizaje. Más aceptado = hedonismo."
@@ -587,7 +593,8 @@ window.RESUMENES["motivacion-3"] = {
       m: "0.4.0",
       p: [
         "**Denominador común** de todos los modelos: el proceso motivacional es **dinámico** y su función principal es **aumentar la probabilidad de adaptación del organismo a su entorno**. Es adaptativo porque se liga a la **supervivencia de la especie** y al **crecimiento potencial** del individuo, incluida su dimensión social.",
-        "**Reeve**, cuatro fases: 1) **Anticipación**: el individuo tiene **expectativas de la emergencia y/o satisfacción de un motivo**. 2) **Activación y dirección**: un **estímulo activa el motivo** y lo **dirige** hacia un objetivo. 3) **Conducta activa y retroalimentación del rendimiento**: hace conductas hacia el objetivo y se acerca o aleja según la información de sus resultados. 4) **Resultado**: se sienten las **consecuencias de la satisfacción** del motivo."
+        "**Reeve**, cuatro fases: 1) **Anticipación**: el individuo tiene **expectativas de la emergencia y/o satisfacción de un motivo**. 2) **Activación y dirección**: un **estímulo activa el motivo** y lo **dirige** hacia un objetivo. 3) **Conducta activa y retroalimentación del rendimiento**: hace conductas hacia el objetivo y se acerca o aleja según la información de sus resultados. 4) **Resultado**: se sienten las **consecuencias de la satisfacción** del motivo.",
+        "📗 Manual nuevo (2026): el resumen sigue citando a **Reeve**: el proceso es un **ciclo dinámico y continuo** en el que factores **internos y externos interactúan** para **generar, dirigir y sostener** la conducta, en **cuatro fases**: anticipación, activación y dirección, conducta activa y retroalimentación del rendimiento, y resultado. (En el índice nuevo Reeve no tiene apartado propio.)"
       ],
       k: ["Proceso dinámico", "Reeve: 4 fases", "Anticipación"]
     },
@@ -610,7 +617,8 @@ window.RESUMENES["motivacion-3"] = {
         "El proceso **comienza** cuando uno o varios **determinantes** provocan las condiciones para que el individuo **adquiera la intención de iniciar una conducta**.",
         "La **activación** pone en marcha la conducta con una intensidad (y es responsable de su inicio, mantenimiento y finalización). La **intención** indica la **dirección**. La **dirección motivacional** es la tendencia a **acercarse o evitar** un objetivo.",
         "La **intención** es **el factor motivacional que más influye** en la conducta: cuanto más fuerte, **más probable** es la conducta. La determinan la **actitud hacia la conducta**, las **normas subjetivas** (creencias sobre la **presión social** que inducen a hacer o no una conducta) y el **control voluntario**.",
-        "Los determinantes **internos tiran o arrastran** hacia la conducta; los **externos dan fuerza o impulsan**. El proceso se **autorregula** con un **sistema de retroalimentación** que actúa sobre el entorno según la información del progreso."
+        "Los determinantes **internos tiran o arrastran** hacia la conducta; los **externos dan fuerza o impulsan**. El proceso se **autorregula** con un **sistema de retroalimentación** que actúa sobre el entorno según la información del progreso.",
+        "📗 Manual nuevo (2026): lo describe como un **ciclo dinámico, secuencial y regulador**: la conducta no es un impulso aislado, sino parte de un ciclo que se **renueva gracias a la retroalimentación**."
       ],
       k: ["Intención", "Actitud y normas subjetivas", "Tiran / impulsan", "Retroalimentación"]
     },
