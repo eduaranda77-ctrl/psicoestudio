@@ -1115,3 +1115,1580 @@ window.RESUMENES["investigacion-5"] = {
     "Truco: si el enunciado dice que el tratamiento **no se puede retirar** (ético o irreversible), la respuesta va por **línea base múltiple** o **cambio de criterio**."
   ]
 };
+
+window.RESUMENES["investigacion-6"] = {
+  clave: [
+    "**Cuasiexperimento**: hay **manipulación de la VI** (una o más) pero **no hay asignación aleatoria** de los participantes a los grupos → los grupos **no son equivalentes**. Es su característica y su limitación principal. Se trabaja con **grupos ya formados** y en **situaciones naturales**, con **menos control** que en el experimento.",
+    "Comparado con el experimento: **más validez externa** y **menos validez interna**. La **principal amenaza** es la **selección diferencial**; por eso es **muy importante identificar las amenazas a la validez interna**. De MAX-MIN-CON, lo que no se puede es **controlar la varianza sistemática secundaria**.",
+    "**Preexperimentales** (sin pretest y/o sin grupo de control): **no permiten inferencias causales razonables**. Los **cuasiexperimentales sí**. Las dos familias pueden no tener grupo de control.",
+    "**Con grupo de control**: **no equivalente** (regla de asignación **desconocida**: pretest-postest con GC no equivalente y **cohortes**) y **discontinuidad en la regresión** (regla **conocida**: punto de corte en el pretest; el diseño con **más garantías causales**).",
+    "**Sin grupo de control**: **retirada del tratamiento con pretest y postest** (O1-O2 en dirección **opuesta** a O3-O4) y **tratamiento repetido** (introducir, retirar y reintroducir; los cambios de las dos introducciones van en la **misma dirección**). Ambos solo si el efecto es **reversible**.",
+    "**Series temporales interrumpidas**: muchas medidas **antes y durante** el tratamiento; efecto = cambio de **nivel y/o tendencia**. **Simple** (un grupo; detecta **maduración**, **cambios cíclicos** y **regresión**; su gran amenaza es la **historia**) o **con grupo de control no equivalente** (controla la historia, no la **historia local**)."
+  ],
+  secciones: [
+    {
+      h: "Qué es un cuasiexperimento: manipula la VI, pero sin asignar al azar",
+      m: "0.0",
+      p: [
+        "La investigación cuasiexperimental **proviene del ámbito educativo**, donde ciertos fenómenos no podían investigarse con procedimientos experimentales. **Campbell y Stanley (1966)**, con el libro *Experimental and Quasi-experimental Designs for Research*, abordaron su **estudio sistemático**. El manual sigue sobre todo a **Cook et al. (1979)**, **Peracchio y Cook (1988)** y **Cook et al. (1990)**.",
+        "En estos diseños **existe manipulación de la(s) variable(s) independiente(s)**, pero **en ningún caso se da la asignación aleatoria** de los participantes a los grupos, por lo que **estos no son equivalentes**. **Esta ausencia de aleatorización es su principal característica y limitación**. El elemento que lo diferencia del experimento es, por tanto, la **asignación de los sujetos a los tratamientos**: en el cuasiexperimento la regla de asignación es **no aleatoria** y **no se garantiza la equivalencia inicial** de los grupos.",
+        "Además suelen hacerse en **situaciones en las que no se puede establecer un control tan riguroso** (contextos naturales: colegios, empresas…). Pregunta típica: se caracterizan por «**las limitaciones contextuales para la aplicación de técnicas de control experimental**» o porque «las limitaciones del contexto no permiten aplicar algunas técnicas de control». Con menos control, el investigador tiene **menor certeza sobre el significado de los resultados**, y adquiere especial importancia la **validez interna**.",
+        "Principio **MAX-MIN-CON**: en un cuasiexperimento el investigador **puede maximizar** la varianza sistemática primaria y **minimizar** la varianza error, pero, por la ausencia de asignación aleatoria, **no puede controlar gran parte de la varianza sistemática secundaria** causada por las amenazas a la validez interna (**Heppner et al., 1992**). Tendrá que separar por otros medios el efecto de la VI del de las extrañas: **cuantos más factores extraños se descarten, más «válido» será el estudio**.",
+        "Como el experimento, pretende **probar una relación causal** y comparte su lógica: 1) la **VI antecede** a la VD, 2) hay **covariación** y 3) se pueden **descartar explicaciones alternativas**. **Arnau (1994)**: las dos primeras son fáciles de verificar; la **tercera**, crucial, es la que plantea problemas. Por eso «la debilidad de los cuasiexperimentales radica en que **no permiten descartar hipótesis alternativas**».",
+        "Al hacerse en contextos naturales, el **cuasiexperimento suele tener mayor validez externa que el experimento, aunque es más débil en validez interna**. Una tarea principal del investigador es **identificar las posibles amenazas a la validez interna** para tenerlas en cuenta y neutralizarlas. Además de formar grupos lo más equivalentes posible, se usan **controles estadísticos** (**Martínez-Arias et al., 2014**). Son muy útiles en **evaluación de intervenciones** y **de programas** (educación, salud, servicios sociales) y han ganado protagonismo en la investigación aplicada, social y educativa."
+      ],
+      k: [
+        "manipulación de la VI",
+        "sin asignación aleatoria",
+        "grupos no equivalentes",
+        "grupos ya formados",
+        "Campbell y Stanley 1966",
+        "Heppner et al. 1992",
+        "Arnau 1994",
+        "más validez externa, menos interna"
+      ],
+      ojo: "Trampas frecuentes: un cuasiexperimento **sí manipula la VI** (puede tener más de dos VI) y **sí puede tener grupo de control**; lo que NO hace es **asignar al azar**. La «principal amenaza» es la **selección diferencial** y lo que no puede controlar es la **varianza sistemática secundaria**.",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 6, pág. 76: características de los diseños cuasiexperimentales",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdos. 6.1-6.2, págs. 231-233 del PDF: introducción y características",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Notación de Campbell y Stanley: X, O, líneas y la X tachada",
+      m: "0.1",
+      p: [
+        "La notación la introducen **Campbell y Stanley (1966)** y la adoptan **Cook y Campbell (1979)** (Tabla 6.1):",
+        "**X** = tratamiento (exposición del grupo a un valor de la VI). **O** = observación o registro (por lo general de la VD). Las X y O **en una misma fila** se aplican al **mismo grupo**; la disposición **de izquierda a derecha** indica el **orden temporal** (una O antes de la X es una medida pretratamiento; después, postratamiento). Los **subíndices** (O1, O2) indican el **momento** de la observación.",
+        "Una **línea de puntos** entre dos filas = **dos grupos no formados por aleatorización**. Si los grupos son **cohortes**, se separan con una **línea ondulada**. Una **X con una raya encima (X̄)** = **retirada del tratamiento**. La **C** marca el **punto de corte** en la discontinuidad en la regresión.",
+        "Ejemplo del manual: **O1 X O2 O3 X̄ O4** = un solo grupo con medida pre (O1), tratamiento (X), registro (O2), nuevo registro pasado un tiempo (O3), retirada del tratamiento (X̄) y último registro (O4)."
+      ],
+      k: [
+        "X = tratamiento",
+        "O = observación",
+        "línea de puntos",
+        "línea ondulada = cohortes",
+        "X̄ = retirada",
+        "Tabla 6.1"
+      ],
+      ojo: "Ha caído literal: «el símbolo **X con una línea encima** designa: **retirada del tratamiento**».",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 6, pág. 77: notación",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Tabla 6.1, pág. 234 del PDF: notación de los diseños cuasiexperimentales",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Preexperimentales: la base, pero sin inferencias causales razonables",
+      m: "0.2",
+      p: [
+        "**Campbell y Stanley (1966)** distinguen **cuasiexperimento** y **preexperimento**: este se caracteriza por la **ausencia de medida pretest y/o de grupo de control**. Por carecer de las medidas de control necesarias, **no permiten establecer una relación causal**, aunque son relevantes porque son **la base (módulos básicos) de los cuasiexperimentales**. La diferencia que preguntan: los cuasiexperimentales **permiten establecer inferencias causales razonables** y los preexperimentales **no**.",
+        "Clasificación del manual (Figura 6.1): **preexperimentales** (solamente postest; solo postest con grupos no equivalentes; un solo grupo con pretest y postest) y **cuasiexperimentales** en tres grupos: **con grupo de control** (no equivalente: pretest-postest y cohortes; y discontinuidad en la regresión), **sin grupo de control** (retirada del tratamiento con pre y post; tratamiento repetido) y **series temporales interrumpidas** (simple y con grupo de control no equivalente).",
+        "**Cook y Campbell (1979)** citan tres preexperimentales: a) **Un solo grupo con medida solamente postest** (**X O**): sin control, sin inferencias causales. b) **Solo postest con grupo de control no equivalente** (**X O / O**): su deficiencia más importante es **la ausencia de pretest**: no se sabe si las diferencias del postest se deben al tratamiento o a la **selección diferencial**. c) **Un solo grupo con pretest y postest** (**O1 X O2**): **muy usado en Ciencias Sociales**; los cambios pueden deberse a **historia, regresión estadística, maduración o repetición de pruebas**. Puede ser útil para **sugerir hipótesis**.",
+        "Caso de examen: un investigador mide la lectura de un grupo, aplica un programa y vuelve a medir, sin grupo de comparación → **diseño preexperimental de un solo grupo con pretest y postest**. Y «¿cuál se considera preexperimental?» → **pretest-postest de un solo grupo**."
+      ],
+      k: [
+        "preexperimento",
+        "sin pretest y/o sin grupo control",
+        "X O",
+        "X O / O",
+        "O1 X O2",
+        "Figura 6.1",
+        "Cook y Campbell 1979"
+      ],
+      ojo: "«Los diseños que no tienen grupo control **pueden ser preexperimentales o cuasiexperimentales**». No confundas: sin grupo de control también hay cuasiexperimentos (retirada, tratamiento repetido, serie temporal simple).",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 6, págs. 77-78: clasificación y diseños preexperimentales",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Figura 6.1 y apdo. 6.5, págs. 234-236 del PDF: clasificación y preexperimentales",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Pretest-postest con grupo de control no equivalente: el más usado",
+      m: "0.3",
+      p: [
+        "En los diseños **con grupo de control** los grupos no se formaron al azar. Según la **regla de asignación**: a) **grupo de control no equivalente**: grupos ya formados, regla **desconocida**; b) **discontinuidad en la regresión**: regla **conocida**. La lógica del no equivalente: **si el tratamiento tiene efecto, las diferencias en el postest entre los grupos serán mayores que las que hubiera en el pretest**.",
+        "**Diseño pretest-postest con grupo de control no equivalente** (O1 X O2 / ····· / O1 O2): **uno de los más usados en Ciencias Sociales**; es **similar al diseño experimental de dos grupos con pretest y postest** (por eso es la respuesta a «¿cuál tiene una estructura similar al experimental de dos grupos aleatorios?»). Un grupo experimental y otro de control, ya formados (p. ej., alumnos de un turno). **Al evaluar a los grupos antes del tratamiento se busca identificar diferencias significativas** entre ellos. La asignación del tratamiento a uno u otro grupo **sí la controla el experimentador**.",
+        "Ejemplo (Cuadro 6.1): **programa piloto de prevención del consumo de drogas** con una clase de **30 alumnos de 14 años** de un IES conflictivo (grupo A) y, como control, una clase de otro municipio (grupo B), con una escala de actitudes antes y después de **6 meses** de intervención semanal. El **grupo de control** permite detectar **historia** (p. ej., una serie de TV sobre drogas cambiaría a ambos grupos) y **maduración**: «el grupo de control es importante para detectar las amenazas de **maduración e historia**».",
+        "Amenazas por falta de equivalencia inicial (interacciones): **Selección × maduración**: los grupos maduran a distinto ritmo, p. ej., al aplicar el tratamiento al grupo **mejor o más preparado** (caso de examen: dar un programa de lectura al grupo con **mejores competencias** → **selección × maduración**). **Selección × historia** o **historia local**: **acontecimientos externos que afectan de forma diferente a los grupos** por proceder de contextos distintos (ej.: participación en decisiones con el **turno de día** como GE y el **de noche** como GC, de invierno a verano).",
+        "Para mejorar: grupos lo más similares posible (composición, procedencia, contexto), **emparejamiento** sobre variables extrañas relevantes (**Ato y Vallejo, 2015**; difícil con grupos pequeños), asignar el tratamiento al **grupo más desfavorecido** (si al final las diferencias son menores que en el pretest, se infiere el efecto) y **control estadístico** con el **ANCOVA**, que aísla el influjo de las variables extrañas (**García-Jiménez, 2002**). Variante: **más de dos grupos** no equivalentes.",
+        "Caso de examen: un profesor compara con pretest-postest un grupo con un método y otro sin él; el **método de enseñanza** es la variable **independiente**."
+      ],
+      k: [
+        "regla de asignación desconocida",
+        "similar a dos grupos con pre y post",
+        "selección diferencial",
+        "selección × maduración",
+        "selección × historia = historia local",
+        "emparejamiento",
+        "ANCOVA"
+      ],
+      ojo: "La **selección diferencial** es la amenaza propia de los diseños **con grupo de control no equivalente** y la **principal** de los cuasiexperimentales.",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 6, págs. 79-80: grupo de control no equivalente",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadro 6.1, apdo. 6.6.1.1, págs. 237-240 del PDF: pretest-postest con GC no equivalente",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Cohortes (ciclo institucional): la cohorte anterior hace de control",
+      m: "0.4",
+      p: [
+        "**Cohorte**: grupo de personas de una **institución** formal o informal (familiar, social, educativa, militar…) que **durante un período están sometidas a las mismas circunstancias** y **van cambiando de un nivel a otro**. Por eso también se llaman diseños de **ciclo institucional** (**León y Montero, 2015**). Son un tipo de diseño cuasiexperimental **con grupo de control no equivalente** (se clasifican **con grupo de control**).",
+        "**Diseño de cohortes básico** (O1 / ∿∿∿ / X O1): **dos momentos de medida**: **una realizada en primer lugar en la cohorte control** y **otra posterior en la cohorte experimental**, en la que se ha introducido el tratamiento. El **grupo de control está formado por los participantes evaluados en primer lugar**. Caso de examen: comparar los resultados de los grupos que recibieron un programa educativo nuevo con los del **curso anterior** → **cohortes básico**.",
+        "Ejemplo (Cuadro 6.2): programa en el que el **adulto participa en el juego** de **niños con ceguera total de 5-6 años**; se comparó su desarrollo con el de los niños del **curso anterior**: algo superior.",
+        "Ventajas: 1) estudiar cómo un acontecimiento (p. ej., una **reforma educativa**) afecta a una cohorte frente a otra; 2) **entre cohortes las diferencias son pequeñas**: los grupos son **más comparables** («**menos riesgo de diferencias** / **mayor equivalencia** que en el pretest-postest con GC no equivalente»; **puede tener un alto grado de equivalencia**), aunque **no se descarta la amenaza de selección**; 3) abundante información en **archivos institucionales**. Permiten **inferencias causales razonables**. La cohorte anterior debe ser **lo más equivalente posible** a la experimental.",
+        "Hay que vigilar variables extrañas: si coincidiendo con el programa entra un **profesor nuevo** más motivado, podría ser él la causa. Variantes: **añadir cohortes** o **más medidas** en cada cohorte."
+      ],
+      k: [
+        "cohorte",
+        "ciclo institucional",
+        "León y Montero 2015",
+        "cohorte control medida primero",
+        "más equivalencia",
+        "Cuadro 6.2"
+      ],
+      ojo: "En el básico, **las dos medidas no son pre y post del mismo grupo**: una es de la **cohorte control** y otra de la **cohorte experimental**.",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 6, pág. 80: diseño de cohortes",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadro 6.2, apdo. 6.6.1.2, págs. 240-242 del PDF: diseño de cohortes",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Discontinuidad en la regresión: punto de corte conocido y máximas garantías",
+      m: "0.5",
+      p: [
+        "Para **Cook y Campbell (1979)** es uno de los cuasiexperimentales **de mayor importancia**; para **Cook y Shadish (1994)** uno de los que **con más garantías establecen relaciones causales**; **Mosteller (1990)** llega a considerarlo un **experimento verdadero**. Tiene **alto grado de validez interna**.",
+        "Es un pretest-postest con grupo de control, pero los participantes se asignan con una **regla de asignación conocida**: **en función de sus puntuaciones en la medida pretratamiento**, con un **punto de corte (C)**; quienes puntúan por debajo o por encima van a un grupo u otro. Por tanto tiene **necesariamente dos grupos**. Notación: C O1 X O2 / C O1 O2.",
+        "Ejemplo (Cuadro 6.3): un profesor de **1.º de Bachillerato** evalúa el **razonamiento abstracto**; los que sacan **menos de 50** (A) reciben un programa en **entorno virtual** y los de **50 o más** (B) siguen con el método tradicional. Caso de examen: «un profesor divide a sus alumnos según un punto de corte en un examen» → **discontinuidad en la regresión**.",
+        "Nombre: se calcula una **recta de regresión** entre pretest (abscisas) y postest (ordenadas). **Sin efecto**: una sola línea continua (Figura 6.2a). **Con efecto**: una **discontinuidad** en el punto de corte, un **desplazamiento de la recta de regresión del grupo experimental respecto al de control** (en el ejemplo, 10 puntos; Figura 6.2b).",
+        "Requisito: el pretest debe ser una **variable cuantitativa (continua)**. Se usa en **educación** y en **medicina** (fármaco según grado de afectación). Al conocerse la regla, descarta algunas amenazas, pero **no la interacción tratamiento × maduración**. **Se usa poco** porque la asignación a menudo necesita **múltiples criterios** (Cook y Shadish, 1994) y se recomiendan **no menos de 30 participantes por grupo** (Ato y Vallejo, 2015)."
+      ],
+      k: [
+        "regla de asignación conocida",
+        "punto de corte",
+        "pretest cuantitativo",
+        "recta de regresión",
+        "desplazamiento",
+        "Mosteller 1990",
+        "Cook y Shadish 1994",
+        "≥ 30 por grupo"
+      ],
+      ojo: "Si preguntan «¿cuál permite establecer con mayores garantías relaciones causales?» o «¿en cuál se conoce la regla de asignación?», la respuesta es **discontinuidad en la regresión**.",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 6, pág. 81: discontinuidad en la regresión",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadro 6.3 y Figura 6.2, págs. 242-245 del PDF: discontinuidad en la regresión y su gráfica",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Sin grupo de control: retirada del tratamiento y tratamiento repetido",
+      m: "0.6",
+      p: [
+        "Se usan cuando, por **razones prácticas o éticas** (tiempo, recursos, no dejar pacientes sin tratar), no hay grupo de comparación. **Se asemejan a los diseños intragrupo** (un solo grupo recibe todas las condiciones), pero **no usan contrabalanceo** y tienen más amenazas del contexto. Tienen **menor validez interna**: se aconseja integrarlos en diseños más complejos.",
+        "**Retirada del tratamiento con pretest y postest**: **O1 X O2 O3 X̄ O4**. Es un O1 X O2 al que se añade una tercera medida (O3), luego se **retira** el tratamiento y se toma O4. **O1→O2 es la secuencia experimental; O3→O4, la de control**. Sigue una lógica similar a la del intragrupo porque **el mismo grupo es su propio control**. Solo se puede aplicar si el efecto es **reversible**. **Es efectivo si la diferencia entre O1 y O2 va en dirección opuesta a la diferencia entre O3 y O4**; entre O2 y O3 el efecto puede crecer, mantenerse o bajar algo, pero tras la retirada debe haber un cambio apreciable (Figura 6.3).",
+        "Ejemplo (Cuadro 6.4): **risoterapia** los jueves para las **25 personas** de una empresa farmacéutica: el estrés bajó con las sesiones y subió el mes sin ellas. Para interpretar: **muestras amplias** y **medidas muy fiables**, **intervalos iguales** entre observaciones; la retirada puede plantear **problemas éticos** y **causar frustración**, y puede haber **gran pérdida de participantes**.",
+        "**Tratamiento repetido**: **O1 X O2 X̄ O3 X O4**: se **introduce, se retira y se vuelve a introducir** el tratamiento; la retirada y reintroducción son la forma de control. También **solo si el efecto es reversible**. Interpretable si O1≠O2, O2≠O3, O3≠O4 y **O3-O4 cambian en la misma dirección que O1-O2** y en dirección opuesta a O2-O3 (Figura 6.4): los cambios con la primera y la segunda introducción **van en la misma dirección**. Amenaza: **maduración cíclica** (medir pre en viernes y post en lunes). La **historia es poco probable**: es difícil que un suceso externo siga el patrón introducir-retirar-reintroducir."
+      ],
+      k: [
+        "razones prácticas o éticas",
+        "análogos a intragrupo",
+        "O1 X O2 O3 X̄ O4",
+        "secuencia de control O3-O4",
+        "dirección opuesta",
+        "reversible",
+        "frustración",
+        "maduración cíclica"
+      ],
+      ojo: "Retirada: O1-O2 **opuesta** a O3-O4. Tratamiento repetido: O1-O2 y O3-O4 **en la misma dirección**. No los mezcles.",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 6, págs. 82-83: retirada del tratamiento y tratamiento repetido",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadro 6.4, Figuras 6.3 y 6.4, págs. 245-248 del PDF: diseños sin grupo de control",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Series temporales interrumpidas: muchas medidas, nivel y tendencia",
+      m: "0.7",
+      p: [
+        "**Serie temporal**: varias observaciones de una variable a lo largo del tiempo (p. ej., rendimiento mensual durante los 9 meses del curso = 9 observaciones). Se sabe **en qué momento se introduce el tratamiento**; si es efectivo, las medidas posteriores cambian. Se toman datos **periódicos**. Frecuentes en lo social, educativo, la salud y la evaluación de programas (**Vallejo, 1995**). **Pueden tener o no grupo de control**. Se clasifican como cuasiexperimentales por la **ausencia de asignación aleatoria**.",
+        "**Diseño simple**: O1 O2 O3 O4 O5 X O6 … O10. **Un solo grupo**, **varias medidas de la VD antes y durante (después de introducir) el tratamiento**. Misma lógica que el **A-B** de caso único, pero cada registro es el **promedio del grupo**. Ejemplo (Cuadro 6.5): programa de **metadona** para adictos a la heroína; calidad de vida con un autoinforme **7 semanas antes y 7 durante** (Figura 6.5).",
+        "El efecto se comprueba por un **cambio de nivel y/o de tendencia** (pendiente o dirección) de la serie tras introducir el tratamiento. **Ventajas**: con la serie pretratamiento **se puede detectar si hay maduración** (o reactividad), detectar y controlar **cambios cíclicos** (estacionales; «reúne las mejores condiciones» para controlarlos), evitar conclusiones erróneas por una medida **atípica** (semana 7 anormalmente baja) y ver la **regresión a la media**: «evalúa el efecto de **maduración** y la **regresión estadística**».",
+        "**Principal amenaza: la historia**. Mejor control: **añadir un grupo de control** (**Cook et al., 1990**); si no, **acortar los intervalos** y/o **aumentar las observaciones**, medir a la vez las variables extrañas o retirar el tratamiento si es reversible.",
+        "**Con grupo de control no equivalente** (dos filas de O1…O10, X solo en la primera): **mejora la validez interna**. Ejemplo (Cuadro 6.6): una **serie de TV sobre hostelería** en una comunidad autónoma y no en otra; cuestionario de preferencias **6 meses antes y 6 durante**. El GC controla la **historia**, pero **no la historia local** (selección × historia; p. ej., un centro nuevo de FP de Dirección de Cocina solo en esa comunidad). También permite evaluar **maduración, instrumentación, repetición de pruebas y regresión a la media**. Su punto fuerte es también su dificultad: **encontrar un GC lo más semejante posible**."
+      ],
+      k: [
+        "varias medidas antes y durante",
+        "cambio de nivel y/o tendencia",
+        "un solo grupo (simple)",
+        "maduración",
+        "cambios cíclicos",
+        "historia",
+        "historia local",
+        "Vallejo 1995"
+      ],
+      ojo: "«Los diseños de series temporales **pueden tener, o no, grupo de control**». Y en el simple, la amenaza principal es la **historia**, no la maduración (que precisamente se detecta con la serie previa).",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 6, págs. 83-84: series temporales interrumpidas",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadros 6.5-6.6 y Figura 6.5, págs. 249-253 del PDF: series temporales interrumpidas",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    }
+  ],
+  examen: [
+    "Del tema 6 caen **1-2 preguntas teóricas por examen**, y el caso «DISEÑO» del examen es a menudo un cuasiexperimento (pretest-postest con GC no equivalente, cohortes o discontinuidad).",
+    "Lo que más se repite: qué lo define (**no hay asignación aleatoria**, sí manipulación), **discontinuidad en la regresión** (regla conocida, punto de corte, pretest continuo, más garantías causales), **cohortes** (cohorte control medida primero, más equivalencia), **retirada del tratamiento** (dirección opuesta, secuencia de control O3-O4, frustración) y **series temporales** (nivel y tendencia, maduración, cambios cíclicos, con o sin GC).",
+    "Truco para casos: grupos naturales sin azar → cuasi; corte en una puntuación previa → discontinuidad; curso anterior como control → cohortes; un grupo con pre y post sin comparación → preexperimental."
+  ]
+};
+
+window.RESUMENES["investigacion-7"] = {
+  clave: [
+    "**Ex post facto** («después de los hechos», **Kerlinger, 1984**): estrategia **no manipulativa** con finalidad **analítica**. **No hay manipulación intencional** de la VI ni **asignación aleatoria**: se **selecciona** a los participantes por poseer o no ciertas características → la VI es **de selección de valores** (VI = **predictora**, VD = **criterio**).",
+    "Solo permiten **relaciones de asociación/covariación**, **no causales**: se plantean **hipótesis relacionales**. No se puede hablar de **validez interna**. El **experimento** tiene **más validez interna y menos externa** que el ex post facto.",
+    "**Control** (**Alvarado, 2000**): **emparejamiento**, **ANCOVA** e **introducir variables relacionadas con la VD**.",
+    "Clasificación: **grupo único** (relaciones entre **todos los valores** de las variables; correlacional; más validez externa); **retrospectivos** (se selecciona por la **VD**; VI y VD ya han ocurrido): **simple** (un solo valor de la VD; menor validez interna) y **casos y controles** (emparejamiento); **prospectivos** (se selecciona por la **VI**): **simple** (una VI, al menos dos grupos; el de **mayor validez interna**), **complejo o factorial** (más de una VI) y **evolutivos**.",
+    "**Evolutivos** (VI = **edad**): **longitudinal** (misma muestra a lo largo del tiempo; sin efecto de cohorte, con efectos históricos), **transversal** (distintas edades en un momento; **confusión edad/cohorte**) y **secuencial** (varias cohortes longitudinalmente; estudia el **efecto de cohorte**; comparaciones transversales y longitudinales).",
+    "**Epidemiología**: **prevalencia** = casos totales en un momento / población total; **incidencia** = casos **nuevos** en un periodo / población expuesta."
+  ],
+  secciones: [
+    {
+      h: "Investigación no manipulativa: el investigador no interviene",
+      m: "0.0",
+      p: [
+        "Hasta ahora las investigaciones eran **manipulativas**: el investigador elige los valores de la VI y los aplica. Pero muchas VI **no son manipulables**, **por su naturaleza** (características del sujeto: edad, sexo, experiencias, nivel de estudios, lugar de nacimiento…) o **por razones éticas**. **Diferencia principal**: en la no manipulativa **el investigador no interviene**, sino que **estudia un fenómeno que ocurre de forma natural**; en la manipulativa interviene para producirlo.",
+        "Según su objetivo: **analíticos** (**relacional o predictivo**: estudian si hay relación entre variables y en qué grado, analizando cómo covarían o comparando grupos, pero **seleccionando** a los individuos por sus características, por ejemplo ser fumador o no) y **descriptivos** (no contrastan hipótesis: **describen las características de una población** o recogen opiniones, creencias e intenciones). Los **ex post facto** son principalmente **analíticos**.",
+        "La **Epidemiología** (distribución de las enfermedades y sus factores determinantes) usa diseños manipulativos y no manipulativos, pero **la mayoría de sus estudios son ex post facto o descriptivos** (transversales o de prevalencia).",
+        "Pregunta típica: la investigación ex post facto se considera una estrategia **no manipulativa**; y los complejos «se basan en la aplicación de una estrategia **cuantitativa no manipulativa**». Afirmación correcta de examen: «en la investigación no manipulativa con finalidad analítica, el investigador **no interviene**…»."
+      ],
+      k: [
+        "no manipulativa",
+        "no interviene",
+        "fenómeno natural",
+        "analítico (relacional/predictivo)",
+        "descriptivo",
+        "epidemiología"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 7, pág. 85: introducción",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdo. 7.1, págs. 260-261 del PDF: investigación no manipulativa",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Qué define un ex post facto: selección de valores e hipótesis relacionales",
+      m: "0.1",
+      p: [
+        "**Ex post facto** significa **«después de los hechos»**: se selecciona a los participantes **después de que haya ocurrido la VI**. La denominación es la adoptada originalmente por **Kerlinger (1984)** (otras: correlacionales, no experimentales). Son apropiados cuando el objetivo es **analítico** y las VI **no se pueden manipular**. Permiten comparar grupos, pero la ausencia de control **no admite relaciones causales**.",
+        "El investigador **selecciona a los sujetos en función de que posean o no determinadas características** (p. ej., padecer **hipertensión** para estudiar el estrés, en vez de provocar estrés a personas sanas). **No tiene control sobre las variables ni puede influir sobre ellas, porque ya sucedieron** (**Hernández et al., 2007**).",
+        "Ejemplo comparado del manual: **experimento** = muestra aleatoria asignada al azar a 4 dosis de **nicotina en chicle** (0, 1, 3 y 4 mg); **ex post facto** = 4 grupos según los **cigarrillos al día** (no fumadores, <10, 10-20, >20). **La diferencia fundamental está en el control**: en el ex post facto no se asegura la igualdad de los grupos en otras variables. **Al no haber manipulación intencional sino selección de valores, no se pueden establecer relaciones causales**.",
+        "La VI puede ser **organísmica** (género, edad, personalidad, inteligencia, ansiedad, enfermedad) o **ajena al organismo pero de la historia vital** (haber vivido una **catástrofe**, pertenecer a un sistema educativo o medio social). Caso de examen: «haber vivido una experiencia traumática como superviviente de una catástrofe» es la variable **predictora**; en el estudio de la ansiedad en el confinamiento en tres países, la VI es la **nacionalidad** (diseño **ex post facto**); salud mental según años de algo → esa salud mental es la **variable criterio**.",
+        "De las **tres condiciones de causalidad**, se cumple la **covariación**, y la **precedencia** solo a veces (**prospectivos**), pero **nunca se descartan explicaciones alternativas**. Por eso la distinción VI (**predictora**) / VD (**criterio**) es **meramente teórica**: depende del papel que les dé el investigador. Se formulan **hipótesis relacionales**, no causales (**Kerlinger, 1984**): ejemplo de **inteligencia** media/alta y **satisfacción laboral** (solo se concluye una relación, no que la inteligencia la cause).",
+        "**No se puede hablar de validez interna** de sus conclusiones (validez interna = grado en que se establecen relaciones causales descartando alternativas). Aun así son **muy útiles en el ámbito aplicado** para lo que no se puede manipular por razones éticas o reales (edad, fase de una enfermedad, años de escolarización)."
+      ],
+      k: [
+        "después de los hechos",
+        "Kerlinger 1984",
+        "selección de valores",
+        "organísmica / historia vital",
+        "predictora y criterio",
+        "hipótesis relacionales",
+        "sin validez interna"
+      ],
+      ojo: "Si un enunciado dice que los sujetos **no se asignan aleatoriamente** y la VI **no se manipula** (es una característica previa), la respuesta es **ex post facto**, no cuasiexperimento (en el cuasi sí se manipula la VI).",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 7, págs. 85-86: características",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdos. 7.2-7.2.1, págs. 261-264 del PDF: características de los ex post facto",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Técnicas de control: emparejamiento, ANCOVA y más VD",
+      m: "0.2",
+      p: [
+        "**Alvarado (2000)** señala **tres procedimientos** para mejorar el control:",
+        "1) **Emparejamiento de los participantes**: **seleccionar para cada grupo participantes con valores iguales en las variables extrañas más relevantes**. Ejemplo: relación entre **depresión** (VI) y **absentismo laboral** (VD), emparejando en nivel de formación, ansiedad, enfermedades padecidas. Es **similar a la equiparación** del capítulo 4. Es la técnica que preguntan: «¿qué técnica de control se puede usar en un ex post facto? → **el emparejamiento de los participantes en variables extrañas relevantes**».",
+        "2) **Análisis de covarianza (ANCOVA)**: control **estadístico**, **a posteriori** de la recogida de datos; separa el influjo de una variable perturbadora sobre la VD. **Requiere que la variable extraña (covariable) se haya medido**.",
+        "3) **Introducción de variables relacionadas con la VD**: usar **varias VD** en lugar de una (absentismo **y** satisfacción laboral). Si la depresión no se relaciona con la satisfacción pero sí con el absentismo, se concluye con más seguridad la relación depresión-absentismo.",
+        "Otra alternativa (prospectivos): **incorporar la variable extraña como otra VI** (sistematización de la variable extraña) → **diseño prospectivo complejo**."
+      ],
+      k: [
+        "Alvarado 2000",
+        "emparejamiento",
+        "ANCOVA (covariable medida)",
+        "varias VD",
+        "sistematización de la VE"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 7, pág. 87: técnicas de control",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdo. 7.2.2, págs. 264-265 del PDF: técnicas de control",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Clasificación y diseño de grupo único (correlacional)",
+      m: "0.3",
+      p: [
+        "Primera distinción: **grupo único** (relaciones entre variables medidas en un grupo) frente a **comparación de grupos** (diferencias entre dos o más grupos; excepción: el **retrospectivo simple**, cuya VD toma un solo valor). Los de comparación pueden ser **retrospectivos** (se selecciona por los valores de la **VD**; **VI y VD ya han ocurrido**) o **prospectivos** (se selecciona por los valores de la **VI**; **solo la VI se ha producido** y aún no se han evaluado sus consecuencias).",
+        "**Grupo único**: se evalúa el **grado de relación** entre variables, sobre todo con **correlaciones** (por eso se llaman **correlacionales**). No se busca un grupo por valor, sino que **todos los posibles valores de las variables** (dependientes e independientes) **estén bien representados en un grupo único** (**León y Montero, 2015**). Características (**Ato, López y Benavente, 2013**): **una muestra única** y medir a cada participante en **dos o más variables**, normalmente **cuantitativas** (a veces categóricas). Pregunta repetida: cuando el objetivo es la relación entre **todos los posibles valores** de las variables → **grupo único**. Caso de examen: medir con una escala a una amplia muestra de UNED Senior, o relacionar nivel cultural (predictora) con intolerancia a la violencia machista → **grupo único**.",
+        "**Finalidad relacional**: problemas **muy complejos o poco conocidos**. Aunque haya correlaciones altas, no hay conclusiones causales: puede darse una **correlación espuria**, cuando la correlación entre dos variables **se debe a una tercera** (variable intermedia). Ejemplo (**Luque, 2016**): la **HLT** de la terapia hormonal correlacionaba con menos riesgo **cardiovascular**, pero lo explicaban los **hábitos de vida saludables** (Z). Se elimina con la **correlación parcial**. Caso de examen: ejercicio correlacionado con salud mental, pero explicado por otra variable → **correlación espuria**.",
+        "**Finalidad predictiva**: cuando se sabe más; **regresión lineal simple** (una predictora X → criterio Y) o **múltiple** (X1…Xk). Ejemplo (Cuadro 7.2; **González y Londoño, 2017**): factores de riesgo del **consumo de marihuana** en **300 adolescentes de 13-17 años** de Huila (Colombia): creencias, consumo de otras drogas, habilidades sociales, disfunción familiar, baja satisfacción relacional y fácil acceso.",
+        "**Ventajas** (León y Montero, 2015): estudiar **muchas variables a la vez**; con **muestras muy grandes** y representativas tiene **más validez externa** que los de comparación de grupos."
+      ],
+      k: [
+        "grupo único",
+        "correlacional",
+        "todos los valores representados",
+        "Ato, López y Benavente 2013",
+        "correlación espuria",
+        "correlación parcial",
+        "regresión",
+        "más validez externa"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 7, págs. 87-88: clasificación y grupo único",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdos. 7.3 y 7.3.1, Cuadro 7.2, págs. 266-269 del PDF: clasificación y grupo único",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Retrospectivos: se parte de la VD y se buscan los antecedentes",
+      m: "0.4",
+      p: [
+        "Se forman los grupos **según su valor en la VD** (padecer una enfermedad, bajo rendimiento) y se buscan **hacia atrás** los posibles antecedentes (VI). **Todo el proceso causal ya ha ocurrido** y se buscan las posibles causas: «cuando seleccionamos a los participantes en función de sus valores en la VD, la estrategia es **retrospectiva**». El investigador **no puede controlar la contigüidad temporal** entre VI y VD.",
+        "**Retrospectivo simple**: el **más elemental**. **Un solo grupo** con **un determinado valor de la VD** («la VD toma **un solo valor**»: inmigrantes, personas desahuciadas, con una enfermedad) y se buscan las VI comunes. Se analizan principalmente **los antecedentes asociados a la ocurrencia de la VD**. Las VI deben **ser relevantes** y **anteceder a la VD**. Sin información previa, su utilidad es **exploratoria**. Análisis: **porcentaje de casos** que comparten cada VI. Es el de **menor validez interna** (posibles correlaciones espurias). Ejemplo (Cuadro 7.3; **Protheroe et al., 1999**): **399 mujeres de 40-79 años** con bultos en el pecho; cerca de **2 de cada 3** habían sufrido episodios traumáticos en los últimos 5 años.",
+        "Diferencia que preguntan: en el **retrospectivo simple** se selecciona **un solo grupo** por su valor en la **VD**; en el **prospectivo simple**, **dos o más grupos** por su valor en la **VI**.",
+        "**Retrospectivo de casos y controles** (o **de comparación de grupos**): compara un grupo **con** la característica (**casos**) con otro **sin** ella (**controles**). **La única diferencia entre ambos debe ser poseer o no la característica** → grupos lo más equivalentes posible. El mayor inconveniente es **controlar todas las variables** (**Gómez Benito, 1990**); la técnica es el **emparejamiento** (para cada mujer con tumor maligno, otra con tumor benigno de igual edad, estado civil, hijos, nivel socioeconómico…), y con él **gana validez interna**. Aun así **no se deben extraer conclusiones causales**.",
+        "Análisis: proporción de las VI en cada grupo y **estadísticos de asociación** (la VD toma **dos** valores); su punto fuerte frente al simple: con VI cuantitativa **permite comparar grupos**. Causa **necesaria** vs. **suficiente**: bastaría una mujer con tensión emocional y sin tumor para demostrar que no es suficiente; en el ejemplo resultó **ni necesaria ni suficiente**. Es **muy usado en epidemiología** y en psicología de la salud."
+      ],
+      k: [
+        "selección por la VD",
+        "VI y VD ya ocurridas",
+        "retrospectivo simple (VD un valor)",
+        "Protheroe et al. 1999",
+        "casos y controles",
+        "emparejamiento",
+        "Gómez Benito 1990",
+        "necesaria / suficiente"
+      ],
+      ojo: "«¿En qué retrospectivo se puede emplear el emparejamiento?» → **casos y controles**. «¿Cuál tiene menor validez interna?» → **retrospectivo simple**.",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 7, pág. 89: diseños retrospectivos",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadro 7.3, apdo. 7.3.2, págs. 269-272 del PDF: retrospectivo simple y casos y controles",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Prospectivos: se parte de la VI (simple y complejo)",
+      m: "0.5",
+      p: [
+        "Los participantes se seleccionan **por poseer determinados valores de la VI** y después se mide la VD. Ejemplo: **tamaño de la familia** (3 hijos o menos) y **habilidades sociales**. Garantizan que **la VI precede a la VD**: es una mejora frente a los retrospectivos, **pero no basta** para la causalidad. Dan resultados **más claros e informativos**. Tipos: **simple, complejo y evolutivos**. Los prospectivos y los retrospectivos tienen en común que permiten **covariación pero no causalidad**. Caso de examen: estudiar diferencias de **género** en detectar el engaño, o la exposición **prenatal al alcohol** → **ex post facto prospectivo**.",
+        "**Prospectivo simple**: **una sola VI** (de selección de valores) **con al menos dos valores** → al menos **dos grupos**; luego se mide la VD. Ejemplo (Cuadro 7.4; **Pérez Navero et al., 1999**, Hospital **Reina Sofía de Córdoba**): niños varones de **6-7 años**, **41 de un colegio público** y **33 de una escuela de fútbol**; los futbolistas tenían **menor frecuencia cardiorrespiratoria** tras el ejercicio. Es **similar al experimental de dos grupos aleatorios**, pero la VI viene dada. Sesgo de **selección** (los del fútbol practican otros deportes). Análisis como los intergrupos unifactoriales (**muestras independientes**). Entre los ex post facto es el de **mayor validez interna** que preguntan.",
+        "**Prospectivo complejo o factorial**: estudia **más de una VI** con una o más VD; la variable extraña se controla **incorporándola como VI**. Hay que formar **tantos grupos como combinaciones posibles de los niveles** de las VI. Ejemplo: **IMC** (<25 / >25, criterio de la **OMS**) × **práctica del fútbol** = **2×2, 4 grupos** (Tabla 7.1). Tiene **la estructura de un factorial**, pero **todas las VI son de selección de valores**; se analiza con **ANOVA de dos factores** de muestras independientes. **Más potente** que el simple, pero pueden quedar variables extrañas (procedencia urbana/rural, genética, dieta) y, con muchas VI, **puede ser irrealizable** formar todas las combinaciones (**León y Montero, 2015**). Caso de examen: sexo y nivel académico con la actitud ante algo → **prospectivo complejo**; edad (30 y 60 años) y sexo → **prospectivo complejo**."
+      ],
+      k: [
+        "selección por la VI",
+        "VI precede a la VD",
+        "prospectivo simple",
+        "Pérez Navero 1999",
+        "prospectivo complejo",
+        "tantos grupos como combinaciones",
+        "estructura factorial",
+        "IMC × fútbol 2×2"
+      ],
+      ojo: "«El prospectivo complejo **necesariamente** tiene más de **una VI**» y «un prospectivo factorial requiere, al menos, **dos grupos**» (cuidado: dos grupos es el mínimo que se pregunta en esa formulación).",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 7, págs. 89-90: prospectivos simple y complejo",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadro 7.4 y Tabla 7.1, págs. 272-276 del PDF: prospectivo simple y complejo",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Diseños evolutivos: longitudinal, transversal y secuencial",
+      m: "0.6",
+      p: [
+        "Los **evolutivos** son **prospectivos** que usan como VI **la edad o el tiempo transcurrido**: estudian los cambios de la VD con la edad. **Pueden ser longitudinales, transversales y secuenciales**. Muy usados en **Psicología del Desarrollo**. Ejemplo (Cuadro 7.5, Tabla 7.2): **actitudes hacia la homosexualidad** en nacidos en 1970, 1975, 1980 y 1985 medidos en 2004, 2009, 2014 y 2019: las **filas** son el longitudinal, las **columnas** el transversal y filas + columnas el secuencial.",
+        "**Longitudinal**: **la misma muestra en sucesivas ocasiones** a lo largo del tiempo (nacidos en 1980 a los 24, 29, 34 y 39 años). Los diseños longitudinales **son prospectivos**. Estudia el desarrollo en un mismo grupo; los participantes son **sus propios controles** (**Salkind, 1998**), así que **no le amenaza el efecto de cohorte**. **Efecto de cohorte**: una cohorte es un grupo grande con una característica común por haber nacido en un momento (los «millennials», una guerra). Riesgos del longitudinal: **efectos históricos** (confundir la edad con el momento de la prueba: p. ej., la ley de parejas de hecho), **pérdida de participantes**, coste, sesgos por repetición. Análisis para **muestras relacionadas**.",
+        "**Transversal**: datos **en un solo momento** de **varios grupos de distintas edades** (2019: 49, 44, 39 y 34 años). Estudia **las diferencias por edad** (no los cambios). Ejemplo (Cuadro 7.6; **Clemente et al., 2000**): **satisfacción personal** en **1.203** participantes de 18-25, 26-40 y 41-65 años: **relación inversa** (menor satisfacción a más edad); es evolutivo porque la VI es la edad y transversal porque hay un único momento. **Ventajas**: barato, corto, pocos abandonos, **no le afectan los efectos históricos**. **Limitación**: los grupos difieren en más que la edad y puede **confundirse el efecto de la edad con el de cohorte** (preguntado varias veces: «la confusión entre edad y cohorte se produce en los **transversales**»). Análisis como intergrupos unifactorial (t o ANOVA de un factor).",
+        "**Secuencial** (el manual trata el **secuencial longitudinal**): **estudia longitudinalmente varias cohortes** (nacidos en 1970 y 1975 medidos a los 34, 39 y 44 años). Se usa **cuando además de la edad se quiere estudiar el efecto de cohorte**. Permite **comparaciones transversales** (entre cohortes en un momento) **y longitudinales** (dentro de cada cohorte), y controla los efectos históricos. Limitación: **es el más costoso** y tiene **más abandonos** (pérdida no aleatoria); por eso se usa poco.",
+        "**Tabla 7.3**: longitudinal (+ abundantes datos, máxima equivalencia, continuidad entre edades, sin efecto de cohorte; − costoso, repetición de medidas, confusión edad/historia, abandono); transversal (+ bajo coste, corta duración, pocos abandonos, sin relación a largo plazo, sin efectos históricos; − equivalencia de los grupos, no informa del desarrollo individual, confusión edad/cohorte); secuencial (+ datos abundantes, equivalencia dentro de la cohorte, edades muy distintas, estudia la cohorte y controla la historia; − el más costoso, abandono no aleatorio, repetición de medidas)."
+      ],
+      k: [
+        "VI = edad",
+        "longitudinal (misma muestra)",
+        "transversal (un momento)",
+        "secuencial (varias cohortes)",
+        "efecto de cohorte",
+        "efectos históricos",
+        "Salkind 1998",
+        "Clemente et al. 2000",
+        "Tabla 7.3"
+      ],
+      ojo: "Longitudinal → riesgo de **efectos históricos**; transversal → riesgo de **efecto de cohorte**; secuencial → **estudia el efecto de cohorte**. Es lo que más cae del tema.",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 7, págs. 90-91: diseños evolutivos y sus ventajas y limitaciones",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadros 7.5-7.6, Tablas 7.2-7.3, págs. 276-282 del PDF: diseños evolutivos",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Uso aplicado y epidemiología: prevalencia e incidencia",
+      m: "0.7",
+      p: [
+        "Usos aplicados: **neuropsicología** (prospectivos simples según la **lesión cerebral**), **educación** (rendimiento y autoconcepto, género, actitud, ambiente familiar), **desarrollo** (edad y estrategias de aprendizaje o memoria), **clínica** (categorías diagnósticas: esquizofrenia, depresión, alcoholismo) y **salud** (**epidemiología**); además sirven para **explorar y generar hipótesis**.",
+        "**Epidemiología** (OMS): «estudio de la distribución y los determinantes de estados o eventos (en particular de enfermedades) relacionados con la salud y la aplicación de esos estudios al control de enfermedades». Estudios **descriptivos** (distribución y frecuencia; magnitud y características de **persona, lugar y tiempo**: **Krupitzki y Poletta, 2007**) y **analíticos** (factores de riesgo; con ex post facto, sobre todo **casos y controles** y prospectivos, como hipertensión y **demencia senil**; y con experimentos y cuasiexperimentos para tratamientos).",
+        "**Diseño transversal o de prevalencia**: descriptivo; **describe una serie de variables en una población y en un momento determinado**. Útil cuando se sabe poco y como inicio de investigaciones analíticas. Requiere definir **la población de referencia, los criterios de inclusión y exclusión, las variables y qué es un «caso»**. Ejemplo (Cuadro 7.1; **García-Jiménez et al., 2004**): **1.155 alumnos de 1.º y 4.º de ESO**; prevalencia de insomnio del **9,9 %** y un 53 % con excesiva somnolencia diurna.",
+        "**Prevalencia** (OMS): **número de casos existentes (nuevos y antiguos) de una enfermedad en un momento dado / población total** (sana y enferma) en ese momento. Caso de examen: registrar los casos de una enfermedad en un momento concreto conociendo la población → **prevalencia**. (Figura 7.1: prevalencia de la hepatitis A en 2005.)",
+        "**Incidencia** (OMS): **número de casos nuevos en un período / población en riesgo (expuesta)**. Ejemplo: 2.500 ancianos sanos durante 4 años, 300 casos de depresión → 300/2.500 = **0,12 = 12 %**. Ambas son proporciones (0 a 1) que se expresan en %. Lo crítico de la incidencia son los **casos nuevos** (**Gordis, 2015**).",
+        "Utilidad de los estudios de prevalencia: informan de la salud y las **necesidades de una comunidad**, de la prevalencia de una enfermedad o factor de riesgo, **generan hipótesis etiológicas**, orientan **acciones preventivas** y sugieren investigaciones (Gordis: **flúor en el agua y caries** en EE. UU.). Los datos se obtienen de **registros institucionales** o **encuestas** (tema 8)."
+      ],
+      k: [
+        "epidemiología (OMS)",
+        "transversal o de prevalencia",
+        "prevalencia = casos totales / población",
+        "incidencia = casos nuevos / expuestos",
+        "García-Jiménez et al. 2004",
+        "Gordis 2015"
+      ],
+      ojo: "No confundas el **diseño evolutivo transversal** (analítico, VI = edad) con el **diseño transversal o de prevalencia** (descriptivo, epidemiológico).",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 7, págs. 91-93: aplicaciones, epidemiología y prevalencia",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdo. 7.4, Figura 7.1 y Cuadro 7.1, págs. 282-288 del PDF: estudios epidemiológicos",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    }
+  ],
+  examen: [
+    "Del tema 7 caen unas **2 preguntas teóricas por examen** y muchos casos prácticos («¿qué diseño es?», «¿cuál es la VI/predictora?»).",
+    "Lo más repetido: VI **de selección de valores**; **no hay causalidad** (hipótesis relacionales); **retrospectivo** (se selecciona por la VD) vs. **prospectivo** (por la VI); **grupo único** (todos los valores); **casos y controles** + emparejamiento; **prospectivo complejo** (más de una VI, tantos grupos como combinaciones); **evolutivos** y efecto de cohorte; **prevalencia**.",
+    "Orden de validez interna que preguntan: **experimento** > ex post facto; dentro de estos, **prospectivo simple** > retrospectivos, y el **retrospectivo simple** es el que menos tiene; el **prospectivo de grupo único** tiene más validez interna que el **retrospectivo de grupo único**."
+  ]
+};
+
+window.RESUMENES["investigacion-8"] = {
+  clave: [
+    "La **encuesta** puede ser **una metodología de investigación** o **una técnica de recogida de datos** (el cuestionario, usado también en experimentos, cuasiexperimentos y ex post facto). Es la metodología **más apropiada para describir las características de una población**; **no manipula** variables y **no establece relaciones causales**.",
+    "Tipos: por **cobertura**, **censal** (toda la población; ej.: **referéndum**) o **muestral**; por **objetivo**, **descriptiva** o **analítica/explicativa** (requiere **hipótesis**); por **dimensión temporal**, **transversal** (un momento) o **longitudinal**: **panel** (**misma muestra**, **cambio bruto**, la que más **pérdida de participantes** tiene) o **tendencias / series temporales** (**muestras distintas**, **cambio neto**).",
+    "**Fases**: objetivo → diseño (cuestionario) → **prueba piloto** → recogida de datos → **explotación** (**codificación y registro** + análisis). El objetivo determina la **población diana**.",
+    "**Preguntas**: por respuesta, **abiertas** (hay que **categorizarlas** después), **cerradas** (binarias o múltiples; **escala de categorías**; **Likert** = grado de acuerdo-desacuerdo) y **semiabiertas** («Otros, especifique»); por contenido, **demográficas, actitudes/opiniones y comportamientos**; por función, **introducción, filtro y control**.",
+    "**Calidad**: **errores de muestreo** (selección y tamaño → validez externa) y **de procedimiento** (instrumento: preguntas mal formuladas, encuestador, **deseabilidad social**; y **explotación**: codificación y registro)."
+  ],
+  secciones: [
+    {
+      h: "Qué es la encuesta: metodología o técnica de recogida de datos",
+      m: "0.0",
+      p: [
+        "El capítulo abre con la encuesta de **Ruiz et al. (2012)**: el **70 %** de los españoles atribuye la esquizofrenia o el trastorno bipolar a una alteración biológica del cerebro, pero el **60 %** no sabe decir los síntomas del trastorno bipolar. Conocer opiniones sirve como un «**autorretrato**» («selfi») de la sociedad y para diseñar programas de inclusión. Otros usos: estudios de mercado, sondeos de intención de voto, la **Encuesta de Población Activa** del INE. Lo importante no es cada respuesta individual, sino **reflejar el pensamiento colectivo o las características de la población**, y normalmente se aplica a una **muestra representativa**.",
+        "**La encuesta puede ser considerada una metodología de investigación o una técnica de recogida de datos** (pregunta literal repetida). Como **técnica** es el procedimiento concreto (el **cuestionario**, con sus reglas) y se usa también en diseños **experimentales, cuasiexperimentales y ex post facto**. Como **metodología** es un procedimiento reglado por una **secuencia de pasos** (definir el objetivo, la información, planificar, diseñar, redactar, codificar, analizar y presentar), que exige **reflexión teórica previa**.",
+        "Definiciones (Cuadro 8.1): **Gómez Benito (1990)**: «metodología de investigación que, adaptándose a las fases del método científico general, intenta obtener **información cuantitativa sobre una población** —ya sea en términos descriptivos o de relación entre variables medidas— utilizando diseños que **controlen de modo externo** las condiciones de producción de la conducta mediante la adecuada **selección de las unidades** de análisis y la **sistematización de la recogida** de información». **Arias y Fernández (1998)**: técnica con **procedimientos estandarizados** sobre una **muestra representativa** para explorar, describir, predecir y/o explicar. **Gil y Martínez-Arias (2001)**: información sobre aspectos **difícilmente observables** directamente (subjetivos, o demasiado costosos de observar) mediante un conjunto **limitado** de preguntas.",
+        "Uso: es adecuada para **conocer las características de una población y sus relaciones** («¿qué metodología es más apropiada para describir las características de una población? → **la de encuestas**»). Su peculiaridad es **generalizar a la población** desde una muestra representativa. Cuando no se puede asignar a condiciones (ética o práctica), permite **covariaciones**, **nunca relaciones causales** (ej.: familias de enfermos crónicos con y sin asistencia social y su tensión). Comparte rasgos y nomenclatura con el **ex post facto** (**Díaz, 2007**).",
+        "Aunque es **no manipulativa**, **no es inocua**: al preguntar se puede **modificar o crear una opinión**. Hay que informar de quién la promueve, los objetivos, la **voluntariedad**, el **anonimato** y la **confidencialidad**."
+      ],
+      k: [
+        "metodología o técnica",
+        "cuestionario",
+        "Gómez Benito 1990",
+        "Arias y Fernández 1998",
+        "Gil y Martínez-Arias 2001",
+        "describir la población",
+        "no causal",
+        "Ruiz et al. 2012"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 8, pág. 94: definición de la metodología de encuestas",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadro 8.1, apdos. 8.1-8.2, págs. 296-301 del PDF: definición y uso de la encuesta",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Tipos: censal/muestral, descriptiva/analítica y transversal",
+      m: "0.1",
+      p: [
+        "Criterios (**López-Roldán y Fachelli, 2015**): cobertura, objetivos, dimensión temporal, diseño, unidad de análisis, contenido y técnica de muestreo. El manual trata los **tres primeros** (Cuadro 8.2).",
+        "**Cobertura de la población**: **censal** = **obtiene los datos de toda la población**; **muestral** = de un **subconjunto** (una muestra). Casos de examen: conocer la opinión de **todos** los estudiantes de la UNED sobre sus cursos, o un **referéndum** → **censal**.",
+        "**Objetivo**: **descriptivas** (conocer características de la población y su **variabilidad**; ej.: **Encuesta Europea de Salud, 2014**: más fumadores diarios hombres que mujeres en todas las edades, el máximo entre **35 y 44 años**, Figura 8.1) y **analíticas** (estudian **las relaciones entre las características de la población y el grado en que se relacionan con un fenómeno**; deben estar mediadas por una **hipótesis**; ej.: **Chóliz et al. (2009)**: las chicas usan más el móvil para **mensajes** pero no para llamadas, y ellos para usos tecnológicos). En los exámenes la clasificación aparece como «**descriptivas y explicativas**» y «la encuesta, si es explicativa, **requiere hipótesis**». Las analíticas dan asociaciones, **nunca relaciones causales**.",
+        "**Dimensión temporal** (según cuándo se mide la VD): **transversales** (un **único momento**) y **longitudinales** (la misma encuesta en distintos momentos). En la transversal, los resultados son **generalizables solo a ese momento y a esa población**; es **apropiada para características temporalmente estables**, aunque también se usa ante un acontecimiento inesperado (**Galea et al., 2002**: estrés postraumático y depresión en Manhattan un mes después del **11-S**). Pueden ser descriptivas o analíticas y se asocian a la **epidemiología** (prevalencia e incidencia; **Gordis, 2015**).",
+        "Ejemplo (Cuadro 8.3): **fraudes bancarios y salud mental** con la **Encuesta de Salud de Madrid 2017** (IMIENS, UNED; **Sarriá et al., 2019**): **4.425** participantes, **muestreo aleatorio estratificado** (distrito, sexo y edad) con m.a.s. dentro de cada estrato, **entrevista telefónica** asistida por ordenador y el **GHQ-12** (≥ 3 = «caso»). El **11 %** sufrió fraude; prevalencia de problemas de salud mental del **28,5 %** frente al **20,4 %**, y del **31,2 %** con impacto grave."
+      ],
+      k: [
+        "censal = toda la población",
+        "muestral",
+        "descriptiva",
+        "analítica/explicativa (hipótesis)",
+        "transversal",
+        "características estables",
+        "López-Roldán y Fachelli 2015",
+        "Chóliz et al. 2009"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 8, pág. 95: tipos de encuesta",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadros 8.2-8.3 y Figura 8.1, págs. 301-305 del PDF: tipos de encuesta",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Longitudinales: panel (cambio bruto) y tendencias (cambio neto)",
+      m: "0.1",
+      p: [
+        "Las **longitudinales** analizan **procesos de cambio** con el paso del tiempo, aplicando la encuesta repetidamente. Dos objetivos (Cuadro 8.4): medir el **cambio individual** de los participantes de la **misma muestra** (**cambio bruto**) → **panel**; o medir el cambio en el **mismo tipo de población** con **distintas muestras** (**cambio neto**) → **series temporales o tendencias**.",
+        "**Panel**: **mide a los mismos participantes en diferentes momentos**; se selecciona la muestra al principio y todas las mediciones son de esa muestra, para valorar **cambios individuales** (**Díaz, 2007**). **Ventajas**: **análisis predictivos más precisos** (secuencia temporal de los cambios), apropiada si el propósito es **analítico** («**permiten acercarse más a una interpretación causal**» que las transversales), **detecta los efectos de maduración y de cohorte** y la **incidencia** de nuevos casos. **Inconvenientes**: **la repetición de pruebas puede hacer que modifiquen sus respuestas**, **sesgo de la muestra** (voluntarios dispuestos a un compromiso largo → menos representatividad, salvo encuestas gubernamentales obligatorias) y **pérdida de participantes** («¿qué encuesta tiene más probabilidad de pérdida de participantes? → **la de panel**»). Ejemplo: **Encuesta de Condiciones de Vida** (INE, coordinada por la UE).",
+        "**Series temporales o tendencias**: datos a lo largo del tiempo pero con **muestras diferentes de la misma población**: como **transversales repetidas** con muestras equivalentes. Ejemplo: el **barómetro mensual del CIS** (intención de voto) y la **EPA** (paro y empleo, Figura 8.2). Hay que **muestrear cada vez**, por lo que **no hay pérdida de participantes**, pero puede afectar el **efecto de cohorte** (cambios generacionales). Sirven para analizar características de la población, **valorar el efecto de un programa de intervención o tratamiento** y los **cambios de una población bajo unas condiciones** (políticas, económicas) → «si se quiere evaluar el **cambio neto** … se usa la encuesta **de series temporales**». Caso de examen: cómo ha cambiado la percepción ciudadana de la seguridad a lo largo de los años → **tendencias**.",
+        "En ambas se pueden añadir preguntas si ocurren acontecimientos importantes."
+      ],
+      k: [
+        "panel = misma muestra",
+        "cambio bruto",
+        "tendencias = muestras distintas",
+        "cambio neto",
+        "pérdida de participantes",
+        "repetición de pruebas",
+        "CIS, EPA",
+        "Encuesta de Condiciones de Vida"
+      ],
+      ojo: "Caso típico: «actitud hacia el profesorado de **una misma muestra** de alumnos a lo largo de la carrera» → **panel**, porque estudia los cambios de cada alumno.",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 8, pág. 96: encuestas longitudinales",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadro 8.4 y Figura 8.2, págs. 305-308 del PDF: panel y tendencias",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Fases: objetivo, población diana y muestreo",
+      m: "0.2",
+      p: [
+        "La encuesta tiene **cuatro momentos fundamentales**: **definición del objetivo**, **diseño**, **obtención de datos** y **explotación**. No es estrictamente secuencial: hay **idas y vueltas** (Cuadro 8.5: objetivo → muestra/población → diseño, sistema de recopilación, planificación y construcción → prueba piloto y revisión → recogida → explotación: codificación, registro, verificación, análisis e informe).",
+        "**Objetivo**: qué se pretende (decisión política, eficacia de un programa, condiciones de vida…). Se guía por **preguntas de investigación concretas** y un **marco conceptual** explícito (ej.: cultura y afrontamiento en la **acondroplasia**); si es analítica, la teoría guía las **hipótesis**. **Los objetivos determinan la información, el alcance (descriptivo/analítico), el tipo de población y la técnica de muestreo**: «la elección de la **población diana** está estrechamente relacionada con **el objetivo** de la encuesta» (ej.: opinión de los **padres** sobre el móvil en las aulas). La población determina a su vez el **sistema de recogida** (las personas sin hogar, cara a cara).",
+        "**Muestreo** (cap. 2): **probabilístico** (se conoce la probabilidad de cada individuo): **aleatorio simple**; **estratificado** con afijación **simple/fija** (**el mismo número de sujetos en cada estrato**; ej.: el mismo número de casados, solteros…), **proporcional** (**según el peso de cada estrato** en la población) u **óptima**; y **por conglomerados** (**se parte de grupos ya formados** y luego se seleccionan individuos; es **probabilístico**). **No probabilístico**: **rutas aleatorias**, **cuotas** (**semejante al estratificado en su criterio**, pero sin azar) e **incidental**.",
+        "Una encuesta con muestreo **no probabilístico** **disminuye su poder de generalización**. Una **muestra representativa** tiene **la estructura y el tamaño adecuados** para reflejar la población; una **muestra sesgada** **no comparte las características de la población** (no es representativa)."
+      ],
+      k: [
+        "cuatro fases",
+        "objetivo → población diana",
+        "afijación simple / proporcional",
+        "conglomerados (probabilístico)",
+        "cuotas, rutas aleatorias (no probabilísticos)",
+        "muestra sesgada"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 8, págs. 97-98: fases y objetivo de la encuesta",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadro 8.5 y apdo. 8.4.1, págs. 309-311 del PDF: fases, objetivo y muestreo",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Diseño y construcción del cuestionario: principios y reglas",
+      m: "0.4",
+      p: [
+        "**Diseño** se refiere a dos cosas: al **estudio global** (variables, población, información y sistema de recogida: qué tipo de encuesta) y a la **construcción del cuestionario**, que es la forma de **operativizar** las variables: «la operativización de la variable criterio **se traduce en las preguntas** del cuestionario». La **entrevista** (sobre todo **grupos focales o de discusión**) suele ser un paso previo (Ruiz et al., 2012: expertos debatieron etiología, síntomas, tratamientos y creencias).",
+        "**Fiabilidad y validez** (Cuadro 8.6): **fiabilidad** = **la medida es consistente en sus mediciones** (se repite en la misma persona). **Validez** = **mide lo que pretende medir** (autoestima y no ansiedad); no es lo mismo que la validez interna o externa y depende de la **definición operacional**; subtipos: de constructo, contenido, criterio, predictiva, convergente y discriminante (Psicometría). Si la traducción de conceptos a preguntas no es adecuada, se amenaza la **validez de constructo**; y si la forma de preguntar hace muy probable una respuesta, **amenaza la validez de las conclusiones**. (En exámenes se han preguntado la validez **de contenido**, grado en que la VD medida con el cuestionario se relaciona con el constructo, y **de criterio**.)",
+        "Un buen cuestionario no es fácil: mide **indirectamente** lo que las personas saben u opinan. Hay pruebas estandarizadas (escalas, inventarios: burnout, autoestima…) y cuestionarios **ad hoc**. **Estandarización**: con técnicas de muestreo rigurosas, indicadores para saber la posición de un individuo respecto a su grupo.",
+        "**Principios generales** (**Coolican, 2005**; Cuadro 8.7): **solicitar solo la información necesaria** (pregunta repetida en examen); hacer preguntas **posibles de responder** (no «¿cuántas llamadas hace al año?»); obtener **información verídica** (**evitar preguntas de gran amplitud**, que dan respuestas socialmente deseables y poco fiables); y formular preguntas **que sean contestadas** (contextualizar las íntimas).",
+        "**Reglas de redacción** (**Casas, Repullo y Donado, 2002**): **claras, simples y concisas**, **breves**, términos **sin ambigüedad**, **gramática correcta** y **una idea por pregunta** (no «¿te gusta ir a la playa y a la montaña?»). Hay que tener en cuenta **el sistema de recogida de datos** (autoadministrado o con entrevistador; individual o colectivo) y la **población diana** (edad, educación…).",
+        "**Organización**: presentación e **instrucciones** claras al inicio (significado de los extremos de la escala), preguntas por **bloques temáticos** de **lo general a lo específico**, numeradas y con formatos variados en pruebas largas."
+      ],
+      k: [
+        "operativización → preguntas",
+        "fiabilidad = consistencia",
+        "validez = mide lo que pretende",
+        "Coolican 2005",
+        "solo la información necesaria",
+        "evitar preguntas amplias",
+        "Casas, Repullo y Donado 2002",
+        "una idea por pregunta"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 8, pág. 99: principios y reglas de redacción",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadros 8.6-8.7, págs. 311-315 del PDF: diseño y construcción del cuestionario",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Tipos de preguntas: abiertas, cerradas, semiabiertas; filtro y control",
+      m: "0.5",
+      p: [
+        "Clasificación de **Casas et al. (2002)** (Cuadro 8.8): por el **tipo de respuesta**, por el **contenido** y por la **función**.",
+        "**Abiertas**: respuesta **libre**; espontánea y flexible, aportan información **desconocida** y sirven para entender cómo se llega a una opinión. **El investigador debe categorizarlas posteriormente** para analizarlas. Inconvenientes: difíciles si no hay opinión clara, trabajo de codificación, exigen **alta motivación**. Ejemplo: «¿Podría mencionar algunos síntomas del trastorno bipolar?».",
+        "**Cerradas**: alternativas ya codificadas; poco tiempo de respuesta y codificación, **adecuadas para temas sensibles**, comparables; inconveniente: fuerzan a elegir y no aportan información nueva. Tipos: **binarias** (Sí/No) y **de elección múltiple** o **escalas de valoración**, que pueden ser **escalas de categorías** (enunciado + categorías ordenadas o no, de frecuencia, cantidad o sentimientos; ej. de examen: «¿cuántas veces ha pensado en el juego?: diariamente, una vez a la semana…» → **cerrada, de escala de categorías**) y **listados** (señalar los elementos aplicables). **Escala Likert**: cuando **las categorías se ordenan para denotar el grado de acuerdo-desacuerdo** (ej.: «marque de 1 a 5 su grado de acuerdo, siendo 1 totalmente en desacuerdo»). Se dan opciones de «no sabe / no contesta».",
+        "**Semiabiertas o semicerradas**: alternativas + una parte de respuesta libre; más ricas que las cerradas; se usan cuando no se está seguro de ser exhaustivo (ej.: motivos para cambiar de leche: a) económico… e) **Otros. Especifique**). Casos de examen: razones para elegir un móvil o programas de TV con «otros» → **semiabierta**.",
+        "**Por contenido** (**Creswell, 2008**): **demográficas** (género, nivel económico, escolarización), de **actitudes u opiniones** (estados subjetivos; ej.: «indique si el teletrabajo favorece la productividad y por qué») y de **comportamientos** («trabajo la jornada completa»).",
+        "**Por función**: **introducción** (familiarizar con el tema), **filtro** (preguntas «llave» que dan o niegan acceso a un bloque: «¿es fumador?» → «¿cuántos cigarrillos?») y **control** (**se introducen cambiando la redacción, con el mismo significado**, para comprobar la **congruencia** y **veracidad** de las respuestas)."
+      ],
+      k: [
+        "abierta → categorizar",
+        "cerrada (binaria / múltiple)",
+        "escala de categorías",
+        "listado",
+        "Likert = acuerdo-desacuerdo",
+        "semiabierta",
+        "demográficas, actitudes, comportamientos",
+        "introducción, filtro, control"
+      ],
+      ojo: "«Preguntas de control» = **misma pregunta con otra redacción**. No las confundas con las **filtro**, que dirigen al encuestado a un bloque.",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 8, pág. 100: tipos de preguntas",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadros 8.8-8.9, págs. 315-319 del PDF: tipos de preguntas",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Prueba piloto, recogida de datos y explotación",
+      m: "0.2",
+      p: [
+        "**Prueba piloto**: aplicar el instrumento a una **pequeña muestra no probabilística** (de conveniencia) para conocer las dificultades, comprobar si las preguntas son adecuadas y detectar **sesgos de respuesta** (**Navas, 2001**): **deseabilidad social** (**elegir la respuesta socialmente más deseable**; sesga hacia la opción socialmente más adecuada), **aquiescencia** (estar sistemáticamente de acuerdo o en desacuerdo) y **respuesta extrema** (contestar siempre en los extremos). Con esa base empírica se corrige.",
+        "**Recogida de datos** (trabajo de campo): en el tiempo previsto, condiciones similares para todos, todas las preguntas respondidas y registro de incidencias. Modalidades: **cara a cara** (fácil de contestar, evita errores de comprensión, controla quién responde; pero **alto coste** y exige entrevistadores entrenados y cercanos), **teléfono** (más barata, permite temas delicados por ser impersonal; más **reticencia** y menor participación), **correo postal** (respuestas **más honestas** por la intimidad; exige un cuestionario muy claro, **mucha falta de respuesta** y puede sesgarse al intuir el propósito) y **correo electrónico/internet** (las ventajas del postal + inmediatez y corrección automática; problema: **acceso restringido** → sesgo de selección).",
+        "**Explotación**: **codificación y registro** (asignar valores a las respuestas), grabación y **análisis**. Hay que codificar bien, saber cómo se codifica la «**no respuesta**» (no sabe o se niega). Las aplicaciones online reducen errores humanos. Si la encuesta es **descriptiva**, el análisis describe la población; si es **analítica**, se somete a las **hipótesis**. Las preguntas cerradas se analizan más rápido; las **abiertas** requieren **categorizar** con **exhaustividad y exclusión mutua**. Pregunta repetida: la fase de explotación **consiste en la codificación y registro para el análisis de los datos** (incluye codificación y análisis)."
+      ],
+      k: [
+        "prueba piloto",
+        "deseabilidad social",
+        "aquiescencia",
+        "respuesta extrema",
+        "Navas 2001",
+        "cara a cara, teléfono, correo, internet",
+        "codificación y registro"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 8, págs. 101-102: prueba piloto, recogida y explotación",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdos. 8.4.3-8.4.5, págs. 320-322 del PDF: prueba piloto, recogida y explotación",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Calidad de la encuesta: errores de muestreo y de procedimiento",
+      m: "0.6",
+      p: [
+        "La calidad (**González et al., 1998**) depende del **cuidado en el planteamiento y desarrollo** y de los **indicadores de calidad de los resultados**. En el análisis de la calidad **se estudian los posibles errores (de muestreo y de procedimiento) y la calidad de los resultados**. Tres fuentes de error: **muestreo**, **diseño del instrumento** y **explotación de los datos** (Cuadro 8.10: **error total** = errores de **muestreo** —de **selección** y de **estimación del tamaño**— + errores de **procedimiento** —de **instrumento de medida** y de **explotación**—).",
+        "**Errores de muestreo**: la muestra no se seleccionó bien o el tamaño se estimó mal → sesgos, resultados **no generalizables**: amenaza a la **validez externa**.",
+        "**Errores del instrumento de medida**: del **cuestionario** (**formulación incorrecta de las preguntas**, orden incorrecto) o de su **aplicación** (**influencia del encuestador**, **deseabilidad social**).",
+        "**Errores de explotación**: **sobre todo en la codificación y el registro (grabación) de los datos**, es decir, en su preparación para el análisis (pregunta repetida).",
+        "Los errores de **procedimiento** atentan contra la **validez de constructo** y la **validez de conclusión estadística**; y si la encuesta es analítica, la relación encontrada puede ser **espuria**."
+      ],
+      k: [
+        "González et al. 1998",
+        "error total",
+        "errores de muestreo → validez externa",
+        "errores de procedimiento",
+        "formulación de preguntas",
+        "codificación y registro"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 8, pág. 102: calidad de la encuesta",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdo. 8.5 y Cuadro 8.10, págs. 322-323 del PDF: calidad y tipos de errores",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    }
+  ],
+  examen: [
+    "Del tema 8 caen **1-2 preguntas por examen**, muchas en forma de caso («¿qué tipo de encuesta es?», «¿qué tipo de pregunta es?»).",
+    "Lo más repetido: **censal** (toda la población, referéndum), **panel** vs. **tendencias** (misma muestra/cambio bruto vs. muestras distintas/cambio neto), **pérdida de participantes en el panel**, **tipos de preguntas** (semiabierta, Likert, escala de categorías, filtro y **control**), **muestreos** (afijación simple/proporcional, conglomerados, cuotas, rutas aleatorias) y **errores** (explotación = codificación y registro).",
+    "Datos sueltos: la encuesta transversal sirve para características **estables** y limita la generalización a **ese momento**; en el cuestionario hay que pedir **solo la información necesaria** y **evitar preguntas de gran amplitud**; las abiertas se **categorizan** después."
+  ]
+};
+
+window.RESUMENES["investigacion-9"] = {
+  clave: [
+    "La **metodología observacional** estudia el **comportamiento espontáneo** tal como ocurre de forma natural, **sin restringir las respuestas** (definición de **Anguera, 1988**). La observación también es una **técnica** para medir la VD de un experimento o las variables de un ex post facto, y **puede usarse en situaciones creadas por el investigador**.",
+    "Según la **estructuración**: **natural** o **estructurada**; según la **participación**: **externa** (no interviene; más objetividad), **participante** (cualitativa) y **auto-observación**.",
+    "**Qué observar** → **sistema de categorías** (operativiza los constructos: es a la observación lo que el **cuestionario** a la encuesta). Condición **EME**: **exhaustividad** (una categoría para cada conducta relevante) y **mutua exclusividad** (sin ambigüedad, una conducta en una sola categoría).",
+    "**Muestreo**: **intersesional** (cuándo: **inicio y final** de las sesiones; **selección fija** o aleatoria) e **intrasesional** (a quién: **focal** o **multifocal**); el **ad libitum** es la antítesis del muestreo. **Registro**: **RAUT** (discontinuo) y **RAT** (todas las ocurrencias y su orden: **continuo y completo**). La **cuantificación** se hace en el **registro**.",
+    "**Medidas**: **tasa** = frecuencia / tiempo total; **frecuencia relativa** = predominio de cada categoría; **frecuencia de transición** = veces que tras una conducta aparece otra.",
+    "**Fiabilidad** = **índices de acuerdo** entre observadores independientes (porcentaje de acuerdo, **Kappa** > 0,7). **Errores**: **deriva del observador** (interpretaciones idiosincráticas), **expectativas** (procedimiento **ciego**) y **reactividad** (error **del sujeto**)."
+  ],
+  secciones: [
+    {
+      h: "Observación científica: estudiar la conducta espontánea",
+      m: "0.0",
+      p: [
+        "La observación se basa en la **percepción** y la **clasificación**. La **ordinaria** sirve para la vida; la **científica** debe dar conocimiento **objetivo, replicable, fiable y válido**. Es la opción idónea cuando el objeto es **el comportamiento espontáneo en sus contextos naturales** (cuando se quiere manipular para buscar causas, se usa el experimento). También sirve para estudiar **interacciones** (entre iguales, profesor-alumnos, padres-hijos) y detectar **patrones de comportamiento**, y cuando los participantes no permiten otros accesos (**bebés**).",
+        "**El objetivo prioritario es el estudio de la conducta espontánea**: el investigador **no plantea restricciones a las respuestas** de los participantes (en un test o cuestionario ya ha decidido qué aspectos le interesan). «Una de las características esenciales del método observacional es **permitir el estudio del comportamiento tal y como ocurre de forma natural**»; «el método observacional **estudia el comportamiento espontáneo**». Caso de examen: estudiar la interacción entre dos gemelos → metodología **observacional**.",
+        "**Definición de Anguera (1988)**: «procedimiento encaminado a articular una **percepción deliberada de la realidad manifiesta con su adecuada interpretación**, captando su significado, de forma que mediante un **registro objetivo, sistemático y específico de la conducta generada espontáneamente en un determinado contexto** y una vez que se ha sometido a una adecuada **codificación y análisis**, nos proporcione **resultados válidos** dentro de un marco específico de conocimiento». Criterios de cientificidad: **procedimiento sistemático y explícito**, que **contribuye al desarrollo teórico** y **permite la replicabilidad**.",
+        "La observación **puede estar implicada en cualquier tipo de diseño**: «**la observación como técnica de recogida de datos puede utilizarse para medir** las variables de un ex post facto» y «**puede ser un modo de medir la variable dependiente**» de un experimento. Y «la observación sistemática **puede usarse en situaciones creadas por el investigador**»."
+      ],
+      k: [
+        "conducta espontánea",
+        "sin restringir respuestas",
+        "Anguera 1988",
+        "objetiva, sistemática, específica",
+        "replicabilidad",
+        "también como técnica"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 9, pág. 103: introducción y características",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdos. 9.1-9.2, págs. 330-333 del PDF: observación científica y definición de Anguera",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Tipos: natural o estructurada; externa, participante o auto-observación",
+      m: "0.1",
+      p: [
+        "**Según el grado de estructuración de la situación** (pregunta literal): **natural** o **estructurada**. **Natural**: en el **entorno habitual** y **sin ninguna modificación** del investigador (grabar la interacción libre madre/padre-hijo tras la comida, en casa y en su horario). **Estructurada**: se introducen elementos comunes (instrucciones de juego, juguetes) para facilitar la comparación (ej.: bebés prematuros frente a nacidos a término). Hay que informar del grado de estructuración. Ejemplo clásico: la situación de evaluación del **apego** de **Ainsworth (1963)**, en la que el progenitor sale de la sala y vuelve.",
+        "**Según el grado de participación del observador**: **Observación externa o no participante**: el observador es **ajeno** a la situación, con escasa o nula interacción; **no interviene en el fenómeno de estudio**; **facilita la objetividad del observador en sus decisiones de registro y evita los riesgos de interferencia**. Es **la más utilizada en los estudios cuantitativos**.",
+        "**Observación participante**: el observador **se integra** en la dinámica del grupo para contactar directamente con su realidad. Es **propia de la metodología cualitativa** (tema 10).",
+        "**Auto-observación**: el propio sujeto **registra su conducta**. Útil para **conductas encubiertas** o emocionales (pensamientos, deseos). Ser a la vez observador y observado puede sesgar, por eso se usa más para **diagnóstico y seguimiento** clínico que en investigación básica.",
+        "**Fases** (como cualquier investigación, cap. 2) con decisiones propias: **qué observar** (dimensiones, unidades de conducta e **instrumento**), **cuándo, cuánto tiempo, dónde y a quién** (**muestreo**), **cómo** (tipo de **registro** y codificación), el **diseño**, los **parámetros** y el **análisis**, la **calidad** (validez, fiabilidad, sesgos) y el **informe** (**Anguera et al., 2018**; **Portell et al., 2015**)."
+      ],
+      k: [
+        "natural / estructurada",
+        "Ainsworth 1963",
+        "externa = no participante",
+        "participante (cualitativa)",
+        "auto-observación",
+        "qué, cuándo, a quién, cómo"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 9, págs. 104-105: estructuración, participación y fases",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdos. 9.2.1-9.2.3, págs. 333-335 del PDF: tipos de observación y fases",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Instrumentos: formato de campo y sistema de categorías",
+      m: "0.3",
+      p: [
+        "**Qué observar** es una tarea crítica: identificar y definir las conductas relevantes y, con ello, elegir, adaptar o crear el instrumento. «La cuestión de qué observar **se resuelve a través de la elección, adaptación o creación del sistema de categorías**». Instrumentos más usados (**Anguera et al., 2007**): **formato de campo**, **sistema de categorías** y los que **combinan ambos**; pueden ser adaptados o **ad hoc**.",
+        "**Formato de campo**: cuando **no hay marco teórico**; sistema **abierto y flexible**, con criterios y un **catálogo abierto** de conductas, para atender a varios aspectos a la vez.",
+        "**Sistema de categorías**: con **marco teórico**, se hace **una relación explícita y completa de las conductas que deben ser registradas**. Es «**una forma organizada de descripción de las conductas y/o sucesos a observar y registrar**», que identifica y clasifica los comportamientos mediante la **definición de las categorías**. **Es la vía por la que operativizamos los constructos** («la operativización se produce cuando se elabora el sistema de categorías»; «el cuestionario es a la encuesta lo que **el sistema de categorías** es a la observación»). **Permite enfrentarse al registro teniendo seleccionadas y definidas las conductas relevantes**. Hay sistema cuando hay **dos o más categorías** para un mismo fenómeno. Crearlo es en gran parte **un acto teórico**: bibliografía + **observaciones informales o asistemáticas** previas + versiones sucesivas probadas en **situaciones piloto**.",
+        "Dos decisiones básicas (**Anguera, 2003**): a) **las dimensiones o niveles de conducta** (una o varias: intervenciones verbales y también gestos y posturas); b) **la unidad de comportamiento**: segmentar el flujo continuo de conducta, con un grado de **molecularidad-molaridad** (se aconseja tender a lo **molecular**, **Anguera e Izquierdo, 2006**, aunque a veces hacen falta categorías con **inferencia**, como la función o intención). Pregunta: determinar las dimensiones y la unidad de comportamiento son decisiones para **crear el sistema de categorías**.",
+        "Ejemplo (Cuadro 9.1; **Sarriá, 1991**; Sarriá y Rivière, 1991): estudio **longitudinal** de **16 niños de 8 a 12 meses** sobre el **acto de comunicación intencional preverbal (ACI)**. Subsistema de **morfología** (18 categorías **moleculares**: contacto ocular, mirada alternante, vocalizaciones, señalar, gestos convencionales…) y subsistema de **función** (6 categorías **molares** que exigen inferencia: **demanda de objeto**, **protesta/rechazo**, **protodeclarativo**…). Señalar un objeto mirando al adulto puede ser demanda o protodeclarativo: se decide por el contexto."
+      ],
+      k: [
+        "qué observar",
+        "formato de campo",
+        "sistema de categorías",
+        "operativización",
+        "Anguera 2003",
+        "dimensiones y unidad",
+        "molecular / molar",
+        "Sarriá 1991"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 9, pág. 105: instrumentos de observación",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdo. 9.3 y Cuadro 9.1, págs. 335-339 del PDF: instrumentos y sistemas de categorías",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "La condición EME: exhaustividad y mutua exclusividad",
+      m: "0.3",
+      p: [
+        "Para dar datos útiles, el sistema debe cumplir la **condición EME**. **Exhaustividad** (propiedad **del sistema en su conjunto**): **debe existir una categoría para todas y cada una de las conductas relevantes que puedan aparecer**, sin vacíos en el registro, para que los datos sean válidos (si un sistema «abarca todas las conductas relevantes» tiene **exhaustividad**). **Mutua exclusividad** (propiedad **de las categorías**): **deben estar definidas sin ambigüedad, de manera que cada conducta observada solo pueda asignarse a una categoría o código de cada dimensión**.",
+        "Ejemplo (Cuadros 9.2 y 9.3; **Gaviria, 1994**, profesora de la UNED): reglas de **intercambio de recursos** en niños de **4-6 años** (28 del Centro Z y 34 del Centro A) durante los **recreos** de enero a junio; sesiones de **10 minutos** registrando de forma continua a un niño (unos cinco por sesión), con vídeo, audio y hojas de registro; análisis de **frecuencias y frecuencias relativas**. Resultado: reparto **selectivo** según la **norma de la equidad** (merecimiento ligado al estatus) y estrategias para reducir la inequidad. Categorías: agresión física, agresión verbal, amenaza, arrebatar, órdenes, decisiones, persuasión, seguimiento, imitación, contactos amistosos, donación de recursos, peleas físicas.",
+        "La **exhaustividad depende de los objetivos**: no se registra el juego solitario porque interesa solo lo interactivo, y aun así es exhaustivo. **Mutua exclusividad**: «**agresión física**» solo si el receptor **no responde** en los mismos términos; si responde, es «**pelea física**».",
+        "**Sistemas complejos**: con **varias dimensiones** se organiza un sistema con **subsistemas, uno por dimensión, cada uno EME en sí mismo**, de forma que **una misma conducta puede registrarse al mismo tiempo en cada dimensión** (preguntado con «tres subsistemas»); un sistema «**puede incluir conductas referentes a varios niveles de análisis**». También puede haber subsistemas distintos para cada participante (madre y bebé, Cuadro 9.6)."
+      ],
+      k: [
+        "condición EME",
+        "exhaustividad (sistema)",
+        "mutua exclusividad (categorías)",
+        "Gaviria 1994",
+        "norma de la equidad",
+        "subsistemas"
+      ],
+      ojo: "Exhaustividad = **que no falte ninguna conducta relevante**; mutua exclusividad = **que ninguna conducta encaje en dos categorías**. La validez de los datos se relaciona con la **relevancia de las categorías** y la **exhaustividad**.",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 9, págs. 105-106: sistema de categorías y condición EME",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadros 9.2-9.3, págs. 340-344 del PDF: condición EME y sistema de Gaviria",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Muestreo: periodo y sesión, intersesional e intrasesional",
+      m: "0.4",
+      p: [
+        "Se trabaja con **una muestra de la conducta**, que debe ser **representativa**. El **muestreo** dice **cuándo** observar (**intersesional**: criterios de **inicio y final** de las sesiones) y **a quién** y cuándo dentro de la sesión (**intrasesional de participantes**); el **registro** dice **cómo** y qué propiedades (frecuencia, orden, duración).",
+        "**Sesión**: tiempo en el que se registra sistemáticamente. **Periodo de observación**: «**el periodo de tiempo en el que tendría sentido registrar la conducta** para los objetivos del estudio» (criterio teórico: juego libre); **subperiodo**: la parte viable (criterio operativo: el recreo); **sesión**: el tiempo de registro (los **10 minutos centrales** del recreo, en Gaviria) (Figura 9.1).",
+        "Selección de participantes: **muestreo de juicio experto**; unidades: individuos, díadas, grupos. Base: **Altmann (1974)**, **Quera (1991)** y **Martin y Bateson (2007)** (Figura 9.2).",
+        "**Intersesional**: **selección fija** (criterio fijo temporal, conductual o de eventos: «**las sesiones son siempre a la misma hora del día o coincidiendo con determinadas actividades**», como los recreos; limita la representatividad) o **selección aleatoria** (sobre todo **aleatorio simple** de los inicios, a veces solo en los subperiodos disponibles).",
+        "**Intrasesional de participantes**: procedimiento para **repartir la atención del observador entre los miembros del grupo**; «se decide **a qué participantes observar**» con él; **focal y multifocal forman parte del intrasesional**. **Focal**: **un solo individuo** es el foco de atención **durante un periodo amplio** (incluso toda la sesión); hay que fijar antes quiénes son los focales y qué hacer si dejan de ser observables. **Multifocal o de barrido**: la atención pasa de un individuo a otro en **periodos muy breves e iguales**, en un orden establecido; los registros son **discontinuos** y **no permiten analizar secuencias**.",
+        "**Ad libitum**: **ausencia de normas** (inicio, duración, individuos y registro): el observador **atiende a lo que le parece más interesante en cada momento, sin seguir ningún criterio**. Es **la antítesis del muestreo**; propio de las **observaciones informales previas**; fuente de sesgos y limita la replicabilidad."
+      ],
+      k: [
+        "periodo / subperiodo / sesión",
+        "juicio experto",
+        "intersesional = inicio y final",
+        "selección fija",
+        "intrasesional = a quién",
+        "focal",
+        "multifocal o de barrido",
+        "ad libitum",
+        "Altmann 1974"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 9, págs. 106-108: muestreo",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Figuras 9.1-9.2, apdo. 9.4.1, págs. 344-348 del PDF: procedimientos de muestreo",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Registro: RAUT y RAT",
+      m: "0.5",
+      p: [
+        "El **registro** es «**anotar las conductas para tener constancia de su ocurrencia y sus propiedades**»; es el procedimiento que **transforma la conducta en datos analizables**, el proceso que **posibilita la cuantificación** («la cuantificación de los datos se realiza en el proceso de **registro**»). Se obtiene una **matriz de códigos**: el registro es a la vez **codificación**. De esos datos cualitativos salen los cuantitativos (frecuencias, duraciones, transiciones).",
+        "Instrumentos: para **vídeo** (observación directa) y para conducta oral o textos (observación parcial); de código abierto: **LINCE PLUS** (Soto et al., 2019) y **HOISAN** (Hernández-Mendo et al., 2012). Se puede registrar en tiempo real, pero hoy casi siempre se **graba** y luego se codifica.",
+        "**RAUT (registro activado por unidades de tiempo)**: solo se registra **si la conducta ha ocurrido o no** en **momentos prefijados**; la sesión se divide en intervalos iguales. Modalidades: **instantáneo o puntual** (como una foto fija) y **de intervalos** (si ocurrió alguna vez en cada intervalo de, p. ej., 10 s). Da un registro **discontinuo e incompleto**; útil para conductas discretas o en tiempo real sin grabación.",
+        "**RAT (registro activado por transiciones de conductas)**: el observador **anota todas las ocurrencias de las categorías del sistema y el orden en que ocurren** (un código en cada transición; **Bakeman y Quera, 2011**), y puede añadir la **duración**. Da un registro **continuo y completo** (frecuencia, duración y orden) y **permite el análisis de secuencias**."
+      ],
+      k: [
+        "registro = cuantificación",
+        "codificación",
+        "LINCE PLUS, HOISAN",
+        "RAUT (discontinuo)",
+        "instantáneo / intervalos",
+        "RAT (continuo y completo)",
+        "orden de aparición"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 9, págs. 109-110: procedimiento de registro",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdo. 9.4.2, págs. 349-351 del PDF: RAUT y RAT",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Parámetros de medida: estáticos y dinámicos",
+      m: "0.6",
+      p: [
+        "Medidas básicas: **ocurrencia**, **frecuencia** y **duración**, con sus derivadas (Figura 9.3).",
+        "**Ocurrencia**: si la conducta aparece o no. **Frecuencia**: número de veces que ocurre en una sesión; «**su valor informativo está asociado a las condiciones concretas y al tiempo** de observación». **Tasa**: **frecuencia registrada / tiempo total de observación**; necesaria para **comparar sesiones de distinta duración** u otras investigaciones. **Frecuencia relativa**: **frecuencia de la conducta / total de conductas registradas**; **informa del mayor o menor predominio de cada categoría**.",
+        "**Duración**: tiempo de cada ocurrencia; **duración total** = suma; **duración relativa** = duración total / tiempo total de observación (proporción del tiempo con esa conducta; comparable, como la tasa). Frecuencia, duración y sus derivadas son **indicadores estáticos**.",
+        "Si se registra **el orden**, hay **indicadores dinámicos** (**Bakeman y Quera, 2011**; Casarrubea et al., 2015): **frecuencia de transición** = **número de veces que tras la ocurrencia de una conducta determinada tiene lugar otra concreta**; su **tasa** (dividida por el tiempo) y la **frecuencia de transición relativa** (frecuencia de transición / frecuencia de la primera conducta: probabilidad de esa asociación)."
+      ],
+      k: [
+        "ocurrencia",
+        "frecuencia",
+        "tasa = frecuencia / tiempo",
+        "frecuencia relativa = predominio",
+        "duración relativa",
+        "frecuencia de transición",
+        "estáticos / dinámicos"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 9, pág. 110: medidas de la observación",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdo. 9.5 y Figura 9.3, págs. 351-353 del PDF: parámetros de medida",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Calidad: validez, fiabilidad (acuerdo y Kappa) y fuentes de error",
+      m: "0.7",
+      p: [
+        "**Fiabilidad** = **precisión y estabilidad** de la medida, independientemente del observador; **validez** = **significado** de la medida (**Navas, 2001**). **La validez de los datos de observación está estrechamente relacionada con la relevancia de las categorías seleccionadas y con la exhaustividad del sistema**.",
+        "**La forma más usual de analizar la fiabilidad se basa en el cálculo de índices de acuerdo o concordancia**: **interobservadores** (registros de **dos observadores independientes** sobre el mismo material; «la comparación de registros de observadores independientes valora **la fiabilidad**») o **intraobservador** (un mismo observador en dos momentos). Recomendaciones: empezar por la **fiabilidad por consenso** (**Anguera, 1990**: registro conjunto y negociado), luego registros independientes de **en torno al 30 %** de las sesiones, y **comprobaciones durante el proceso** (no al final) para evitar la **deriva**.",
+        "**Porcentaje de acuerdo** = acuerdos / (acuerdos + desacuerdos) × 100; solo como aproximación **exploratoria**, porque no corrige el **acuerdo por azar**. **Índice Kappa** (**Cohen, 1960**): valores de 0 a 1, **fiable por encima de 0,7** (**Bakeman y Gottman, 1986**); **corrige el azar**, sirve para RAUT y RAT y su matriz muestra qué categorías generan desacuerdo. K = (Fo − Fe) / (N − Fe) (ejemplo del Cuadro 9.4: (9 − 2,31) / (13 − 2,31) = **0,63**).",
+        "**El observador** es la principal amenaza. **Control principal: el entrenamiento** en el sistema de categorías (**Losada y Manolov, 2015**), **hasta alcanzar un grado de fiabilidad por consenso aceptable** (objetivo del entrenamiento que preguntan). **Deriva del observador**: con la experiencia **desarrolla interpretaciones y adaptaciones idiosincráticas de las definiciones originales** de las categorías y **se desvía sistemáticamente** de ellas; se detecta por una **caída de la fiabilidad** y se controla con el **entrenamiento** y comprobaciones periódicas. **Expectativas del observador**: registrar lo que espera; control: **procedimiento ciego** (observadores entrenados que **desconocen el objetivo y las hipótesis**).",
+        "**El participante: reactividad** = **fuente de error procedente del sujeto**: **al sentirse observado puede modificar su conducta** espontánea (consciente o no), lo que afecta a la validez. Control: observar a individuos **ingenuos** con **dispositivos ocultos** (si la ética lo permite), **discreción**, **habituación** a la presencia del observador y cuidar cómo se **justifica** la observación (Cuadro 9.5; **Sarriá y Brioso, 1999**: decir a las madres que el foco era el niño y habituar a los niños a la cámara).",
+        "**El instrumento**: **definiciones pobres**, falta de mutua exclusividad o un sistema **demasiado amplio o complejo** son **fuentes de error**. Y **fallos de procedimiento** (errores de muestreo, fallos técnicos)."
+      ],
+      k: [
+        "validez = relevancia + exhaustividad",
+        "índices de acuerdo",
+        "interobservadores",
+        "fiabilidad por consenso",
+        "30 % de las sesiones",
+        "Kappa > 0,7",
+        "entrenamiento",
+        "deriva del observador",
+        "procedimiento ciego",
+        "reactividad (sujeto)"
+      ],
+      ojo: "La **reactividad** es error **del sujeto**; la **deriva** y las **expectativas** son errores **del observador**. Preguntado muchas veces.",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 9, págs. 111-115: control de calidad, fiabilidad y fuentes de error",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdo. 9.6 y Cuadro 9.4, págs. 354-360 del PDF: calidad, Kappa y fuentes de error",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Diseños y análisis de datos observacionales",
+      m: "0.8",
+      p: [
+        "Cuatro criterios complementarios (**Anguera et al., 2001**; Portell et al., 2015; Figura 9.4): 1) **unidades**: **idiográfico** (un participante o una unidad natural, como una díada o familia) / **nomotético** (grupos); 2) **temporalidad**: **puntual** (un momento) / **de seguimiento** (varios); 3) **dimensiones**: **unidimensional** / **multidimensional**; 4) **indicadores**: **extensivo** (solo **estáticos**) / **intensivo** (también **dinámicos**, como las transiciones).",
+        "**Análisis**: en los **extensivos**, estadística descriptiva y análisis multivariados para datos categóricos (**conglomerados**, **análisis factorial de correspondencias múltiples**). En los **intensivos**, el **análisis secuencial** detecta **patrones de conducta**: **análisis secuencial de retardos** (programa **GSEQ**, Bakeman y Quera, 2011), **patrones-T** (**Theme**, Magnusson, 2000) y **coordenadas polares** (**HOISAN**). **Solo es posible con registro continuo (RAT)**.",
+        "Ejemplo (Cuadro 9.6; **Cerezo et al., 2006**): **sensibilidad materna** en **20 díadas** madre-bebé de unos 3 meses, en dos grupos según la escala **CAP** (Milner, 1986); juego libre de 4-6 minutos codificado por **5 observadores** entrenados (18 horas, acuerdo > 80 %) con **RAT** y el sistema **CITMI**; frecuencias de transición pasadas a **tasas por minuto**. Las madres menos estresadas regulaban mejor el malestar del bebé. Es a la vez un **ex post facto prospectivo** y un estudio **observacional intensivo**.",
+        "En exámenes de convocatorias anteriores se preguntó que el análisis **exploratorio** es el propio de las **etapas iniciales** o de un tema de estudio **novedoso** (dato de una edición anterior; en el manual actual el término aparece al hablar del porcentaje de acuerdo)."
+      ],
+      k: [
+        "idiográfico / nomotético",
+        "puntual / seguimiento",
+        "uni / multidimensional",
+        "extensivo / intensivo",
+        "análisis secuencial",
+        "GSEQ, Theme, HOISAN",
+        "Cerezo et al. 2006"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 9, págs. 115-116: diseños y análisis de datos",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Figura 9.4 y Cuadro 9.6, págs. 360-365 del PDF: diseños y análisis",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    }
+  ],
+  examen: [
+    "Del tema 9 caen unas **2 preguntas por examen** (media 1,7 en 2022-2026).",
+    "Lo más repetido: **sistema de categorías** (qué observar, operativización, condición **EME**), **muestreo intrasesional** (focal, multifocal) e **intersesional** (selección fija), **RAT** (todas las ocurrencias y su orden), **tasa** y **frecuencia relativa**, **fiabilidad** (índices de acuerdo entre observadores independientes), **deriva del observador** y **reactividad**.",
+    "Truco: si la pregunta habla de «**sentirse observado**» → reactividad (del sujeto); de «**adaptaciones idiosincráticas de las definiciones**» → deriva (del observador); de «**desconocer las hipótesis**» → procedimiento ciego frente a las **expectativas**."
+  ]
+};
+
+window.RESUMENES["investigacion-10"] = {
+  clave: [
+    "La **investigación cualitativa** produce conocimiento **idiográfico** (lo **singular**), con método **inductivo** (genera hipótesis y teorías), **diseño emergente** (se delimita a medida que se avanza), mirada **holística**, y es **participativa**, humanista y sensible al contexto (la presencia del investigador **modifica** el contexto).",
+    "**Fases** (Morse): **reflexión** (se elabora la **pregunta**, amplia), **planificación** (sitio, estrategia, **triangulación** y preparación del investigador), **entrada** (**muestreo teórico**), **recogida y análisis concurrentes** (hasta la **saturación**), **retirada** (si se vuelve «nativo») e **informe**.",
+    "**Triangulación metodológica**: contrastar datos de **diferentes técnicas/fuentes** para obtener **validez y rigor** y una visión global.",
+    "**Métodos**: **etnografía** (interpretar lo que sucede en un grupo cultural), **investigación-acción** (**comprender y transformar**; participativa, crítica, emancipadora; ciclos **planificación → acción y observación → reflexión**; Lewin) y **estudio de caso** (holístico; tipos de **Stake**: intrínseco, instrumental, colectivo).",
+    "**Técnicas**: **observación participante**, **entrevista** (en profundidad, semiestructurada, libre) y **grupos de discusión** (útiles para **delimitar el tema**; 4-12 personas)."
+  ],
+  secciones: [
+    {
+      h: "Qué es la investigación cualitativa y sus características",
+      m: "0.1",
+      p: [
+        "En la cualitativa **no existen variables**, los datos **no operan necesariamente con números** (son **narrativos, discursivos, visuales o documentos**) y **las hipótesis y teorías son los enunciados con los que culmina la investigación**, producto de la **interpretación**. Cita de **Ángel Rivière (1990)**, en diálogo con *Principios de Psicología* de **William James**: «**toda asimilación es deformante, aunque no necesariamente monstruosamente deformante**» (asimilación en sentido **piagetiano**). La cuantitativa transforma lo subjetivo en magnitudes (ej.: tiempo de resolución); la cualitativa **interpreta lo que las personas dicen y hacen buscando el significado en el contexto**.",
+        "**Idiográfica**: estudia **la diversidad y particularidad** de las maneras de concebir la realidad (múltiples perspectivas): conocimiento **idiográfico**, **lo singular o particular**, frente al **nomotético** (leyes generales). Por eso «aborda el problema de estudio como algo **particular, no delimitado ni cerrado**».",
+        "**Comprensiva y transformadora** (objetivos; **Dorio et al., 2004**) y, en su **modo de proceder**, **inductiva**: desarrolla conceptos desde las pautas de los datos, **no recoge datos para evaluar hipótesis preconcebidas**. **Diseño flexible / emergente**: empieza con **interrogantes formulados vagamente** que conducen a **generar teorías** (**Taylor y Bogdan, 2000**); «**el diseño se va delimitando a medida que se avanza en la investigación**». Característica de examen: **generar hipótesis y utilizar el método inductivo**.",
+        "**Holística**: mirada **global**, no parcial; las partes y el todo están interconectados. Considera **todas las perspectivas** del escenario (**Morse, 1994**: la confortación ante el dolor, desde las enfermeras **y** los pacientes). **Participativa**: el investigador **entra en el contexto** para estudiar el significado del fenómeno para los participantes y, a veces, **interviene para transformarlo** con ellos (**Creswell, 2014**). **Humanista** y **sensible al contexto**: **la presencia de un nuevo elemento modifica el contexto** («la presencia del investigador **modificará** dicho contexto»), y debe tenerlo en cuenta.",
+        "**Suspender las creencias** (**Taylor y Bogdan, 2000**): no dar por sentado por qué ocurren las cosas, para evitar los **sesgos heurísticos** (**Tversky y Kahneman, 1974**). Ejemplo (Cuadro 10.1; **McIntyre et al., 2014**): los profesores atribuían el fracaso escolar rural al desinterés de los padres, pero estos veían su distancia como **respeto** a la labor del profesor."
+      ],
+      k: [
+        "idiográfico",
+        "inductiva",
+        "diseño emergente",
+        "holística",
+        "participativa",
+        "la presencia modifica el contexto",
+        "suspender las creencias",
+        "Rivière 1990"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 10, págs. 116-117: introducción y características",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdos. 10.1-10.2 y Cuadro 10.1, págs. 373-379 del PDF: características de la investigación cualitativa",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Fases (I): reflexión y planificación; la triangulación",
+      m: "0.2",
+      p: [
+        "Los métodos cualitativos comparten fases (**Morse, 1999**) que **no son secuenciales** (algunas son concurrentes y hay vueltas atrás): **Reflexión, Planificación, Entrada al escenario, Recogida y Análisis de los datos, Retirada del escenario y Escritura del Informe** (Figura 10.2).",
+        "**Reflexión**: **primera etapa**, en la que **el investigador elabora la pregunta de investigación** («en la fase de reflexión **se selecciona la pregunta**»). El tema debe mantener el interés; no exige una pregunta exacta, pero sí **autorreflexión seria y crítica**; viene de la experiencia o la práctica profesional y de la **revisión de la literatura**. La pregunta depende de las **metas** (mejorar la crianza frente a comprenderla) y obliga a pensar el lugar, el análisis y la **ética** (Agee, 2009; Creswell y Creswell, 2018). Ejemplos (Cuadro 10.2): hijos de padres que ejercen violencia de género, ¿testigos o víctimas?; ¿cómo conciben la eutanasia los sanitarios?",
+        "**Planificación**: **cuatro decisiones**: **el sitio**, **las estrategias de recogida**, **la triangulación** y **la preparación del investigador**. **Sitio**: negociar el acceso; investigar en el **propio trabajo** puede no ser aconsejable (doble rol); cuidar cómo se es percibido (vestido, no parecer un profesor). **Estrategia**: la **pregunta determina la estrategia** (entrevista = discurso, «lo que dicen»; observación = actividad).",
+        "**Triangulación metodológica**: «**estrategia cuya finalidad es obtener validez y rigor en los datos y, a la vez, ofrece una visión global desde diferentes perspectivas**». Consiste en **contrastar los datos obtenidos a través de diferentes técnicas** (entrevista + observación + documentos), **fuentes** o **personas** con perspectivas distintas, o **consultando a los participantes** las interpretaciones. Ejemplo (Cuadro 10.3): cómo acceden los usuarios a un centro de salud, con entrevistas + registros médicos + estadísticas. Es **el** procedimiento para obtener **rigor** que preguntan.",
+        "**Preparación del investigador**: **el investigador es el instrumento**; debe ser aceptado, tener paciencia (los datos **no están ahí: él los genera**), ser meticuloso con las notas y guiarse por la **pregunta** y sus **bases teóricas**. **Pregunta de investigación**: al inicio, **amplia**, y **se perfecciona durante el proceso**."
+      ],
+      k: [
+        "Morse 1999",
+        "fases no secuenciales",
+        "reflexión = pregunta",
+        "planificación: 4 decisiones",
+        "triangulación = validez y rigor",
+        "diferentes técnicas",
+        "investigador = instrumento",
+        "pregunta amplia"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 10, págs. 117-118: fases: reflexión y planificación",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Figura 10.2 y Cuadros 10.2-10.3, págs. 379-385 del PDF: reflexión, planificación y triangulación",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Fases (II): entrada, muestreo teórico, saturación, retirada e informe",
+      m: "0.2",
+      p: [
+        "**Entrada**: «llamar a la puerta», conocer quién es quién, hacer un mapa del lugar y crear **rapport** en las entrevistas.",
+        "**Muestreo**: **se realiza en la fase de entrada** (en la cuantitativa, antes). No es aleatorio: el criterio son **el objetivo de la investigación** y el propio análisis (concurrente con la recogida). Para generar una teoría se usa el **muestreo teórico**, con dos estrategias: seleccionar casos con **las propiedades básicas comunes** y casos **diferentes entre sí** para obtener matices (**Bhattacherjee, 2012**). Primeros criterios: **juicio experto** (que el participante tenga la experiencia, sepa expresarla, tenga tiempo y quiera participar) y la variedad de puntos de vista (Cuadro 10.4: acosadores físicos y psicológicos, víctimas y testigos). «Los criterios para seleccionar a los participantes están más en función de **la teoría y los objetivos**»; la cualitativa **descarta el muestreo probabilístico** en favor del **teórico**.",
+        "**Recogida de datos**: el investigador da sentido a los datos y los relaciona. **El análisis se hace paralelamente a la recogida**, lo que permite que **el análisis guíe la pertinencia de recoger más datos** («**controla si es pertinente obtener más datos**»; «un procedimiento útil en la obtención de los datos») y no «ahogarse» en ellos. Programas: **Atlas.ti, MAXQDA, AQUAD, NVivo**. **Saturación**: la información **se vuelve repetitiva** y confirma lo recogido; **no es necesario recoger más datos** porque no aportan más elementos para la interpretación. **Muestreo teórico y saturación están vinculados**.",
+        "**Rigor (validez)**: **pertinencia** (seleccionar la información según las necesidades teóricas) y **adecuación** (la **cantidad de datos**, no el número de participantes; se logra con **saturación y variación**: «para garantizar la adecuación se recurre a los **índices de saturación**»); **control de la información** (documentar cada decisión metodológica; no es usual usar a un segundo codificador, porque sería incoherente con la inducción); **verificación con los participantes**.",
+        "**Retirada**: cuando el investigador se siente un miembro más (sobre todo en etnografía), **pierde sensibilidad** (todo se vuelve predecible) y **objetividad**: «**se convierte en nativo**», no toma notas. Entonces **se debe preparar la retirada del escenario**, negociándola, aunque el análisis no esté terminado.",
+        "**Informe**: no tan preciso como el cuantitativo pero **riguroso**: argumentos **sistemáticos y convincentes**; guiar al lector por los pasos del investigador y resumir los resultados; **citas** para ilustrar, cuidando el **anonimato**."
+      ],
+      k: [
+        "muestreo en la entrada",
+        "muestreo teórico",
+        "juicio experto",
+        "análisis concurrente",
+        "saturación",
+        "pertinencia y adecuación",
+        "preparar la retirada",
+        "rapport"
+      ],
+      ojo: "Saturación ≠ muchos participantes: la **adecuación** se refiere a la **cantidad de datos**, y se alcanza cuando los nuevos datos ya **no aportan nada nuevo**.",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 10, págs. 119-121: entrada, recogida, retirada e informe",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadro 10.4, apdos. 10.3.3-10.3.6, págs. 385-389 del PDF: entrada, muestreo teórico, saturación y retirada",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Etnografía: interpretar lo que sucede en un grupo cultural",
+      m: "0.3",
+      p: [
+        "No hay consenso entre **método** y **técnica**: el manual trata como métodos la **etnografía**, la **investigación-acción** y el **estudio de caso**, y como técnicas la **observación participante** y la **entrevista** (León y Montero, 2015). Un estudio suele combinar estrategias por la naturaleza de los datos, la comprensión holística y la **triangulación**.",
+        "Origen: **1898**, expedición de la **Universidad de Cambridge al Estrecho de Torres** (entre Australia y Papúa Nueva Guinea), liderada por **Alfred C. Haddon**, con **W. H. R. Rivers** (daltonismo, percepción del color: los nativos no tenían nombre para el **azul**; audición disminuida por el buceo), **C. S. Myers** (música y ritmo) y **C. Seligman**. Llevaron los métodos del laboratorio de **Wundt** (Leipzig) a la antropología, Haddon acuñó «**trabajo de campo**» y, con **Wilkin**, nació el **cine etnográfico**. Después: **Malinowski** (**observación participante** en las Trobriand) y **Franz Boas** (dominar la lengua nativa).",
+        "**Definición**: «descripción de las etnias». Se ha identificado casi en exclusiva con la **observación participante**, pero usa también entrevistas, documentos, historias de vida y objetos. Más que un conjunto de técnicas es **una experiencia de vida cuya finalidad es interpretar lo que sucede en ese contexto cultural**: el investigador **vive y comparte** dentro del grupo. «La investigación etnográfica tiene como finalidad **interpretar lo que sucede dentro de un grupo cultural**».",
+        "Características (**Atkinson y Hammersley, 1994**): a) explora un fenómeno social en vez de probar hipótesis (**inductiva**); b) datos **poco estructurados**; c) **pocos casos** en detalle; d) **interpretación** de significados, con la cuantificación en un papel subordinado. Hace **explícito lo tácito**: el etnógrafo se pone en el lugar del grupo y **descubre y comprende los sentimientos, ideas y razonamientos subyacentes al comportamiento** (pregunta literal), sin perder su perspectiva externa (**Restrepo, 2016**). El informe recoge también la **experiencia emocional** del investigador (Rosaldo, 1991).",
+        "Obstáculos: **etnocentrismo** (usar la propia cultura como medida de las demás) y **sociocentrismo** (superioridad y desprecio hacia otro grupo). Aplicaciones: también **la propia cultura** (mercado, educación, migración, estigma) y la **etnografía virtual o ciberetnografía** (**Hine, 2000**). Contribución a la Psicología que preguntan: **estudiar fenómenos psicológicos en contextos culturales diferentes**. En exámenes anteriores: la posición **cercana** al grupo se llama **émica** (dato que no aparece en el manual actual)."
+      ],
+      k: [
+        "método vs. técnica",
+        "Estrecho de Torres 1898",
+        "Haddon, Rivers, Myers",
+        "trabajo de campo",
+        "Malinowski",
+        "interpretar el grupo cultural",
+        "Atkinson y Hammersley 1994",
+        "etnocentrismo / sociocentrismo",
+        "Hine 2000"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 10, pág. 122: la etnografía",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdo. 10.4.1 y Figura 10.3, págs. 389-394 del PDF: etnografía",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Investigación-acción: comprender y transformar con la comunidad",
+      m: "0.4",
+      p: [
+        "Es **el método que trata de transformar la realidad y no solo comprenderla**: «la estrategia **más participativa y transformadora**». Raíces: **Kurt Lewin**, programas de **acción comunitaria** en EE. UU. en los **años 40**. Después, en Latinoamérica, la **investigación-acción participativa** (movimientos sociales; Nicaragua) y **Paulo Freire** en Brasil (alfabetización de adultos para concienciar y emancipar). Hoy, en universidades y agencias internacionales. Casos de examen: intervenir en un **barrio** para transformarlo, o mejorar el **clima social de las aulas** con los profesores → **investigación-acción**.",
+        "**Participativa**: **analiza los problemas sociales en y con la comunidad**; los proyectos son **propiedad compartida**; el cambio es «desde dentro» y «para» la comunidad; «**son estudios sobre y con la comunidad**»; «**los participantes son los agentes principales**, tanto en su desarrollo como en sus decisiones»; «la comunidad analiza con el investigador los problemas sociales para transformarlos». Tiene **compromiso político y social**: es un modo de **concienciación social** (**Gabarrón y Hernández, 1994**).",
+        "**Fundamento teórico** (pregunta literal): **cuando las personas reflexionan sobre sus prácticas cotidianas, sus causas y consecuencias, toman conciencia de cómo se producen y reproducen y obtienen las claves para transformarlas**. Relaciones **recursivas**: estructura social → formas de comunicación, prácticas y discursos → conocimiento cultural (Figura 10.4; ej.: la escuela tradicional y el profesor que «cree que repitiendo se aprende»).",
+        "**Siete características** (**Kemmis y McTaggart, 2000**): a) **proceso social**; b) **participativa** (genera conocimiento **con** los participantes, no **sobre** ellos); c) **práctica y colaboradora**; d) **emancipadora** (tomar conciencia de cómo las estructuras limitan su autodeterminación); e) **crítica** (**promueve el análisis de las estructuras sociales del entorno** y del papel de los participantes en ellas); f) **reflexiva**; g) **transforma la teoría y la práctica**.",
+        "**Procedimiento cíclico** (espiral): **Planificación** (idea general de mejora a partir de un **diagnóstico** y un plan de acción), **Acción y Observación** (ejecutar y supervisar los cambios con diario de campo, entrevistas, notas) y **Reflexión** (reevaluar y planificar el siguiente ciclo; puede aparecer en cualquier fase). Basta **un ciclo** para publicar; el informe incluye la historia de la toma de decisiones (**Latorre, 2004**)."
+      ],
+      k: [
+        "comprender y transformar",
+        "Kurt Lewin",
+        "Paulo Freire",
+        "participativa: en y con la comunidad",
+        "fundamento: reflexionar sobre las prácticas",
+        "Kemmis y McTaggart 2000",
+        "crítica",
+        "planificación-acción/observación-reflexión"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 10, págs. 123-124: investigación-acción y sus características",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Figuras 10.4-10.5, págs. 394-399 del PDF: investigación-acción",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Estudio de caso: holístico, en su contexto (tipos de Stake)",
+      m: "0.5",
+      p: [
+        "Ejemplo inicial: **Phineas Gage** (Cavendish, Vermont, **1848**, 25 años): una barra de hierro le atravesó el cerebro; sobrevivió con cambios de personalidad. Lo describió **Harlow**, lo contrastó **Ferrier** (una forma de **triangulación**) y **Hanna Damasio** reconstruyó la lesión en 3D.",
+        "**Diferencia con el caso único (N = 1, tema 5)**: los dos estudian a un sujeto o grupo pequeño a lo largo del tiempo, pero en el N = 1 se **manipulan y controlan variables** y se atiende a una conducta; en el estudio de caso cualitativo «el investigador **trata de observar y comprender al sujeto desde una perspectiva holística (global), en su contexto** y con el significado que tiene para él». Participante y contexto forman parte del caso. **Un caso puede ser un solo participante o un pequeño grupo** («utiliza **uno o más** participantes»).",
+        "Características (**Yin, 2003**): a) fenómeno **contemporáneo** en su **entorno real**; b) fronteras entre fenómeno y contexto **no evidentes**; c) **múltiples fuentes** de datos; d) **caso único o múltiples casos**. Es también una herramienta de **aprendizaje** (método del caso de **Harvard**).",
+        "**Tipos** (**Stake, 2013**; Yin usa otros criterios): **intrínseco**: **no lo busca el investigador, le llega**, y se estudia **porque, en su particularidad, es interesante** (no porque represente a otros); **instrumental**: sirve para **reflexionar sobre la teoría** (el caso es de interés secundario); **colectivo**: **varios casos** que comparten características para un **mejor conocimiento de algún aspecto teórico** (es en cierto modo instrumental). Un caso intrínseco puede volverse instrumental y viceversa.",
+        "Datos y análisis: entrevistas, observación, documentos; **codificación en categorías**, **concurrente** con la recogida (Baxter y Jack, 2008); validez por **triangulación** y discusión con otros investigadores. **Generalización**: no estadística, sino **analítica**: ilustrar un **modelo teórico** que se **transfiere** a casos con condiciones teóricas similares (**transferibilidad**; Yin, 2003). Ejemplo: **Bateson** y el **doble vínculo** en la esquizofrenia. Responde a «**por qué**» y «**cómo**»."
+      ],
+      k: [
+        "Phineas Gage 1848",
+        "holístico, en su contexto",
+        "uno o más participantes",
+        "Yin 2003",
+        "intrínseco / instrumental / colectivo (Stake)",
+        "generalización analítica",
+        "transferibilidad"
+      ],
+      ojo: "Caso de examen: un caso que llega al investigador y se estudia «porque **es interesante**» → **intrínseco**; varios casos para conocer mejor la teoría → **colectivo**.",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 10, págs. 124-125: estudio de caso",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdo. 10.4.3, págs. 399-404 del PDF: estudio de caso",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Técnicas: observación participante, entrevista y grupos de discusión",
+      m: "0.6",
+      p: [
+        "**Observación participante**: «**descripción sistemática de eventos, comportamientos y artefactos en el escenario social elegido**» (**Marshall y Rossman, 1989**); una «**fotografía escrita**» con los cinco sentidos (Erlandson et al., 1993). Es la técnica cualitativa por excelencia de las opciones que se preguntan. **Ventajas**: descripción detallada de comportamientos e intenciones, **oportunidades para ver o participar en eventos inesperados**, expresiones no verbales, relaciones y comunicación, aclarar términos, ver lo que no se dice y detectar distorsiones de las entrevistas. **Limitaciones**: la estructura social puede impedir la **aceptación** (una investigadora en una cantina mexicana; **Dewalt y Dewalt, 2002**) y el **sesgo del investigador** (etnocentrismo o sociocentrismo).",
+        "**Fases** (Flick, 2004; Kawulich, 2005; Cuadro 10.6): **descriptiva** (observar todo, asumiendo desconocimiento), **enfocada** (guiada por las perspectivas de los participantes) y **selectiva**. **Notas de campo**: descripción exhaustiva **más** emociones y reflexiones del investigador, **separadas** de las descriptivas. **Ética**: consentimiento informado, identidad e intimidad (Cuadro 10.8: borrar las escenas de un niño sin permiso).",
+        "**Entrevista**: la más usada es la **en profundidad**, además de la **semiestructurada** y la **libre** (un continuo). Rasgos: **intercambio de diálogo**, estilo **informal** («**conversaciones con un propósito**») y **centrada en un tema**, con estructura **flexible**. El conocimiento **se coproduce** en la interacción (**Mason, 2002**). Se elige cuando la respuesta está en el conocimiento, perspectiva y experiencias de las personas y se busca **profundidad y matiz**. **Guion** = serie de tópicos (para temas poco conocidos); **programa** = conjunto detallado de preguntas (para novatos o varios entrevistadores). Preparación (Cuadro 10.9): tema → categorías → guion o programa → borrador (presentación, confidencialidad, permiso para grabar) → práctica → revisión.",
+        "**Entrevista de grupo (focus group o grupos de discusión)**: obtener **diferentes perspectivas** sobre el problema; mezcla de entrevista y observación participante. Se usa cuando el tópico **no se ha explorado** y hay poca información: «**puede ser un medio eficaz para delimitar el tema de la investigación**» y genera preguntas. Muestra **heterogénea** para explorar, **homogénea** para profundizar. **Entre 4 y 12 participantes** (**Krueger, 1988**; Maykut y Morehouse, 1994), **1 a 2 horas**; el investigador es **moderador**.",
+        "**Análisis y rigor**: clasificar y ordenar los datos (desde la recogida) en **categorías** que forman un **sistema teórico**; análisis **inductivo** en **doble dirección** (de los datos salen las categorías, y estas permiten leer los nuevos datos). La validez depende del **procedimiento**: el investigador debe **justificar cómo llega a cada interpretación** y registrar sus datos."
+      ],
+      k: [
+        "observación participante",
+        "Marshall y Rossman 1989",
+        "eventos inesperados",
+        "sesgo del investigador",
+        "descriptiva, enfocada, selectiva",
+        "entrevista en profundidad",
+        "guion / programa",
+        "focus group: delimitar el tema",
+        "4-12 participantes (Krueger)"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 10, págs. 126-129: técnicas cualitativas",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadros 10.6-10.9 y apdo. 10.5, págs. 405-416 del PDF: observación participante, entrevista y análisis",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    }
+  ],
+  examen: [
+    "Del tema 10 caen **1-2 preguntas por examen**.",
+    "Lo más repetido: enfoque **idiográfico**, método **inductivo**, **holística**, **diseño emergente**; **muestreo teórico** (en la **entrada**) y **saturación**; **triangulación** (validez y rigor contrastando técnicas); fase de **reflexión** (la pregunta); **investigación-acción** (transformar, participativa, crítica, fundamento teórico y ciclos); **estudio de caso** (holístico, uno o más participantes, intrínseco/colectivo) y **etnografía**.",
+    "Truco: si el enunciado habla de **transformar** un barrio, un aula o una comunidad **con** sus miembros → **investigación-acción**; si dice que la información es **repetitiva** → **saturación**; si dice **validez y rigor contrastando técnicas** → **triangulación**."
+  ]
+};
+
+window.RESUMENES["investigacion-11"] = {
+  clave: [
+    "**Función doble** del informe: **comunicar los resultados** y **aumentar el conocimiento** del área (base de nuevas investigaciones). Los resultados deben **comunicarse públicamente**; no publicar los negativos genera **sesgo de publicación**. La redacción **sigue normas específicas**: en Psicología, el **estilo APA** (7.ª ed., 2019).",
+    "**Cuatro apartados esenciales** y su pregunta: **Introducción** = **qué** se hizo y **por qué**; **Método** = **cómo** se hizo; **Resultados** = **qué se encontró**; **Discusión** = **qué significado** tienen los resultados.",
+    "Las **hipótesis** (de investigación, no nulas) y los **objetivos** van **al final de la Introducción**. En **Resultados** se **describe sin interpretar** (texto + tablas y figuras numeradas por orden de mención). En la **Discusión** se **interpreta** según las hipótesis, se compara con otros estudios y se exponen las **limitaciones antes de las conclusiones**.",
+    "**Filiación** = centro al que está vinculado el autor. **Resumen** de 150-250 palabras; el **estructurado** tiene **Objetivo, Método, Resultados y Conclusiones**.",
+    "**Referencias**: solo lo **citado**, por orden **alfabético**; las de un mismo autor, **por año**. Artículo: **autores, (año), título, revista y volumen en cursiva, (número), páginas, DOI**. **Tiempos verbales** coherentes dentro de cada apartado. **Ponencias**: se centran en objetivo, método, resultados y conclusiones."
+  ],
+  secciones: [
+    {
+      h: "Para qué sirve el informe y por qué se escribe con normas",
+      m: "0.0",
+      p: [
+        "El último paso de una investigación es **escribir y publicar** las conclusiones: sin divulgación, el esfuerzo no tiene sentido (Fleming, Einstein, Bell). La **función del informe es doble**: a) **herramienta de comunicación** de los resultados; b) **incrementa el conjunto de conocimientos** de un área, que **sirve de base a investigaciones posteriores**. Ejemplo: la **teoría de la mente** y la **tarea de la falsa creencia** (años 80): los niños de **4 años y medio** dicen que Sara buscará la canica en el bolsito (donde no está) y los de **3 años**, en el cajón; décadas de estudios posteriores parten de lo publicado. Así se evita **duplicar** investigaciones. «¿Deben comunicarse públicamente los resultados? **Sí**: el conocimiento comunicado permite **acrecentar y sistematizar** el conocimiento».",
+        "El progreso se basa tanto en resultados que **apoyan** como en los que **refutan** la hipótesis: los **negativos** también informan, pero se publican poco → **sesgo de publicación** (**Delgado-Rodríguez, 2002**: los estudios publicados no representan todos los realizados, por la tendencia a publicar los significativos). Se publica sobre todo en **revistas especializadas**.",
+        "**Estilo**: no el «toque personal» (definición de la RAE), sino **un guion prefijado y común**, que facilita la lectura y la **replicación**: «la redacción de un informe científico de cualquier disciplina debe **seguir normas específicas**». La guía principal es el **Manual de Publicaciones de la APA** (American Psychological Association, **fundada en 1892**; manual desde **1952**; **7.ª edición en 2019**; en **2018** actualización en abierto para estudios cuantitativos —**Appelbaum et al.**— y **primeras normas para estudios cualitativos** —**Levitt et al.**—). Es muy detallado (márgenes de **2,54 cm**).",
+        "Otros estilos (Cuadro 11.1): **CSE** (Council of Science Editors: biología, medicina), **MLA** (humanidades, lengua), **Chicago** (1906; historia, arte), **Harvard** (años 50; nombre genérico del formato **autor-fecha**), **Vancouver** (reunión de editores médicos en **1978**; hoy el ICMJE; biomedicina; también en algunas ramas de la Psicología) y **APA** (psicología, educación, ciencias sociales)."
+      ],
+      k: [
+        "doble función",
+        "comunicar y acumular",
+        "teoría de la mente",
+        "sesgo de publicación",
+        "normas específicas",
+        "APA 1892 / 1952 / 7.ª ed. 2019",
+        "Vancouver, Chicago, Harvard, MLA, CSE"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 11, pág. 130: introducción, función y guías de estilo",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdos. 11.1-11.3 y Cuadro 11.1, págs. 425-430 del PDF: función y estilos de redacción",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Recomendaciones de redacción: claridad, parsimonia y tiempos verbales",
+      m: "0.1",
+      p: [
+        "Todo informe (artículo, comunicación, TFG, TFM) debe tener **expresión ordenada, clara y precisa** y **exposición fluida**, con **economía de expresión** (**parsimonia**). Un **hilo argumental** de la introducción a las conclusiones, con **signos de puntuación** en su justa medida y **nexos** (pronombres, conjunciones, preposiciones, adverbios); cuidado con los sinónimos.",
+        "**Tiempos verbales** (Cuadro 11.2): **pretérito perfecto simple o compuesto** («Piaget demostró», «han empleado») en la **Introducción** y en los **Resultados** (hechos pasados); **presente** en la **Discusión** (implica al lector). **Debe haber consistencia entre los tiempos verbales dentro de un mismo apartado** (pregunta de examen). Mejor **voz activa** que pasiva, salvo que se quiera destacar a quien recibe la acción.",
+        "«**Lo bueno, si breve, dos veces bueno**»: **principio de parsimonia** de **Guillermo de Ockham** (siglo XIV), la **navaja de Ockham**: entre dos formulaciones que explican lo mismo, la **más sencilla**. Evitar la **jerga**, la palabrería y la redundancia; elegir palabras exactas; prescindir de **coloquialismos** («una parte bastante grande») y **antropomorfismos** («las tablas comparan» → «en las tablas se muestra»); pronombres inequívocos.",
+        "Tres estrategias complementarias: **escribir a partir de un borrador o esquema**, **dejar reposar** el primer borrador y **pedir a un colega que lo revise** (parecido a la **revisión por pares**, que acepta, pide cambios o rechaza)."
+      ],
+      k: [
+        "claridad y precisión",
+        "parsimonia (Ockham)",
+        "pasado en Introducción y Resultados",
+        "presente en Discusión",
+        "consistencia en cada apartado",
+        "voz activa",
+        "sin antropomorfismos",
+        "revisión por pares"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 11, pág. 131: recomendaciones de redacción",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdo. 11.3.1 y Cuadro 11.2, págs. 430-433 del PDF: recomendaciones y tiempos verbales",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Estructura estándar: título, autores, filiación y resumen",
+      m: "0.2",
+      p: [
+        "Apartados: **título, autor/es y filiación, nota de autor; resumen (y abstract); introducción; método; resultados; discusión; referencias; apéndices y materiales suplementarios**. **Cuatro son esenciales** y responden a preguntas: **Introducción → qué se hizo y por qué; Método → cómo se hizo; Resultados → qué se encontró** (con cómo se analizaron los datos); **Discusión → qué significado tienen los resultados**. Los artículos **divulgativos** (p. ej., una nota de prensa) tienen otro formato más sencillo.",
+        "**Título**: de los apartados **más leídos**; indica el **objetivo** («de qué trata»), contiene las **principales variables** (VD y VI), **breve (10-12 palabras)** y conciso; las bases de datos (PsycINFO) usan sus palabras. El **encabezado o titulillo** lo resume (unas 5 palabras, **máximo 50 caracteres**).",
+        "**Autores**: nombre completo y luego apellido (Andy Field), **sin títulos** (Dr., profesor), en **orden de contribución**. **Filiación**: **identifica el centro al que está vinculado el autor** cuando se hace la investigación (p. ej., Universidad de Oviedo); **no más de dos** por autor, con índices numéricos; sin filiación, ciudad y provincia. **Nota de autor**: **ORCID** (16 dígitos), **agradecimientos** y circunstancias especiales (financiación, conflicto de interés) y **persona de contacto** (no en tesis, TFG o TFM).",
+        "**Resumen**: **un párrafo de 150 a 250 palabras** con el **problema**, el **método** (participantes, pruebas, procedimiento), los **principales resultados** y las **conclusiones**; en textos no ingleses, también el **abstract**. El **resumen estructurado** incluye explícitamente **Objetivo, Método, Resultados y Conclusiones**. Conviene **escribirlo al final**. Muchas revistas piden **4 a 8 palabras clave** (keywords)."
+      ],
+      k: [
+        "cuatro apartados esenciales",
+        "título 10-12 palabras",
+        "titulillo ≤ 50 caracteres",
+        "filiación = centro del autor",
+        "ORCID",
+        "resumen 150-250 palabras",
+        "resumen estructurado",
+        "4-8 palabras clave"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 11, págs. 132-134: estructura, título, autores y resumen",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadro 11.3 y Figuras 11.2-11.3, págs. 433-439 del PDF: título, autores, filiación y resumen",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Introducción: qué y por qué; las hipótesis al final; cómo citar",
+      m: "0.3",
+      p: [
+        "Describe el problema: **qué se hizo y por qué**. Cita los estudios previos que no han bastado para responder a la pregunta: da la **línea de ubicación** del estudio respecto a las investigaciones previas (revisión bibliográfica, preferiblemente reciente). No es una lección magistral, sino una **línea argumental** en forma de **triángulo invertido** (de lo **general a lo específico**). Debe **justificar** el estudio y su **relevancia**.",
+        "**Al final de la Introducción se expresan formalmente los objetivos y las hipótesis**, terminando con un párrafo de **objetivos**; **sin título separado**. Errores frecuentes: escribir **hipótesis nulas** (no son predicciones) en vez de **hipótesis de investigación** (los resultados esperados), y **adelantar resultados**. Objetivos e hipótesis en términos **operativos**, sin detalles técnicos (eso va en el Método). Preguntas de examen: «¿en qué apartado aparecen las hipótesis? → **en la Introducción**»; «el lugar más apropiado para el objetivo y la hipótesis es **al final de la Introducción**».",
+        "**Citas** en el texto (sistema **autor-año** de la APA; Cuadro 11.4): «(Doane y Adam, 2010)», «Según Doane y Adam (2010)…» o «En 2010, Doane y Adam…». **Solo los apellidos**, nunca las iniciales. En el texto se usa «**y**»; el **&** solo entre paréntesis o en la lista de referencias (en español, mejor siempre «y»). **Uno o dos autores**: siempre ambos; **tres o más**: primer autor + «**et al.**» desde la primera vez (Menec et al., 2019).",
+        "Varios trabajos en un paréntesis: **orden alfabético** por el primer autor, separados por **punto y coma** (Cabeza et al., 2005, 2012; Craik y Grady, 2002); del mismo autor, **por año** (Cowan, 2001, 2010, en prensa), con letras si coinciden (Baddeley, 2010a, 2010b). No se cambia el orden de los autores de cada trabajo.",
+        "**Citas literales**: «**autor, año, página**»; las omisiones con (…). **Menos de 40 palabras**: en el texto **entre comillas dobles**. **Más de 40**: **bloque aparte**, con sangría de 5 espacios y **sin comillas**, con la referencia al final (Cuadro 11.5: Zavala y Alfaro-Mantilla, 2011, sobre Neisser, Tuskegee y Guatemala). Todo lo citado debe estar en las referencias **y viceversa**."
+      ],
+      k: [
+        "qué y por qué",
+        "triángulo invertido",
+        "hipótesis al final de la Introducción",
+        "no hipótesis nulas",
+        "autor-año",
+        "et al. con 3 o más",
+        "orden alfabético y punto y coma",
+        "cita literal < 40 / > 40 palabras"
+      ],
+      ojo: "Cita correcta típica: «… (Menec et al., 2019)» o varios trabajos en orden alfabético con punto y coma. Incorrecto: poner iniciales del nombre en el paréntesis o usar «&» fuera del paréntesis.",
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 11, pág. 135: introducción",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdo. 11.4.3, Cuadros 11.4-11.5, págs. 439-444 del PDF: introducción y citas",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Método y Resultados: cómo se hizo y qué se encontró",
+      m: "0.4",
+      p: [
+        "**Método**: responde a **cómo se hizo**; empieza **en la misma página** en que acaba la Introducción. Debe permitir **replicar** el estudio y evaluar su calidad. Subapartados habituales: **Participantes** (quiénes, cuántos, población, **selección**, **criterios de inclusión/exclusión**, características sociodemográficas, y las **pérdidas** con su condición y motivo; a veces se llama «muestra»), **Materiales/aparatos/instrumentos** (su papel; los **nuevos** se describen con detalle, incluso en anexo; los **conocidos** se citan con ítems, factores y **propiedades psicométricas**) y **Procedimiento** (**paso a paso y en orden cronológico**: condiciones, asignación, control del orden, sesiones individuales o en grupo, intervalos, **instrucciones**). Algunos incluyen **Diseño** (tipo de estudio, VI y niveles, intra/intergrupo, VD), muy relevante en TFG, TFM y tesis.",
+        "**Resultados**: la **tercera sección más importante** (tras Introducción y Método); responde a **qué se encontró** e incluye **cómo se analizaron los datos**. Datos **resumidos** (los brutos no se incluyen): **estadística descriptiva** (media, desviación típica) e **inferencial**. Se informa de (Cuadro 11.6): **nombre de la prueba** (sin justificarla), **grados de libertad**, **valor** del estadístico, **significación**, y conviene el **tamaño del efecto** y la **potencia**. **Dos decimales**, salvo **p** con **tres**; sin el **0** delante si el máximo es 1 (p = .029). Ejemplos (Cuadro 11.7): **t(98) = 2.78, p = .007**; **χ²(2, 7162) = 3.61, p = .164**. En tablas grandes, asteriscos (*p < .05).",
+        "Se **combina la descripción narrativa con tablas y figuras**, que **no son autosuficientes**: el texto debe comentar lo relevante (son **complementarias, no sustitutivas**). Las tablas **se numeran en el orden en que se mencionan por primera vez** en el texto.",
+        "**En Resultados no se interpretan** en términos teóricos: **se describen los resultados sin valorar su alcance explicativo**; la interpretación va en la **Discusión**."
+      ],
+      k: [
+        "Método = cómo",
+        "replicar",
+        "participantes, materiales, procedimiento",
+        "Resultados = qué se encontró",
+        "t(98) = 2.78, p = .007",
+        "tamaño del efecto",
+        "tablas por orden de mención",
+        "describir sin interpretar"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 11, págs. 136-137: método y resultados",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdos. 11.4.4-11.4.5, Cuadros 11.6-11.7, págs. 444-447 del PDF: método y resultados",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Discusión: qué significan los resultados",
+      m: "0.5",
+      p: [
+        "Responde a **qué significado tienen los resultados**. No repite los Resultados: **conecta los resultados con lo que se esperaba en la Introducción** (las hipótesis) y los **interpreta**. Pregunta repetida: en la Discusión «**se interpretan los resultados en función de las hipótesis y el contexto de la investigación**».",
+        "Se suele empezar **resumiendo los hallazgos** y si **apoyan o no** las hipótesis (también los no esperados). Hay que **comentar las semejanzas y diferencias con otras investigaciones**, buscando una explicación constructiva, basándose en los estudios **citados en la Introducción** (solo excepcionalmente nuevas referencias).",
+        "**Antes de exponer las conclusiones es recomendable analizar las limitaciones** del estudio: diferencias entre población y muestra (**validez externa**), aplicabilidad a otras circunstancias, qué y cómo se midió, tiempo entre intervención y medida. De ellas salen las **futuras líneas de investigación**.",
+        "Se termina con un **párrafo breve y rotundo** con la **principal aportación**: la **conclusión** o conclusiones. Recuerda: en la Discusión se usa sobre todo el **presente**."
+      ],
+      k: [
+        "Discusión = significado",
+        "interpretar según hipótesis y contexto",
+        "apoyan o no",
+        "semejanzas y diferencias",
+        "limitaciones antes de conclusiones",
+        "líneas futuras",
+        "conclusión"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 11, pág. 137: discusión",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdo. 11.4.6, pág. 448 del PDF: discusión",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Referencias bibliográficas y apéndices (APA 7.ª)",
+      m: "0.6",
+      p: [
+        "**Referencias**: listado de las publicaciones **mencionadas en el informe**: «informan detalladamente de **los documentos que se han citado** en el informe» (la **bibliografía**, en cambio, es una lista exhaustiva sobre un tema, citada o no). Sirven para localizar la fuente. Van en **página aparte**, tras la Discusión.",
+        "Pautas: una debajo de otra, con **sangría francesa**, **orden alfabético por el apellido del primer autor**, formato «Apellido, Inicial.» (Damasio, A.). **Las de un mismo autor se ordenan por año de publicación, primero la más antigua**. Una razón social se ordena por su primera palabra significativa (The British Psychological Society → «B»). Dos autores unidos por «y» (español) o «and»/«&» (inglés). **Hasta 20 autores** se ponen todos; con 21 o más, los 19 primeros, (…) y el último. Autores con dos apellidos: solo el primero o unidos con **guion** (Díaz-Mardomingo).",
+        "**DOI** (Digital Object Identifier): identificador **permanente** de un documento electrónico, que lo nombra y da un **vínculo estable** (junto a ISBN de libros e ISSN de revistas). Programas: Mendeley, RefWorks.",
+        "Formato (Cuadro 11.8): **Artículo**: Autor, A. A., Autor, B. B., y Autor, C. C. (año). Título del artículo. ***Nombre de la revista, volumen***(número), páginas. https://doi.org/… Es decir, **autores, fecha, título, nombre y volumen de la revista (en cursiva), número y páginas**. **En cursiva van el nombre de la revista y el volumen**, no el número (ej. de examen: Baddeley, A. D. (2000). The magic number and the episodic buffer. *Behavioral and Brain Sciences*, …). Sin DOI, la URL (sin «Recuperado de»). **Libro**: Autor, A. A. (año). *Título del libro*. Editorial (en cursiva, el **título**). **Capítulo**: Autor (año). Título del capítulo. En A. Editor (Eds.), *Título del libro* (pp. xxx-xxx). Editorial (en cursiva, el **título del libro**).",
+        "**Apéndices** (versión impresa) y **materiales suplementarios** (en línea): material relevante pero prescindible o extenso. Apéndices = elaborados por el autor (anexos = ajenos; el manual los usa como sinónimos); **después de las referencias**, cada uno en página aparte (**Apéndice A, B…**). Los suplementarios sirven para códigos, vídeos, tablas grandes."
+      ],
+      k: [
+        "solo lo citado",
+        "orden alfabético",
+        "mismo autor por año",
+        "sangría francesa",
+        "DOI",
+        "revista y volumen en cursiva",
+        "libro: título en cursiva",
+        "Apéndice A, B"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 11, págs. 138-139: referencias bibliográficas y apéndices",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, apdos. 11.4.7-11.4.8 y Cuadro 11.8, págs. 449-453 del PDF: referencias y apéndices",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    },
+    {
+      h: "Informes especiales, aspectos formales y tipos de informe",
+      m: "0.7",
+      p: [
+        "**Informes especiales** (Cuadro 11.9): **múltiples experimentos** (Introducción, Método general y **Discusión general** final comunes, y para cada estudio Método, Resultados y breve Discusión; estudios vinculados y con participantes distintos), **meta-análisis** (normas JARS; tamaño del efecto global; los estudios incluidos se marcan con **asterisco** en las referencias; Rubio-Aparicio et al., 2018) y **estudios cualitativos** (primeras normas APA en **2018**, **JARS-Qual**, **Levitt et al., 2018**, con flexibilidad para respetar sus tradiciones).",
+        "**Aspectos formales** (Cuadro 11.10): letra tipo **Times New Roman 12** o **Calibri/Arial 11**, **interlineado doble**, **márgenes de 2,54 cm** (una pulgada). **Aspectos mecánicos**: **cursiva** solo para **términos nuevos** (serendipia), **símbolos estadísticos** (t de Student, salvo letras griegas) y **títulos** de libros y nombre y volumen de revistas en las referencias; **abreviaturas** moderadas (la primera vez, el término completo con la abreviatura entre paréntesis). **Números**: en cifra desde **10**, en palabras por debajo. Material estadístico: **3 números o menos en el texto, de 4 a 20 en una tabla, más de 20 en una figura**.",
+        "**Tablas**: datos cruciales; **numeradas por orden de primera mención**, con **título breve arriba**, **sin bordes verticales** (Cuadro 11.11); no pegar directamente la salida del programa; notas al pie. **Figuras**: toda ilustración que no sea tabla (diagramas, gráficos, fotos); sencillas, sin duplicar el texto; numeradas.",
+        "**Tipos de informe** según el público: **de divulgación** (lenguaje comprensible, estructura abierta) y **científicos** (tecnicismos, estructura prefijada). Entre los científicos: **tesis y tesinas** (precisión, detalle y **marco conceptual** con revisión bibliográfica), **ponencias y comunicaciones orales** (**se centran principalmente en el objetivo, método, resultados y conclusiones**, con medios audiovisuales) y **artículos de revistas** (**15-20 páginas**; Introducción y Método breves, **Resultados y Discusión** los más destacados).",
+        "Tipos de artículo (Cuadro 11.12; APA, 2019): **empíricos** (originales), **de revisión** (evaluaciones críticas, incluyen revisiones sistemáticas y meta-análisis), **teóricos**, **metodológicos**, **estudios de casos** (cuidar el anonimato) y otros (informes breves, comentarios y réplicas)."
+      ],
+      k: [
+        "múltiples experimentos",
+        "meta-análisis (asterisco)",
+        "JARS-Qual 2018",
+        "Times 12, doble espacio, 2,54 cm",
+        "cursiva",
+        "3 / 4-20 / >20 números",
+        "divulgación vs. científicos",
+        "ponencias: objetivo, método, resultados, conclusiones"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 11, págs. 139-142: casos especiales, aspectos formales y tipos de informe",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadros 11.9-11.12, págs. 453-460 del PDF: casos especiales, formato y tipos de informe",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
+    }
+  ],
+  examen: [
+    "Del tema 11 cae **1-2 preguntas por examen**.",
+    "Lo más repetido: qué pregunta responde cada apartado (**Método = cómo se hizo**; **Discusión = qué significado**), **hipótesis al final de la Introducción**, **Resultados = describir sin interpretar** (texto + tablas numeradas por orden de mención), **Discusión = interpretar según hipótesis y contexto, comparar con otros estudios y limitaciones antes de las conclusiones**, **filiación**, **resumen estructurado** y **formato APA** (orden de los elementos de la referencia, qué va en cursiva, cómo se ordenan las referencias).",
+    "Datos sueltos: los tiempos verbales deben ser **consistentes dentro de cada apartado**; las **ponencias** se centran en objetivo, método, resultados y conclusiones; los resultados **deben comunicarse** porque acrecientan y sistematizan el conocimiento."
+  ]
+};
