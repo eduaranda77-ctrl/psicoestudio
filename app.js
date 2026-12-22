@@ -139,7 +139,7 @@ function aprobadaHTML(x) {
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-apnota]"); if (!b) return;
   const box = b.closest(".aprobada");
-  b.outerHTML = `<span class="apform"><input type="text" inputmode="decimal" placeholder="p. ej. 9,5" aria-label="Nota final"><button class="tomap" data-apok>Guardar</button></span>`;
+  b.outerHTML = `<span class="apform"><input type="text" inputmode="decimal" placeholder="p. ej. 7,5" aria-label="Nota final"><button class="tomap" data-apok>Guardar</button></span>`;
   box.querySelector("input").focus();
 });
 document.addEventListener("click", e => {
