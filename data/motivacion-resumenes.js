@@ -111,8 +111,8 @@ window.RESUMENES["motivacion-1"] = {
       p: [
         "El método de la psicología científica consiste en la **observación sistemática, la descripción rigurosa y la investigación experimental directa**, para reunir información y organizarla.",
         "Su principal representación es el **método hipotético-deductivo**, que combina dos métodos.",
-        "**Inductivo**: solo se llega al conocimiento **a través de la experiencia**, observando la realidad para **acumular datos, ordenarlos y sacar conclusiones generales**.",
-        "**Deductivo**: parte de **una ley general ya establecida**, a la que se llega **mediante la razón**, y **deduce o infiere sus consecuencias lógicas** aplicables a la realidad.",
+        "**Inductivo** (de **lo particular a lo general**): solo se llega al conocimiento **a través de la experiencia**, observando la realidad para **acumular datos, ordenarlos y sacar conclusiones generales**.",
+        "**Deductivo** (de **lo general a lo particular**): parte de **una ley general ya establecida**, a la que se llega **mediante la razón**, y **deduce o infiere sus consecuencias lógicas** aplicables a la realidad.",
         "📗 Manual nuevo (2026): el método consta de **cuatro fases**: 1) **Observación de un fenómeno**: se indagan hechos o situaciones que **generan preguntas** y que después se convierten en hipótesis. 2) **Planteamiento o formulación de hipótesis**: intenta **explicar el hecho observado**, proponiendo una **explicación tentativa** del fenómeno. 3) **Deducción de conclusiones en la experimentación**: se someten a prueba casos concretos de la hipótesis, se **infieren predicciones** o implicaciones lógicas y se hacen **experimentos** para comprobar si se cumplen. 4) **Verificación o contrastación de los resultados** de la experimentación, para **confirmar o refutar** la hipótesis.",
         "📗 Manual nuevo (2026): dicho de otro modo, el método consiste en la **observación sistemática**, la **descripción de los hechos** y el **procedimiento experimental**, para reunir la información, organizarla e **hipotetizar** con ella los hechos empíricos."
       ],

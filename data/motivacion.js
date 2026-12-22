@@ -56,7 +56,7 @@ window.ASIGNATURAS.push({
             { t: "Método hipotético-deductivo", d: "Principal representación del método científico. Combina dos métodos independientes pero complementarios.", c: [
               { t: "Inductivo", n: true, d: "De lo particular a lo general: solo se llega al conocimiento por la experiencia. Se observa, se acumulan y ordenan datos y se sacan conclusiones generales." },
               { t: "Deductivo", n: true, d: "De lo general a lo particular: parte de una ley general (a la que se llega por la razón) e infiere sus consecuencias lógicas." },
-              { t: "Cuatro fases", x: true, d: "Las piden los conocimientos mínimos de 2026, pero el manual de 2019 no las enumera. Las habituales: observación, formulación de hipótesis, deducción de consecuencias y verificación. Confírmalo con el tutor." }
+              { t: "Cuatro fases", d: "Manual 2026: 1) observación de un fenómeno; 2) planteamiento o formulación de hipótesis; 3) deducción de conclusiones en la experimentación; 4) verificación o contrastación de los resultados, para confirmar o refutar la hipótesis." }
             ]},
             { t: "Normas", n: true, d: "Cayó en el examen de enero de 2026.", c: [
               { t: "Objetividad", d: "Evaluar la información sin importar las propias preferencias." },
