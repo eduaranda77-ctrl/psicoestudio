@@ -2,8 +2,25 @@
 const SUBJ = window.ASIGNATURAS || [];
 // Color de cada asignatura (tarjetas de la portada)
 const SUBJC = { psicobiologia: "#c2416b", motivacion: "#d9731a", investigacion: "#0f8f6e", datos: "#7a4fc4" };
-const PROX = [
-  { nombre: "Fundamentos de investigación", meta: "Próximamente", c: "#0f8f6e" }
+// Carpetas de la portada: copian la estructura de OneDrive (Psicologia → año → cuatrimestre → asignatura).
+// Las asignaturas anuales están sueltas dentro de su año en OneDrive; aquí van en «Anuales».
+// Para una asignatura nueva con contenido, pon su id (el de data/<id>.js) en su sitio. Las que no tienen id salen como «sin contenido todavía».
+const CARPETAS = [
+  { id: "c1", n: "1º curso", sub: [
+    { id: "c1q1", n: "1º cuatrimestre", a: [{ id: "investigacion", n: "Fundamentos de la investigación" }, { id: "datos", n: "Introducción al análisis de datos" }, { id: "motivacion", n: "Psicología de la motivación" }] },
+    { id: "c1q2", n: "2º cuatrimestre", a: [{ n: "Historia de la psicología" }, { n: "Psicología de la atención" }, { n: "Psicología de la emoción" }, { n: "Psicología del aprendizaje" }] },
+    { id: "c1an", n: "Anuales", a: [{ id: "psicobiologia", n: "Fundamentos de Psicobiología" }, { n: "Psicología social" }] }
+  ] },
+  { id: "c2", n: "2º curso", sub: [
+    { id: "c2q1", n: "1º cuatrimestre", a: [{ n: "Diseño de investigación y análisis de datos" }, { n: "Psicología de la memoria" }, { n: "Psicología fisiológica" }] },
+    { id: "c2q2", n: "2º cuatrimestre", a: [{ n: "Psicología de la percepción" }, { n: "Psicología de las diferencias individuales" }, { n: "Psicología del pensamiento" }, { n: "Psicometría" }] },
+    { id: "c2an", n: "Anuales", a: [{ n: "Psicología del desarrollo I" }, { n: "Psicopatología" }] }
+  ] },
+  { id: "c3", n: "3º curso", sub: [
+    { id: "c3q1", n: "1º cuatrimestre", a: [{ n: "Evaluación psicológica" }, { n: "Psicofarmacología" }, { n: "Psicología de grupos" }, { n: "Psicología del desarrollo II" }] },
+    { id: "c3q2", n: "2º cuatrimestre", a: [{ n: "Neuropsicología del desarrollo" }, { n: "Psicología de la educación" }, { n: "Psicología de la personalidad" }, { n: "Psicología de las organizaciones" }, { n: "Técnicas de intervención cognitivo-conductuales" }] }
+  ] },
+  { id: "c4", n: "4º curso", sub: [] }
 ];
 const BRANCH = ["#6d3bd0", "#e0483a", "#0f8f86", "#c26a00", "#2b6fd6", "#b8327a", "#4f7a12", "#7a5c3a", "#0e7490", "#a1338f"];
 const GROUPC = { "Evolución": "#0f8f86", "Sistema nervioso": "#e0483a", "Psicología": "#6d3bd0", "Aprendizaje": "#c26a00", "Psicobiología": "#b8327a", "Genética": "#2b6fd6", "Conducta": "#b8327a", "Molecular": "#e0483a", "Definición": "#b8327a", "Enfoques": "#e0483a", "Ciencia": "#0f8f86", "Psicología básica": "#c26a00", "Filosofía": "#2b6fd6", "Fisiología": "#e0483a", "Investigación": "#0f8f86", "Activación": "#e0483a", "Proceso": "#2b6fd6", "Motivos": "#b8327a", "Hambre": "#c26a00", "Sed": "#2b6fd6", "Sueño": "#6d3bd0", "Necesidades": "#0f8f86", "Logro": "#c26a00", "Poder": "#e0483a", "Afiliación": "#b8327a" };
@@ -56,11 +73,22 @@ function home() {
     <h2>Estudia cada tema como un mapa</h2>
     <p>Despliega las ideas rama a rama, recorre la historia de cada tema en su línea de tiempo y léelo de corrido en su resumen.</p>
   </section>
-  <div class="subjects">
-    ${SUBJ.map(s => `
-      <article class="subj" style="--sc:${SUBJC[s.id] || "#1d4b8f"}">
-        <div class="shead"><h3>${esc(s.nombre)}</h3>${(m => m == null ? "" : `<span class="media${notaCls(m)}" title="Media de todos tus test de la asignatura"><small>Media</small>${fmt(m)}<small>${plural(notasAsig(s).length, "test", "test")}</small></span>`)(mediaAsig(s))}</div>
-        <p class="meta">${s.temas.length} temas preparados</p>
+  <div class="carpetas">${carpetasHTML()}</div>
+  <div class="pager"><button id="refresh">↻ Actualizar contenido</button><button id="install" hidden>📲 Instalar app</button></div>
+  <p class="note" id="installhint" hidden>Para instalarla: menú ⋮ de Chrome → «Instalar aplicación» o «Añadir a pantalla de inicio».</p>
+  <p class="note">Si no ves un tema nuevo, toca «Actualizar contenido»: borra la copia guardada y descarga la última versión.</p>`;
+}
+
+// ---------- carpetas de la portada ----------
+const abiertas = () => store.get("abiertas", null);
+const tieneContenido = c => (c.sub || [c]).some(q => (q.a || []).some(x => x.id && SUBJ.some(s => s.id === x.id)));
+function abierta(id, porDefecto = false) { const a = abiertas(); return a ? a.includes(id) : porDefecto; }
+function tarjeta(s) {
+  return `
+      <details class="subj" data-f="s-${s.id}" style="--sc:${SUBJC[s.id] || "#1d4b8f"}"${abierta("s-" + s.id) ? " open" : ""}>
+        <summary><div class="shead"><h3>${esc(s.nombre)}</h3>${(m => m == null ? "" : `<span class="media${notaCls(m)}" title="Media de todos tus test de la asignatura"><small>Media</small>${fmt(m)}<small>${plural(notasAsig(s).length, "test", "test")}</small></span>`)(mediaAsig(s))}</div>
+        <p class="meta">${s.temas.length} temas preparados</p></summary>
+        <div class="sbody">
         ${s.temas.map(t => `
           <div class="tema">${(m => m == null ? "" : `<span class="tmedia${notaCls(m)}" title="Media de tus test de este tema">Media ${fmt(m)} · ${plural(notasTema(s.id, t.n).length, "test", "test")}</span>`)(mediaTema(s.id, t.n))}
             <button class="num" data-go="${s.id}-${t.n}-mapa" aria-label="Abrir tema ${t.n}">${t.n}</button>
@@ -77,13 +105,31 @@ function home() {
           ${temasConTest(s).length > 1 ? `<button class="tomap" data-go="${s.id}-acum">Test acumulativo</button>` : ""}
           <button class="tomap alt" data-go="${s.id}-notas">Mis notas y Psicomagnum</button>
         </div>
-      </article>`).join("")}
-    ${PROX.map(p => `<article class="subj off" style="--sc:${p.c || "#1d4b8f"}"><h3>${esc(p.nombre)}</h3><p class="meta">${esc(p.meta)}</p></article>`).join("")}
-  </div>
-  <div class="pager"><button id="refresh">↻ Actualizar contenido</button><button id="install" hidden>📲 Instalar app</button></div>
-  <p class="note" id="installhint" hidden>Para instalarla: menú ⋮ de Chrome → «Instalar aplicación» o «Añadir a pantalla de inicio».</p>
-  <p class="note">Si no ves un tema nuevo, toca «Actualizar contenido»: borra la copia guardada y descarga la última versión.</p>`;
+        </div>
+      </details>`;
 }
+function carpetasHTML() {
+  const puestas = new Set(CARPETAS.flatMap(c => c.sub.flatMap(q => q.a.map(x => x.id).filter(Boolean))));
+  const otras = SUBJ.filter(s => !puestas.has(s.id));
+  const asig = x => { const s = x.id && SUBJ.find(y => y.id === x.id); return s ? tarjeta(s) : `<div class="vacia-asig">${esc(x.n)}<small>sin contenido todavía</small></div>`; };
+  const cuenta = l => { const n = l.filter(x => x.id && SUBJ.some(s => s.id === x.id)).length; return `${plural(l.length, "asignatura", "asignaturas")}${n ? ` · ${n} con temas` : ""}`; };
+  const carpeta = (id, nombre, info, cuerpo, nivel, porDefecto) => `
+    <details class="fold f${nivel}" data-f="${id}"${abierta(id, porDefecto) ? " open" : ""}>
+      <summary><span class="ico" aria-hidden="true"></span><span class="fn">${esc(nombre)}</span><span class="fi">${info}</span></summary>
+      <div class="fbody">${cuerpo}</div>
+    </details>`;
+  return CARPETAS.map(c => carpeta(c.id, c.n, c.sub.length ? cuenta(c.sub.flatMap(q => q.a)) : "vacía",
+      c.sub.length ? c.sub.map(q => carpeta(q.id, q.n, cuenta(q.a), `<div class="subjects">${q.a.map(asig).join("")}</div>`, 2, tieneContenido(q))).join("") : `<p class="note">Todavía no hay asignaturas de este curso en OneDrive.</p>`,
+      1, tieneContenido(c))).join("")
+    + (otras.length ? carpeta("otras", "Otras asignaturas", plural(otras.length, "asignatura", "asignaturas"), `<div class="subjects">${otras.map(tarjeta).join("")}</div>`, 1, true) : "");
+}
+// Recuerda qué carpetas y asignaturas dejaste abiertas.
+document.addEventListener("toggle", e => {
+  const d = e.target; if (!(d instanceof HTMLDetailsElement) || !d.dataset.f) return;
+  const set = new Set(abiertas() || [...document.querySelectorAll("details[data-f][open]")].map(x => x.dataset.f));
+  d.open ? set.add(d.dataset.f) : set.delete(d.dataset.f);
+  store.set("abiertas", [...set]);
+}, true);
 
 // ---------- tema ----------
 function tema(s, t, v) {
