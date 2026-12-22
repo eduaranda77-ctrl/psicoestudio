@@ -505,7 +505,7 @@ function prueba(view, cfg) {
       </section>
       ${qs.map((x, i) => `
         <section class="rs q" id="q${i}">
-          <h3><span class="n">${i + 1}</span>${esc(x.q)}${x.tema ? ` <span class="qt">Tema ${x.tema}</span>` : ""}</h3>
+          <h3><span class="n">${i + 1}</span>${esc(x.q)}${x.tema ? ` <span class="qt">${x.tema === "PEC" ? "Caso práctico (simulación)" : "Tema " + x.tema}</span>` : ""}</h3>
           ${x.tab ? `<div class="qtab">${x.tab}</div>` : ""}${(x.img || []).map(src => `<img class="qimg" src="${esc(src)}" alt="Figura del enunciado" loading="lazy">`).join("")}
           <div class="opts">${x.ord.map((k, j) => `<button class="opt" data-q="${i}" data-k="${k}"><span class="l">${"abcd"[j]}</span>${esc(x.o[k])}</button>`).join("")}</div>
           <p class="exp" hidden></p>
@@ -515,7 +515,7 @@ function prueba(view, cfg) {
         <p class="score" id="score2">${marcador()}</p>
         <div id="final"><button class="tomap" id="terminar">Terminar y ver mi nota</button></div>
       </section>
-      <p class="note">${qs.every(esReal) ? "Preguntas literales de exámenes oficiales de la UNED, con la convocatoria de cada una. La respuesta correcta es la de la plantilla publicada en PsicotestUNED." : "Preguntas de práctica redactadas a partir del manual, los conocimientos mínimos y lo que más cae en los exámenes oficiales."}</p>
+      <p class="note">${qs.some(x => x.tema === "PEC") ? "Las preguntas de los temas son literales de exámenes oficiales de la UNED. Las del caso práctico son una simulación hecha sobre el artículo de la PEC de este curso, imitando las preguntas «DISEÑO» de exámenes anteriores." : qs.every(esReal) ? "Preguntas literales de exámenes oficiales de la UNED, con la convocatoria de cada una. La respuesta correcta es la de la plantilla publicada en PsicotestUNED." : "Preguntas de práctica redactadas a partir del manual, los conocimientos mínimos y lo que más cae en los exámenes oficiales."}</p>
     </div>`;
     const terminar = () => {
       if (cerrado) return; cerrado = true;
@@ -568,7 +568,10 @@ const temasConTest = s => s.temas.filter(t => TST[s.id + "-" + t.n]);
 function acumulativo(s) {
   cabAsig(s, "Test acumulativo");
   const todos = temasConTest(s);
-  let marcados = new Set(store.get("acumsel:" + s.id, todos.map(t => t.n)).filter(n => todos.some(t => t.n === n)));
+  // Caso práctico (p. ej. la PEC del curso): TST["<id>-pec"], con su título en TST["<id>-pec-titulo"]
+  const pec = TST[s.id + "-pec"] ? { qs: TST[s.id + "-pec"], titulo: TST[s.id + "-pec-titulo"] || "PEC" } : null;
+  const valido = n => n === "pec" ? !!pec : todos.some(t => t.n === n);
+  let marcados = new Set(store.get("acumsel:" + s.id, todos.map(t => t.n)).filter(valido));
   if (!marcados.size) marcados = new Set(todos.map(t => t.n));
   app.innerHTML = `
   <div class="thead" style="--sc:${SUBJC[s.id] || "#1d4b8f"}">
@@ -579,21 +582,22 @@ function acumulativo(s) {
     </div>
   </div>
   <section class="rs setup">
-    <div class="temasel">${todos.map(t => `<label class="chk"><input type="checkbox" value="${t.n}"${marcados.has(t.n) ? " checked" : ""}> <b>Tema ${t.n}</b> ${esc(t.titulo)} <small>(${TST[s.id + "-" + t.n].length})</small></label>`).join("")}</div>
+    <div class="temasel">${todos.map(t => `<label class="chk"><input type="checkbox" value="${t.n}"${marcados.has(t.n) ? " checked" : ""}> <b>Tema ${t.n}</b> ${esc(t.titulo)} <small>(${TST[s.id + "-" + t.n].length})</small></label>`).join("")}${pec ? `<label class="chk"><input type="checkbox" value="pec"${marcados.has("pec") ? " checked" : ""}> <b>Caso práctico</b> ${esc(pec.titulo)} <small>(${pec.qs.length})</small></label>` : ""}</div>
     <p><button class="tomap alt" id="todos">Marcar todos</button> <button class="tomap" id="seguir">Continuar →</button></p>
   </section>
   <div id="view"></div>`;
   const view = document.getElementById("view");
-  const lee = () => [...app.querySelectorAll(".temasel input:checked")].map(i => +i.value);
+  const lee = () => [...app.querySelectorAll(".temasel input:checked")].map(i => i.value === "pec" ? "pec" : +i.value);
   app.querySelector("#todos").onclick = () => app.querySelectorAll(".temasel input").forEach(i => i.checked = true);
   app.querySelector("#seguir").onclick = () => {
     const sel = lee();
     if (!sel.length) { view.innerHTML = `<p class="note">Marca al menos un tema.</p>`; return; }
     store.set("acumsel:" + s.id, sel);
-    const banco = sel.flatMap(n => TST[s.id + "-" + n].map(q => ({ ...q, tema: n })));
+    const banco = sel.flatMap(n => n === "pec" ? pec.qs.map(q => ({ ...q, tema: "PEC" })) : TST[s.id + "-" + n].map(q => ({ ...q, tema: n })));
+    const nom = sel.map(n => n === "pec" ? "caso práctico" : n).join(", ");
     prueba(view, {
-      key: s.id + "-acum", banco, temas: sel, titulo: `Acumulativo (temas ${sel.join(", ")})`,
-      intro: n => `Hay ${n} preguntas de los temas ${sel.join(", ")}. Elige cuántas quieres; salen mezcladas al azar.`,
+      key: s.id + "-acum", banco, temas: sel, titulo: `Acumulativo (temas ${nom})`,
+      intro: n => `Hay ${n} preguntas de los temas ${nom}. Elige cuántas quieres; salen mezcladas al azar.`,
       hist: notas()[s.id + "-acum"] || [], etiqueta: "de los acumulativos"
     });
     view.scrollIntoView({ block: "start", behavior: "smooth" });

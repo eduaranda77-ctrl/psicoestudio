@@ -776,3 +776,289 @@ window.TESTS["investigacion-11"] = [
   {"q":"En el informe de investigación:","o":["se detalla en el apartado de Referencias toda la bibliografía consultada, aunque no se cite en el texto.","las palabras clave o keywords se indican al final de los resultados.","el lugar más apropiado para formular el objetivo y la hipótesis es al final de la Introducción."],"a":2,"e":"**Examen de septiembre de 2023**, pregunta 27."},
   {"q":"Las ponencias y comunicaciones orales son informes de investigación que se caracterizan por:","o":["centrarse principalmente en el objetivo, método, resultados y conclusiones.","la precisión y el detalle con el que se describen todos los apartados del estudio.","la extensión de la introducción, mucho mayor que la de los apartados de resultados y discusión."],"a":0,"e":"**Examen de septiembre de 2023**, pregunta 28."}
 ];
+
+// Caso práctico de la PEC 2026-27: Puertas, Ruiz, Fresneda y Godoy (2019), Revista de Investigación en Logopedia, 9(2), 107-127.
+// SIMULACIÓN pedida por Edu el 2026-12-22 (el artículo es nuevo este curso): no son preguntas oficiales. Solo salen en el test acumulativo.
+window.TESTS["investigacion-pec-titulo"] = "PEC 2026-27: programa de entrenamiento para padres (simulación)";
+window.TESTS["investigacion-pec"] = [
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), ¿qué metodología se emplea?",
+  "o": [
+   "Experimental.",
+   "Cuasiexperimental.",
+   "Ex post facto."
+  ],
+  "a": 1,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Se manipula la VI (participar o no en el programa), pero los grupos se forman según la disponibilidad de las familias para asistir, sin asignación aleatoria: grupos no equivalentes. Los propios autores lo llaman «estudio cuasi-experimental». Ver el artículo, pág. 107 y 111."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), el diseño utilizado es:",
+  "o": [
+   "Experimental de dos grupos con medidas pre y post.",
+   "Pretest-postest con grupo de control no equivalente.",
+   "Ex post facto prospectivo simple."
+  ],
+  "a": 1,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Dos grupos ya formados (GE, 10 familias; GC, 7), evaluados antes y después del programa; solo el GE recibe la intervención (tema 6). Ver el artículo, pág. 107 y 115."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), la variable independiente es:",
+  "o": [
+   "el programa de entrenamiento para padres, variable de manipulación intencional con dos valores (recibirlo o no).",
+   "el nivel de formación universitaria de los padres, variable de selección de valores.",
+   "las puntuaciones en el CBCL 1½-5 y en la PLON-R."
+  ],
+  "a": 0,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Los investigadores deciden quién recibe el programa (GE) y quién no (GC). La formación de los padres es una variable extraña en la que los grupos difirieron; los cuestionarios y pruebas miden las VD. Ver el artículo, pág. 111."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), en relación con las variables dependientes, el estudio es:",
+  "o": [
+   "univariado, porque solo se mide la eficacia del programa.",
+   "multivariado, porque se miden varias variables dependientes (conducta, habla y lenguaje).",
+   "factorial, porque hay varias variables dependientes."
+  ],
+  "a": 1,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Según el manual, el número de VD define si es univariado o multivariado: aquí se mide la conducta (SDQ, CBCL, asertividad) y el habla y el lenguaje (PLON-R, PPVT, ITPA, Registro Fonológico). «Factorial» se refiere a tener más de una VI. Ver el artículo, pág. 113-115."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), las puntuaciones del CBCL 1½-5, del SDQ y de la PLON-R son:",
+  "o": [
+   "medidas de las variables dependientes.",
+   "niveles de la variable independiente.",
+   "técnicas de control de variables extrañas."
+  ],
+  "a": 0,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Son los instrumentos con los que se operativizan las VD (conducta y lenguaje), medidos antes y después del programa. Ver el artículo, pág. 113-115."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), una de las hipótesis de investigación es:",
+  "o": [
+   "¿Mejora el programa de entrenamiento para padres la conducta de los niños?",
+   "Los niños cuyos padres participen en el programa, en comparación con los del grupo control, mostrarán una mejoría significativa en las pruebas de habla y lenguaje.",
+   "No habrá diferencias entre el grupo experimental y el grupo control tras el programa."
+  ],
+  "a": 1,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). La hipótesis de investigación es una predicción afirmativa (no una pregunta, que sería el problema, ni la hipótesis nula). En el artículo aparece al final de la Introducción, como recomienda el tema 11. Ver el artículo, pág. 110."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), el procedimiento de selección de los participantes fue un muestreo:",
+  "o": [
+   "probabilístico aleatorio simple.",
+   "no probabilístico (de conveniencia), en un único colegio de Granada.",
+   "estratificado por edad y sexo."
+  ],
+  "a": 1,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Se seleccionaron las familias de un único colegio que cumplían los criterios de inclusión; no hay selección al azar. Esto limita la validez externa. Ver el artículo, pág. 113."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), que los niños estuvieran recibiendo terapia del habla y/o del lenguaje en el colegio y tuvieran entre 3 años y 5 años y 11 meses cumple la función de:",
+  "o": [
+   "variable independiente.",
+   "criterio de inclusión en la muestra.",
+   "variable dependiente."
+  ],
+  "a": 1,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Son las condiciones que debían reunir los participantes para entrar en el estudio (apartado Participantes). Ver el artículo, pág. 113."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), los grupos se formaron según la disponibilidad de las familias para asistir a las sesiones. Esto supone principalmente una amenaza a la validez:",
+  "o": [
+   "interna, por selección diferencial de los grupos.",
+   "externa, por la interacción del tratamiento con el contexto.",
+   "de constructo, por la definición operativa de la VD."
+  ],
+  "a": 0,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Sin asignación aleatoria, los grupos pueden diferir de partida en variables relevantes; de hecho, en el GE había significativamente más padres con estudios universitarios (Z = −2.057; p = .04). Es la amenaza de selección (tema 3). Ver el artículo, pág. 115-116."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), el resultado de que en el grupo experimental hubiera significativamente más padres con estudios universitarios indica que:",
+  "o": [
+   "los grupos no eran equivalentes en una posible variable extraña.",
+   "la asignación a los grupos fue aleatoria.",
+   "se aplicó correctamente la técnica de equiparación."
+  ],
+  "a": 0,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Es una diferencia de partida entre grupos, propia de los diseños cuasiexperimentales con grupos no equivalentes. Podría explicar parte de la mejora del GE. Ver el artículo, pág. 116."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), la medida pretest se utiliza, entre otras cosas, para:",
+  "o": [
+   "formar los grupos experimental y control.",
+   "comprobar si los grupos eran equivalentes en las variables dependientes antes del programa.",
+   "seleccionar a los niños con problemas de conducta."
+  ],
+  "a": 1,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Se compararon las medidas pre de ambos grupos (t de Student y U de Mann-Whitney): no hubo diferencias en las escalas de conducta («características basales similares»), pero sí en la escala Forma de la PLON-R, donde el GC puntuaba mejor. Ver el artículo, pág. 116 y 120."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), que las evaluaciones de los niños las hiciera un autor previamente entrenado y distinto del que impartió las sesiones a los padres pretende controlar sobre todo:",
+  "o": [
+   "el efecto de las expectativas del investigador sobre las medidas.",
+   "la mortalidad experimental.",
+   "la maduración de los niños."
+  ],
+  "a": 0,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Separar al terapeuta del evaluador reduce el riesgo de que las expectativas de quien aplicó el programa sesguen la medida (amenaza a la validez de constructo, tema 3; efecto del experimentador, tema 4). Ver el artículo, pág. 115."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), en la evaluación postintervención se alteró la secuencia de las dos fases de pruebas de los niños. Con ello se pretendía controlar:",
+  "o": [
+   "el efecto de orden.",
+   "la selección diferencial.",
+   "la regresión a la media."
+  ],
+  "a": 0,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Los autores dicen que se alteró la secuencia «para eludir el efecto orden»: es una forma de contrabalanceo del orden de aplicación de las pruebas (tema 4). Ver el artículo, pág. 115."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), que los dos grupos mejoraran en comprensión auditiva del ITPA:",
+  "o": [
+   "demuestra que el programa es eficaz en esa variable.",
+   "impide atribuir esa mejora al programa y muestra la utilidad del grupo de control.",
+   "indica que los grupos no eran equivalentes antes del programa."
+  ],
+  "a": 1,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Si el GC, que no recibió el programa, también mejora, el cambio se debe a otras causas (los autores lo atribuyen a la terapia logopédica que recibían todos los niños, y también podría influir la maduración). El grupo de control permite descartar estas explicaciones alternativas. Ver el artículo, pág. 121 y 123."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), la mejora del grupo experimental en la escala Contenido de la PLON-R (Z = −2.371; p = .018; r = 0.54) indica:",
+  "o": [
+   "un cambio no significativo con un tamaño del efecto pequeño.",
+   "un cambio estadísticamente significativo con un tamaño del efecto grande.",
+   "una diferencia significativa entre los grupos en el pretest."
+  ],
+  "a": 1,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). p < .05 → significativo; según Cohen (1988), r > .50 es un efecto grande. Es la comparación pre-post del GE con la prueba de Wilcoxon. Ver el artículo, pág. 120-121."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), para comparar las medidas pre y post de un mismo grupo en variables que no cumplían los supuestos paramétricos se usó:",
+  "o": [
+   "la U de Mann-Whitney.",
+   "la prueba de los rangos con signo de Wilcoxon.",
+   "la t de Student para muestras independientes."
+  ],
+  "a": 1,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Wilcoxon compara dos medidas relacionadas (pre y post del mismo grupo); la U de Mann-Whitney compara dos grupos independientes (GE frente a GC en el post). Ver el artículo, pág. 117."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), el ANOVA mixto empleado incluye:",
+  "o": [
+   "un factor intersujetos (grupo) y un factor intrasujetos (momento pre-post).",
+   "dos factores intersujetos: grupo y sexo.",
+   "un único factor intrasujetos con cuatro niveles."
+  ],
+  "a": 0,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). El grupo (experimental o control) varía entre sujetos y el momento de medida (pre y post) dentro de los sujetos; la interacción momento × grupo indica si el cambio difiere entre grupos. Ver el artículo, pág. 117."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), las pruebas de Shapiro-Wilk y de Levene se utilizaron para:",
+  "o": [
+   "calcular el tamaño del efecto.",
+   "comprobar los supuestos de normalidad y homocedasticidad y decidir entre pruebas paramétricas y no paramétricas.",
+   "asignar a los participantes a los grupos."
+  ],
+  "a": 1,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Shapiro-Wilk contrasta la normalidad y Levene la homocedasticidad; según se cumplieran, se usaron pruebas paramétricas (t, ANOVA) o no paramétricas (U, Wilcoxon). Ver el artículo, pág. 116."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), según las conclusiones de los autores, los resultados:",
+  "o": [
+   "confirman las dos hipótesis por completo.",
+   "confirman la hipótesis sobre la conducta y solo parcialmente la del habla y el lenguaje.",
+   "no apoyan ninguna de las hipótesis."
+  ],
+  "a": 1,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). El GE mejoró su conducta frente al GC (primera hipótesis cumplida), pero en lenguaje el GC también mejoró en varias pruebas: la segunda hipótesis se cumple solo de forma parcial. Ver el artículo, pág. 124."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), el pequeño tamaño de la muestra (17 niños) afecta sobre todo a:",
+  "o": [
+   "la validez de conclusión estadística y la validez externa.",
+   "la ética de la investigación.",
+   "la fiabilidad de la PLON-R."
+  ],
+  "a": 0,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Con pocos participantes hay poca potencia estadística (validez de conclusión estadística) y es difícil generalizar los resultados (validez externa). Por eso el título dice «estudio preliminar» y los autores piden más estudios. Ver el artículo, pág. 107 y 124."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), que la conducta de los niños la valoraran sus propios padres (CBCL 1½-5, SDQ), que sabían si habían recibido el programa, puede suponer una amenaza a la validez:",
+  "o": [
+   "de constructo, por las expectativas de los participantes.",
+   "de conclusión estadística, por la baja potencia.",
+   "interna, por mortalidad experimental."
+  ],
+  "a": 0,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Los padres del GE, que esperan mejoras, pueden informar de más cambios de los que hay (expectativas o deseabilidad social): es una amenaza a la validez de constructo (tema 3). Ver el artículo, pág. 113-115."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), que los padres no tuvieran claro, en la Escala de Asertividad de Rathus, si debían responder sobre su propia conducta o la de sus hijos es un problema relacionado con:",
+  "o": [
+   "la medida de la variable dependiente (instrumento e instrucciones).",
+   "la manipulación de la variable independiente.",
+   "la selección de la muestra."
+  ],
+  "a": 0,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Los autores atribuyen la falta de resultados en asertividad a unas instrucciones poco claras del cuestionario: afecta a la definición operativa y la medida de la VD. Ver el artículo, pág. 122."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), la aprobación por la Comisión de Ética de la Universidad de Granada, la hoja informativa y el consentimiento informado de los padres indican que:",
+  "o": [
+   "se cumplen los estándares éticos exigibles en la investigación con personas.",
+   "no hacía falta consentimiento porque los participantes son menores.",
+   "el estudio es experimental."
+  ],
+  "a": 0,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). El consentimiento informado (aquí de los padres, por ser menores los niños) y la revisión por un comité de ética son estándares del código ético de la APA (tema 2). Ver el artículo, pág. 115."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), la encuesta de satisfacción solo la rellenaron los padres del grupo experimental. Por eso sus resultados:",
+  "o": [
+   "permiten comparar la eficacia del programa entre grupos.",
+   "informan de la percepción de cambio de los participantes, pero no permiten compararla con el grupo de control.",
+   "son la principal prueba de la eficacia del programa."
+  ],
+  "a": 1,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Sin datos del GC no hay comparación; además es una medida subjetiva (media de 40.40 sobre 59). Es información complementaria. Ver el artículo, pág. 122."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), la población a la que podrían generalizarse los resultados sería:",
+  "o": [
+   "la población infantil general.",
+   "niños de 3 a 5 años y 11 meses con dificultades del habla o del lenguaje que reciben logopedia escolar, y sus familias.",
+   "padres con estudios universitarios."
+  ],
+  "a": 1,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). La población de referencia la definen los criterios de inclusión; aun así, la muestra pequeña y de conveniencia limita la generalización. Ver el artículo, pág. 113."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), en el texto se cita «Petersen et al. (2013)». Esta cita indica que el trabajo lo firman:",
+  "o": [
+   "un autor.",
+   "dos autores.",
+   "tres o más autores."
+  ],
+  "a": 2,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). En el estilo APA 7.ª, «et al.» se usa desde la primera cita cuando hay tres o más autores (tema 11). Ver el artículo, pág. 109."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), los objetivos y las hipótesis del estudio aparecen:",
+  "o": [
+   "al final de la Introducción.",
+   "al principio del Método.",
+   "en la Discusión."
+  ],
+  "a": 0,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). Como recomienda el manual (tema 11), el objetivo general y las dos hipótesis se exponen al final de la Introducción, justo antes del Método. Ver el artículo, pág. 110."
+ },
+ {
+  "q": "En el estudio de la PEC (Puertas et al., 2019, programa de entrenamiento para padres), el resultado t(9) = 4.64; p = .001; d = 1.51 en la escala de comportamiento agresivo del grupo experimental indica:",
+  "o": [
+   "una reducción significativa con un tamaño del efecto grande.",
+   "una diferencia no significativa.",
+   "un tamaño del efecto pequeño."
+  ],
+  "a": 0,
+  "e": "**Simulación PEC 2026-27** (pregunta de práctica hecha sobre el artículo, imitando las preguntas «DISEÑO» de exámenes anteriores; no es una pregunta oficial). La media pasó de 14.60 a 10.40; p < .05 y d de Cohen > 0.80 (efecto grande). Los 9 grados de libertad corresponden a n − 1 = 10 − 1. Ver el artículo, pág. 117-118."
+ }
+];
