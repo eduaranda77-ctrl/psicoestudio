@@ -401,7 +401,7 @@ function mapa(view, s, t) {
 
 // ---------- resumen ----------
 // Texto propio: se escapa y luego **negrita** pasa a <b>.
-const md = s => esc(s).replace(/@\{(.+?)\}/g, '<span class="au">$1</span>').replace(/«([^«»]+?)»/g, '<q class="def">$1</q>').replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/__(.+?)__/g, '<em class="sec">$1</em>').replace(/_\{(.+?)\}/g, "<sub>$1</sub>").replace(/\^\{(.+?)\}/g, "<sup>$1</sup>");
+const md = s => esc(s).replace(/@\{(.+?)\}/g, '<span class="au">$1</span>').replace(/«([^«»]+?)»/g, '<q class="def">$1</q>').replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?![*\w])/g, "$1<i>$2</i>").replace(/__(.+?)__/g, '<em class="sec">$1</em>').replace(/_\{(.+?)\}/g, "<sub>$1</sub>").replace(/\^\{(.+?)\}/g, "<sup>$1</sup>");
 
 // ---------- niveles de color en los resúmenes ----------
 // Rojo (b) = clave: lo que aparece en «Lo esencial», «Para el examen» o en los conceptos de la sección.
