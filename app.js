@@ -8,7 +8,7 @@ const SUBJC = { psicobiologia: "#c2416b", motivacion: "#d9731a", investigacion: 
 const CARPETAS = [
   { id: "c1", n: "1º curso", sub: [
     { id: "c1q1", n: "1º cuatrimestre", a: [{ id: "investigacion", n: "Fundamentos de la investigación" }, { id: "datos", n: "Introducción al análisis de datos" }, { id: "motivacion", n: "Psicología de la motivación" }] },
-    { id: "c1q2", n: "2º cuatrimestre", a: [{ n: "Historia de la psicología" }, { n: "Psicología de la atención" }, { n: "Psicología de la emoción" }, { n: "Psicología del aprendizaje" }] },
+    { id: "c1q2", n: "2º cuatrimestre", a: [{ n: "Historia de la psicología", ap: "2025-26" }, { n: "Psicología de la atención" }, { n: "Psicología de la emoción", ap: "2025-26" }, { n: "Psicología del aprendizaje" }] },
     { id: "c1an", n: "Anuales", a: [{ id: "psicobiologia", n: "Fundamentos de Psicobiología" }, { n: "Psicología social" }] }
   ] },
   { id: "c2", n: "2º curso", sub: [
@@ -111,8 +111,8 @@ function tarjeta(s) {
 function carpetasHTML() {
   const puestas = new Set(CARPETAS.flatMap(c => c.sub.flatMap(q => q.a.map(x => x.id).filter(Boolean))));
   const otras = SUBJ.filter(s => !puestas.has(s.id));
-  const asig = x => { const s = x.id && SUBJ.find(y => y.id === x.id); return s ? tarjeta(s) : `<div class="vacia-asig">${esc(x.n)}<small>sin contenido todavía</small></div>`; };
-  const cuenta = l => { const n = l.filter(x => x.id && SUBJ.some(s => s.id === x.id)).length; return `${plural(l.length, "asignatura", "asignaturas")}${n ? ` · ${n} con temas` : ""}`; };
+  const asig = x => { const s = x.id && SUBJ.find(y => y.id === x.id); return s ? tarjeta(s) : x.ap ? aprobadaHTML(x) : `<div class="vacia-asig">${esc(x.n)}<small>sin contenido todavía</small></div>`; };
+  const cuenta = l => { const n = l.filter(x => x.id && SUBJ.some(s => s.id === x.id)).length, ap = l.filter(x => x.ap).length; return `${plural(l.length, "asignatura", "asignaturas")}${n ? ` · ${n} con temas` : ""}${ap ? ` · ${plural(ap, "aprobada", "aprobadas")}` : ""}`; };
   const carpeta = (id, nombre, info, cuerpo, nivel, porDefecto) => `
     <details class="fold f${nivel}" data-f="${id}"${abierta(id, porDefecto) ? " open" : ""}>
       <summary><span class="ico" aria-hidden="true"></span><span class="fn">${esc(nombre)}</span><span class="fi">${info}</span></summary>
@@ -123,6 +123,32 @@ function carpetasHTML() {
       1, tieneContenido(c))).join("")
     + (otras.length ? carpeta("otras", "Otras asignaturas", plural(otras.length, "asignatura", "asignaturas"), `<div class="subjects">${otras.map(tarjeta).join("")}</div>`, 1, true) : "");
 }
+// ---------- asignaturas ya aprobadas ----------
+// La nota no va en el código (el repositorio es público): sale de privado.js, que solo existe en la copia de Claude,
+// o de la que Edu escriba en su dispositivo.
+const calif = n => n >= 9 ? "Sobresaliente" : n >= 7 ? "Notable" : n >= 5 ? "Aprobado" : "Suspenso";
+const notaFinal = nombre => { const p = (window.NOTAS_FINALES || {})[nombre]; return p != null ? p : store.get("final:" + nombre, null); };
+function aprobadaHTML(x) {
+  const n = notaFinal(x.n);
+  return `<div class="aprobada" data-ap="${esc(x.n)}">
+    <span class="tick" aria-hidden="true">✓</span>
+    <span class="an"><b>${esc(x.n)}</b><small>Aprobada · curso ${esc(x.ap)}</small></span>
+    ${n != null ? `<span class="anota" title="Nota final"><small>${calif(n)}</small>${String(n).replace(".", ",")}</span>` : `<button class="tomap alt" data-apnota>Añadir mi nota</button>`}
+  </div>`;
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-apnota]"); if (!b) return;
+  const box = b.closest(".aprobada");
+  b.outerHTML = `<span class="apform"><input type="text" inputmode="decimal" placeholder="p. ej. 9,5" aria-label="Nota final"><button class="tomap" data-apok>Guardar</button></span>`;
+  box.querySelector("input").focus();
+});
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-apok]"); if (!b) return;
+  const box = b.closest(".aprobada"), v = parseFloat(String(box.querySelector("input").value).replace(",", "."));
+  if (!(v >= 0 && v <= 10)) { box.querySelector("input").focus(); return; }
+  store.set("final:" + box.dataset.ap, Math.round(v * 100) / 100);
+  box.outerHTML = aprobadaHTML({ n: box.dataset.ap, ap: box.querySelector("small").textContent.replace(/.*curso /, "") });
+});
 // Recuerda qué carpetas y asignaturas dejaste abiertas.
 document.addEventListener("toggle", e => {
   const d = e.target; if (!(d instanceof HTMLDetailsElement) || !d.dataset.f) return;
