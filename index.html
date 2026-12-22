@@ -263,6 +263,9 @@ mark.hit.cur{background:#ff9f1c;outline:2px solid #ff9f1c}
 .epist{list-style:none;padding:0;margin:6px 0}.epist li{margin:4px 0;padding:8px 12px;border-radius:10px;background:light-dark(#fff7dc,#33290f)}
 .esol{margin-top:8px;padding:10px 14px;border-radius:12px;background:var(--soft)}.esol ol{margin:0;padding-inline-start:22px}.esol li{margin:4px 0}.eprog{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 header .htxt{min-width:0;flex:1}
+header .tema[hidden]{display:none}
+header #audio.on{background:#f0a020}
+header #audio.abierto{outline:2px solid #fff}
 header .tema{flex:none;background:rgba(255,255,255,.14);border:0;border-radius:12px;width:44px;height:44px;font-size:22px;line-height:1;cursor:pointer}
 /* --- resúmenes: niveles de color, bloques y columna derecha --- */
 .res p{font-size:17px;line-height:1.7;color:light-dark(#1b2333,#e6edf5)}
@@ -300,6 +303,7 @@ header .tema{flex:none;background:rgba(255,255,255,.14);border:0;border-radius:1
   .rs>.rfoot{grid-column:1/-1}
   .rs .rmain{grid-column:1;grid-row:1}.rs .rlat{grid-column:2;grid-row:1;position:sticky;top:calc(var(--hh,82px) + 70px);margin:0}
 }
+.lector[hidden]{display:none}
 .lector{position:fixed;left:50%;transform:translateX(-50%);bottom:max(12px,env(safe-area-inset-bottom));z-index:60;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;width:min(560px,calc(100vw - 16px));box-sizing:border-box;padding:8px;border-radius:16px;background:light-dark(#fff,#1b2433);border:1px solid var(--line);box-shadow:0 6px 24px rgba(0,0,0,.22)}
 .lector button{font:inherit;font-size:18px;min-width:44px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--soft);color:inherit;cursor:pointer}
 .lector .lbig{font-weight:800;padding:0 16px;background:var(--brand2);color:#fff;border:0}
@@ -317,6 +321,7 @@ header .tema{flex:none;background:rgba(255,255,255,.14);border:0;border-radius:1
   <button class="back" id="back" aria-label="Volver">←</button>
   <img class="logo" src="icons/icon-192.png" alt="" width="54" height="54">
   <div class="htxt"><h1>Psicoestudio</h1><div class="crumb" id="crumb">Mapas, líneas de tiempo y resúmenes</div></div>
+  <button class="tema" id="audio" aria-label="Escuchar el resumen" aria-expanded="false" hidden>🎧</button>
   <button class="tema" id="tema" aria-label="Cambiar modo claro u oscuro">🌗</button>
 </header>
 <main id="app"><p>Cargando…</p></main>

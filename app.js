@@ -522,7 +522,11 @@ function lector(view, clave) {
       <label>Velocidad <select id="lvel">${[0.8, 0.9, 1, 1.1, 1.2, 1.35, 1.5].map(v => `<option value="${v}">${String(v).replace(".", ",")}×</option>`).join("")}</select></label>
       <p class="lnota">Mantiene la pantalla encendida mientras lee: baja el brillo y bloquea los toques si lo llevas en el bolsillo.</p>
     </div>`;
+  bar.hidden = true;
   document.body.appendChild(bar);
+  const btn = document.getElementById("audio");
+  btn.hidden = false; btn.setAttribute("aria-expanded", "false"); btn.classList.remove("abierto", "on");
+  btn.onclick = () => { bar.hidden = !bar.hidden; btn.setAttribute("aria-expanded", String(!bar.hidden)); btn.classList.toggle("abierto", !bar.hidden); };
   const $ = id => bar.querySelector(id), play = $("#lplay"), lvoz = $("#lvoz"), lvel = $("#lvel"), lsec = $("#lsec");
   const pos = store.get("lee:" + clave, 0);
   let i = Math.min(pos, unidades.length - 1), k = 0, on = false, wake = null, gen = 0;
@@ -554,8 +558,8 @@ function lector(view, clave) {
     u.onerror = e => { if (g !== gen || e.error === "interrupted" || e.error === "canceled") return; k++; habla1(); };
     ss.speak(u);
   };
-  const empezar = () => { gen++; ss.cancel(); on = true; play.textContent = "⏸ Pausa"; pantalla(true); habla1(); };
-  const parar = () => { gen++; on = false; ss.cancel(); play.textContent = "▶️ Seguir"; pantalla(false); };
+  const empezar = () => { gen++; ss.cancel(); on = true; btn.classList.add("on"); play.textContent = "⏸ Pausa"; pantalla(true); habla1(); };
+  const parar = () => { gen++; on = false; btn.classList.remove("on"); ss.cancel(); play.textContent = "▶️ Seguir"; pantalla(false); };
   const salta = d => { i = Math.max(0, Math.min(unidades.length - 1, i + d)); k = 0; marca(); if (on) empezar(); else { unidades[i].el.scrollIntoView({ block: "center", behavior: "smooth" }); store.set("lee:" + clave, i); } };
   play.onclick = () => on ? parar() : empezar();
   $("#lprev").onclick = () => salta(-1);
@@ -567,7 +571,7 @@ function lector(view, clave) {
   lsec.onchange = () => { i = unidades.findIndex(u => u.sec === +lsec.value); k = 0; marca(); if (on) empezar(); else { unidades[i].el.scrollIntoView({ block: "center", behavior: "smooth" }); store.set("lee:" + clave, i); } };
   document.addEventListener("visibilitychange", () => { if (on && document.visibilityState === "visible") pantalla(true); });
   if (i > 0) play.textContent = "▶️ Seguir";
-  lectorParar = () => { gen++; on = false; ss.cancel(); pantalla(false); bar.remove(); lectorParar = null; };
+  lectorParar = () => { gen++; on = false; ss.cancel(); pantalla(false); bar.remove(); btn.hidden = true; btn.onclick = null; lectorParar = null; };
 }
 
 // ---------- buscador de palabras dentro del resumen ----------
