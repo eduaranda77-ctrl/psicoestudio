@@ -1,4 +1,4 @@
-// Resúmenes de Fundamentos de Investigación, redactados a partir del manual (Quintanilla et al., 2.ª ed., 2020),
+// Resúmenes de Fundamentos de Investigación, redactados con el manual como base (Quintanilla et al., 2.ª ed., 2020),
 // los apuntes de Nessa T. (2021/22) y las preguntas de exámenes oficiales (2017-2026).
 // Norma: cubrir TODOS los conocimientos mínimos del tema y todos los datos que han salido en exámenes oficiales (definiciones literales, autores, fechas, ejemplos).
 // Clave: "<asignatura>-<tema>". Cada sección: h (título que dice la idea), m (rama del mapa mental), p (párrafos), k (términos clave), ojo (aviso), ref (enlaces a las imágenes de los apuntes NESA en OneDrive).
@@ -169,10 +169,22 @@ window.RESUMENES["investigacion-2"] = {
         "En Psicología se usa el método científico para obtener conocimientos **objetivos, válidos y fiables**. El tema se centra en las fases de la investigación **cuantitativa** siguiendo el método **hipotético-deductivo**, y en conceptos clave como hipótesis, variables, muestra y contraste de hipótesis.",
         "Toda investigación es un **proceso de toma de decisiones**: cuál es el problema, qué esperamos encontrar, qué hipótesis ponemos a prueba, qué instrumentos usamos, quiénes forman la muestra, cómo se seleccionan y qué análisis haremos.",
         "Las fases prefijadas son: **1)** constatación de la existencia de un **problema**; **2)** planteamiento de la **hipótesis**; **3)** **definición operativa** de los conceptos (variables) de la hipótesis; **4)** elección de la mejor **estrategia metodológica** para contrastarla; **5)** **análisis** de los datos; **6)** **interpretación** y extracción de conclusiones; **7)** **difusión** de los hallazgos mediante el **informe de investigación**.",
-        "Todas las fases están **interrelacionadas** y se admite cierta **flexibilidad**. Tras recoger los datos es imprescindible contrastarlos con los conocimientos teóricos vigentes (carácter **contrastable-refutable** del método científico). Las normas éticas se apoyan en la razón **riesgo/beneficio**."
+        "Todas las fases están **interrelacionadas** y se admite cierta **flexibilidad**. Tras recoger los datos es imprescindible contrastarlos con los conocimientos teóricos vigentes (carácter **contrastable-refutable** del método científico). Las normas éticas se apoyan en la razón **riesgo/beneficio**.",
+        "Según el manual, el problema de la fase 1 es uno que **por el momento no tiene solución o esta se desconoce**, y la hipótesis es una **posible explicación** de ese problema. El proceso sigue un orden lógico, pero su rigidez es **solo parcial**: las fases forman un ciclo (la **circularidad** de la Figura 1.1 del tema 1). La **comparación teoría-hechos** es lo que hace avanzar el conocimiento y refleja el carácter **contrastable o refutable** de la ciencia.",
+        "Las ciencias que estudian seres vivos se guían por **códigos éticos**, que además regulan la **integridad profesional** de los investigadores: aproximarse a la **excelencia científica** sin descuidar los valores éticos."
       ],
-      k: ["método hipotético-deductivo", "fases interrelacionadas", "toma de decisiones", "razón riesgo/beneficio"],
-      ref: [{ t: "Apuntes NESA, Tema 2, págs. 11-12: las fases de la investigación", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }]
+      k: [
+        "método hipotético-deductivo",
+        "fases interrelacionadas",
+        "toma de decisiones",
+        "razón riesgo/beneficio"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 2, págs. 11-12: las fases de la investigación",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        }
+      ]
     },
     {
       h: "Fase 1: el problema nace de una pregunta y de la revisión bibliográfica",
@@ -181,9 +193,20 @@ window.RESUMENES["investigacion-2"] = {
         "El **problema de investigación** es cualquier pregunta que surge en torno a un tema y es el **origen** de toda investigación. Suele venir de **investigaciones previas** y de la **experiencia** de los investigadores: de ahí la importancia de la **revisión bibliográfica**, como fuente de preguntas y como soporte teórico (en sep. 2023 cayó: lo primordial al concretar el problema es **realizar una revisión bibliográfica**).",
         "Tipos de preguntas: **de existencia** (¿los recién nacidos identifican rostros?), **de descripción y clasificación** (¿cómo es la percepción subliminal?), **de composición** (¿qué factores forman la personalidad?), **de relación** (¿hay asociación entre velocidad perceptiva e inteligencia?), **descriptivo-comparativas** (¿los estudiantes de ciencias sanitarias son más empáticos que…?) y **de causalidad** (¿el cannabis diario provoca fallos de memoria?).",
         "Las relaciones entre variables pueden ser **de covariación (asociación)** —ninguna se identifica como causa; solo constatamos cómo se relacionan; correlación **positiva** (en el mismo sentido) o **negativa** (en sentido inverso)— o **causales** (una causa los cambios de la otra; exige los requisitos de causalidad del tema 1). La metodología **manipulativa** permite relaciones causales; la **no manipulativa**, de covariación. Si hay covariación solo podemos concluir que **existe una relación** entre las variables (sep. 2025).",
-        "Un buen problema es **relevante** para la disciplina, **viable** (acceso a la muestra, medios) y **prolífico** (capaz de generar nuevos interrogantes: criterio de **proliferación**)."
+        "Un buen problema es **relevante** para la disciplina, **viable** (acceso a la muestra, medios) y **prolífico** (capaz de generar nuevos interrogantes: criterio de **proliferación**).",
+        "El manual toma los tipos de preguntas de **Meltzoff (2000)**: «**distintos tipos de preguntas requieren aproximaciones distintas para buscar respuestas**». Más ejemplos del manual: de descripción, «¿hay diversos grados de percepción subliminal?»; de composición, «¿cuáles son los componentes de la percepción de rostros?»; de relación, «¿se relaciona la valoración de los recursos de la biblioteca con el número de libros en préstamo?»; descriptivo-comparativa, «¿la velocidad de procesamiento de imágenes digitales es mayor en los jóvenes que en los ancianos?»; de causalidad, «¿el aumento de horas de sueño produce aumento de peso?». Los problemas se suelen formular **en términos interrogativos**.",
+        "Ejemplo de covariación del manual: **«a mayor estatura, mayor tamaño del pie»** (correlación **positiva**): no podemos decir que una cause la otra, solo que covarían. Ejemplo de problema: «¿las **técnicas de relajación** mejoran los resultados de un programa de **pérdida de peso**?».",
+        "Un problema arranca la investigación cuando, **tras una revisión bibliográfica exhaustiva**, constatamos que **no tiene respuesta**; al terminar, sus resultados pasan a formar parte del conocimiento del área y fundamentan nuevas investigaciones. La investigación no termina con la respuesta: la ciencia avanza en la medida en que surgen **nuevas preguntas**."
       ],
-      k: ["revisión bibliográfica", "pregunta de investigación", "covariación positiva/negativa", "relación causal", "viabilidad", "proliferación"]
+      k: [
+        "revisión bibliográfica",
+        "pregunta de investigación",
+        "covariación positiva/negativa",
+        "relación causal",
+        "viabilidad",
+        "proliferación",
+        "Meltzoff 2000"
+      ]
     },
     {
       h: "Fase 2: el objetivo es describir o explicar; la hipótesis predice el resultado",
@@ -194,10 +217,27 @@ window.RESUMENES["investigacion-2"] = {
         "**Explicativo (o confirmatorio)**: establecer qué variables contribuyen a la aparición del fenómeno. Solo las estrategias **manipulativas** permiten asegurar causas y efectos; con no manipulativas también se puede buscar explicar, pero sin establecer causalidad. Considera relaciones **causales o de covariación**, siempre con **contraste de hipótesis** (estadística **inferencial**). Ejemplo: si una nueva intervención reduce más el estrés percibido que la clásica.",
         "La **hipótesis** es una **predicción** sobre los resultados concretos que esperamos: nuestra respuesta posible a la pregunta, que detalla la **relación entre las variables**. **No todas las investigaciones plantean hipótesis**: los estudios **descriptivos o exploratorios** no suelen formularlas (sep. 2022: las hipótesis pueden estar ausentes en los estudios **exploratorios**); siempre que el objetivo es **explicativo** (covariación o causalidad) sí se plantean.",
         "La hipótesis determina el **procedimiento** (p. ej., trabajar con dos grupos), el **instrumento** (medir el grado de estrés o solo si lo padecen) y el **análisis estadístico** (comparar medias o porcentajes).",
-        "Para el contraste se reformula como **hipótesis estadística**, que engloba dos hipótesis **mutuamente excluyentes** (rechazar una supone aceptar la otra): **hipótesis nula (H0)**: afirmación sobre la **no existencia de relación** entre variables o que, de existir, se debería **solo al azar**; se asume verdadera hasta que se demuestre lo contrario (ej.: los dos grupos reducirán **de igual forma** el estrés). **Hipótesis alternativa (H1)**: se identifica con la **hipótesis de investigación** o de trabajo: existe relación significativa (reducirán **en mayor medida**)."
+        "Para el contraste se reformula como **hipótesis estadística**, que engloba dos hipótesis **mutuamente excluyentes** (rechazar una supone aceptar la otra): **hipótesis nula (H0)**: afirmación sobre la **no existencia de relación** entre variables o que, de existir, se debería **solo al azar**; se asume verdadera hasta que se demuestre lo contrario (ej.: los dos grupos reducirán **de igual forma** el estrés). **Hipótesis alternativa (H1)**: se identifica con la **hipótesis de investigación** o de trabajo: existe relación significativa (reducirán **en mayor medida**).",
+        "El manual matiza que descriptivo y explicativo son **partes de un mismo continuo** con una línea divisoria **fina e imprecisa**: una misma investigación puede ser **descriptiva y explicativa a la vez** (Cuadro 2.1).",
+        "La hipótesis se fundamenta en las **evidencias previas** de la revisión bibliográfica (estudios aplicados y teorías): parte de un conocimiento significativo del área y del **entramado conceptual** (**Chalmers, 2010**). La H0 se asume verdadera **hasta que la prueba estadística aplicada a los datos indique lo contrario**; la H1 se identifica **normalmente** con la hipótesis de investigación porque solemos investigar la **existencia** de relaciones."
       ],
-      k: ["descriptivo/exploratorio", "explicativo/confirmatorio", "hipótesis", "H0 hipótesis nula", "H1 hipótesis alternativa", "mutuamente excluyentes"],
-      ojo: "H0 = «no hay diferencias / no hay relación» (o se debe al azar). En el fármaco de ene. 2025: H0 = no existen diferencias significativas entre los grupos."
+      k: [
+        "descriptivo/exploratorio",
+        "explicativo/confirmatorio",
+        "hipótesis",
+        "H0 hipótesis nula",
+        "H1 hipótesis alternativa",
+        "mutuamente excluyentes",
+        "Chalmers 2010",
+        "continuo descriptivo-explicativo"
+      ],
+      ojo: "H0 = «no hay diferencias / no hay relación» (o se debe al azar). En el fármaco de ene. 2025: H0 = no existen diferencias significativas entre los grupos.",
+      ref: [
+        {
+          t: "Manual, Cuadro 2.1, pág. 57 del PDF: objetivos descriptivo y explicativo",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
     },
     {
       h: "Fase 3: operativizar las variables y saber en qué escala se miden",
@@ -208,14 +248,48 @@ window.RESUMENES["investigacion-2"] = {
         "**1) Nominal**: números asignados arbitrariamente a categorías, con valor solo **simbólico**; única relación **igualdad-desigualdad** (estado civil: soltera = 1, casada = 2…). **2) Ordinal**: además **ordena** (mayor/menor que) pero sin precisar distancias (estadios I-V de Parkinson de **Hoehn y Yahr**). **3) Intervalo**: unidad de medida **común y constante**, permite establecer **distancias**; el **cero no es absoluto** (de 20 a 40 hay lo mismo que de 40 a 60, pero 40 no es «el doble» de ansiedad). **4) Razón**: igualdad, orden, suma, resta, multiplicación y división; la más precisa porque el **cero es absoluto** = ausencia de la característica (0 pacientes citados; 20 pacientes son el doble que 10).",
         "Según el nivel de medida, las variables son: **cualitativas** (nominal; **dicotómicas** —fumador/no— o **politómicas** —estado civil—), **cuasicuantitativas** (ordinal; valores no numéricos con ordenación natural) y **cuantitativas** (intervalo y razón; **discretas** —nº de hijos— o **continuas** —peso—). Una cuantitativa puede convertirse en dicotómica o politómica si se usa para clasificar (altos, medios, bajos).",
         "Según su **papel en la investigación**: **VD**: la que se mide para ver si cambia por la VI; en estrategias manipulativas se llama **consecuente, efecto o resultado (output)**; en no manipulativas, **criterio o pronóstico**. **VI**: la causante de los cambios; puede ser **activa o manipulada** (la manipula el investigador: dosis de un fármaco; también **antecedente, causa o factor**) o **asignada o de selección de valores** (también **predictora**): características **preexistentes** de los participantes, usadas cuando por razones éticas no se puede manipular; suelen ser **organísmicas** (edad, sexo…) u otras (estudios, nacionalidad). Ej.: estrés alto (bomberos, ejecutivos) vs bajo (bibliotecarios) y colon irritable. **VE (extraña)**: no es objeto de estudio pero puede afectar a los resultados; hay que **controlarla**; más VE sin controlar = resultados **menos concluyentes**. **Cualquier variable puede desempeñar cualquier papel**, según su función en el estudio.",
-        "**Terceras variables** en la relación VI-VD: **efecto espurio o de confusión**: una tercera variable explica la relación; si al controlarla **desaparece**, es **espurio total**; si solo la **debilita**, **espurio parcial** (soledad – salud mental – edad de fallecimiento). **Variable mediadora**: explica el **mecanismo** por el que la VI influye en la VD (efecto total o parcialmente **indirecto**): conflicto familiar → **autoestima** → consumo de drogas. **Variable moderadora**: según el valor que tome altera la **magnitud y/o el signo** de la relación VI-VD; también se llama **efecto de interacción** (horas de estudio → nota, moderada por el **CI**); se estudia, p. ej., para saber por qué un programa funciona mejor en unos subgrupos que en otros."
+        "**Terceras variables** en la relación VI-VD: **efecto espurio o de confusión**: una tercera variable explica la relación; si al controlarla **desaparece**, es **espurio total**; si solo la **debilita**, **espurio parcial** (soledad – salud mental – edad de fallecimiento). **Variable mediadora**: explica el **mecanismo** por el que la VI influye en la VD (efecto total o parcialmente **indirecto**): conflicto familiar → **autoestima** → consumo de drogas. **Variable moderadora**: según el valor que tome altera la **magnitud y/o el signo** de la relación VI-VD; también se llama **efecto de interacción** (horas de estudio → nota, moderada por el **CI**); se estudia, p. ej., para saber por qué un programa funciona mejor en unos subgrupos que en otros.",
+        "Para operativizar la ansiedad, el manual cita opciones: una **escala o cuestionario validado**, la **tasa cardiaca**, la **dilatación pupilar** o el **nivel de adrenalina** en sangre. En la escala de intervalo el cero no es absoluto: es un **«origen arbitrario»** (un 0 en el **STAI** no es ausencia total de ansiedad). En la de razón hay **origen absoluto** y distancias iguales, por eso se puede sumar, restar, multiplicar y dividir. Ejemplo de cuasicuantitativa: satisfacción «5-excelente… 1-pésimo».",
+        "Ejemplo de **variable extraña** del manual: en la risoterapia, quizá el tratamiento no funcione y la mejora se deba a que el paciente se siente **más motivado** por participar en una actividad. Que una variable sea VD, VI o VE **no es algo intrínseco** de ella: casi todas pueden desempeñar cualquier papel.",
+        "Efecto **espurio**: la tercera variable se relaciona **tanto con la VI como con la VD**; puede verse como una **variable extraña** que nos hace interpretar mal la relación. En el ejemplo de la soledad y la edad de fallecimiento, la tercera variable son los **hábitos saludables** (físicos y mentales). **Mediadora y moderadora** comparten la capacidad de modificar la relación VI-VD, pero **no son términos intercambiables**: la mediadora es un **mecanismo** (la VI actúa **a través** de ella) y la moderadora **condiciona** la relación según su valor."
       ],
-      k: ["operativizar", "Stevens 1946", "nominal", "ordinal", "intervalo", "razón (cero absoluto)", "VD criterio", "VI activa / asignada", "predictora", "variable extraña", "espuria total/parcial", "mediadora", "moderadora"],
+      k: [
+        "operativizar",
+        "Stevens 1946",
+        "nominal",
+        "ordinal",
+        "intervalo",
+        "razón (cero absoluto)",
+        "VD criterio",
+        "VI activa / asignada",
+        "predictora",
+        "variable extraña",
+        "espuria total/parcial",
+        "mediadora",
+        "moderadora"
+      ],
       ojo: "Clásicos de examen: haber vivido una experiencia traumática (no se manipula) = variable **predictora** o asignada (feb. 2025); una variable que cambia la fuerza o el signo de la relación según su valor = **moderadora** (ene. 2026); ejercicio y salud mental que covarían por una tercera variable = **correlación espuria** (ene. 2025).",
       ref: [
-        { t: "Apuntes NESA, Tema 2, pág. 15: escalas de medida de Stevens", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" },
-        { t: "Apuntes NESA, Tema 2, pág. 16: tabla de tipos de variables y nivel de medida", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" },
-        { t: "Apuntes NESA, Tema 2, págs. 17-18: variables espurias, mediadoras y moderadoras", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }
+        {
+          t: "Apuntes NESA, Tema 2, pág. 15: escalas de medida de Stevens",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Apuntes NESA, Tema 2, pág. 16: tabla de tipos de variables y nivel de medida",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Apuntes NESA, Tema 2, págs. 17-18: variables espurias, mediadoras y moderadoras",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadros 2.2 y 2.3, págs. 60-62 del PDF: escalas de medida y tipos de variables",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Figuras 2.1, 2.2 y 2.3, págs. 65-67 del PDF: efecto espurio, mediación y moderación",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
       ]
     },
     {
@@ -227,11 +301,36 @@ window.RESUMENES["investigacion-2"] = {
         "El objetivo de la muestra es **hacer inferencias** sobre la población. Condiciones ideales: **1) representativa** (si no, **sesgada**); **2) tamaño suficientemente grande** (según precisión, margen de error, variabilidad, tamaño de la población; mayor aún si habrá **abandonos** en estudios longitudinales); **3) aleatoria** (requiere muestreo **probabilístico**).",
         "**Muestreo probabilístico**: todos los elementos tienen una **probabilidad conocida** de ser seleccionados. **Aleatorio simple (m.a.s.)**: al azar, misma probabilidad para todos, cuando hay **listados** de toda la población. **Aleatorio estratificado**: cuando la característica no se distribuye homogéneamente pero hay **estratos** homogéneos, **exhaustivos y mutuamente excluyentes**; en cada estrato se hace un m.a.s. La **afijación** es la regla de reparto: **simple** (mismo número por estrato), **proporcional** (según el **peso** del estrato en la población: 10 % zurdos, 90 % diestros) y **óptima** (tiene en cuenta **dos factores**: la **proporción** y el grado de **homogeneidad-heterogeneidad** de cada estrato; se toman más de los estratos más heterogéneos; exige conocer antes esa variabilidad). **Por conglomerados**: se parte de grupos naturales ya formados (clases, equipos); los elementos de la muestra son conglomerados. Estas técnicas son **monoetápicas**; las **polietápicas** combinan sucesivamente varios muestreos probabilísticos.",
         "**Muestreo no probabilístico**: se **desconoce** la probabilidad de cada elemento; se usa cuando no se conoce el total de la población, es inaccesible o se mueve. Sus resultados **no pueden generalizarse** a la población. **Por cuotas**: cuando la estratificación aleatoria no es posible; se basa en conocer bien los estratos, pero la selección **no es aleatoria**. **Intencional, opinático, teórico o de juicio experto**: el investigador elige con un propósito (casos atípicos). **Incidental, casual, subjetivo o de conveniencia**: los más accesibles (voluntarios, personas que salen del metro). **Bola de nieve o en cadena**: para poblaciones **de difícil localización** (personas sin hogar, bandas); los primeros participantes traen a otros.",
-        "**c) Instrumentos y procedimiento** (**Hernández et al., 2007**): elegir o elaborar instrumentos **válidos y fiables**, estandarizados o **ad hoc**, informando siempre de su calidad métrica; la escala de la variable condiciona el análisis. El **procedimiento** fija las condiciones, el momento y el lugar de la recogida de datos."
+        "**c) Instrumentos y procedimiento** (**Hernández et al., 2007**): elegir o elaborar instrumentos **válidos y fiables**, estandarizados o **ad hoc**, informando siempre de su calidad métrica; la escala de la variable condiciona el análisis. El **procedimiento** fija las condiciones, el momento y el lugar de la recogida de datos.",
+        "Tamaño: si la población es **homogénea**, basta una muestra **menor**; si es **heterogénea**, hay que **aumentarla** para que sea representativa. Las técnicas probabilísticas aumentan la probabilidad de representatividad, pero también influyen la **estructura** y el **tamaño** de la muestra.",
+        "Ejemplos del manual: **conglomerados**, elegir al azar **escuelas** y medir la salud de **todos** sus alumnos. **Polietápico**: elegir al azar **clubes** de rugby de una federación (conglomerados), en cada club dos equipos por categoría de edad (**estratificado con afijación simple**) y en cada equipo jugadores al azar (**aleatorio simple**). **Cuotas**: se parece al estratificado pero **sin azar**; hay que saber qué **proporción** de la población tiene la característica (sexo, edad…) y fijar cuotas por grupos, y la selección final la decide el **juicio del investigador**."
       ],
-      k: ["población", "muestra", "unidad muestral", "representativa", "aleatorio simple", "estratificado", "afijación simple/proporcional/óptima", "conglomerados", "polietápico", "cuotas", "intencional", "incidental", "bola de nieve"],
+      k: [
+        "población",
+        "muestra",
+        "unidad muestral",
+        "representativa",
+        "aleatorio simple",
+        "estratificado",
+        "afijación simple/proporcional/óptima",
+        "conglomerados",
+        "polietápico",
+        "cuotas",
+        "intencional",
+        "incidental",
+        "bola de nieve"
+      ],
       ojo: "Lo más preguntado del tema: **afijación óptima** = proporción + heterogeneidad del estrato (feb. 2022, feb. 2023, feb. 2026); **proporcional** = azar con la restricción del peso de cada estrato (ene. 2023, feb. 2025); **cuotas** es NO probabilístico (sep. 2022, feb. 2026); población oculta o difícil de encontrar = **bola de nieve** (feb. 2024).",
-      ref: [{ t: "Apuntes NESA, Tema 2, págs. 18-20: técnicas de muestreo", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }]
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 2, págs. 18-20: técnicas de muestreo",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadro 2.4, pág. 74 del PDF: clasificación de los tipos de muestreo",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
     },
     {
       h: "Fases 5-7: analizar, interpretar y comunicar",
@@ -241,9 +340,27 @@ window.RESUMENES["investigacion-2"] = {
         "La prueba estadística concreta depende de **tres cosas** (ene. 2022): **a)** el **nivel de medida** de las variables; **b)** el **diseño** (número de VI, mismos o distintos grupos…); **c)** las **características de los datos** (distribución, dispersión): si cumplen los requisitos, análisis **paramétrico**; si no, **no paramétrico**.",
         "**Contraste de hipótesis**: comprobar si las predicciones son congruentes con los datos. Se obtiene el **valor del estadístico** y su **probabilidad asociada (p)**. El **nivel de significación o de riesgo (α)** suele ser **0,05 o 0,01** (confianza del 95 % o 99 %). Regla: si **p > α** se **mantiene H0** (no hay asociación significativa); si **p ≤ α** se **rechaza H0** (sí hay asociación). Como la significación es una convención criticada, se recomienda informar del **tamaño del efecto**: la **magnitud** del efecto o **fuerza de la asociación** entre variables.",
         "**Fase 6. Interpretación**: relacionar los resultados con la teoría y con la **hipótesis** de partida (**discusión**), pensar en implicaciones, utilidad, alcance y **limitaciones**, lo que puede llevar a nuevas investigaciones. Las conclusiones no se presentan como algo terminado y probado, sino **sujeto a cambios**.",
-        "**Fase 7. Comunicación**: difundir las conclusiones mediante el **informe de investigación**, cuya estructura es **paralela** a los pasos del método hipotético-deductivo."
+        "**Fase 7. Comunicación**: difundir las conclusiones mediante el **informe de investigación**, cuya estructura es **paralela** a los pasos del método hipotético-deductivo.",
+        "Cuadro 2.5 del manual: **p = .22 > .05 → mantener H0 y rechazar H1**; **p = .03 < .05 → rechazar H0 y aceptar H1**. Las hipótesis **no se pueden confirmar de forma definitiva**: solo se ponen a prueba y su aceptación es **temporal** (hasta que aparezca evidencia contraria) y con un **error asumido** (nivel de confianza 1 − α). Los análisis son una **herramienta**, no un fin: no hay que hacer **más análisis de los necesarios**.",
+        "Varios estudios (**Camerer et al., 2018; Cohen, 1994; Ioannidis, 2005; Kitchener et al., 2019**) atribuyen buena parte del problema de **no replicar** resultados al mal uso o la mala interpretación del contraste de hipótesis. Ejemplo de **tamaño del efecto**: dos programas de inglés significativos, uno sube la media de **4,3 a 5,2** y otro de **4,1 a 7,3**: el segundo tendrá un tamaño del efecto **mayor**.",
+        "El conocimiento científico es **modificable**: es válido hasta que aparezcan datos opuestos. Y sin difusión el esfuerzo no tendría sentido (ejemplo del manual: ¿de qué habría servido descubrir la **anestesia** sin compartirlo?). La estructura del informe se ve en el **tema 11**."
       ],
-      k: ["estadística descriptiva/inferencial", "paramétrico / no paramétrico", "valor p", "nivel de significación α", "p ≤ α rechazo H0", "tamaño del efecto", "discusión", "informe"]
+      k: [
+        "estadística descriptiva/inferencial",
+        "paramétrico / no paramétrico",
+        "valor p",
+        "nivel de significación α",
+        "p ≤ α rechazo H0",
+        "tamaño del efecto",
+        "discusión",
+        "informe"
+      ],
+      ref: [
+        {
+          t: "Manual, Cuadro 2.5, pág. 78 del PDF: decisiones sobre la H0",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
     },
     {
       h: "Ética: proteger a los participantes y ser honesto al publicar",
@@ -258,11 +375,46 @@ window.RESUMENES["investigacion-2"] = {
         "**3) Engaño**: solo si está **justificado** por su valor científico, educativo o aplicado y no hay alternativa; nunca si se espera **dolor físico o angustia emocional grave** (experimento de obediencia de **Milgram, 1963**, que hoy no se aprobaría). Con grupos control sin tratamiento, garantizar que **todos se beneficien** del programa al final.",
         "**4) Entrevista de salida (debriefing)**: eliminar efectos negativos a corto y largo plazo y dar un contacto; imprescindible si hubo **engaño** o conducta «reprobable». Ofrecer **lo antes posible** información sobre naturaleza, resultados y conclusiones (ene. 2023), corregir ideas erróneas y minimizar cualquier daño (p. ej., facilitar terapia).",
         "**Animales**: supervisión por psicólogos capacitados, personal instruido, minimizar malestar y dolor, procedimientos dolorosos solo **sin alternativa**, cirugía con **anestesia**, muerte rápida y sin dolor.",
-        "**Publicación**: no **fabricar datos**; corregir errores publicados (**fe de erratas**). **Valero (2018)**: la presión por publicar lleva a atajos. **Prácticas cuestionables de investigación (PCI)**: aumentar la muestra hasta lograr significación, eliminar participantes, interpretar sesgadamente; se asocian a la **baja replicabilidad**. Hay que **compartir los datos** para su verificación (y usarlos solo para eso salvo acuerdo escrito). Estrategias: **repositorios** de datos y **fomentar estudios de replicación** para evitar el **sesgo de publicación** (publicar solo resultados positivos) (sep. 2026). **Plagio**: citar fuentes, autor y fecha, y **entrecomillar** las citas literales (feb. 2024). **Publicación duplicada**: presentar como nuevo lo ya publicado; con el propio trabajo se llama **autoplagio**."
+        "**Publicación**: no **fabricar datos**; corregir errores publicados (**fe de erratas**). **Valero (2018)**: la presión por publicar lleva a atajos. **Prácticas cuestionables de investigación (PCI)**: aumentar la muestra hasta lograr significación, eliminar participantes, interpretar sesgadamente; se asocian a la **baja replicabilidad**. Hay que **compartir los datos** para su verificación (y usarlos solo para eso salvo acuerdo escrito). Estrategias: **repositorios** de datos y **fomentar estudios de replicación** para evitar el **sesgo de publicación** (publicar solo resultados positivos) (sep. 2026). **Plagio**: citar fuentes, autor y fecha, y **entrecomillar** las citas literales (feb. 2024). **Publicación duplicada**: presentar como nuevo lo ya publicado; con el propio trabajo se llama **autoplagio**.",
+        "Los códigos éticos son **solo elementos de referencia**: puede haber **dilemas sin una única solución**, pero la investigación debe guiarse siempre por ellos. El Código de Núremberg responde a los juicios a la **jerarquía nazi** y sus médicos (p. ej., experimentos de **Josef Mengele** en **Auschwitz**). La Declaración de Helsinki tiene su última versión de **2013**. La **BPS** (1992) introdujo el término **«participante»** en lugar de «sujeto» e «investigar **con**» y no «investigar **en**».",
+        "Reglamentos citados en el manual (Cuadro 2.6): código de la **APA (2017)**, cuya **sección 8** es Investigación y Publicación; **Metacode** de la **EFPA**; código de la **BPS (2018)**; **Código Deontológico del Psicólogo del COP (2015)**; y el **Comité de Ética de la UNED**. Los **principios generales** de la APA **no son obligaciones** ni base de sanciones, sino el **ideal de excelencia**. Los **estándares** no son exhaustivos: que una conducta no aparezca en ellos **no significa que sea ética**. La aprobación institucional se basa en el **protocolo** presentado.",
+        "Con menores o personas con discapacidad de comprensión conviene pedir **también su consentimiento directo**, además del de sus representantes (**doble garantía**). Ley de protección de datos vigente: **Ley Orgánica 3/2018**. El **anonimato** puede garantizarse cuando **no se registran datos identificativos** (una encuesta en la calle).",
+        "El **engaño viola el consentimiento informado**, pero se considera necesario en ciertas áreas; hay engaños **inocuos** (decir que es una prueba de lectura y luego preguntar las palabras recordadas, para que no la trate como tarea de memoria). Los **placebos** también pueden ser engaño. Para que el grupo control se beneficie: darle un **tratamiento alternativo** o **retrasar** la intervención (**lista de espera**). Si la información posterior se retrasa, hay que reducir el riesgo de daño (p. ej., avisar al participante de que se le informará en cuanto sea posible).",
+        "Animales: el debate no es solo que no puedan negarse o abandonar, sino que a veces se les somete a **estrés, dolor, enfermedad o muerte**; es una actividad **muy regulada** y solo pueden hacerla **personas cualificadas**.",
+        "Publicación: ante un error publicado lo mejor es **rectificar** (la Nobel **Linda Buck** se retractó en 2004 de un estudio de *Nature* de 2001). Fraudes famosos: **John Heslop-Harrison** (especies «descubiertas» con semillas plantadas por él) y **Hwang Woo-Suk** (clonación con datos falsos en *Science*). Mejoras: revisión por pares, software contra manipulación de imágenes, registros como **PROSPERO**. Hay que compartir los datos salvo que lo impidan **derechos legales** y siempre protegiendo la confidencialidad. No es **autoplagio** publicar algo ya presentado (p. ej., en un congreso) si se **reconoce explícitamente** y no es la parte sustancial. Calidad y cantidad **difícilmente van unidas**."
       ],
-      k: ["Núremberg 1947", "Helsinki 1964", "APA 2017", "principios vs estándares", "aprobación institucional", "consentimiento informado", "anonimato", "confidencialidad", "engaño", "Milgram 1963", "Doob y Gross 1968", "debriefing", "PCI", "sesgo de publicación", "autoplagio"],
+      k: [
+        "Núremberg 1947",
+        "Helsinki 1964",
+        "APA 2017",
+        "principios vs estándares",
+        "aprobación institucional",
+        "consentimiento informado",
+        "anonimato",
+        "confidencialidad",
+        "engaño",
+        "Milgram 1963",
+        "Doob y Gross 1968",
+        "debriefing",
+        "PCI",
+        "sesgo de publicación",
+        "autoplagio",
+        "BPS 1992: «participante»",
+        "LO 3/2018",
+        "lista de espera",
+        "Linda Buck"
+      ],
       ojo: "Engaño → informar **lo antes posible** y permitir retirar los datos. Grabación en lugar público sin daño → **no** hace falta consentimiento. El consentimiento debe incluir los **derechos** del participante (negarse y retirarse).",
-      ref: [{ t: "Apuntes NESA, Tema 2, págs. 23-27: ética en la investigación", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }]
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 2, págs. 23-27: ética en la investigación",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Cuadros 2.6 y 2.7, págs. 82-84 del PDF: reglamentos éticos y principios de la APA",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
     }
   ],
   examen: [
@@ -289,10 +441,29 @@ window.RESUMENES["investigacion-3"] = {
         "El análisis de la validez es un **juicio sobre el grado de seguridad** con el que una inferencia puede considerarse cierta por basarse en evidencias relevantes. **No es absoluto, es cuestión de grados**, y las conclusiones solo son **tentativa y provisionalmente ciertas**.",
         "**Amenazas**: errores de procedimiento o limitaciones de la estrategia que pueden llevar a conclusiones total o parcialmente equivocadas sobre la relación entre variables, su naturaleza **causal** o su **generalización**. Analizarlas tiene **doble función**: **1)** ayudar al investigador a **anticiparlas y evitarlas** (introduciendo controles o estrategias para descartar hipótesis alternativas) y **2)** desarrollar nuestra **capacidad crítica** para extraer conclusiones correctas y valorar las de otros.",
         "Sistematización original de **Cook y Campbell (1979)**, con aportaciones de **Shadish, Cook y Campbell (2002)**. Cuatro componentes según la seguridad de las conclusiones sobre: **a)** la **relación** entre variables → **validez de conclusión estadística**; **b)** la **naturaleza causal** de esa relación → **validez interna**; **c)** su utilidad para conocer los **constructos teóricos** → **validez de constructo**; **d)** su **generalización** a otras poblaciones o situaciones → **validez externa**.",
-        "Las cuatro facetas **no son módulos estancos**: están estrechamente relacionadas y el resultado global es su **combinación**, fruto de todas las decisiones del investigador en cada fase. Por eso **validez interna y externa hay que equilibrarlas** al diseñar (sep. 2025)."
+        "Las cuatro facetas **no son módulos estancos**: están estrechamente relacionadas y el resultado global es su **combinación**, fruto de todas las decisiones del investigador en cada fase. Por eso **validez interna y externa hay que equilibrarlas** al diseñar (sep. 2025).",
+        "El manual abre el capítulo con **Vonasch et al. (2017)**, «La muerte antes que el deshonor»: una encuesta mundial (**World Values Survey**), otra a 399 personas y **dos experimentos** (gusanos vivos y agua helada frente a difundir supuestos rasgos racistas). Muestra cómo cada método responde a dudas de validez distintas: las encuestas pueden reflejar **deseabilidad social** y lo que se **dice**, no lo que se **hace**; los experimentos manipulan variables en un entorno real y controlado.",
+        "Los cuatro componentes se presentan en el **orden de las decisiones del investigador**: **constructo** (análisis teórico y definición operativa), **interna** (decisiones de procedimiento), **conclusión estadística** (calidad de las medidas y del análisis) y **externa** (generalización). La lista de amenazas **no es exhaustiva**: es una selección de las principales.",
+        "Los componentes tienen **posibilidades de colisión**: es difícil lograr el **máximo en todos** a la vez en un mismo estudio."
       ],
-      k: ["grado de certeza", "cuestión de grados", "amenazas", "Cook y Campbell 1979", "Shadish, Cook y Campbell 2002", "cuatro componentes"],
-      ref: [{ t: "Apuntes NESA, Tema 3, pág. 28: componentes de la validez", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }]
+      k: [
+        "grado de certeza",
+        "cuestión de grados",
+        "amenazas",
+        "Cook y Campbell 1979",
+        "Shadish, Cook y Campbell 2002",
+        "cuatro componentes"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 3, pág. 28: componentes de la validez",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Figura 3.2, pág. 131 del PDF: las amenazas de los cuatro componentes de la validez",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
     },
     {
       h: "Validez de constructo: ¿las variables concretas representan bien el concepto teórico?",
@@ -303,10 +474,27 @@ window.RESUMENES["investigacion-3"] = {
         "La validez de constructo valora si de los resultados pueden extraerse conclusiones aplicables a los **constructos generales** estudiados a través de situaciones concretas; se basa en el **grado de correspondencia entre las variables observadas y el constructo teórico**. **Pilares**: buena **comprensión y explicación** de los constructos y **adecuación de su forma de evaluación** (sep. 2022: se garantiza usando un instrumento con buena validez y fiabilidad).",
         "**Amenazas**: **1) Inadecuada comprensión y definición** de los constructos (visión parcial). **2) Inadecuación de su evaluación** (indicadores mal elegidos, instrumentos inadecuados). **3) Reactividad de los participantes**: por saberse observados se comportan distinto; responden según su **adivinación de la hipótesis** o las **características de la demanda**; pueden ocultar ideas para ajustarse a lo socialmente adecuado (**deseabilidad social**: la respuesta queda condicionada por normas sociales, sep. 2022) o verse influidos por las **expectativas del experimentador**, que transmite sin querer los resultados esperados.",
         "**Recomendaciones contra la reactividad**: planificar bien la información y el contacto con los participantes; **reducir al mínimo las interacciones**; evitar **evaluaciones pretratamiento innecesarias**; usar **grupo control con placebo**; procedimientos **ciego** (el participante desconoce objetivos y condiciones) y **doble ciego** (tampoco los conoce el experimentador que interactúa con él y analiza los datos).",
-        "La reactividad también amenaza la **validez interna**, sobre todo si afecta de forma distinta a cada condición. Por eso su control (ciego y doble ciego) protege **la de constructo y la interna**."
+        "La reactividad también amenaza la **validez interna**, sobre todo si afecta de forma distinta a cada condición. Por eso su control (ciego y doble ciego) protege **la de constructo y la interna**.",
+        "Los constructos se **infieren de manera indirecta** a través de situaciones que informan de su presencia y magnitud. La correcta definición operativa es lo que **conecta los resultados con la teoría**. Ejemplo del manual: para estudiar la reputación moral hay que evitar confundirla con un concepto próximo como el **sentimiento de vergüenza**. Para la creatividad, las teorías proponen indicadores como **fluidez y flexibilidad de pensamiento, elaboración y originalidad** (**Rodríguez, 1997**); el **TTCT** de Torrance **marcó un hito** y sigue vigente en investigación."
       ],
-      k: ["constructo", "definición operativa", "Torrance 1966 (TTCT)", "reactividad", "adivinación de la hipótesis", "deseabilidad social", "expectativas del experimentador", "ciego / doble ciego"],
-      ojo: "La forma de preguntar en un cuestionario que hace que la gente conteste lo socialmente correcto amenaza la validez **de constructo** (feb. 2025)."
+      k: [
+        "constructo",
+        "definición operativa",
+        "Torrance 1966 (TTCT)",
+        "reactividad",
+        "adivinación de la hipótesis",
+        "deseabilidad social",
+        "expectativas del experimentador",
+        "ciego / doble ciego",
+        "Rodríguez 1997"
+      ],
+      ojo: "La forma de preguntar en un cuestionario que hace que la gente conteste lo socialmente correcto amenaza la validez **de constructo** (feb. 2025).",
+      ref: [
+        {
+          t: "Manual, Tabla 3.1, pág. 113 del PDF: amenazas a la validez de constructo",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
     },
     {
       h: "Validez interna: ¿podemos afirmar que la relación es causal?",
@@ -320,11 +508,33 @@ window.RESUMENES["investigacion-3"] = {
         "**5) Instrumentación**: fallos en la aplicación o precisión de las medidas que afectan **de forma diferente** a las condiciones (el mismo profesor con un **modelo de examen A más difícil** que le toca sobre todo a un grupo). Si los fallos afectan a todos o son aleatorios, son **errores de medida** y afectan a la **validez de conclusión estadística**.",
         "**6) Historia**: acontecimientos **externos simultáneos** al tratamiento que pueden influir en la VD. Se controla con técnicas de **eliminación y constancia** y trabajando en **laboratorio**. Si afectan de forma distinta a los grupos es **historia local (interacción selección × historia)**, riesgo importante en los **cuasiexperimentos** (sep. 2026).",
         "**7) Maduración**: **cambios psicobiológicos naturales** con el paso del tiempo (también cansancio, hambre…) que se confunden con el tratamiento; más probable en estudios **largos** y con **niños y adolescentes** (ene. 2022, ene. 2024). Control básico: **grupo de control**, donde también aparecerán esos cambios.",
-        "**8) Repetición de pruebas**: medir varias veces puede generar **sensibilización o familiarización**; ocurre con la medida **pretratamiento** (hay que valorar si compensa) y en estrategias **intragrupo** (se controla con técnicas de **orden**, tema 4). **9)** Las amenazas pueden combinarse de forma **aditiva o de interacción**."
+        "**8) Repetición de pruebas**: medir varias veces puede generar **sensibilización o familiarización**; ocurre con la medida **pretratamiento** (hay que valorar si compensa) y en estrategias **intragrupo** (se controla con técnicas de **orden**, tema 4). **9)** Las amenazas pueden combinarse de forma **aditiva o de interacción**.",
+        "El **método experimental** es la estrategia que **más garantías** ofrece para poner a prueba hipótesis causales. Ejemplo del manual de **ambigüedad antecedente-consecuente**: medir la autoestima de **200 adolescentes** a principio de curso y las notas tres meses después **no basta**, porque su historia previa de éxitos o fracasos ya ha configurado su autoestima.",
+        "La **selección diferencial** se controla con las técnicas de **equivalencia inicial** (aleatorización, bloques, equiparación o sujeto como control de sí mismo); en los **cuasiexperimentos** no se pueden aplicar, así que hay que tenerla muy en cuenta al interpretar. Ejemplo de **historia**: el director anuncia un **concurso de matemáticas** justo al empezar las clases extra de Lógica. En los cuasiexperimentos, hechos en entornos naturales, el riesgo de historia es **mayor**: conviene comparar el cambio pre-post también en el **grupo de control**."
       ],
-      k: ["causalidad", "antecedente-consecuente", "selección diferencial", "pérdida de participantes", "regresión a la media", "instrumentación", "historia", "historia local (selección × historia)", "maduración", "repetición de pruebas"],
+      k: [
+        "causalidad",
+        "antecedente-consecuente",
+        "selección diferencial",
+        "pérdida de participantes",
+        "regresión a la media",
+        "instrumentación",
+        "historia",
+        "historia local (selección × historia)",
+        "maduración",
+        "repetición de pruebas"
+      ],
       ojo: "Pistas rápidas: «seleccionados por puntuaciones extremas» → **regresión a la media**; «abandonan más en un grupo» → **pérdida de participantes**, validez **interna**; «un hecho externo en el centro de un grupo» → **historia (local)**; «niños que crecen» o «se cansan» → **maduración**.",
-      ref: [{ t: "Apuntes NESA, Tema 3, pág. 32: cuadro de principales amenazas a la validez interna", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }]
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 3, pág. 32: cuadro de principales amenazas a la validez interna",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Tabla 3.2, pág. 122 del PDF: amenazas a la validez interna",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
     },
     {
       h: "Validez de conclusión estadística: ¿covarían de verdad y con qué fuerza?",
@@ -335,10 +545,28 @@ window.RESUMENES["investigacion-3"] = {
         "**A. Errores de medida**: por mala calidad de los instrumentos o fallos en su aplicación; aunque sean aleatorios introducen **«ruido»** que dificulta obtener resultados significativos. Usar instrumentos con **calidad métrica comprobada** y cuidar la evaluación, codificación y grabación de datos.",
         "**B. Restricción del rango de variabilidad**: si la variable varía en un rango muy pequeño baja la potencia. Ejemplos: **efecto suelo** (casi todos puntúan en los valores **más bajos** de la VD: examen tan difícil que todos sacan 0-2) y **efecto techo** (todos en los **máximos**: todos sacan 9-10). Se detectan con un **estudio piloto** (feb. 2023, feb. 2024, feb. 2025, sep. 2025). Un instrumento de síntomas **graves** aplicado a población general produce **restricción del rango** (feb. 2026).",
         "**C. Pruebas estadísticas inadecuadas**: hay que atender a los objetivos, al **nivel de medida**, a los **supuestos** de las pruebas y a la **independencia o dependencia** de los datos (intergrupos → pruebas para **medidas independientes**; intragrupo → para **medidas repetidas o relacionadas**).",
-        "**D. Baja potencia estadística**: capacidad de una prueba para detectar la covariación. Depende de **tamaño de la muestra**, **variabilidad** de las medidas, elección de la **prueba**, **tamaño del efecto** y **nivel de significación** (**Cohen, 1988; Lipsey, 1990**). Con muestras pequeñas baja la potencia y se corre el riesgo de concluir erróneamente que **no hay relación**."
+        "**D. Baja potencia estadística**: capacidad de una prueba para detectar la covariación. Depende de **tamaño de la muestra**, **variabilidad** de las medidas, elección de la **prueba**, **tamaño del efecto** y **nivel de significación** (**Cohen, 1988; Lipsey, 1990**). Con muestras pequeñas baja la potencia y se corre el riesgo de concluir erróneamente que **no hay relación**.",
+        "Las pruebas estadísticas se estudian a fondo en **Diseños de Investigación y Análisis de Datos**. Resumen del manual: medidas **no fiables** → conclusiones de covariación incorrectas; pruebas **inadecuadas** → infra- o **sobreestimar** el efecto; **baja potencia** → concluir erróneamente que **no hay relación**."
       ],
-      k: ["covariación", "error Tipo I", "error Tipo II", "errores de medida", "restricción del rango", "efecto techo", "efecto suelo", "estudio piloto", "potencia estadística", "Cohen 1988"],
-      ojo: "Efecto **techo o suelo** = amenaza a la validez de **conclusión estadística** (no a la interna): ha caído casi todos los años."
+      k: [
+        "covariación",
+        "error Tipo I",
+        "error Tipo II",
+        "errores de medida",
+        "restricción del rango",
+        "efecto techo",
+        "efecto suelo",
+        "estudio piloto",
+        "potencia estadística",
+        "Cohen 1988"
+      ],
+      ojo: "Efecto **techo o suelo** = amenaza a la validez de **conclusión estadística** (no a la interna): ha caído casi todos los años.",
+      ref: [
+        {
+          t: "Manual, Tabla 3.3, pág. 125 del PDF: amenazas a la validez de conclusión estadística",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
     },
     {
       h: "Validez externa: ¿se pueden generalizar los resultados a otras personas y situaciones?",
@@ -348,9 +576,26 @@ window.RESUMENES["investigacion-3"] = {
         "La mejor estrategia es el **muestreo probabilístico** (selección **aleatoria** de la muestra) (ene. 2022): frecuente en **encuestas**, muy poco en experimentos y cuasiexperimentos, porque exige un listado completo de la población. En estudios manipulativos es frecuente el muestreo **de juicio experto, teórico o intencional** (casos con características relevantes): tiene limitaciones, pero bien usado facilita la generalización. El **incidental o de conveniencia** plantea **más limitaciones**.",
         "Las principales amenazas son las **interacciones del tratamiento con las condiciones concretas del estudio**:",
         "**A. Interacción del tratamiento con la composición de la muestra (selección × tratamiento)**: programa de aceptación de la diversidad funcional aplicado solo en un colegio muy volcado en la inclusión (al que se accede por **amistad con la directora**): resultados positivos pero **singulares**. Igual con **voluntarios** si las pruebas son sensibles a la **motivación**. Afecta a la **validez externa poblacional** (ene. 2023).",
-        "**B. Interacción del tratamiento con la situación de estudio**: el control experimental puede crear situaciones **artificiales**, alejadas de la realidad; los datos son seguros pero difícilmente generalizables a contextos reales. Limita la **validez externa ecológica** (sep. 2024). Es más probable en experimentos."
+        "**B. Interacción del tratamiento con la situación de estudio**: el control experimental puede crear situaciones **artificiales**, alejadas de la realidad; los datos son seguros pero difícilmente generalizables a contextos reales. Limita la **validez externa ecológica** (sep. 2024). Es más probable en experimentos.",
+        "Según **Shadish et al. (2002)**, el muestreo probabilístico **no es la única forma** útil de sustentar la generalización. En resumen, el riesgo para la validez externa está en que la **muestra**, la **situación** o la **forma de medir** tengan una particularidad que **interactúe** con el tratamiento: el resultado sería propio de esa combinación. Ser voluntario puede suponer **disposición positiva** y **alta motivación**."
       ],
-      k: ["generalización", "población básica", "muestreo probabilístico", "juicio experto", "conveniencia", "selección × tratamiento", "voluntarios", "validez poblacional", "validez ecológica"]
+      k: [
+        "generalización",
+        "población básica",
+        "muestreo probabilístico",
+        "juicio experto",
+        "conveniencia",
+        "selección × tratamiento",
+        "voluntarios",
+        "validez poblacional",
+        "validez ecológica"
+      ],
+      ref: [
+        {
+          t: "Manual, Tabla 3.4, pág. 128 del PDF: amenazas a la validez externa",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
     },
     {
       h: "Cada método favorece unos tipos de validez, pero la validez es de las inferencias",
@@ -359,9 +604,15 @@ window.RESUMENES["investigacion-3"] = {
         "**Experimental**: manipulación y control → **alta validez interna**; pero situaciones artificiales que pueden limitar la **validez externa ecológica**.",
         "**Cuasiexperimental**: no hay **asignación aleatoria** (por trabajar en entornos naturales: empresas, colegios) → **menor validez interna** (cobra especial relevancia analizar las amenazas), pero al hacerse en el entorno natural, **más validez externa ecológica**.",
         "**Encuesta**: muy lejos de obtener relaciones causa-efecto, pero cuida la **representatividad** de la muestra → alta **validez externa poblacional**.",
-        "Hay cierta relación entre validez y método, pero la validez **no depende solo del diseño**, sino del acierto de las decisiones y de la calidad del estudio. **Shadish et al. (2002)**: «la validez es una cualidad de las **inferencias**. No es una cualidad de los diseños o los métodos… **Ningún método garantiza por sí mismo la validez** de una inferencia»."
+        "Hay cierta relación entre validez y método, pero la validez **no depende solo del diseño**, sino del acierto de las decisiones y de la calidad del estudio. **Shadish et al. (2002)**: «la validez es una cualidad de las **inferencias**. No es una cualidad de los diseños o los métodos… **Ningún método garantiza por sí mismo la validez** de una inferencia».",
+        "Cuando un estudio **no busca relaciones causales**, hablar de validez interna se aleja de su sentido original: se trata más bien de obtener datos **lo más limpios e informativos** posible."
       ],
-      k: ["experimental: + interna", "cuasiexperimental: + ecológica", "encuesta: + poblacional", "Shadish et al. 2002"]
+      k: [
+        "experimental: + interna",
+        "cuasiexperimental: + ecológica",
+        "encuesta: + poblacional",
+        "Shadish et al. 2002"
+      ]
     }
   ],
   examen: [
@@ -389,9 +640,29 @@ window.RESUMENES["investigacion-4"] = {
         "Para inferir causalidad deben darse tres condiciones (**Kenny, 1979**): **1) contingencia temporal**: la causa precede al efecto; **2) covariación** entre ellas; **3) no espuriedad**: la covariación no puede atribuirse a otras variables. Para lograrlo el investigador crea una situación artificial, el **experimento**: «un modelo de una situación real que el investigador reproduce artificialmente a fin de estudiar el comportamiento de las variables y su interfuncionalidad» (**Arnau, 1978**). Puede ser **de laboratorio** o **de campo** (entorno natural del participante).",
         "Como se crea intencionadamente y se informa de él, el experimento se puede **replicar** (exacta o variando condiciones): repetir las observaciones en las mismas condiciones es **replicar** el estudio (feb. 2025), uno de los pilares del método científico. Conviene hacer antes un **experimento piloto** para estudiar la influencia de alguna VE, el número y valor de los estímulos, el tiempo y el funcionamiento de los aparatos (sep. 2026: sirve para **seleccionar los valores más adecuados de la VI**).",
         "Según **Campbell y Stanley (1966)** y **Kerlinger (1984)**, hace falta: **manipular al menos una VI**, **controlar las VE**, **asignar aleatoriamente** a los grupos y usar **al menos dos grupos** o un grupo con **al menos dos condiciones**. Se resume en dos rasgos: **1) control experimental** (determinar la conducta, conocer las variables relevantes, elegir la VI y sus niveles y tratar el resto como VE; la **aleatorización** en la asignación es una de sus características más diferenciadoras) y **2) al menos dos condiciones experimentales** (aunque sean presencia/ausencia), en grupos distintos (**intergrupos o de comparación**) o en un mismo grupo (**intragrupo o de medidas repetidas**).",
-        "Ejemplo del manual: **oxitocina** y disposición a **donar dinero** (2011): 57 estudiantes asignados al azar a un grupo con oxitocina y otro control con una sustancia inocua; los que esnifaron oxitocina quisieron donar más."
+        "Ejemplo del manual: **oxitocina** y disposición a **donar dinero** (2011): 57 estudiantes asignados al azar a un grupo con oxitocina y otro control con una sustancia inocua; los que esnifaron oxitocina quisieron donar más.",
+        "El análisis de datos se ve en **Diseños de Investigación y Análisis de Datos**; aquí solo se citan algunas pruebas. Entre las técnicas de control **destaca la aleatorización**. Número de grupos: en **intergrupos**, tantos como condiciones (dos, tres o más); en **intragrupo**, **un solo grupo** sea cual sea el número de condiciones (Figura 4.1)."
       ],
-      k: ["mayor control", "VI causa / VD efecto", "Kenny 1979", "contingencia temporal", "covariación", "no espuriedad", "Arnau 1978", "laboratorio / campo", "replicación", "estudio piloto", "Campbell y Stanley 1966", "control experimental"]
+      k: [
+        "mayor control",
+        "VI causa / VD efecto",
+        "Kenny 1979",
+        "contingencia temporal",
+        "covariación",
+        "no espuriedad",
+        "Arnau 1978",
+        "laboratorio / campo",
+        "replicación",
+        "estudio piloto",
+        "Campbell y Stanley 1966",
+        "control experimental"
+      ],
+      ref: [
+        {
+          t: "Manual, Figura 4.1, pág. 142 del PDF: creación de las condiciones experimentales",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
     },
     {
       h: "La varianza total se reparte en sistemática y error, y se gestiona con MAX-MIN-CON",
@@ -404,12 +675,34 @@ window.RESUMENES["investigacion-4"] = {
         "**Principio MAX-MIN-CON** (**Kerlinger, 1984**): **MAXimizar la varianza sistemática primaria**, **MINimizar la varianza error** y **CONtrolar la varianza sistemática secundaria** (sep. 2023). Aumenta la **sensibilidad** de la investigación (sobre todo por maximizar la primaria) y garantiza una adecuada **validez** (**Balluerka y Vergara, 2002**).",
         "**MAX (primaria)**: elegir bien los **valores de la VI**. Los **extremos** solo si la relación es **lineal o monotónica** (ruido: cabina insonorizada vs música a 79 dB). Si es **curvilínea** no se deben elegir extremos (podríamos concluir que no hay efecto): hay que incluir **valores intermedios** (feb. 2023), como con la ansiedad y el rendimiento (**U invertida, ley de Yerkes y Dodson**). Si no se conoce la relación: **varios valores** o **estudio piloto**.",
         "**MIN (error)**: instrumentos **válidos** (miden lo que pretenden), **sensibles** (discriminan) y **fiables** (precisos); **aumentar el número de participantes** (los errores aleatorios se compensan); usar estrategia **intragrupo**; instrucciones **claras y por escrito**.",
-        "**CON (secundaria)**: las **técnicas de control** (siguiente apartado). Un programa con técnicas para que la formación previa no contamine sirve para **controlar la varianza sistemática secundaria** (ene. 2026)."
+        "**CON (secundaria)**: las **técnicas de control** (siguiente apartado). Un programa con técnicas para que la formación previa no contamine sirve para **controlar la varianza sistemática secundaria** (ene. 2026).",
+        "En la **Figura 4.2** la varianza total es un círculo dividido en **varianza error** (factores aleatorios) y **varianza sistemática**, que a su vez se divide en **primaria** (VI) y **secundaria** (variables de sujeto, ambientales y de procedimiento). A veces conviene usar valores **extremos**, otras **intermedios**; unas veces **pocos** niveles y otras **muchos**. En una relación **curvilínea**, los valores extremos de X dan puntuaciones **bajas** en Y y los intermedios, **altas** (Figura 4.3)."
       ],
-      k: ["varianza total", "sistemática primaria", "sistemática secundaria", "varianza error", "MAX-MIN-CON", "Kerlinger 1984", "valores extremos (lineal)", "valores intermedios (curvilínea)", "Yerkes y Dodson", "válido, sensible y fiable"],
+      k: [
+        "varianza total",
+        "sistemática primaria",
+        "sistemática secundaria",
+        "varianza error",
+        "MAX-MIN-CON",
+        "Kerlinger 1984",
+        "valores extremos (lineal)",
+        "valores intermedios (curvilínea)",
+        "Yerkes y Dodson",
+        "válido, sensible y fiable"
+      ],
       ref: [
-        { t: "Apuntes NESA, Tema 4, pág. 44: componentes de la varianza total", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" },
-        { t: "Apuntes NESA, Tema 4, pág. 46: tabla de procedimientos del principio MAX-MIN-CON", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }
+        {
+          t: "Apuntes NESA, Tema 4, pág. 44: componentes de la varianza total",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Apuntes NESA, Tema 4, pág. 46: tabla de procedimientos del principio MAX-MIN-CON",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Figuras 4.2 y 4.3, págs. 144-147 del PDF: variabilidad de los datos y relación lineal/curvilínea",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
       ]
     },
     {
@@ -421,11 +714,35 @@ window.RESUMENES["investigacion-4"] = {
         "**A. Aleatorización**: controla la mayoría de las VE **conocidas y desconocidas**; se usa cuando no sabemos cómo influyen. Se aplica en **dos momentos**: al **asignar participantes a los grupos** y al **asignar los grupos a los tratamientos** (en el estudio de la oxitocina se sorteó qué grupo la recibía). Su objetivo es la **equivalencia inicial** de los grupos (feb. 2026). En intragrupo se aleatoriza el **orden** de los tratamientos (contrabalanceo). No confundir **selección aleatoria de la muestra** (cualquier estrategia; ligada a la **validez externa**; no garantiza equivalencia) con **asignación aleatoria a los grupos** (propia del **experimento**, no del cuasiexperimento; ligada a la **validez interna**).",
         "**B. Bloques**: formar subgrupos (**bloques**) con puntuaciones similares en una VE **muy relacionada con la VD** (**variable de bloqueo**) y asignar al azar a cada condición (preferentemente el mismo número de cada bloque). Ej.: tipo de **vínculo de apego** (seguro/inseguro) en el estudio de la oxitocina.",
         "**C. Equiparación o emparejamiento**: asignar a cada grupo participantes con **la misma puntuación** en la **variable de equiparación**; útil con **muestras pequeñas** y **dos valores de la VI**. Ej.: actitud prosocial de 20 personas: se forman parejas de puntuaciones iguales, un miembro a cada grupo, y se eliminan los **sin pareja** (el 5 y el 10) → dos grupos de **9**.",
-        "**En intragrupo**: **sujeto como control de sí mismo** (todos reciben todos los tratamientos; nadie se parece más a una persona que ella misma, así se controlan las VE del sujeto) y **contrabalanceo** (controla el **efecto del orden** de aplicación o **error progresivo**)."
+        "**En intragrupo**: **sujeto como control de sí mismo** (todos reciben todos los tratamientos; nadie se parece más a una persona que ella misma, así se controlan las VE del sujeto) y **contrabalanceo** (controla el **efecto del orden** de aplicación o **error progresivo**).",
+        "Ejemplo de **ciego** del manual: con un antidepresivo nuevo frente a placebo, si los participantes supieran su grupo, la depresión podría bajar **solo por saberse en el grupo experimental**. Con la aleatorización, **cada participante tiene la misma probabilidad** de ir a cualquier grupo, de modo que las diferencias previas se reparten **al azar**. Equiparación: con las 20 puntuaciones de actitud prosocial quedan dos grupos idénticos, **9, 8, 7, 6, 5, 4, 3, 2, 1**. En intragrupo, al recibir todos todos los tratamientos, las VE de sujeto se mantienen **constantes**."
       ],
-      k: ["eliminación (valor cero)", "constancia", "ciego / doble ciego", "sistematización de VE", "ANCOVA", "balanceo", "aleatorización", "selección vs asignación aleatoria", "bloques", "variable de bloqueo", "equiparación", "sujeto como control de sí mismo", "contrabalanceo"],
+      k: [
+        "eliminación (valor cero)",
+        "constancia",
+        "ciego / doble ciego",
+        "sistematización de VE",
+        "ANCOVA",
+        "balanceo",
+        "aleatorización",
+        "selección vs asignación aleatoria",
+        "bloques",
+        "variable de bloqueo",
+        "equiparación",
+        "sujeto como control de sí mismo",
+        "contrabalanceo"
+      ],
       ojo: "Selección aleatoria de la muestra → validez **externa**; asignación aleatoria a los grupos → validez **interna** (equivalencia inicial). Es de lo más preguntado.",
-      ref: [{ t: "Apuntes NESA, Tema 4, pág. 47: cuadro de técnicas de control según el tipo de diseño", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }]
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 4, pág. 47: cuadro de técnicas de control según el tipo de diseño",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Figuras 4.4 y 4.5, págs. 153-154 del PDF: selección vs asignación aleatoria y formación de bloques",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
     },
     {
       h: "Los diseños se clasifican por número de VD, de VI y por la estrategia de grupos",
@@ -436,8 +753,21 @@ window.RESUMENES["investigacion-4"] = {
         "**b) Unifactorial vs factorial** (criterio: la **VI**): **una VI** manipulada = **unifactorial** (sep. 2026); **dos o más VI** simultáneas = **factorial**, que informa del efecto de cada VI y de su **interacción**.",
         "**c) Intergrupos vs intragrupo** (criterio: cómo se aplican las condiciones): **intergrupos o intersujetos**: grupos **diferentes** en cada condición, que deben ser **equivalentes** al inicio; **intragrupo o intrasujetos**: **todos** los participantes reciben **sucesivamente** todas las condiciones y cada uno es su propio control. Y los **mixtos**."
       ],
-      k: ["univariado / multivariado", "unifactorial / factorial", "intergrupos / intragrupo / mixto"],
-      ref: [{ t: "Apuntes NESA, Tema 4, pág. 52: cuadro de clasificación de los diseños experimentales", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }]
+      k: [
+        "univariado / multivariado",
+        "unifactorial / factorial",
+        "intergrupos / intragrupo / mixto"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 4, pág. 52: cuadro de clasificación de los diseños experimentales",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Figura 4.6, pág. 156 del PDF: criterios de clasificación de los diseños",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
     },
     {
       h: "Unifactoriales intergrupos: grupos aleatorios o bloques aleatorios",
@@ -449,10 +779,32 @@ window.RESUMENES["investigacion-4"] = {
         "**Multigrupo**: **tres o más** tratamientos; informa además del **tipo de relación funcional** (lineal, curvilínea). Puede incluir un grupo control (con placebo: **ZD**). Análisis: **ANOVA unifactorial** de medidas independientes; **ANCOVA** con el pre como **covariada**.",
         "**Bloques aleatorios**: cuando la aleatorización no basta (población **muy heterogénea**, **muestra pequeña** o sospecha de una VE potente). Técnica: agrupar según la **variable de bloqueo** (VE muy relacionada con la VD o la propia VD); participantes **similares** dentro del bloque; cada bloque con un número **igual o múltiplo** del de condiciones; reparto **aleatorio** y equilibrado (50 % a cada uno de dos grupos). Controla la **varianza sistemática secundaria** del sujeto y **reduce la varianza error** (sep. 2022, sep. 2026: garantizar la **equivalencia inicial**, controlar VE). La **variable de bloqueo** se mide **antes de formar los grupos** (para formarlos equivalentes); la **medida pretratamiento**, con los grupos **ya formados** (para comprobarlo). **Completos** (cada bloque es una **réplica** con todas las condiciones) o **incompletos** (solo algunas). Ej.: **Escuela Oficial de Idiomas**, 22 alumnos de alemán, bloques alto/medio/bajo de 6, se **eliminan 4** que no encajan (ene. 2025: hay que **eliminar a los que no encajan** en ningún bloque). Análisis: como grupos independientes o incluyendo la variable de bloqueo como otra variable.",
         "**Grupos equiparados o emparejados**: caso especial de bloques en el que los participantes son **idénticos** en la **variable de equiparación** (p. ej., **gemelos** criados juntos); los sin pareja se eliminan; la equiparación se hace **antes de comenzar el experimento** (ene. 2022). Análisis: prueba de muestras independientes o **relacionadas**.",
-        "**Bloqueo frente a aleatorización**: ventaja, grupos **más homogéneos** al inicio; inconvenientes, **más esfuerzo y coste**, posible **sensibilización** si la variable de bloqueo es la VD y **pérdida de participantes** que reduce la representatividad y la **validez externa**."
+        "**Bloqueo frente a aleatorización**: ventaja, grupos **más homogéneos** al inicio; inconvenientes, **más esfuerzo y coste**, posible **sensibilización** si la variable de bloqueo es la VD y **pérdida de participantes** que reduce la representatividad y la **validez externa**.",
+        "Detalles de los ejemplos del manual. **Colaboración**: 60 estudiantes **voluntarios** de Psicología. **Sueño y peso** (**Escobar et al., 2013**): 38 niños de 8 a 11 años (27 % con sobrepeso); una semana de sueño habitual y otra durmiendo **1,5 h más o menos**; los que durmieron más consumieron **134 kcal menos** al día, pesaban **0,22 kg menos** y tenían **menos leptina**. **Multigrupo con nicotina** (basado en **Redolat et al., 1994**): no fumadores de 19-21 años, **0, 1, 2 y 4 mg** en chicle (el de 0 mg sabía a nicotina = **placebo**), tarea de vigilancia de 10 min; aciertos crecen hasta 2 mg y bajan con 4 mg → relación **curvilínea** (más eficaz en dosis pequeñas). Técnicas: asignación aleatoria, **ciego** (no sabían la dosis) y **constancia** (no fumadores, visión normal, cabina insonorizada, instrucciones escritas).",
+        "En el ejemplo de bloques de la Escuela de Idiomas, con **equiparación** solo quedarían **12** participantes (6 parejas idénticas). El bloqueo puede verse como una **técnica de control previo** y analizarse como grupos aleatorios independientes."
       ],
-      k: ["grupos aleatorios", "solo post", "pre y post", "OA1-OB1 / OA2-OB2", "multigrupo", "ANOVA / ANCOVA", "bloques aleatorios", "variable de bloqueo vs pretratamiento", "completos / incompletos", "grupos equiparados"],
-      ref: [{ t: "Apuntes NESA, Tema 4, págs. 53-59: diseños unifactoriales intergrupos (esquemas y tablas)", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }]
+      k: [
+        "grupos aleatorios",
+        "solo post",
+        "pre y post",
+        "OA1-OB1 / OA2-OB2",
+        "multigrupo",
+        "ANOVA / ANCOVA",
+        "bloques aleatorios",
+        "variable de bloqueo vs pretratamiento",
+        "completos / incompletos",
+        "grupos equiparados"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 4, págs. 53-59: diseños unifactoriales intergrupos (esquemas y tablas)",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Figura 4.7 y Tablas 4.1-4.8, págs. 158-171 del PDF: diseños unifactoriales intergrupos",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
     },
     {
       h: "Unifactoriales intragrupo: un grupo pasa por todo y hay que controlar el orden",
@@ -463,11 +815,32 @@ window.RESUMENES["investigacion-4"] = {
         "**Ventajas** frente a intergrupos: **muestras más pequeñas** y control de las VE de **diferencias individuales** (mejor control de la secundaria y **menos varianza error**). **Inconveniente**: la repetición de pruebas y los efectos de orden pueden reducir la **validez interna** si no se controlan. Análisis: **t de Student para medidas relacionadas** (dos condiciones) o **ANOVA de un factor de medidas repetidas** (o no paramétricos).",
         "**Contrabalanceo, equiponderación o reequilibrado**: mantener **constante el error progresivo** en todas las condiciones (parecido a la constancia). Supone una relación **lineal** entre el error y la posición; hay tantos grados de error como tratamientos. No confundir: el **balanceo** reparte los valores de una VE entre condiciones; el **contrabalanceo** reparte el **efecto del orden** (feb. 2025, sep. 2025).",
         "**Intrasujeto o de simetría**: cada participante recibe un orden y después **el inverso** (**ABCCBA**). Útil con **pocos niveles**; inconveniente: **alarga mucho la tarea** (ene. 2022).",
-        "**Intragrupo**: el grupo se divide en subgrupos y cada uno recibe una secuencia distinta. **Completo**: todas las permutaciones posibles = **factorial del número de condiciones** (3 condiciones → 3! = **6** secuencias; 4 → **24**; 5 → **120**); no conviene con muchos tratamientos (feb. 2026: 3 condiciones y todas las secuencias = **intragrupo completo**). **Incompleto**: solo algunas secuencias. **Cuadrado latino**: tantas secuencias como tratamientos, de modo que cada tratamiento ocupe **cada posición una sola vez** (rotando: ABCDE, BCDEA, CDEAB, DEABC, EABCD; 30 participantes → 5 subgrupos de 6) (feb. 2022). **Aleatorio**: se eligen al azar **tantas secuencias como participantes** y se asigna una a cada uno."
+        "**Intragrupo**: el grupo se divide en subgrupos y cada uno recibe una secuencia distinta. **Completo**: todas las permutaciones posibles = **factorial del número de condiciones** (3 condiciones → 3! = **6** secuencias; 4 → **24**; 5 → **120**); no conviene con muchos tratamientos (feb. 2026: 3 condiciones y todas las secuencias = **intragrupo completo**). **Incompleto**: solo algunas secuencias. **Cuadrado latino**: tantas secuencias como tratamientos, de modo que cada tratamiento ocupe **cada posición una sola vez** (rotando: ABCDE, BCDEA, CDEAB, DEABC, EABCD; 30 participantes → 5 subgrupos de 6) (feb. 2022). **Aleatorio**: se eligen al azar **tantas secuencias como participantes** y se asigna una a cada uno.",
+        "Ejemplo de **unifactorial intragrupo multivariado** (Cuadro 4.5, basado en **Wolkoff y Nielsen, 2017**): 50 mujeres y 50 hombres huelen **seis concentraciones** de olor a pino; VD: **agrado** (escala 1-8) y **tasa cardiaca**. Controles: **sujeto como control de sí mismo**, **espaciar** las concentraciones (residuales) y **contrabalanceo intragrupo incompleto aleatorio** (orden aleatorio para cada participante, sin formar antes las secuencias).",
+        "Ejemplo de **contrabalanceo intrasujeto** (Cuadro 4.7, «**Ellos las prefieren de rojo**», basado en **Elliot y Niesta, 2008**): 30 varones de 20-25 años puntúan tres fotos (A, B, C) en orden **ABC** y luego **CBA**; se promedian las dos puntuaciones y se analiza con **ANOVA de un factor de medidas repetidas**; el rojo obtuvo más preferencia. Con contrabalanceo **completo**: 3! = 6 secuencias (**ABC, BCA, CAB, ACB, BAC, CBA**) y 30 : 6 = **5 participantes por subgrupo** (cada subgrupo, al menos uno y preferiblemente el mismo número). Con **cinco** tratamientos (120 secuencias) y 30 participantes, en el **aleatorio** se eligen al azar **30 secuencias**, una por participante."
       ],
-      k: ["medidas repetidas", "secuencia experimental / total", "error progresivo", "práctica / fatiga", "efectos residuales (espaciar)", "contrabalanceo intrasujeto ABCCBA", "intragrupo completo (n!)", "cuadrado latino", "contrabalanceo aleatorio"],
+      k: [
+        "medidas repetidas",
+        "secuencia experimental / total",
+        "error progresivo",
+        "práctica / fatiga",
+        "efectos residuales (espaciar)",
+        "contrabalanceo intrasujeto ABCCBA",
+        "intragrupo completo (n!)",
+        "cuadrado latino",
+        "contrabalanceo aleatorio"
+      ],
       ojo: "Número de secuencias en el contrabalanceo completo = **n!** (3 → 6, 4 → 24, 5 → 120). En el aleatorio, tantas secuencias como **participantes**; en el cuadrado latino, tantas como **tratamientos**.",
-      ref: [{ t: "Apuntes NESA, Tema 4, págs. 60-62: contrabalanceo (figuras y cuadro resumen)", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }]
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 4, págs. 60-62: contrabalanceo (figuras y cuadro resumen)",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Figuras 4.8 y 4.9 y Cuadro 4.6, pág. 176 del PDF: contrabalanceo intrasujeto e intragrupo",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
     },
     {
       h: "Diseños factoriales: varias VI a la vez y su interacción",
@@ -479,12 +852,36 @@ window.RESUMENES["investigacion-4"] = {
         "**Efecto de interacción**: el efecto **combinado**: el efecto de una VI **cambia en función de los valores de otra** (sep. 2024, sep. 2025). En A×B hay una interacción (A×B); en A×B×C, cuatro (**A×B, A×C, B×C y A×B×C**). En la gráfica: **líneas paralelas → no hay interacción**; **no paralelas** (se cruzan o cambian de orden) → posible interacción, que el análisis dirá si es significativa. Para estudiar la interacción hace falta un diseño **factorial** (feb. 2024, ene. 2026).",
         "Análisis: **ANOVA** de dos o más factores, de muestras **independientes**, **relacionadas** o **mixto** según el diseño. **Ventajas** frente a unifactoriales: evalúan conjuntamente los efectos y su interacción; **más eficientes** (más información con menos participantes); **reducen la varianza error** y aumentan la **potencia**.",
         "**Factorial intergrupo**: todas las VI intergrupos; grupos al azar o por bloques (con al menos tantos participantes por bloque como condiciones). **Equilibrado**: todas las condiciones con el **mismo número** de participantes (ene. 2024); si no, **no equilibrado**. **Factorial intragrupo**: todas las condiciones al mismo grupo; controlar **residuales** (espaciar) y **error progresivo** (contrabalanceo). **Factorial mixto**: combina VI **intergrupos e intragrupo** (ene. 2023); en A×B cada participante pasa por un nivel de A y por todos los de B; se usan técnicas de control de ambas estrategias. Ej.: 2×2 mixto con **Parkinson vs sanos** (intergrupos) × **fosa nasal izquierda/derecha** (intragrupo): interacción, el grupo con Parkinson acierta menos con la fosa izquierda.",
-        "Si un factor es algo que el participante **ya trae** (sexo, edad) y el otro se manipula, el factorial puede ser **intergrupos** o, si un factor se aplica a todos, **mixto** (feb. 2025, feb. 2026)."
+        "Si un factor es algo que el participante **ya trae** (sexo, edad) y el otro se manipula, el factorial puede ser **intergrupos** o, si un factor se aplica a todos, **mixto** (feb. 2025, feb. 2026).",
+        "Los factoriales son **completos** si usan todas las combinaciones de niveles e **incompletos** si no. Si un efecto principal es significativo y la VI tiene **más de dos niveles**, hay que hacer **comparaciones** para ver entre qué niveles están las diferencias (con dos niveles no hace falta). En el gráfico de conducción con interacción, dormir 8 horas reduce los errores en ciudad y carretera pero **no en autopista**.",
+        "Ejemplos del manual: **factorial intergrupos 2×3** (Cuadro 4.8, basado en **Ruiz, 1994**): 24 ratas hembra, **raza** (Long Evans / Sprague Dawley; **selección de valores**) × **privación de agua** (10, 20, 30 min; **manipulada**); agresividad mayor en Long Evans y con 10 min: **dos efectos principales y sin interacción**. **Factorial intragrupo 2×3** (Cuadro 4.9, basado en **Gómez et al., 2000**): 40 participantes, **8 vs 4 horas de sueño** × **dificultad** de la tarea de vigilancia; hay **interacción** (con dificultad alta rinden más los que durmieron 4 horas). **Mixto 2×2** (Cuadro 4.10, basado en **Zucco et al., 2015**): 40 pacientes de Parkinson y 40 sanos **equiparados** en edad y género; la **fosa nasal** es intragrupo y **manipulada**, el grupo es intergrupos y de **selección de valores**; 10 olores en orden aleatorio y con intervalos (arrastre); Parkinson: 45 % derecha y **30 % izquierda**; sanos: 52 % y 53 %.",
+        "Si **todas** las variables son de **selección de valores** (edad, sexo, inteligencia, estatus…), no es un experimento: habría que usar otro método, como el **ex post facto** (tema 7)."
       ],
-      k: ["factor", "2×3 = 6 condiciones", "efecto principal", "efecto de interacción", "líneas paralelas = sin interacción", "ANOVA factorial", "equilibrado", "factorial mixto"],
+      k: [
+        "factor",
+        "2×3 = 6 condiciones",
+        "efecto principal",
+        "efecto de interacción",
+        "líneas paralelas = sin interacción",
+        "ANOVA factorial",
+        "equilibrado",
+        "factorial mixto",
+        "completo / incompleto",
+        "ex post facto si todo es selección de valores"
+      ],
       ref: [
-        { t: "Apuntes NESA, Tema 4, pág. 63: tabla de condiciones de un diseño factorial", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" },
-        { t: "Apuntes NESA, Tema 4, pág. 65: gráficos con y sin interacción", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }
+        {
+          t: "Apuntes NESA, Tema 4, pág. 63: tabla de condiciones de un diseño factorial",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Apuntes NESA, Tema 4, pág. 65: gráficos con y sin interacción",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Tablas 4.9-4.10 y Figura 4.10, págs. 182-185 del PDF: diseño factorial y gráficos de interacción",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
       ]
     }
   ],
@@ -510,9 +907,17 @@ window.RESUMENES["investigacion-5"] = {
       p: [
         "Los diseños de grupo (inter o intragrupo) se interesan por el **promedio del grupo**. Los de caso único usan el enfoque **idiográfico** (frente al **nomotético**): el interés está en las respuestas de **cada individuo**.",
         "Otros nombres: **diseños de replicación intrasujeto**, **diseños de N = 1**, **series temporales**. Su característica principal es el **registro sucesivo a lo largo del tiempo** (semanas, días…) de la conducta de un caso **antes, durante y, a veces, tras la retirada** del tratamiento, siempre en situaciones **muy controladas** (ene. 2022).",
-        "**No usan datos promediados**, pero comparten con los experimentales de grupo la **manipulación de la VI** y el **control de las VE**. Se usan en investigación **básica y aplicada** (clínica y educativa). La aplicación del tratamiento puede hacerse de forma **sucesiva a distintas conductas, situaciones o sujetos** (sep. 2024)."
+        "**No usan datos promediados**, pero comparten con los experimentales de grupo la **manipulación de la VI** y el **control de las VE**. Se usan en investigación **básica y aplicada** (clínica y educativa). La aplicación del tratamiento puede hacerse de forma **sucesiva a distintas conductas, situaciones o sujetos** (sep. 2024).",
+        "Los diseños de grupo parten de la lógica de que, si un fenómeno es **suficientemente básico**, se dará de forma similar en todos los individuos. En sus inicios la Psicología se interesó por los sujetos individuales desde la **Psicología Experimental** y la **Psicología Clínica**."
       ],
-      k: ["idiográfico", "nomotético", "N = 1", "series temporales", "registro sucesivo", "manipulación de la VI"]
+      k: [
+        "idiográfico",
+        "nomotético",
+        "N = 1",
+        "series temporales",
+        "registro sucesivo",
+        "manipulación de la VI"
+      ]
     },
     {
       h: "Vienen de la psicofísica, de Ebbinghaus, de los estudios de casos y de Skinner",
@@ -520,12 +925,32 @@ window.RESUMENES["investigacion-5"] = {
       p: [
         "Los orígenes del estudio de la conducta individual se remontan a los comienzos de la Psicología Experimental: **Fechner** establece el método psicofísico para medir la sensación (**«Elementos de Psicofísica», 1860**).",
         "El **pionero** en estrategias de caso único fue **Hermann Ebbinghaus** (finales del s. XIX): estudio **intensivo sobre la memoria** usándose **a sí mismo** (y a otros sujetos); su gran aportación es la **curva del olvido**.",
-        "El **estudio de casos** (descripción detallada de casos individuales, sobre todo de la **psicoterapia**) no permitía conclusiones válidas sobre el efecto de la intervención, pero fue el **antecedente principal**; su aportación más importante fue **generar nuevas hipótesis** y evaluar casos poco comunes (ej.: **Watson y Rayner** con el **pequeño Albert**, fobia inducida).",
-        "En la década de **1930**, **Skinner** recupera el estudio experimental de la conducta con **medidas repetidas** de un individuo en condiciones muy controladas: el **análisis experimental de la conducta** (primero con animales; después la revista **Journal of Applied Behavior Analysis**, solo investigación aplicada en humanos).",
-        "En clínica resolvieron problemas de los diseños de grupo: **a)** dificultad de reunir muchos individuos con el mismo problema; **b)** problemas **éticos** de los grupos sin tratamiento o con placebo; **c)** los **datos promediados** ocultan la respuesta individual. A cambio permiten investigar las causas de la **variabilidad** de la conducta, **adaptar el diseño** a los datos y estudiar problemas de **baja incidencia**. Vinculan investigación y práctica clínica (**Roussos, 2007**)."
+        "El **estudio de casos** (descripción detallada de casos individuales, sobre todo de la **psicoterapia**) no permitía conclusiones válidas sobre el efecto de la intervención, pero fue el **antecedente principal**; su aportación más importante fue **generar nuevas hipótesis** y evaluar casos poco comunes (ej.: **Watson y Rayner, 1920**, con el **pequeño Albert**, fobia inducida).",
+        "En la década de **1930**, **Skinner** recupera el estudio experimental de la conducta con **medidas repetidas** de un individuo en condiciones muy controladas: el **análisis experimental de la conducta** (primero con animales; revistas **Journal of Experimental Analysis of Behaviour**, 1958, y **Journal of Applied Behaviour Analysis**, 1968).",
+        "En clínica resolvieron problemas de los diseños de grupo: **a)** dificultad de reunir muchos individuos con el mismo problema; **b)** problemas **éticos** de los grupos sin tratamiento o con placebo; **c)** los **datos promediados** ocultan la respuesta individual. A cambio permiten investigar las causas de la **variabilidad** de la conducta, **adaptar el diseño** a los datos y estudiar problemas de **baja incidencia**. Vinculan investigación y práctica clínica (**Roussos, 2007**).",
+        "Detalles del manual: el método psicofísico de **Fechner** se basa en la **medición repetida** de las respuestas de **un solo individuo** a un estímulo. **Ebbinghaus** usó largas listas de **sílabas sin sentido** para medir aprendizaje y olvido. Según **Barlow y Hersen (1988)**, a principios del siglo XX el **estudio de casos** era, salvo excepciones, la **única metodología** de investigación clínica; tenía carácter **exploratorio** y **sin técnicas de control**. Destaca **Watson y Rayner (1920**; el manual escribe «Rainer»): prototipo de caso único con **Albert** y su fobia inducida. Los estudios de casos también permitían evaluar trastornos **poco comunes**, como la mujer con **personalidad múltiple** (hoy **trastorno disociativo**) de **Thigpen y Cleckley (1954)**. Se parecen a los experimentos de caso único en que hay **alguna manipulación**, pero sin control experimental no se descartan hipótesis alternativas.",
+        "Revistas: **Journal of Experimental Analysis of Behaviour (1958)**, la primera que reunió investigación **básica y aplicada** (humanos y animales); después, en **1968**, el **Journal of Applied Behaviour Analysis**, solo investigación **aplicada con humanos**. Estudiando los patrones de conducta se pueden **añadir fases** al diseño para averiguar la causa de los cambios (más validez interna)."
       ],
-      k: ["Fechner 1860", "Ebbinghaus", "curva del olvido", "estudio de casos", "Watson y Rayner (Albert)", "Skinner años 1930", "análisis experimental de la conducta", "Roussos 2007"],
-      ref: [{ t: "Apuntes NESA, Tema 5, pág. 67: cuadro de orígenes de los diseños de caso único", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }]
+      k: [
+        "Fechner 1860",
+        "Ebbinghaus",
+        "curva del olvido",
+        "estudio de casos",
+        "Watson y Rayner (Albert)",
+        "Skinner años 1930",
+        "análisis experimental de la conducta",
+        "Roussos 2007",
+        "sílabas sin sentido",
+        "Barlow y Hersen 1988",
+        "Thigpen y Cleckley 1954",
+        "JEAB 1958 / JABA 1968"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 5, pág. 67: cuadro de orígenes de los diseños de caso único",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        }
+      ]
     },
     {
       h: "Primero una línea base estable (A), luego el tratamiento (B)",
@@ -533,11 +958,30 @@ window.RESUMENES["investigacion-5"] = {
       p: [
         "**1. Fase A**: varias medidas repetidas de la VD para establecer la **línea base**: el periodo de observación de la conducta **en ausencia del tratamiento** (ene. 2026), hasta lograr su **estabilidad**. **2.** Se introduce el tratamiento (VI). **3. Fase B**: medidas repetidas durante el tratamiento para compararlas con la fase A. Si hay varios tratamientos: **B, C, D…**",
         "**Requisitos de Kazdin** para comprobar la eficacia: **evaluación continuada** (observaciones repetidas en toda la investigación); **establecimiento de la línea base**, que según **Roussos** aporta información **descriptiva** (nivel actual de la conducta) y **predictiva** (cómo evolucionaría con o sin tratamiento); **estabilidad**: **ausencia de tendencia** y **poca variabilidad** (ene. 2023); a más observaciones, más estabilidad; estudio de los **cambios de tendencia o de nivel**; estudio de la **variabilidad** (cuanto menores las fluctuaciones, más fácil ver el efecto); estudio de la **validez interna y externa**.",
-        "**Tipos de línea base**: **estable o estacionaria** (sin orientación y con variaciones mínimas; permite aplicar el tratamiento **inmediatamente**); con **tendencia ascendente o descendente** (aumenta o disminuye sistemáticamente); **cíclica** (grandes altibajos): hay que **aumentar el número de observaciones** hasta alcanzar la estabilidad o identificar el patrón (feb. 2025, ene. 2024, ene. 2025)."
+        "**Tipos de línea base**: **estable o estacionaria** (sin orientación y con variaciones mínimas; permite aplicar el tratamiento **inmediatamente**); con **tendencia ascendente o descendente** (aumenta o disminuye sistemáticamente); **cíclica** (grandes altibajos): hay que **aumentar el número de observaciones** hasta alcanzar la estabilidad o identificar el patrón (feb. 2025, ene. 2024, ene. 2025).",
+        "No hay acuerdo sobre el **número mínimo** de observaciones, pero **cuantas más, mejor**. Si la LB tiene **tendencia** y su dirección **coincide** con la que se espera del tratamiento, hay que **seguir registrando** hasta lograr estabilidad; pero se puede introducir el tratamiento si se espera que este **cambie el sentido** de la tendencia."
       ],
-      k: ["fase A línea base", "fase B tratamiento", "Kazdin", "evaluación continuada", "estabilidad", "LB estable", "LB con tendencia", "LB cíclica"],
+      k: [
+        "fase A línea base",
+        "fase B tratamiento",
+        "Kazdin",
+        "evaluación continuada",
+        "estabilidad",
+        "LB estable",
+        "LB con tendencia",
+        "LB cíclica"
+      ],
       ojo: "Si la línea base es inestable o con altibajos, **no** se empieza el tratamiento: se **sigue registrando** hasta lograr la estabilidad.",
-      ref: [{ t: "Apuntes NESA, Tema 5, pág. 69: formas de la línea base", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }]
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 5, pág. 69: formas de la línea base",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Figura 5.1, pág. 205 del PDF: línea base estable, ascendente, descendente y cíclica",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
     },
     {
       h: "El efecto se ve en cambios de nivel o de tendencia, a ojo o con ARIMA",
@@ -547,10 +991,28 @@ window.RESUMENES["investigacion-5"] = {
         "**Análisis visual**: con gráficos; solo detecta efectos **claramente notorios**. El tratamiento puede **cambiar el nivel** (desviación o discontinuidad entre el final de la LB y el comienzo de la intervención) o **cambiar la tendencia** (cambio de **pendiente** entre fases).",
         "**Patrones de cambio de nivel**: **a) abrupto** (brusco y permanente, justo después de la intervención), **b) retardado** y **c) temporal** (estos dos, **más difíciles de evaluar**; feb. 2023: lo más difícil es el cambio **retardado de nivel**). **De tendencia**: **d) abrupto**, **e) retardado** y **f) temporal** (cambia la tasa de incremento o decremento; más fácil si el cambio de pendiente es brusco). **g) De nivel y tendencia** a la vez.",
         "El análisis visual falla con cambios **débiles**, mucha **variabilidad** o **LB inestable** (sobre todo si solo cambia la tendencia); entonces ayuda el análisis estadístico.",
-        "En clínica hay dos criterios: **experimental** (¿la intervención ha tenido un efecto relevante?) y **terapéutico** (¿el cambio es **suficiente** para que el problema deje de afectar a la **calidad de vida**?)."
+        "En clínica hay dos criterios: **experimental** (¿la intervención ha tenido un efecto relevante?) y **terapéutico** (¿el cambio es **suficiente** para que el problema deje de afectar a la **calidad de vida**?).",
+        "**ARIMA** puede aplicarse **incluso con LB no estable** y comprueba diferencias de nivel y tendencia, pero es compleja y **excede el curso**. El **análisis visual** se usa mucho en **Psicología Clínica** y **Modificación de Conducta**, con datos directos sin transformar; se usan sobre todo **gráficos de líneas**: en el eje de **abscisas** las observaciones (sesiones) y en el de **ordenadas** las respuestas. El cambio **temporal** de nivel es difícil de valorar porque con el tiempo la conducta **vuelve** al nivel previo."
       ],
-      k: ["dependencia serial", "ARIMA", "análisis visual", "cambio de nivel", "cambio de tendencia", "abrupto / retardado / temporal", "criterio experimental / terapéutico"],
-      ref: [{ t: "Apuntes NESA, Tema 5, pág. 70: patrones de cambio de nivel y de tendencia", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }]
+      k: [
+        "dependencia serial",
+        "ARIMA",
+        "análisis visual",
+        "cambio de nivel",
+        "cambio de tendencia",
+        "abrupto / retardado / temporal",
+        "criterio experimental / terapéutico"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 5, pág. 70: patrones de cambio de nivel y de tendencia",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        },
+        {
+          t: "Manual, Figura 5.2, pág. 207 del PDF: patrones de cambio de nivel y tendencia",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
     },
     {
       h: "La validez se protege con reversión, replicación y una buena línea base",
@@ -560,18 +1022,30 @@ window.RESUMENES["investigacion-5"] = {
         "Amenazas a la **validez interna**: historia, maduración, repetición de pruebas, regresión a la media e instrumentación.",
         "**Historia y maduración** se controlan con: **reversión** (retirar temporalmente el tratamiento y volver a LB: si la conducta **vuelve** al nivel de la LB, el cambio se debía al tratamiento; si se mantiene, a historia o maduración) (feb. 2023, feb. 2024) y **replicación** (repetir con **otros participantes**; detecta si el efecto es de historia, maduración o del tratamiento) (sep. 2022).",
         "**Repetición de pruebas y regresión a la media**: con un **registro adecuado de la LB** y su **estabilidad** (aumentar las observaciones si no es estable). **Instrumentación**: **entrenar a los observadores** e instrumentos **válidos, sensibles y fiables**.",
-        "**Validez externa**: es cuestionable generalizar desde un solo sujeto. Amenazas: **selección** de participantes, interacción del tratamiento con la **situación** (efecto **reactivo** de los dispositivos experimentales), con la **composición de la muestra** y efecto de **tratamientos múltiples**. Control: **replicación** de la investigación original."
+        "**Validez externa**: es cuestionable generalizar desde un solo sujeto. Amenazas: **selección** de participantes, interacción del tratamiento con la **situación** (efecto **reactivo** de los dispositivos experimentales), con la **composición de la muestra** y efecto de **tratamientos múltiples**. Control: **replicación** de la investigación original.",
+        "Según el manual, las técnicas de control se basan en la **reversión**, la **línea base** y la **replicación**. La amenaza de **instrumentación** incluye **al observador**. Si los mismos tratamientos en distintos participantes dan la misma información, las conclusiones tienen **validez externa**; la replicación también puede hacerse en **otros contextos, conductas o momentos**, y para ello hay que **describir bien** al participante y el tratamiento."
       ],
-      k: ["reversión", "replicación", "estabilidad de la LB", "entrenar observadores", "validez externa: replicación"]
+      k: [
+        "reversión",
+        "replicación",
+        "estabilidad de la LB",
+        "entrenar observadores",
+        "validez externa: replicación"
+      ]
     },
     {
       h: "El modelo básico A-B no basta para asegurar la validez interna",
       m: "0.5",
       p: [
         "Según la **reversibilidad** de la conducta, además del **modelo básico A-B** hay diseños **de reversión** y **de no reversión**.",
-        "**A-B**: **fase A** (LB, sin tratamiento) y **fase B** (con tratamiento). Si en B hay un cambio de nivel o de tendencia se infiere efecto, pero tiene problemas de validez interna (**historia, maduración y reactividad**), que se controlan añadiendo la **reversión**."
+        "**A-B**: **fase A** (LB, sin tratamiento) y **fase B** (con tratamiento). Si en B hay un cambio de nivel o de tendencia se infiere efecto, pero tiene problemas de validez interna (**historia, maduración y reactividad**), que se controlan añadiendo la **reversión**.",
+        "Ejemplo de **A-B** (Cuadro 5.1, **Nieves-Fiel, 2015**): «Pedro», 10 años, **TDAH**; una semana de registro de los padres (LB) y **10 sesiones** de intervención cognitivo-conductual; mejora del rendimiento desde la 5.ª semana y de la conducta desde la 6.ª. Pero el diseño no descarta **maduración** o hechos externos (p. ej., **un cambio de profesor**). El tratamiento se aplica con la LB **estabilizada**, o con tendencia si se espera que el tratamiento la invierta."
       ],
-      k: ["A-B", "reversibilidad", "historia, maduración, reactividad"]
+      k: [
+        "A-B",
+        "reversibilidad",
+        "historia, maduración, reactividad"
+      ]
     },
     {
       h: "Diseños de reversión: retirar el tratamiento para ver si la conducta vuelve",
@@ -581,23 +1055,58 @@ window.RESUMENES["investigacion-5"] = {
         "**A-B-A** (LB-T-LB): se retira el tratamiento **antes de que se consolide**; si al volver a A la VD cambia otra vez, el tratamiento es la causa. Ventaja: controla la **reactividad** y la **maduración**. Inconveniente **ético**: dejar al participante sin tratamiento y en su nivel inicial (p. ej., depresión).",
         "**A-B-A-B** (LB-T-LB-T): mejora el anterior. Si la conducta vuelve a la LB al retirar, el tratamiento es la causa; si no cambia, probablemente fueron **factores extraños**. La segunda B comprueba la **fiabilidad** del cambio y, al **terminar en tratamiento**, resuelve el problema ético. Ventaja: comprueba el efecto **dos veces**.",
         "**B-A-B** (T-LB-T): como el anterior pero **sin LB inicial**; se interrumpe temporalmente el tratamiento y se comprueba si la conducta cambia (sep. 2023). Ventaja: termina en tratamiento. Limitación: se desconoce el nivel inicial → **menor validez interna** que A-B-A-B.",
-        "**Intervenciones o componentes múltiples**: evaluar **varios tratamientos o componentes** introducidos **de forma secuencial** (ene. 2023), p. ej. **A-B-A-C-A**. Conviene **intercalar líneas base** para que un tratamiento no enmascare al otro (**Barlow y Hersen**) y replicar con el orden cambiado (A-C-A-B-A): se parece al **contrabalanceo**. Variante: **diseños interactivos** (A-B-A-C-A-**BC**-B), que estudian la **combinación** de tratamientos; hay que analizar antes cada uno por separado y **cambiar solo una cosa de una fase a la siguiente** (de BC se puede pasar a B o C, **no a A**). Ventajas: efectos simples, comparación de tratamientos y su combinación."
+        "**Intervenciones o componentes múltiples**: evaluar **varios tratamientos o componentes** introducidos **de forma secuencial** (ene. 2023), p. ej. **A-B-A-C-A**. Conviene **intercalar líneas base** para que un tratamiento no enmascare al otro (**Barlow y Hersen**) y replicar con el orden cambiado (A-C-A-B-A): se parece al **contrabalanceo**. Variante: **diseños interactivos** (A-B-A-C-A-**BC**-B), que estudian la **combinación** de tratamientos; hay que analizar antes cada uno por separado y **cambiar solo una cosa de una fase a la siguiente** (de BC se puede pasar a B o C, **no a A**). Ventajas: efectos simples, comparación de tratamientos y su combinación.",
+        "El **A-B-A** se llama también **diseño de retirada** (**Barlow y Hersen, 1988**). Ejemplo (Cuadro 5.2, basado en **Rodríguez-Menchón y Salva-Manera, 2017**): niña de **7 años** con **mutismo selectivo**; 5 días de registro en el recreo, 5 días de juego desde un **castillo de juguete** (bajan las conductas de evitación) y 5 días de vuelta al recreo (**suben**). Es muy improbable que la historia explique esos cambios: la variable extraña tendría que **correlacionar perfectamente** con la VI; tampoco la maduración ni la reactividad explican el cambio de la **segunda fase A**.",
+        "En el **A-B-A-B** las dos últimas fases son una **réplica** de las dos primeras; es muy usado en **modificación de conducta**. **Arnau (1984)**: la inferencia causal se establece en la **tercera fase** (retirada) y la reintroducción da **más evidencia**. El **B-A-B** se usa cuando, por razones éticas o prácticas, el tratamiento **ya está en marcha**; para la causalidad es mejor el A-B-A-B (**dos fases sin tratamiento**).",
+        "Ejemplo de **diseño interactivo** (Cuadro 5.3): **reactividad cardiovascular** en un sujeto de 19 años; tareas de afrontamiento **pasivo** (formación de conceptos B, ruido inescapable C) y **activo** (aritmética mental D), secuencia **A-B-A-C-A-D-A-B-BD-B**; la tarea activa subió más la tasa cardiaca y **no hubo interacción** (BD = B). Los diseños interactivos se parecen a los **factoriales**."
       ],
-      k: ["fase de reversión", "A-B-A", "A-B-A-B", "B-A-B", "intervenciones múltiples A-B-A-C-A", "Barlow y Hersen", "diseños interactivos"],
-      ojo: "Ojo con la trampa: el diseño de **intervenciones múltiples** es **de reversión** (se vuelve a A entre tratamientos), no de no reversión."
+      k: [
+        "fase de reversión",
+        "A-B-A",
+        "A-B-A-B",
+        "B-A-B",
+        "intervenciones múltiples A-B-A-C-A",
+        "Barlow y Hersen",
+        "diseños interactivos",
+        "diseño de retirada",
+        "Arnau 1984"
+      ],
+      ojo: "Ojo con la trampa: el diseño de **intervenciones múltiples** es **de reversión** (se vuelve a A entre tratamientos), no de no reversión.",
+      ref: [
+        {
+          t: "Manual, Figura 5.3, pág. 211 del PDF: clasificación de los diseños de caso único",
+          u: "https://onedrive.live.com/?id=d313421a-a35e-45bf-b709-739a3ac3ed70&cid=204ee998e5610979"
+        }
+      ]
     },
     {
       h: "Diseños de no reversión: cambio de criterio y línea base múltiple",
       m: "0.7",
       p: [
-        "**Poling y Grosset** señalan límites de la reversión: efectos **irreversibles** (estrategias de aprendizaje), problemas **éticos** al retirar un tratamiento eficaz y necesidad de muchas sesiones. Los diseños de **no reversión** **no retiran** el tratamiento (feb. 2025, feb. 2026: se apoyan en recursos como el **cambio de criterio** o la **línea base múltiple**).",
+        "**Poling y Grossett (1986)** señalan límites de la reversión: efectos **irreversibles** (estrategias de aprendizaje), problemas **éticos** al retirar un tratamiento eficaz y necesidad de muchas sesiones. Los diseños de **no reversión** **no retiran** el tratamiento (feb. 2025, feb. 2026: se apoyan en recursos como el **cambio de criterio** o la **línea base múltiple**).",
         "**Cambio de criterio**: para **aumentar o disminuir conductas** mediante **refuerzo** (tics, conductas interactivas en autismo). **A1** = LB; **B1** = tratamiento hasta alcanzar un **criterio** y estabilizarlo; luego B1 pasa a ser la nueva LB (**A2**) y se fija un nuevo criterio (**B2**), hasta el objetivo final. Ventajas (**Arnau**): **no retira** el tratamiento, basta una **LB breve** y permite inferir la eficacia **sin ambigüedad**. Requisitos: la VD debe **variar simultáneamente con los cambios de criterio** (sep. 2026) y cada cambio debe ser **suficientemente amplio** para distinguirlo de la variabilidad.",
         "**Línea base múltiple**: cuando no es posible o conveniente retirar el tratamiento (feb. 2024: si no se puede contar con la reversión, el más adecuado es la **LB múltiple**); es una extensión del A-B. Se registran LB de **varias conductas** sensibles al mismo tratamiento; se aplica a **una** mientras las demás siguen en LB; luego a la segunda, y así **secuencialmente** (ene. 2022). Indicativo de eficacia: cambia la conducta tratada **mientras las otras siguen estables** (ene. 2025).",
         "**Requisitos**: **independencia de las conductas** (las LB no tratadas permanecen **estables** cuando se trata otra) (sep. 2023, sep. 2025) y **sensibilidad a las mismas variables** (cada conducta cambia significativamente al recibir el tratamiento).",
-        "**Variantes**: **entre conductas** (conductas **independientes** de un mismo sujeto); **entre situaciones** (**una** conducta de un mismo sujeto en **situaciones distintas e independientes**) (feb. 2022, sep. 2024); **entre sujetos** (la **misma conducta** de **varios sujetos** con características similares y mismo ambiente)."
+        "**Variantes**: **entre conductas** (conductas **independientes** de un mismo sujeto); **entre situaciones** (**una** conducta de un mismo sujeto en **situaciones distintas e independientes**) (feb. 2022, sep. 2024); **entre sujetos** (la **misma conducta** de **varios sujetos** con características similares y mismo ambiente).",
+        "Ejemplo de **cambio de criterio** (Cuadro 5.4, **García Zurdo y García Jiménez, 2000**): hombre de 26 años que quiere fumar menos; LB de **23 días**; criterio inicial = media de la LB y se baja **un cigarrillo cada dos días**; **castigo pactado** si no cumple; **34 días** hasta llegar a **10 cigarrillos**; seguimiento de dos semanas. Equivale a una **serie de diseños A-B** (A1 B1 A2 B2…).",
+        "Ejemplo de **línea base múltiple entre conductas** (Cuadro 5.5, **Barlow y Hersen, 1988**, sobre **Bornstein et al., 1977**): niño de 8 años **nada asertivo**, entrenamiento en habilidades sociales con **role-playing**; conductas: **contacto ocular/duración del habla**, **número de palabras** y **número de peticiones**; cada una cambió solo al recibir el tratamiento. Si las conductas **covarían** no se puede saber el efecto real; la dificultad es encontrar conductas que cumplan **a la vez** independencia y sensibilidad. **Ventaja**: estudia varias conductas **concurrentes**, más cerca de las condiciones **naturales**. Entre sujetos: la intervención se aplica **sujeto a sujeto** y cada uno se compara con la LB del resto."
       ],
-      k: ["Poling y Grosset", "no reversión", "cambio de criterio", "Arnau", "línea base múltiple", "independencia de las conductas", "sensibilidad", "entre conductas / situaciones / sujetos"],
-      ref: [{ t: "Apuntes NESA, Tema 5, págs. 75-76: diseño de línea base múltiple", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }]
+      k: [
+        "Poling y Grossett 1986",
+        "no reversión",
+        "cambio de criterio",
+        "Arnau",
+        "línea base múltiple",
+        "independencia de las conductas",
+        "sensibilidad",
+        "entre conductas / situaciones / sujetos"
+      ],
+      ref: [
+        {
+          t: "Apuntes NESA, Tema 5, págs. 75-76: diseño de línea base múltiple",
+          u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
+        }
+      ]
     }
   ],
   examen: [
