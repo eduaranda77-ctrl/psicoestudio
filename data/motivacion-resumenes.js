@@ -22,7 +22,8 @@ window.RESUMENES["motivacion-1"] = {
         "La asignatura empieza con una introducción para **ubicar la psicología dentro del marco general de la ciencia**. Lo **primero** que hay que hacer al estudiar psicología es **concretar muy bien lo que vamos a tratar y lo que realmente significa la palabra** psicología.",
         "La palabra se emplea continuamente **de forma cotidiana**. En el lenguaje cotidiano significa **«el arte de comprender y de actuar sobre las personas»**. Mucha gente la confunde con la grafología, la astrología o la pseudociencia.",
         "La **psicología del sentido común** es la que **desarrollamos como consecuencia de nuestras experiencias cotidianas**. La que hacen los psicólogos **se vale del método científico para contrastar los hechos**. La diferencia entre ambas está en **el método de que nos servimos para indagar en los hechos**.",
-        "Para entender bien qué es la psicología hay que conocer muy bien **su metodología, sus resultados y su manera de interpretarlos**. La psicología que vamos a estudiar es **bastante compleja y está basada en la investigación científica**."
+        "Para entender bien qué es la psicología hay que conocer muy bien **su metodología, sus resultados y su manera de interpretarlos**. La psicología que vamos a estudiar es **bastante compleja y está basada en la investigación científica**.",
+        "Hay **muchas ideas equivocadas** sobre la psicología por la **jerga errónea** que circula sobre la palabra y sobre su actividad, que se confunde con actividades **no científicas**. Para entender bien qué es la psicología hay que **conocer su metodología y sus resultados, y saber interpretarlos**."
       ],
       k: ["Arte de comprender y actuar", "Sentido común", "Método científico"]
     },
@@ -34,7 +35,8 @@ window.RESUMENES["motivacion-1"] = {
         "Para describir los **hechos científicos**, un **investigador imparcial** tendría que hacer **observaciones sistemáticas** en condiciones tan claras que **puedan ser comprobadas por otros investigadores**.",
         "Los hechos científicos son **hechos empíricos**. Se manifiestan y registran **siempre de la misma manera**, basándose exclusivamente en la **experiencia científica**. Así se pueden **comparar** observaciones.",
         "La psicología estudia los hechos empíricos mediante una **observación rigurosa y sistemática**. Lo que más cuenta es que así se obtienen y registran los hechos para establecer **un núcleo principal de hechos científicos seguros**.",
-        "La **tarea del psicólogo** es establecer un conjunto de hechos por medios sistemáticos, **determinar las condiciones responsables de las acciones observadas** y registrarlo todo con claridad. Los psicólogos intentan descubrir **las leyes generales que de forma ordenada expliquen la diversidad de conductas** del ser humano."
+        "La **tarea del psicólogo** es establecer un conjunto de hechos por medios sistemáticos, **determinar las condiciones responsables de las acciones observadas** y registrarlo todo con claridad. Los psicólogos intentan descubrir **las leyes generales que de forma ordenada expliquen la diversidad de conductas** del ser humano.",
+        "📗 Manual nuevo (2026): la psicología científica es la ciencia que, **mediante métodos empíricos, sistemáticos y verificables**, contrasta sus proposiciones con los hechos, **combinando los conocimientos empíricos con los racionales**. Su función: **observación sistemática, descripción rigurosa e investigación experimental directa** para **comprender cómo pensamos, sentimos y actuamos**."
       ],
       k: ["Hechos empíricos", "Investigador imparcial", "Núcleo de hechos seguros", "Leyes generales"]
     },
@@ -97,7 +99,8 @@ window.RESUMENES["motivacion-1"] = {
         "**Ciencia** es la **«aproximación general para la adquisición del conocimiento, que implica el uso de ciertos métodos y la adopción de algunas normas esenciales»**. Para **Zimmy (1961)**: **el conjunto organizado de conocimientos adquiridos utilizando un método científico**. También: **el conjunto sistemático de hechos empíricos integrados u ordenados de una manera específica**.",
         "**Primer objetivo**: **describir y clasificar** los hechos empíricos según sus características. **Segundo**: **explicarlos y predecirlos** descubriendo sus **relaciones causales**. Para lograrlo necesita **supuestos teóricos** que permitan describir regularidades y/o formular leyes de forma sistemática y **contrastarlas empíricamente**.",
         "Objetivos de **toda ciencia**: **describir, explicar y predecir**. Los **psicólogos científicos** no se conforman con describir: quieren **explicar, predecir y, por último, modificar** la conducta para mejorar la vida de las personas y la sociedad.",
-        "La **misión** de la psicología científica es **establecer un conjunto de reglas que guíen el estudio de los hechos empíricos**. **Sí se ajusta a la ciencia** porque **ordena y organiza las observaciones** con una **planificación** que permite hacer deducciones."
+        "La **misión** de la psicología científica es **establecer un conjunto de reglas que guíen el estudio de los hechos empíricos**. **Sí se ajusta a la ciencia** porque **ordena y organiza las observaciones** con una **planificación** que permite hacer deducciones.",
+        "El psicólogo, además de describir, intenta **explicar, predecir y modificar** el comportamiento **para mejorar el nivel (de vida) de las personas y de la sociedad**."
       ],
       k: ["Zimmy (1961)", "Describir y clasificar", "Explicar y predecir", "Modificar"]
     },
@@ -122,7 +125,8 @@ window.RESUMENES["motivacion-1"] = {
         "**Objetividad**: estudiar los hechos sin dejarse llevar por preferencias, deseos o expectativas propias.",
         "**Exactitud**: recoger y describir los datos con **cuidado y precisión**.",
         "**Escepticismo**: aceptar una conclusión solo cuando se ha **verificado varias veces**.",
-        "Esta pregunta salió en **enero de 2026**."
+        "Esta pregunta salió en **enero de 2026**.",
+        "📗 Manual nuevo (2026): la psicología científica **requiere replicabilidad, control de variables y validación empírica**. La psicología que estudiamos es **solo la científica**, porque **exige evidencia empírica y métodos replicables**."
       ],
       k: ["Objetividad", "Exactitud", "Escepticismo"]
     },
@@ -143,7 +147,8 @@ window.RESUMENES["motivacion-1"] = {
       p: [
         "**Conductista**: se centra en la **conducta observable**, porque son los actos lo que hay que **entender, controlar y predecir**. **Rechaza las explicaciones mentalistas** y no tiene en cuenta **ni las emociones ni las raíces biológicas**. Analiza **los efectos del ambiente** que predicen el comportamiento.",
         "Para el conductismo, la conducta quedó reducida a una **red de conexiones sensomotoras entre estímulos y respuestas**, en términos **mecanicistas muy simples**, y el cerebro a **una mera centralita** que conecta receptores con músculos o glándulas. Influyó durante gran parte del **s. XX** por su **experimentación rigurosa** y la **estricta determinación de las variables**.",
-        "**Cognitivo**: se centra en el **pensamiento y los procesos cognitivos** (atender, pensar, recordar, comprender). La conducta está **solo en parte** determinada por los acontecimientos previos del entorno y las consecuencias de conductas anteriores. Estudia los **procesos mentales superiores** (pensamiento, memoria, lenguaje) y se interesa por **lo que ocurre en la mente**."
+        "**Cognitivo**: se centra en el **pensamiento y los procesos cognitivos** (atender, pensar, recordar, comprender). La conducta está **solo en parte** determinada por los acontecimientos previos del entorno y las consecuencias de conductas anteriores. Estudia los **procesos mentales superiores** (pensamiento, memoria, lenguaje) y se interesa por **lo que ocurre en la mente**.",
+        "El **conductista** destaca por una **experimentación rigurosa** y por la **concreción de las variables experimentales**. 📗 Manual nuevo (2026): el **cognitivo** estudia los **procesos mentales superiores** que intervienen en la **adquisición, el procesamiento y el uso del conocimiento** (atender, pensar, recordar, comprender)."
       ],
       k: ["Conducta observable", "Centralita", "E-R mecanicista", "Pensamiento", "Solo en parte"],
       ojo: "«Centralita» y «red sensomotora» = conductismo. «Solo en parte determinada por el entorno» = cognitivo."
@@ -167,7 +172,8 @@ window.RESUMENES["motivacion-1"] = {
         "Parte del principio de que **la conducta surge de impulsos y conflictos inconscientes**: fuerzas instintivas, conflictos internos y motivos conscientes e inconscientes. Muchas acciones y desórdenes psicológicos nacen de **fuerzas inconscientes**. 📝 Diapositivas de la tutora (no viene en el manual): la mente opera con tres instancias: **ello** (pulsiones primitivas, motor del comportamiento), **superyó** (la norma moral y ética) y **yo** (media entre los deseos y la norma). Enfatiza los **instintos innatos**, los impulsos biológicos y los intentos de resolver conflictos entre **necesidades personales y exigencias de la sociedad**.",
         "Lo elaboró **Sigmund Freud**. Vio que la **psique** de sus pacientes gobernaba su conducta mediante mecanismos de los que no eran conscientes. El origen de sus problemas era **un recuerdo o deseo no satisfecho**, desconocido e **inconsciente**. Analizó carácter y trastornos en términos de **pulsiones sexuales y/o agresivas**, o como efectos disfrazados de **frustraciones o traumas infantiles**.",
         "Usó la **interpretación de los sueños** para estudiar el inconsciente y hacer conscientes esos deseos, que se camuflan en los sueños.",
-        "Crítica: se considera **no científico** porque se aparta del método científico. Según **Popper (1994)** no es ciencia porque muchas de sus afirmaciones eran **irrebatibles** (no se podían probar). **Roudinesco (2015)** reconoce su gran repercusión en campos aplicados como la **psicología clínica**."
+        "Crítica: se considera **no científico** porque se aparta del método científico. Según **Popper (1994)** no es ciencia porque muchas de sus afirmaciones eran **irrebatibles** (no se podían probar). **Roudinesco (2015)** reconoce su gran repercusión en campos aplicados como la **psicología clínica**.",
+        "📗 Manual nuevo (2026): el psicodinámico **busca entender los procesos mentales inconscientes** que influyen en la conducta humana."
       ],
       k: ["Inconsciente", "Freud", "Pulsiones sexuales/agresivas", "Sueños", "Popper (1994)", "Roudinesco (2015)"],
       ojo: "Popper: «irrebatibles» = no se pueden probar ni refutar. Roudinesco: lo defiende por su peso en la clínica."
@@ -203,7 +209,8 @@ window.RESUMENES["motivacion-1"] = {
         "Se fundamenta en las **influencias sociales y culturales**. Defiende que **la cultura es un factor determinante** de la conducta; estudia las **diferencias entre culturas** e interpreta los comportamientos **exclusivamente en su contexto cultural**.",
         "Idea principal: **la cultura y la mente son inseparables** porque **se constituyen mutuamente**. Estudia cómo **las tradiciones culturales y las prácticas sociales** transforman, expresan y regulan la mente. Se centra en las interacciones **sujeto-objeto, yo-otro, mente-cultura y personas-ambiente**.",
         "Postula que la vida mental (**intelectual y afectiva**) tiene **origen sociocultural** y tiene más que ver con **cuentos, mitos, relatos, historias y narrativas culturales** que con genes y neurotransmisores. Su **unidad de análisis es la vivencia**: cómo las personas valoran, perciben e interpretan lo que les sucede.",
-        "Quiere determinar **si las teorías psicológicas se aplican a todos los seres humanos o solo a poblaciones reducidas** (critica la investigación hecha solo con estadounidenses blancos de clase media). Líder actual: **Cole (2003)**: **la mediación a través de la cultura** es la principal característica del pensamiento humano."
+        "Quiere determinar **si las teorías psicológicas se aplican a todos los seres humanos o solo a poblaciones reducidas** (critica la investigación hecha solo con estadounidenses blancos de clase media). Líder actual: **Cole (2003)**: **la mediación a través de la cultura** es la principal característica del pensamiento humano.",
+        "📗 Manual nuevo (2026): estudia las diferencias entre culturas **examinando las causas y las consecuencias** de sus comportamientos."
       ],
       k: ["Cultura determinante", "Se constituyen mutuamente", "Vivencia", "Cole (2003)"],
       ojo: "Unidad de análisis «vivencia» = sociocultural. «Gemelos» y «genes» = evolucionista."
@@ -216,7 +223,8 @@ window.RESUMENES["motivacion-1"] = {
         "La psicología científica tiene dos partes: **básica** y **aplicada**, **complementarias**. Para que la aplicada sea científica **debe basarse en los conocimientos teóricos de la básica**, y su aplicación debe basarse siempre en la investigación de la básica.",
         "**Psicología básica**: la parte que estudia **los conocimientos básicos y fundamentales necesarios para que pueda actuar la aplicada**; abarca **los procesos psicológicos básicos**. Definición: estudia **la naturaleza y el funcionamiento** de la conducta y de los procesos mentales.",
         "**Psicología aplicada**: se ocupa de **la funcionalidad** de la conducta y los procesos mentales en los distintos ambientes, de forma individual y colectiva, **incluida su dimensión patológica**. Tres grandes bloques: **clínica, educativa y del trabajo**.",
-        "La básica se considera sinónimo de **experimental** (en EE. UU. y para la APA)."
+        "La básica se considera sinónimo de **experimental** (en EE. UU. y para la APA).",
+        "El término **psicología básica** es **sinónimo de psicología experimental** (el manual de 2019 lo matiza: así ocurre en EE. UU.; el resumen del manual nuevo lo da como sinónimo sin más). Es la parte que usa el **método experimental**, haciendo hincapié en los **procesos psicológicos básicos**."
       ],
       k: ["Complementarias", "Naturaleza y funcionamiento", "Funcionalidad", "Clínica, educativa, trabajo"],
       ojo: "Naturaleza y funcionamiento = básica. Funcionalidad y dimensión patológica = aplicada."
