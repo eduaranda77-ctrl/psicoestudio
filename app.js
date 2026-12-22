@@ -819,6 +819,8 @@ async function actualizar(btn) {
   if (btn) { btn.disabled = true; btn.textContent = "Actualizando…"; }
   try { if (self.caches) for (const k of await caches.keys()) await caches.delete(k); } catch {}
   try { if (navigator.serviceWorker) for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister(); } catch {}
+  // El navegador guarda los .js unos minutos aunque no haya service worker: los pedimos de nuevo saltándonos esa caché.
+  try { await Promise.all([...document.scripts].map(x => x.src).filter(Boolean).concat(["index.html", "sw.js"]).map(u => fetch(u, { cache: "reload" }).catch(() => {}))); } catch {}
   const u = new URL(location.href); u.searchParams.set("v", Date.now()); location.replace(u.toString());
 }
 document.addEventListener("click", e => { const b = e.target.closest("#refresh"); if (b) actualizar(b); });
