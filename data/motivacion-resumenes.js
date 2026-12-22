@@ -4,6 +4,7 @@
 // En el texto, **así** se muestra en negrita.
 window.RESUMENES = window.RESUMENES || {};
 
+const MOT_MANUAL = "https://onedrive.live.com/?id=738d11a9-2aa9-469d-99a3-2fdc40f4794d&cid=204ee998e5610979";
 window.RESUMENES["motivacion-1"] = {
   clave: [
     "La psicología es **«la ciencia que estudia la conducta de los individuos y sus procesos mentales, incluyendo los procesos internos de los individuos y las influencias que se producen en su entorno físico y social»** (definición formal).",
@@ -15,6 +16,7 @@ window.RESUMENES["motivacion-1"] = {
   secciones: [
     {
       h: "Hay que situar la psicología dentro de la ciencia y concretar qué significa la palabra",
+      ref: [{ t: "Manual, cap. 1, págs. 15: introducción y qué es la psicología", u: MOT_MANUAL }, { t: "Diapositivas de tu tutora, Tema 1 (RESUMENES)", u: "https://onedrive.live.com/?id=24c9490b-1460-47e3-8b4d-8254d7bdc284&cid=204ee998e5610979" }],
       m: "0.0",
       p: [
         "La asignatura empieza con una introducción para **ubicar la psicología dentro del marco general de la ciencia**. Lo **primero** que hay que hacer al estudiar psicología es **concretar muy bien lo que vamos a tratar y lo que realmente significa la palabra** psicología.",
@@ -26,6 +28,7 @@ window.RESUMENES["motivacion-1"] = {
     },
     {
       h: "La ciencia trabaja con hechos empíricos observados de forma sistemática",
+      ref: [{ t: "Manual, cap. 1, págs. 15-16: la ciencia y los hechos empíricos", u: MOT_MANUAL }],
       m: "0.0.3",
       p: [
         "Para describir los **hechos científicos**, un **investigador imparcial** tendría que hacer **observaciones sistemáticas** en condiciones tan claras que **puedan ser comprobadas por otros investigadores**.",
@@ -37,6 +40,7 @@ window.RESUMENES["motivacion-1"] = {
     },
     {
       h: "La definición pasó de «ciencia del alma» a ciencia de la conducta y los procesos mentales",
+      ref: [{ t: "Manual, cap. 1, págs. 16-17: la definición de psicología", u: MOT_MANUAL }],
       m: "0.1",
       p: [
         "Lo **segundo** que hay que hacer es **integrar en una única definición** las muchas acepciones científicas del término. La definición ha cambiado porque ha cambiado la **conceptuación de su objeto de estudio**, debido a la **diversidad de enfoques, corrientes, orientaciones e interpretaciones** a lo largo de su historia.",
@@ -49,6 +53,7 @@ window.RESUMENES["motivacion-1"] = {
     },
     {
       h: "El comportamiento tiene una cara exterior (conducta) y otra interior (conciencia)",
+      ref: [{ t: "Manual, cap. 1, págs. 17-18: conducta y conciencia", u: MOT_MANUAL }],
       m: "0.1.5",
       p: [
         "**Conducta y comportamiento son sinónimos**: significan lo mismo y se usan indistintamente.",
@@ -60,6 +65,7 @@ window.RESUMENES["motivacion-1"] = {
     },
     {
       h: "Cada parte de la definición tiene su porqué",
+      ref: [{ t: "Manual, cap. 1, págs. 18-19: la definición, parte por parte", u: MOT_MANUAL }],
       m: "0.1.4",
       p: [
         "**Es ciencia** porque sus conclusiones se basan en evidencias obtenidas según los principios del **método científico**, que es **«el conjunto de pautas ordenadas para analizar y resolver los problemas»**.",
@@ -73,6 +79,7 @@ window.RESUMENES["motivacion-1"] = {
     },
     {
       h: "Kelley: solo hay dos psicologías, la del sentido común y la científica",
+      ref: [{ t: "Manual, cap. 1, págs. 19: Kelley y las dos psicologías", u: MOT_MANUAL }],
       m: "0.2.0",
       p: [
         "**Harold Kelley (1992)** señaló dos tipos: la **del sentido común** y la **científica**.",
@@ -84,6 +91,7 @@ window.RESUMENES["motivacion-1"] = {
     },
     {
       h: "La ciencia describe, explica y predice; el psicólogo además quiere modificar",
+      ref: [{ t: "Manual, cap. 1, págs. 19-20: objetivos de la ciencia", u: MOT_MANUAL }],
       m: "0.2.7",
       p: [
         "**Ciencia** es la **«aproximación general para la adquisición del conocimiento, que implica el uso de ciertos métodos y la adopción de algunas normas esenciales»**. Para **Zimmy (1961)**: **el conjunto organizado de conocimientos adquiridos utilizando un método científico**. También: **el conjunto sistemático de hechos empíricos integrados u ordenados de una manera específica**.",
@@ -95,6 +103,7 @@ window.RESUMENES["motivacion-1"] = {
     },
     {
       h: "El método hipotético-deductivo une inducción y deducción",
+      ref: [{ t: "Manual, cap. 1, págs. 20: el método hipotético-deductivo", u: MOT_MANUAL }],
       m: "0.2.4",
       p: [
         "El método de la psicología científica consiste en la **observación sistemática, la descripción rigurosa y la investigación experimental directa**, para reunir información y organizarla.",
@@ -107,6 +116,7 @@ window.RESUMENES["motivacion-1"] = {
     },
     {
       h: "Tres normas: objetividad, exactitud y escepticismo",
+      ref: [{ t: "Manual, cap. 1, págs. 20-21: las normas de la ciencia", u: MOT_MANUAL }],
       m: "0.2.5",
       p: [
         "**Objetividad**: estudiar los hechos sin dejarse llevar por preferencias, deseos o expectativas propias.",
@@ -118,6 +128,7 @@ window.RESUMENES["motivacion-1"] = {
     },
     {
       h: "No hay un enfoque único: son siete maneras de abordar los temas",
+      ref: [{ t: "Manual, cap. 1, págs. 21: los enfoques de la psicología", u: MOT_MANUAL }],
       m: "0.3",
       p: [
         "Los enfoques o corrientes representan **distintas maneras de abordar los temas fundamentales** de la psicología. **No existe un enfoque único y universal** aceptado por todos: cada psicólogo interpreta la conducta desde el suyo (**Staats, 1981**; **Koch**).",
@@ -127,6 +138,7 @@ window.RESUMENES["motivacion-1"] = {
     },
     {
       h: "Conductista y cognitivo: lo observable frente a lo que ocurre en la mente",
+      ref: [{ t: "Manual, cap. 1, págs. 21-22: enfoques conductista y cognitivo", u: MOT_MANUAL }],
       m: "0.3.0",
       p: [
         "**Conductista**: se centra en la **conducta observable**, porque son los actos lo que hay que **entender, controlar y predecir**. **Rechaza las explicaciones mentalistas** y no tiene en cuenta **ni las emociones ni las raíces biológicas**. Analiza **los efectos del ambiente** que predicen el comportamiento.",
@@ -138,6 +150,7 @@ window.RESUMENES["motivacion-1"] = {
     },
     {
       h: "Biológico: el cuerpo, los genes y el cerebro explican la conducta",
+      ref: [{ t: "Manual, cap. 1, págs. 22: enfoque biológico", u: MOT_MANUAL }],
       m: "0.3.2",
       p: [
         "Se basa en las **relaciones entre conducta y mecanismos cerebrales**: busca las causas en **los genes, el cerebro y los sistemas nervioso y endocrino**. Se fija en **los efectos del cuerpo sobre la conducta, los sentimientos y los pensamientos**.",
@@ -148,9 +161,10 @@ window.RESUMENES["motivacion-1"] = {
     },
     {
       h: "Psicodinámico: impulsos y conflictos inconscientes (Freud)",
+      ref: [{ t: "Manual, cap. 1, págs. 22-23: enfoque psicodinámico", u: MOT_MANUAL }],
       m: "0.3.3",
       p: [
-        "Parte del principio de que **la conducta surge de impulsos y conflictos inconscientes**: fuerzas instintivas, conflictos internos y motivos conscientes e inconscientes. Muchas acciones y desórdenes psicológicos nacen de **fuerzas inconscientes**. Enfatiza los **instintos innatos**, los impulsos biológicos y los intentos de resolver conflictos entre **necesidades personales y exigencias de la sociedad**.",
+        "Parte del principio de que **la conducta surge de impulsos y conflictos inconscientes**: fuerzas instintivas, conflictos internos y motivos conscientes e inconscientes. Muchas acciones y desórdenes psicológicos nacen de **fuerzas inconscientes**. 📝 Diapositivas de la tutora (no viene en el manual): la mente opera con tres instancias: **ello** (pulsiones primitivas, motor del comportamiento), **superyó** (la norma moral y ética) y **yo** (media entre los deseos y la norma). Enfatiza los **instintos innatos**, los impulsos biológicos y los intentos de resolver conflictos entre **necesidades personales y exigencias de la sociedad**.",
         "Lo elaboró **Sigmund Freud**. Vio que la **psique** de sus pacientes gobernaba su conducta mediante mecanismos de los que no eran conscientes. El origen de sus problemas era **un recuerdo o deseo no satisfecho**, desconocido e **inconsciente**. Analizó carácter y trastornos en términos de **pulsiones sexuales y/o agresivas**, o como efectos disfrazados de **frustraciones o traumas infantiles**.",
         "Usó la **interpretación de los sueños** para estudiar el inconsciente y hacer conscientes esos deseos, que se camuflan en los sueños.",
         "Crítica: se considera **no científico** porque se aparta del método científico. Según **Popper (1994)** no es ciencia porque muchas de sus afirmaciones eran **irrebatibles** (no se podían probar). **Roudinesco (2015)** reconoce su gran repercusión en campos aplicados como la **psicología clínica**."
@@ -160,6 +174,7 @@ window.RESUMENES["motivacion-1"] = {
     },
     {
       h: "Humanista: libertad, crecimiento personal y visión holística",
+      ref: [{ t: "Manual, cap. 1, págs. 23: enfoque humanista", u: MOT_MANUAL }],
       m: "0.3.4",
       p: [
         "Destaca la **capacidad inherente de libre voluntad** del ser humano, sin estar bajo el control de factores internos y externos. Enfatiza las **tendencias hacia el crecimiento personal** para ser la mejor persona posible y alcanzar **madurez y realización**.",
@@ -170,6 +185,7 @@ window.RESUMENES["motivacion-1"] = {
     },
     {
       h: "Evolucionista: genes frente a experiencia, desde Darwin",
+      ref: [{ t: "Manual, cap. 1, págs. 23-24: enfoque evolucionista", u: MOT_MANUAL }],
       m: "0.3.5",
       p: [
         "Determina la **importancia relativa de los factores genéticos y la experiencia** en aspectos concretos de la conducta: la conducta es moldeada por **tendencias y disposiciones heredadas**. Usa el estudio de **gemelos idénticos separados al nacer**.",
@@ -181,6 +197,7 @@ window.RESUMENES["motivacion-1"] = {
     },
     {
       h: "Sociocultural: la cultura y la mente se constituyen mutuamente",
+      ref: [{ t: "Manual, cap. 1, págs. 24-25: enfoque sociocultural", u: MOT_MANUAL }],
       m: "0.3.6",
       p: [
         "Se fundamenta en las **influencias sociales y culturales**. Defiende que **la cultura es un factor determinante** de la conducta; estudia las **diferencias entre culturas** e interpreta los comportamientos **exclusivamente en su contexto cultural**.",
@@ -193,6 +210,7 @@ window.RESUMENES["motivacion-1"] = {
     },
     {
       h: "Básica y aplicada son complementarias; la básica es la base",
+      ref: [{ t: "Manual, cap. 1, págs. 25-26: psicología básica y aplicada", u: MOT_MANUAL }],
       m: "0.4",
       p: [
         "La psicología científica tiene dos partes: **básica** y **aplicada**, **complementarias**. Para que la aplicada sea científica **debe basarse en los conocimientos teóricos de la básica**, y su aplicación debe basarse siempre en la investigación de la básica.",
@@ -205,6 +223,7 @@ window.RESUMENES["motivacion-1"] = {
     },
     {
       h: "La motivación es, con la emoción, un proceso psicológico básico activador",
+      ref: [{ t: "Manual, cap. 1, págs. 26-27: procesos psicológicos básicos", u: MOT_MANUAL }],
       m: "0.5",
       p: [
         "Según **Dorsch (1982)**, la psicología básica es **la base de toda la psicología**. Usa el **método experimental** y hace especial hincapié en **los procesos psicológicos básicos**.",
@@ -237,17 +256,20 @@ window.RESUMENES["motivacion-2"] = {
   secciones: [
     {
       h: "La motivación es un proceso dinámico e interno que nos mueve a cubrir necesidades",
+      ref: [{ t: "Manual, cap. 2, págs. 31-32: el concepto de motivación", u: MOT_MANUAL }, { t: "Diapositivas de tu tutora, Tema 2 (RESUMENES)", u: "https://onedrive.live.com/?id=60684215-10e7-4b71-b425-718c2c6e5bd2&cid=204ee998e5610979" }],
       m: "0.0",
       p: [
         "Es un proceso psicológico **fundamental**: **«quien posea la clave de la motivación poseerá la clave del comportamiento humano»**.",
         "Es un **proceso dinámico e interno** que se refiere al **deseo de cubrir una necesidad** y nos mueve a hacer unas conductas y no otras, según nuestros motivos (deseos, pulsiones o necesidades). Es **dinámico porque nos mueve** a realizar una actividad e **interno porque depende de nuestras emociones o estado de ánimo**. No es un interruptor: es un **flujo permanente** de la conducta.",
         "El concepto surgió **para conocer las causas que desencadenan el comportamiento** de los organismos. Según **Fernández-Abascal**, la psicología de la motivación debe explicar **cómo y por qué se inicia una conducta**, o cómo y por qué cambia la actividad.",
-        "Sirve para explicar cinco momentos: **inicio (activación)**, **mantenimiento (persistencia)**, **dirección (direccionalidad)**, **intensidad (vigor)** y **finalización**. La mayoría la ha considerado un **concepto explicativo** de la **fuerza o energía que activa, dirige y mantiene** la conducta."
+        "Sirve para explicar cinco momentos: **inicio (activación)**, **mantenimiento (persistencia)**, **dirección (direccionalidad)**, **intensidad (vigor)** y **finalización**. La mayoría la ha considerado un **concepto explicativo** de la **fuerza o energía que activa, dirige y mantiene** la conducta.",
+        "📝 Diapositivas de la tutora: el **ciclo motivacional**: necesidad → estado de **tensión** → conducta → **satisfacción** → vuelta al equilibrio (**homeostasis**). Si la necesidad no se satisface, aparece una reacción negativa (frustración)."
       ],
       k: ["Dinámico: nos mueve", "Interno: emociones", "Fernández-Abascal", "Activación, persistencia, dirección, vigor"]
     },
     {
       h: "Es un constructo hipotético y adaptativo: vemos conductas, no motivos",
+      ref: [{ t: "Manual, cap. 2, págs. 32: un constructo hipotético", u: MOT_MANUAL }],
       m: "0.0.4",
       p: [
         "Conceptos motivacionales: **instinto, necesidad, impulso, incentivo**. Todos aluden a un **proceso no directamente observable** que da la energía que activa y mantiene la conducta.",
@@ -259,6 +281,7 @@ window.RESUMENES["motivacion-2"] = {
     },
     {
       h: "Hay motivos primarios y secundarios, y motivación extrínseca e intrínseca",
+      ref: [{ t: "Manual, cap. 2, págs. 33: motivos innatos y adquiridos, motivación extrínseca e intrínseca", u: MOT_MANUAL }],
       m: "0.0.8",
       p: [
         "Dos grandes categorías de motivos. **Innatos** (biológicos o **primarios**): motivaciones centrales que **desde que nacemos** se relacionan con **la subsistencia del individuo y de la especie** (Palmero): hambre, sed, sueño, sexo. **Adquiridos** (sociales o **secundarios**): **por aprendizaje** se relacionan con **el crecimiento general** del sujeto: **logro, poder, afiliación**.",
@@ -269,6 +292,7 @@ window.RESUMENES["motivacion-2"] = {
     },
     {
       h: "Motivación, proceso motivacional y conducta motivada: el ejemplo del ratón",
+      ref: [{ t: "Manual, cap. 2, págs. 33-34: motivación, proceso y conducta motivada", u: MOT_MANUAL }],
       m: "0.0.12",
       p: [
         "**Motivación**: el proceso básico, **constructo hipotético** que explica la consecución de objetivos ligados a la **supervivencia** del organismo. **Proceso motivacional**: la **interacción entre el individuo y su medio** que termina en una conducta dirigida a una meta. **Conducta motivada**: esa conducta concreta.",
@@ -280,6 +304,7 @@ window.RESUMENES["motivacion-2"] = {
     },
     {
       h: "Hoy se define como proceso adaptativo que energiza y dirige hacia una meta",
+      ref: [{ t: "Manual, cap. 2, págs. 34-35: cómo definir la motivación", u: MOT_MANUAL }],
       m: "0.1",
       p: [
         "En el pasado se definió como un conjunto de **fuerzas internas** llamadas unas veces **instinto**, otras **voluntad** y otras **deseo**. **Kleinginna y Kleinginna (1981)** reunieron **102 definiciones**.",
@@ -291,6 +316,7 @@ window.RESUMENES["motivacion-2"] = {
     },
     {
       h: "Se mide por el estímulo, por la respuesta o por ambos",
+      ref: [{ t: "Manual, cap. 2, págs. 35-36: cómo estudiar y medir la motivación", u: MOT_MANUAL }],
       m: "0.2",
       p: [
         "Experimentalmente se mide **midiendo estímulos y respuestas**. Tres maneras:",
@@ -304,6 +330,7 @@ window.RESUMENES["motivacion-2"] = {
     },
     {
       h: "Los griegos: hedonismo, diálogo, ideas y experiencia",
+      ref: [{ t: "Manual, cap. 2, págs. 37: antecedentes filosóficos (los griegos)", u: MOT_MANUAL }],
       m: "0.3.0",
       p: [
         "El estudio de la motivación combina ideas **filosóficas, fisiológicas y psicológicas**. La psicología moderna es fruto del **pensamiento filosófico**.",
@@ -316,18 +343,21 @@ window.RESUMENES["motivacion-2"] = {
     },
     {
       h: "De Descartes a Comte: mecanicismo, asociación, conación y positivismo",
+      ref: [{ t: "Manual, cap. 2, págs. 38-39: de Descartes a Comte", u: MOT_MANUAL }],
       m: "0.3.4",
       p: [
         "**Determinismo**: todo en el universo depende de **leyes causales**. **Mecanicismo**: se basa en **el principio de causalidad y la existencia de leyes físicas universales**.",
         "**Descartes** (dualismo): la conducta es fruto de **un alma libre y racional** y de **procesos automáticos irracionales del cuerpo**. Solo el hombre tiene alma, y le impulsan su alma (**voluntad**) y su cuerpo (**instinto**).",
         "**Empiristas ingleses (s. XVII)**: la **subjetividad de la experiencia sensorial** (las cualidades que sentimos no están en el estímulo sino **en la mente**) y el **asociacionismo** (las ideas complejas son **asociación de otras más simples**). Importa porque muchos motivos humanos **se aprenden por asociación** con otros más elementales.",
         "**Kant (s. XVIII)**: **constructivismo** (el hombre elabora construcciones mentales) y tres categorías: **conocimiento (cognición), sentimiento (emoción) y conación (motivación)**; la conación es la condición que permite actuar **siguiendo las leyes de la razón**.",
-        "**Augusto Comte (1798-1857)** fundó el **positivismo** a principios del s. XIX para **legitimar el estudio científico del ser humano** individual y colectivo. Recurrió al dualismo cartesiano: los animales actúan por **instinto**; el hombre, por **experiencia e instinto**."
+        "**Augusto Comte (1798-1857)** fundó el **positivismo** a principios del s. XIX para **legitimar el estudio científico del ser humano** individual y colectivo. Recurrió al dualismo cartesiano: los animales actúan por **instinto**; el hombre, por **experiencia e instinto**.",
+        "📝 Diapositivas de la tutora: sitúan el positivismo con **Comte y Stuart Mill** (el único conocimiento auténtico es el científico; de lo particular a lo general se llega a leyes universales). En el manual solo aparece Comte."
       ],
       k: ["Mecanicismo", "Descartes: voluntad e instinto", "Asociacionismo", "Kant: conación", "Comte: positivismo"]
     },
     {
       h: "La fisiología descubrió un sistema nervioso eléctrico con entrada, integración y salida",
+      ref: [{ t: "Manual, cap. 2, págs. 39-41: antecedentes fisiológicos", u: MOT_MANUAL }],
       m: "0.4",
       p: [
         "Las ideas actuales sobre los mecanismos cerebrales vienen de los **descubrimientos sobre el sistema nervioso**. **Galeno (s. II)** pronosticó **nervios sensoriales y motores independientes**; lo demostraron **Charles Bell y François Magendie (s. XIX)**, base para estudiar estímulos y respuestas.",
@@ -341,9 +371,11 @@ window.RESUMENES["motivacion-2"] = {
     },
     {
       h: "La psicología pasó de la voluntad al impulso, el instinto y el incentivo",
+      ref: [{ t: "Manual, cap. 2, págs. 41-43: antecedentes psicológicos", u: MOT_MANUAL }],
       m: "0.5",
       p: [
         "**William James (1890)** usó la **voluntad**, porque la conducta ocurre cuando la idea de un acto **gana dominio** sobre las demás; es el argumento de **la libre decisión**. Conjuga **elección, toma de decisiones y pensamiento**, y **anticipó el valor de los procesos cognitivos**.",
+        "📝 Diapositivas de la tutora (no viene así en el manual): James distinguió **voluntad** (elección, decisión y pensamiento; da la fuerza para iniciar, mantener o cambiar una conducta) y **hábito** (continuidad o rutina en las acciones: actividades que se automatizan con la práctica).",
         "El **funcionalismo** se interesó por el **comportamiento animal** (lo recogió el conductismo): la mente se estudia **en función del ambiente** y está sujeta a la evolución. **Woodworth (1918)** usó el **impulso** como **proceso mecánico** para subrayar la **energía acumulada** que impulsa la conducta.",
         "En **1920** se empleó por primera vez el concepto de **motivación**: un **evento interno hipotético** no observable, ligado a eventos externos observables.",
         "**McDougall (1923)** usó el **instinto** para los procesos de motivación, incluso para explicar la **conducta social**.",
@@ -353,6 +385,7 @@ window.RESUMENES["motivacion-2"] = {
     },
     {
       h: "Cuatro dimensiones ordenan todas las teorías",
+      ref: [{ t: "Manual, cap. 2, págs. 43-45: dimensiones en el estudio de la motivación", u: MOT_MANUAL }],
       m: "0.6",
       p: [
         "**Petri y Govern (2004)**. **Nomotético-ideográfica** (la más importante): el **nomotético** es **generalista**, busca **leyes generales y universales para todos los seres vivos**; el **ideográfico** es **diferencialista**, busca **en qué se distingue la motivación entre individuos** y qué los hace únicos. Hoy **predomina el nomotético**.",
@@ -364,6 +397,7 @@ window.RESUMENES["motivacion-2"] = {
     },
     {
       h: "Cuatro niveles de análisis: fisiológico, individual, social y filosófico",
+      ref: [{ t: "Manual, cap. 2, págs. 45-46: niveles de análisis", u: MOT_MANUAL }],
       m: "0.7",
       p: [
         "**Fisiológico**: cómo y por qué **las estructuras cerebrales** desencadenan la motivación, cómo procesan la información **grupos de células** y qué **neurotransmisores** intervienen. Técnicas: extirpación, estimulación química y **eléctrica** (**Olds y Milner, 1954**), EEG y hoy **neuroimagen** (PET, RMf, SPECT), las más usadas.",
@@ -374,6 +408,7 @@ window.RESUMENES["motivacion-2"] = {
     },
     {
       h: "Experimental, correlacional y cualitativo: tres paradigmas con ventajas distintas",
+      ref: [{ t: "Manual, cap. 2, págs. 47-49: paradigmas de investigación", u: MOT_MANUAL }],
       m: "0.8",
       p: [
         "**Pintrich y Schunk**. **Experimental**: el investigador **manipula** una o más variables y mide sus efectos. La **VI no depende** del sujeto (horas de privación); la **VD depende** del sujeto (velocidad de la rata). Ventaja: aclara **relaciones causa-efecto**. Inconveniente: **alcance limitado**, pocas variables, difícil y **poco natural**.",
@@ -396,7 +431,6 @@ window.RESUMENES["motivacion-2"] = {
 };
 
 // Enlaces a OneDrive (solo abren con la cuenta de Edu). Págs. = páginas del PDF del manual.
-const MOT_MANUAL = "https://onedrive.live.com/?id=738d11a9-2aa9-469d-99a3-2fdc40f4794d&cid=204ee998e5610979";
 const MOT_RES = {
   3: "https://onedrive.live.com/?id=dd62eaa8-b607-4acb-99cb-73dc69a460f3&cid=204ee998e5610979",
   4: "https://onedrive.live.com/?id=dfd1fd44-6d92-465f-b969-b233dc191049&cid=204ee998e5610979",
