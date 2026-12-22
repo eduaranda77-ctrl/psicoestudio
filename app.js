@@ -165,7 +165,9 @@ const ICOS = {
   an: p => ico_cal(p, `<path d="M32 30a9 9 0 1 1-8.6 6.4" fill="none" stroke="#163a78" stroke-width="3.2" stroke-linecap="round"/><path d="M19 33.5l4.5 4.5 4.6-3.8" fill="none" stroke="#163a78" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`)
 };
 let icoN = 0;
-const icono = id => { const k = /^c\d$/.test(id) ? id : id.endsWith("q1") ? "q1" : id.endsWith("q2") ? "q2" : id.endsWith("an") ? "an" : "c1"; return ICOS[k]("i" + (icoN++) + "_"); };
+// Si la copia privada define ICONOS_FOTO (carpeta con curso1..4.png), los cursos usan esas fotos.
+const icono = id => { if (window.ICONOS_FOTO && /^c\d$/.test(id)) return `<img class="foto" src="${window.ICONOS_FOTO}/curso${id[1]}.png" alt="">`; return icono_svg(id); };
+const icono_svg = id => { const k = /^c\d$/.test(id) ? id : id.endsWith("q1") ? "q1" : id.endsWith("q2") ? "q2" : id.endsWith("an") ? "an" : "c1"; return ICOS[k]("i" + (icoN++) + "_"); };
 
 // ---------- carpetas de la portada ----------
 const abiertas = () => store.get("abiertas", null);
