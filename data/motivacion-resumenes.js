@@ -781,9 +781,10 @@ window.RESUMENES["motivacion-5"] = {
       m: "0.0",
       ref: [{ t: "Manual, cap. 5, págs. 106-108: motivos adquiridos", u: MOT_MANUAL }, { t: "Tu resumen del Tema 5 (RESUMENES)", u: MOT_RES[5] }],
       p: [
-        "Los **innatos** cubren necesidades **biológicas**; los **adquiridos** satisfacen otras necesidades **aprendidas**. Son motivaciones que, **tras un aprendizaje**, se relacionan con el **crecimiento potencial**. El ser humano **no se realiza solo cubriendo necesidades básicas**.",
+        "Los **innatos** cubren necesidades **biológicas**; los **adquiridos** satisfacen otras necesidades **aprendidas**. Son motivaciones que, **tras un aprendizaje**, se relacionan con el **crecimiento potencial** (en el manual nuevo, **crecimiento personal**). El ser humano **no se realiza solo cubriendo necesidades básicas**.",
         "Tienen **origen social** y los determinan el **ambiente y la cultura**: se llaman también **motivaciones sociales** (o secundarias). Común a todos: una **necesidad** impulsa a conseguir algo que **no se tiene** o a **mantener** lo que se tiene. Los principales: **logro, afiliación y poder**.",
-        "El ser humano requiere necesidades **biológicas, psicológicas y sociales**, que surgen de tres niveles del desarrollo filogenético y ontogenético. **Biológico**: responder a lo que afecta a la **supervivencia**. **Psicológico**: relación entre los **objetos del medio** y las **necesidades**. **Social**: asimila la **conciencia social y la cultura**; ahí está la **diferencia cualitativa** entre el psiquismo animal y el humano. Los niveles se influyen entre sí; la motivación humana es **principalmente social**."
+        "El ser humano requiere necesidades **biológicas, psicológicas y sociales**, que surgen de tres niveles del desarrollo filogenético y ontogenético. **Biológico**: responder a lo que afecta a la **supervivencia**. **Psicológico**: relación entre los **objetos del medio** y las **necesidades**. **Social**: asimila la **conciencia social y la cultura**; ahí está la **diferencia cualitativa** entre el psiquismo animal y el humano. Los niveles se influyen entre sí; la motivación humana es **principalmente social**.",
+        "📗 Manual nuevo (2026): innatos y adquiridos se diferencian por su **origen**, su **base biológica** y la **forma en que se aprenden**. Los innatos son **comunes y relativamente estables** en toda la especie; los adquiridos, **mucho más variables y no comunes a todos**. Los adquiridos son tendencias **no innatas** que se desarrollan por **interacción social y aprendizaje**: **refuerzo social, modelado, cultura, experiencias educativas y expectativas del entorno**. Características: **aprendidos, sociales, variables, dirigen conductas complejas y flexibles**."
       ],
       k: ["Aprendidos", "Sociales", "Logro, afiliación, poder", "Nivel social"]
     },
@@ -796,7 +797,8 @@ window.RESUMENES["motivacion-5"] = {
         "**Fisiológicas**: demandas ligadas a la supervivencia (la **primera prioridad**). **Seguridad**: lo que garantiza la vida frente al peligro. **Sociales** (afiliación): vivir en comunidad, pertenecer a un grupo y sentirse aceptado. **Estima** («**necesidades del ego**»): con **factores internos y externos**. **Autorrealización**: desarrollar al máximo el talento o potencial.",
         "**Orden inferior**: **fisiológicas y de seguridad**. **Orden superior**: **sociales, de estima y de autorrealización**.",
         "En la **pirámide rectificada (1970)** añadió necesidades **estéticas**, **cognitivas** y de **autotrascendencia** (contribuir a la humanidad con sentido de comunidad).",
-        "Se usó en **psicología clínica** y forma parte del **paradigma educativo humanista**. **No hay respaldo** empírico para la organización propuesta."
+        "Se usó en **psicología clínica** y forma parte del **paradigma educativo humanista**. **No hay respaldo** empírico para la organización propuesta.",
+        "📗 Manual nuevo (2026): fuera de la psicología se convirtió en **una de las principales teorías de las ciencias sociales**, pero la investigación **no la ha respaldado**: no se ha encontrado que las necesidades se organicen según esas dimensiones."
       ],
       k: ["Jerarquía ascendente", "Orden inferior", "Necesidades del ego", "1970: estéticas, cognitivas, trascendencia"]
     },
@@ -805,7 +807,8 @@ window.RESUMENES["motivacion-5"] = {
       m: "0.1.1",
       p: [
         "**Clayton Alderfer** remodeló a Maslow con la **teoría ERC**: **Existencia** (requerimientos materiales y fisiológicos; equivale a las **fisiológicas y de seguridad**), **Relación** (mantener relaciones interpersonales; equivale a **afiliación y estima externa**) y **Crecimiento** (el **componente interno de la estima** y la **autorrealización**).",
-        "Pueden actuar **varias necesidades a la vez** y en un **orden distinto**. Principal diferencia con Maslow: **evitó la jerarquización estricta**. **No funciona en todas las culturas** y organizaciones."
+        "Pueden actuar **varias necesidades a la vez** y en un **orden distinto**. Principal diferencia con Maslow: **evitó la jerarquización estricta**. **No funciona en todas las culturas** y organizaciones.",
+        "📗 Manual nuevo (2026): cuando se **frustra** un nivel de necesidad **mayor**, surge una necesidad de **menor nivel**: es el **principio de frustración-regresión** (también en el manual de 2019)."
       ],
       k: ["ERC", "Existencia", "Relación", "Crecimiento", "Sin jerarquía estricta"]
     },
@@ -814,7 +817,8 @@ window.RESUMENES["motivacion-5"] = {
       m: "0.1.2",
       p: [
         "**David McClelland** popularizó la clasificación de necesidades adquiridas. Tres **necesidades dominantes**: **logro** (sobresalir y luchar por el éxito personal), **afiliación** (relacionarse y tener relaciones amistosas y cercanas) y **poder** (influir y controlar a los demás).",
-        "**Todos las tenemos en mayor o menor medida**. La satisfacción depende de las tres y de su intensidad, y **condicionan nuestra forma de actuar**."
+        "**Todos las tenemos en mayor o menor medida**. La satisfacción depende de las tres y de su intensidad, y **condicionan nuestra forma de actuar**.",
+        "📗 Manual nuevo (2026): McClelland se centró **solo en las necesidades dominantes**, que se van **adquiriendo y moldeando a lo largo de la vida**. Concluyó que **motivación y desarrollo económico** están muy interrelacionados; su teoría se aplicó en **psicología organizacional**, para **selección de personal** y **fomento del liderazgo**."
       ],
       k: ["Logro", "Afiliación", "Poder"]
     },
@@ -826,7 +830,8 @@ window.RESUMENES["motivacion-5"] = {
         "**Henry A. Murray** fue el **primero** en señalar la **necesidad de logro**: realizar algo difícil, dominar, superar obstáculos, rivalizar y aumentar la autoconsideración. La concibió como una **necesidad generalizada**. Creó el **TAT (Test de Apercepción Temática)**.",
         "**McClelland** es quien más lo ha investigado. Su aportación clave: el concepto de **conducta dirigida a la meta**. Se **aprende en la infancia** según las **prácticas de socialización de las madres**: **entrenamiento temprano en la independencia**, **nivel de aspiración de los padres** y **nivel de autoestima** que transmiten. Encontró **correlación positiva** entre motivo de logro y **desarrollo económico** de los países; con **Winter** creó **programas de entrenamiento** (eficacia dudosa según Weiner, 1984).",
         "Alguien con alto logro **lucha por el éxito**, quiere mejorar y dominar sus destrezas, y **asume riesgos calculando sus capacidades reales**.",
-        "📝 Diapositivas de la tutora: la **lámina 1 del TAT** (un niño contempla un violín sobre una mesa) es un dibujo de **Christiana D. Morgan**, coautora del test con **Henry A. Murray**."
+        "📝 Diapositivas de la tutora: la **lámina 1 del TAT** (un niño contempla un violín sobre una mesa) es un dibujo de **Christiana D. Morgan**, coautora del test con **Henry A. Murray**.",
+        "📗 Manual nuevo (2026): McClelland desarrolló **reglas objetivas de evaluación del TAT**, que lo convirtieron en una herramienta para medir constructos de manera sistemática con **categorías cuantificables**. Algunos estudios ligan el logro a una **educación paterna** que enfatiza conseguir cosas por uno mismo, superarse y el **autocontrol**; el **medio ambiente** también es importante. Los programas de McClelland y Winter buscaban **conductas emprendedoras**, pero su **efectividad no estuvo clara**."
       ],
       k: ["Estándar de excelencia", "Murray: TAT", "Conducta dirigida a la meta", "Independencia temprana"]
     },
@@ -836,7 +841,8 @@ window.RESUMENES["motivacion-5"] = {
       p: [
         "**Atkinson (1964)** creó una **teoría matemática**: el **modelo de afán de logro de preferencias de riesgo**, que permite **predecir** conductas. La conducta de logro es un **conflicto emocional entre las esperanzas de éxito (orgullo) y los temores al fracaso (vergüenza)**. Tendencia al logro = tendencia a alcanzar el éxito + tendencia a evitar el fracaso.",
         "La **magnitud del orgullo** está **inversamente relacionada con la dificultad subjetiva** de la tarea. El **valor incentivo del éxito** depende de la **probabilidad de éxito**.",
-        "Quien tiene **alta tendencia al éxito** prefiere tareas de **dificultad intermedia**; quien se mueve por **evitar el fracaso** elige tareas **muy fáciles o muy difíciles**. La motivación de éxito es un **rasgo de personalidad** bastante estable."
+        "Quien tiene **alta tendencia al éxito** prefiere tareas de **dificultad intermedia**; quien se mueve por **evitar el fracaso** elige tareas **muy fáciles o muy difíciles**. La motivación de éxito es un **rasgo de personalidad** bastante estable.",
+        "📗 Manual nuevo (2026): el resumen lo llama **modelo de expectativa-valor**: la tendencia a realizar una conducta (**T**) depende de las **expectativas de éxito (Ps)** y del **valor del incentivo (Is)**: **T = Ps x Is**. A **mayor necesidad de logro**, mayor motivación general y **menor atracción por las tareas extremas**. **Solo consiguió demostrar** la preferencia por tareas de **dificultad intermedia**."
       ],
       k: ["Preferencias de riesgo", "Orgullo / vergüenza", "Dificultad intermedia"]
     },
@@ -844,10 +850,11 @@ window.RESUMENES["motivacion-5"] = {
       h: "Cuándo se adquiere el logro y sus tres estilos",
       m: "0.2.4",
       p: [
-        "**McClelland et al. (1972)**: se adquiere en la **infancia** y es **estable** a lo largo de la vida. **Winterbottom** averiguó cómo: enseñar al niño **pronto a ser independiente** aumenta el logro futuro. **Chóliz**: empieza entre los **3 y 4 años**, en la **familia**. **Mateo y Arana**: al **entrar en la escuela**. La mayoría: en la **primera infancia**, por el **entrenamiento en la independencia**.",
+        "**McClelland et al. (1972)**: se adquiere en la **infancia** y es **estable** a lo largo de la vida. **Winterbottom** averiguó cómo: enseñar al niño **pronto a ser independiente** aumenta el logro futuro. **Chóliz**: empieza entre los **3 y 4 años**, en la **familia**. **Mateos y Arana**: al **entrar en la escuela**. La mayoría: en la **primera infancia**, por el **entrenamiento en la independencia**.",
         "**Lipman-Blumen, Handley-Isaksen y Leavitt (1983)**: tres estilos. **Directo**: éxito por los **propios medios y esfuerzos**; variantes **intrínseco** (se compara con su modelo de excelencia), **competitivo** (con los demás) y **orientado al poder** (controla situaciones y personas).",
         "**Instrumental**: éxito **manipulando a otras personas** y aprovechando su esfuerzo; variantes **personal**, **social** y **basado en la confianza**. **Relacional**: éxito **a partir de la relación con otros** que ya lo han conseguido; variantes **de colaboración**, **de contribución** y **vicario** (vivir como propio el éxito ajeno, como el seguidor de un equipo).",
-        "**Personalidad**: **Morán y Menezes (2016)**: neuroticismo, extraversión, apertura, amabilidad y responsabilidad. **Komarraju y Karau (2005)**: responsabilidad, neuroticismo y apertura."
+        "**Personalidad**: **Morán y Menezes (2016)**: neuroticismo, extraversión, apertura, amabilidad y responsabilidad. **Komarraju y Karau (2005)**: responsabilidad, neuroticismo y apertura.",
+        "📗 Manual nuevo (2026): quien tiene logro alto busca **retos moderados**, es **perseverante**, se **autoevalúa constantemente** y necesita **retroalimentación**. La adquisición empieza en la infancia por **socialización, expectativas y refuerzos**: los padres **fomentan la autonomía**, ponen **expectativas claras** y **valoran el esfuerzo**. Winterbottom: lo decisivo es la **edad** a la que se inicia al niño en la independencia, porque se **generaliza** a otras conductas. Chóliz: lo favorece un estilo educativo **a la vez estricto y permisivo**. Mateos y Arana: los padres fijaban **metas moderadamente altas** y mostraban **confianza**; de adultos son **más optimistas**. Es una **disposición estable**. Personalidad: alto logro se asocia a **equilibrio emocional, responsabilidad, extraversión, apertura y amabilidad**."
       ],
       k: ["Winterbottom", "Chóliz: 3-4 años", "Directo", "Instrumental", "Relacional"]
     },
@@ -857,7 +864,8 @@ window.RESUMENES["motivacion-5"] = {
       p: [
         "**Palmero**: afiliación = tendencia a **asociarse**, buscar el **contacto social** y formar **grupos estables**. **Reeve**: necesidad de **establecer, mantener o restaurar una relación afectiva positiva**. **McAdams (1980)** separó dos facetas: **afiliación** = necesidad de **aprobación, aceptación y seguridad**; **intimidad** = **disposición a experimentar un intercambio cálido, cercano y comunicativo** con otra persona (sin culpa ni obligación). Boyatzis (1973) había exagerado el aspecto de rechazo.",
         "La **afiliación** se distingue por la **privación de interacción social**: a menudo es un deseo de **no estar solo** y **miedo al rechazo** (no suelen triunfar en puestos de mando). La **intimidad**, por la necesidad de relación desde el **afecto, la calidez y el compromiso**, sin miedos; quienes la tienen alta **mantienen más contacto visual y sonríen más**.",
-        "Se adquiere **desde el nacimiento** con la **conducta de apego** madre-recién nacido (aprendida por **condicionamiento clásico**). En la infancia los padres fomentan nuevas relaciones; la moldean los **patrones educativos, sociales y culturales**. En la **adolescencia**, el **grupo de iguales** es necesario. Es **imprescindible** para entender cómo se forman los grupos."
+        "Se adquiere **desde el nacimiento** con la **conducta de apego** madre-recién nacido (aprendida por **condicionamiento clásico**). En la infancia los padres fomentan nuevas relaciones; la moldean los **patrones educativos, sociales y culturales**. En la **adolescencia**, el **grupo de iguales** es necesario. Es **imprescindible** para entender cómo se forman los grupos.",
+        "📗 Manual nuevo (2026): la afiliación es una **necesidad psicológica adquirida** de buscar compañía, **vínculos afectivos** y relaciones positivas. **McClelland**: el deseo de establecer y mantener relaciones **cálidas, cercanas y amistosas**. **Reeve** distingue **necesidad de afiliación (afiliación positiva)** y **necesidad de evitar el rechazo (afiliación negativa)**. Su desarrollo es fruto de **experiencias tempranas** y del **aprendizaje social y emocional**: los **modelos sociales** nos llevan a valorar la conexión con los demás."
       ],
       k: ["McAdams", "Aprobación", "Intimidad", "Apego", "Grupo de iguales"]
     },
@@ -868,7 +876,9 @@ window.RESUMENES["motivacion-5"] = {
         "**Poder**: relación en la que una persona **controla la conducta de otra**; interés por **dominar y controlar**. **Murray** lo mencionó primero, con dos acepciones: **miedo a perder o sufrir el poder** y **atracción hacia el poder**. **Winter (1973)**: **preocupación por influir en los demás** (con validez discriminante: no correlaciona con logro, afiliación ni intimidad). **De Santamaría**: **deseo de controlar los medios para influir**.",
         "**McClelland**: funciones **energizante, orientadora y selectiva** de la conducta; distingue **poder personal** y **poder social**. Se manifiesta en la familia, el trabajo o incluso dominando países, y se relaciona con el **sexo**, la **clase social** y la **maduración**. **Correlato fisiológico** (McClelland, Maddocks y McAdams, 1985): **activación crónica del simpático**, presión alta y **catecolaminas**. Recuerdan más experiencias de impacto emocional.",
         "**Debe ser aprendido**: primero la **familia**, después la **escuela**. **Franken (2002)**, cuatro etapas: **adquisición** (metas materiales), **autonomía**, **asertividad** (controlar la emotividad; **configura el liderazgo**) y **pertenencia** (aportar a la sociedad).",
-        "📝 Diapositivas de la tutora (con autores que el manual no cita aquí): las personas con alto poder **discuten más y presionan** para que otros cambien de opinión (**Veroff, 1957**); tienen **símbolos de estatus** (**Winter, 1973**); recuerdan más experiencias de **impacto emocional** (**McAdams, 1982**) y hechos de **temática de poder** (**McAdams y McClelland, 1983**); reconocen más **impulsos agresivos** (**McClelland, 1975**), y eligen amigos **dependientes y poco populares** (**Fodor et al., 1979**). Según **Chóliz**, tienen **más activación fisiológica** (simpático crónico, presión alta, catecolaminas)."
+        "📝 Diapositivas de la tutora (con autores que el manual no cita aquí): las personas con alto poder **discuten más y presionan** para que otros cambien de opinión (**Veroff, 1957**); tienen **símbolos de estatus** (**Winter, 1973**); recuerdan más experiencias de **impacto emocional** (**McAdams, 1982**) y hechos de **temática de poder** (**McAdams y McClelland, 1983**); reconocen más **impulsos agresivos** (**McClelland, 1975**), y eligen amigos **dependientes y poco populares** (**Fodor et al., 1979**). Según **Chóliz**, tienen **más activación fisiológica** (simpático crónico, presión alta, catecolaminas).",
+        "📗 Manual nuevo (2026): el poder es **social y aprendido**: impulsa a **influir, impactar o controlar** el comportamiento, las emociones o los resultados de otros. Murray lo usó para explicar la **necesidad de dominancia**. **Winter** lo definió como **«la necesidad de tener impacto, control o influencia sobre otra persona, grupo o el mundo en general»**. McClelland distingue **poder personal** (dominar, controlar, imponer) y **poder socializado** (influir **para el bien del grupo**).",
+        "📗 Manual nuevo (2026): conductas típicas, **cinco categorías**: **influencia y liderazgo**, **control del entorno**, **impacto emocional**, **competitividad y autoafirmación** y **protección**. Poder personal: dominancia, control directo, prestigio, **impulsividad**, competencia intensa. Poder socializado: liderazgo responsable, **influencia prosocial**, **mentoría**, decisiones éticas y apoyo a otros. Se adquiere en el **seno familiar** por experiencias tempranas y **observando modelos de autoridad**; influyen 1) el **estilo educativo**, 2) las **experiencias de éxito o fracaso en el control social** y 3) la **cultura y normas sociales**."
       ],
       k: ["Murray", "Winter (1973)", "Simpático", "Franken: 4 etapas", "Asertividad"]
     },
@@ -879,7 +889,8 @@ window.RESUMENES["motivacion-5"] = {
         "**Chóliz**: el líder descubre objetivos, dirige, pone normas y busca el beneficio del grupo. Dos tipos: **líder socioemocional** (**clima de armonía**) y **líder de tarea** (que las actividades **se realicen adecuadamente**).",
         "**Reeve**: el **motivo de liderazgo** es una **variante del poder**: patrón triple de **alta necesidad de poder**, **baja afiliación** y **alta inhibición de actividad**. Lo cumplen muchos **políticos y directivos**.",
         "La relación con la **agresión** está **comprobada**: al poder controlar a otros, se tiende a ejercer la autoridad con agresión. **Boyatzis**: más **impulsos agresivos**, agresión verbal y negociación explotadora; tanto hombres como mujeres discuten más y hacen deportes competitivos. El poder se aumenta con **reputación, prestigio y liderazgo**.",
-        "**Mason y Blankenship (1987)**: los **varones** con alto poder, ante el **estrés**, **abusan de las personas cercanas**, sobre todo de la pareja. El poder **correlaciona débil y negativamente con la afiliación** y **no significativamente con el logro**."
+        "**Mason y Blankenship (1987)**: los **varones** con alto poder, ante el **estrés**, **abusan de las personas cercanas**, sobre todo de la pareja. El poder **correlaciona débil y negativamente con la afiliación** y **no significativamente con el logro**.",
+        "📗 Manual nuevo (2026): los varones con alto poder son más agresivos **cuando se prescinde de las inhibiciones sociales**; en general la agresión se expresa **como impulsos más que como actos reales**. Hay conductas que crean la **ilusión de mayor poder**."
       ],
       k: ["Socioemocional / de tarea", "Motivo de liderazgo", "Agresión", "Mason y Blankenship"],
       ojo: "Poder-afiliación: débil y negativa. Poder-logro: no significativa."
@@ -891,7 +902,8 @@ window.RESUMENES["motivacion-5"] = {
         "**Maslow**: el motivo **más elevado**; la tendencia a **convertirse en lo que uno puede llegar a ser**. Lo definió como **«la realización de las potencialidades de la persona, para llegar a ser todo lo que uno puede conseguir»**, para ser plenamente humano.",
         "**Goldstein**: el **motivo principal**, el **único real y verdadero** del organismo: el impulso a **realizarse a sí mismo** tanto como sea posible.",
         "Es **difícil de describir** porque varía mucho entre personas. Incluye desarrollar las propias capacidades y motivos como **creatividad, altruismo, verdad, belleza, orden y justicia**. El máximo nivel es la **necesidad de trascendencia**.",
-        "📝 Diapositivas de la tutora: la **Teoría de la Autodeterminación** da un marco para entender cómo se sostiene la autorrealización."
+        "📝 Diapositivas de la tutora: la **Teoría de la Autodeterminación** da un marco para entender cómo se sostiene la autorrealización.",
+        "📗 Manual nuevo (2026): la autorrealización se entiende mejor como un **constructo multidimensional**: dimensión **existencial**, **adaptativa** y **socio-expresiva**. Su relación con el bienestar debe verse dentro de la **salud psicológica**. La **Teoría de la Autodeterminación** explica cómo se apoya y sostiene. Un alto nivel en el trabajo correlaciona con **mayor satisfacción laboral**, y hay **varios cuestionarios** para medirla."
       ],
       k: ["Maslow", "Goldstein", "Trascendencia"]
     }
