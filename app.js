@@ -300,6 +300,9 @@ function tema(s, t, v) {
 }
 
 // ---------- mapa mental ----------
+// Explicaciones del porqué (data/<asig>-porque.js): window.PORQUE[huella del enunciado] = {c: por qué la correcta, m: {índice: por qué falla esa opción}}.
+const huella = s => { let h = 5381; for (const c of String(s).replace(/\s+/g, " ").trim()) h = (h * 33 + c.codePointAt(0)) >>> 0; return h.toString(36); };
+const porque = x => (window.PORQUE || {})[huella(x.q + "|" + x.o.join("|"))];
 const esReal = x => /^\*\*Examen de /.test(x.e || "");
 function openKey(s, t) { return `open2:${s.id}-${t.n}`; }
 
@@ -780,7 +783,11 @@ function prueba(view, cfg) {
       });
       const ex = sec.querySelector(".exp");
       ex.hidden = false;
-      ex.innerHTML = `<b>${k === x.a ? "✓ Correcta." : "✗ Incorrecta. La buena es: " + esc(x.o[x.a]) + "."}</b> ${md(x.e || "")}`;
+      const pq = porque(x);
+      ex.innerHTML = `<b>${k === x.a ? "✓ Correcta." : "✗ Incorrecta. La buena es: " + esc(x.o[x.a].replace(/[.\s]+$/, "")) + "."}</b>`
+        + (pq && k !== x.a && pq.m?.[k] ? `<p class="pq mal">❌ <b>Por qué falla tu respuesta:</b> ${md(pq.m[k])}</p>` : "")
+        + (pq?.c ? `<p class="pq">✅ <b>Por qué es la correcta:</b> ${md(pq.c)}</p>` : "")
+        + `<p class="pqref">${md(x.e || "")}</p>`;
       ex.className = "exp " + (k === x.a ? "bien" : "mal");
       document.getElementById("score1").innerHTML = document.getElementById("score2").innerHTML = marcador();
       if (resp.every(r => r != null)) terminar();
