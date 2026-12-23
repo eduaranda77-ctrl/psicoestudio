@@ -86,7 +86,7 @@ function home() {
     <p>Despliega las ideas rama a rama, recorre la historia de cada tema en su línea de tiempo y léelo de corrido en su resumen.</p>
   </section>
   <div class="carpetas">${carpetasHTML()}</div>
-  <div class="pager"><button id="refresh">↻ Actualizar contenido</button><button id="install" hidden>📲 Instalar app</button></div>
+  <div class="pager"><button id="progreso">📄 Resumen de progreso (PDF)</button><button id="refresh">↻ Actualizar contenido</button><button id="install" hidden>📲 Instalar app</button></div>
   <p class="note" id="installhint" hidden>Para instalarla: menú ⋮ de Chrome → «Instalar aplicación» o «Añadir a pantalla de inicio».</p>
   <p class="note">Si no ves un tema nuevo, toca «Actualizar contenido»: borra la copia guardada y descarga la última versión.</p>`;
 }
@@ -965,6 +965,89 @@ async function actualizar(btn) {
   const u = new URL(location.href); u.searchParams.set("v", Date.now()); location.replace(u.toString());
 }
 document.addEventListener("click", e => { const b = e.target.closest("#refresh"); if (b) actualizar(b); });
+document.addEventListener("click", e => { if (e.target.closest("#progreso")) descargaProgreso(); });
+
+// ---------- resumen de progreso en PDF ----------
+// Solo lee las notas guardadas (pe:notas); no cambia nada. PDF hecho a mano (Helvetica, WinAnsi), sin librerías.
+const fechaES = d => d ? d.slice(0, 10).split("-").reverse().join("/") : "";
+function lineasProgreso() {
+  const L = [], all = notas(), hoyD = hoy();
+  const hace = n => { const d = new Date(); d.setDate(d.getDate() - n); return d.toISOString().slice(0, 10); };
+  const ahora = new Date();
+  L.push(["h1", "Psicoestudio - Resumen de progreso"]);
+  L.push(["p", `Generado el ${fechaES(hoyD)} a las ${ahora.toTimeString().slice(0, 5)}. Notas sobre 10 (fórmula UNED). PM = nota de Psicomagnum.`]);
+  const asigs = SUBJ.filter(s => s.temas && s.temas.length);
+  const todas = asigs.flatMap(s => notasAsig(s));
+  const sem = todas.filter(r => (r.d || "") >= hace(6)).length, mes = todas.filter(r => (r.d || "") >= hace(29)).length;
+  L.push(["p", `En total: ${plural(todas.length, "test", "test")}${todas.length ? `, media ${fmt(media(todas.map(r => r.n)))}` : ""}. Últimos 7 días: ${sem}. Últimos 30 días: ${mes}.`]);
+  for (const s of asigs) {
+    const tot = notasAsig(s), m = mediaAsig(s), psm = tot.filter(r => r.src === "psicomagnum").length;
+    const ult = tot.map(r => r.d || "").sort().pop();
+    L.push(["h2", s.nombre]);
+    L.push(["p", tot.length ? `Media ${fmt(m)} · ${plural(tot.length, "test", "test")} (${tot.length - psm} en la app, ${psm} de Psicomagnum) · último el ${fechaES(ult)}.` : "Aún no hay ningún test hecho."]);
+    const sin = [];
+    const filas = [...s.temas.map(t => ({ k: s.id + "-" + t.n, nom: `Tema ${t.n}: ${t.titulo}`, n: t.n })), { k: s.id + "-acum", nom: "Acumulativos (varios temas)" }];
+    for (const f of filas) {
+      const a = (all[f.k] || []).slice().sort((x, y) => (x.d || "").localeCompare(y.d || ""));
+      if (!a.length) { if (f.n != null) sin.push(f.n); continue; }
+      const mm = media(a.map(r => r.n)), ap = a.filter(r => r.n >= 5).length;
+      L.push(["h3", `${f.nom}`]);
+      L.push(["p", `${plural(a.length, "test", "test")} · media ${fmt(mm)} · ${plural(ap, "aprobado", "aprobados")} · mejor ${fmt(Math.max(...a.map(r => r.n)))} · último el ${fechaES(a[a.length - 1].d)}`]);
+      L.push(["n", a.map(r => `${fechaES(r.d)}: ${fmt(r.n)}${r.q ? ` (${r.q} preg.)` : ""}${r.src === "psicomagnum" ? " PM" : ""}${r.t ? ` [temas ${r.t.join(", ")}]` : ""}`).join("   ·   ")]);
+    }
+    if (sin.length) L.push(["p", `Temas sin ningún test todavía: ${sin.join(", ")}.`]);
+  }
+  return L;
+}
+function pdfDe(L) {
+  const W = 595, H = 842, M = 50, enc = t => { let o = ""; for (const ch of t) { const c = ch.codePointAt(0); const x = { 8212: 151, 8211: 150, 8220: 147, 8221: 148, 8216: 145, 8217: 146, 8226: 149, 8230: 133, 8364: 128 }[c] ?? (c < 256 ? c : 63); o += x === 40 || x === 41 || x === 92 ? "\\" + String.fromCharCode(x) : String.fromCharCode(x); } return o; };
+  const est = { h1: [2, 17, 26], h2: [2, 13, 24], h3: [2, 10.5, 16], p: [1, 10, 14], n: [1, 9, 12.5] };
+  const anchoC = (t, sz) => t.length * sz * 0.5;
+  const pags = []; let ops = [], y = H - M;
+  const nueva = () => { pags.push(ops); ops = []; y = H - M; };
+  for (const [tipo, txt] of L) {
+    const [f, sz, lh] = est[tipo];
+    if (tipo === "h2") y -= 8; if (tipo === "h3") y -= 3;
+    const pal = txt.split(" "), filas = []; let cur = "";
+    const max = W - 2 * M - (tipo === "n" ? 14 : 0);
+    for (const w of pal) { const t = cur ? cur + " " + w : w; if (anchoC(t, sz) > max && cur) { filas.push(cur); cur = w; } else cur = t; }
+    if (cur) filas.push(cur);
+    if (tipo === "h2" && y - lh * 3 < M) nueva();
+    for (const r of filas) {
+      if (y - lh < M) nueva();
+      y -= lh;
+      const color = tipo === "h1" || tipo === "h2" ? "0.08 0.25 0.55 rg" : tipo === "n" ? "0.3 0.3 0.3 rg" : "0 0 0 rg";
+      ops.push(`BT ${color} /F${f} ${sz} Tf ${M + (tipo === "n" ? 14 : 0)} ${y.toFixed(1)} Td (${enc(r)}) Tj ET`);
+    }
+    if (tipo === "h2") ops.push(`0.08 0.25 0.55 RG 0.8 w ${M} ${(y - 4).toFixed(1)} m ${W - M} ${(y - 4).toFixed(1)} l S`), y -= 6;
+  }
+  nueva();
+  const obj = [], n = pags.length;
+  obj[1] = "<< /Type /Catalog /Pages 2 0 R >>";
+  obj[2] = `<< /Type /Pages /Kids [${pags.map((_, i) => `${5 + 2 * i} 0 R`).join(" ")}] /Count ${n} >>`;
+  obj[3] = "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>";
+  obj[4] = "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>";
+  pags.forEach((o, i) => {
+    const pie = `BT 0.5 0.5 0.5 rg /F1 8 Tf ${M} 28 Td (${enc(`Psicoestudio · página ${i + 1} de ${n}`)}) Tj ET`;
+    const c = [...o, pie].join("\n");
+    obj[5 + 2 * i] = `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${W} ${H}] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents ${6 + 2 * i} 0 R >>`;
+    obj[6 + 2 * i] = `<< /Length ${c.length} >>\nstream\n${c}\nendstream`;
+  });
+  let out = "%PDF-1.4\n", xref = [];
+  for (let i = 1; i < obj.length; i++) { xref[i] = out.length; out += `${i} 0 obj\n${obj[i]}\nendobj\n`; }
+  const xs = out.length;
+  out += `xref\n0 ${obj.length}\n0000000000 65535 f \n` + xref.slice(1).map(p => String(p).padStart(10, "0") + " 00000 n \n").join("") + `trailer\n<< /Size ${obj.length} /Root 1 0 R >>\nstartxref\n${xs}\n%%EOF`;
+  const b = new Uint8Array(out.length); for (let i = 0; i < out.length; i++) b[i] = out.charCodeAt(i) & 255;
+  return new Blob([b], { type: "application/pdf" });
+}
+function descargaProgreso() {
+  const blob = pdfDe(lineasProgreso()), url = URL.createObjectURL(blob);
+  const a = document.createElement("a"); a.href = url; a.download = `psicoestudio-progreso-${hoy()}.pdf`;
+  document.body.appendChild(a); a.click(); a.remove();
+  // Dentro de la copia de Claude (marco) la descarga puede estar bloqueada: se abre además en otra pestaña.
+  if (window.top !== window) { try { window.open(url, "_blank"); } catch (e) {} }
+  setTimeout(() => URL.revokeObjectURL(url), 120000);
+}
 let installEv = null;
 const enIframe = (() => { try { return self !== top; } catch { return true; } })();
 const instalada = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone;
