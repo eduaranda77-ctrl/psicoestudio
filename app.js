@@ -683,11 +683,48 @@ const plural = (n, a, b) => `${n} ${n === 1 ? a : b}`;
 // ---------- test ----------
 // Corrección inmediata. Nota con la fórmula de la UNED: aciertos − errores/(opciones − 1), sobre 10.
 function test(view, s, t, banco) {
-  prueba(view, {
+  const cfgTema = () => ({
     key: s.id + "-" + t.n, banco, titulo: "Test de práctica",
     intro: n => `Este tema tiene ${n} preguntas. Elige cuántas quieres hacer; salen al azar cada vez. Todas son preguntas reales de exámenes oficiales. Al terminar verás tu nota y se guardará para la media del tema.`,
     hist: notasTema(s.id, t.n), etiqueta: "del tema"
   });
+  const todos = temasConTest(s);
+  if (todos.length < 2) return prueba(view, cfgTema());
+  // Selector de temas: por defecto solo este tema; si se marcan más, es un acumulativo (cuenta en «Acumulativos»).
+  let sel = new Set([t.n]);
+  view.innerHTML = `
+  <section class="rs setup" id="tsel">
+    <h3>¿De qué temas?</h3>
+    <div class="tchips">${todos.map(x => `<label class="tchip"><input type="checkbox" value="${x.n}"${x.n === t.n ? " checked" : ""}><span>Tema ${x.n}</span></label>`).join("")}</div>
+    <p class="note" id="tselnota"></p>
+  </section>
+  <div id="tv"></div>`;
+  const caja = view.querySelector("#tsel"), sub = view.querySelector("#tv"), nota = view.querySelector("#tselnota");
+  const lanza = () => {
+    const ns = todos.map(x => x.n).filter(n => sel.has(n));
+    const alEmpezar = () => caja.hidden = true, alElegir = () => caja.hidden = false;
+    if (ns.length === 1 && ns[0] === t.n) {
+      nota.textContent = "Marca otros temas si quieres mezclarlos en el mismo test.";
+      return prueba(sub, { ...cfgTema(), alEmpezar, alElegir });
+    }
+    const b = ns.flatMap(n => TST[s.id + "-" + n].map(q => ({ ...q, tema: n })));
+    const nom = ns.join(", ");
+    nota.textContent = ns.length > 1 ? "Con varios temas, la nota se guarda en «Acumulativos»." : "";
+    prueba(sub, {
+      key: ns.length > 1 ? s.id + "-acum" : s.id + "-" + ns[0], banco: b, temas: ns.length > 1 ? ns : undefined,
+      titulo: ns.length > 1 ? `Temas ${nom}` : `Test del tema ${nom}`,
+      intro: n => `Hay ${n} preguntas ${ns.length > 1 ? "de los temas " + nom : "del tema " + nom}. Elige cuántas quieres; salen mezcladas al azar.`,
+      hist: ns.length > 1 ? (notas()[s.id + "-acum"] || []) : notasTema(s.id, ns[0]), etiqueta: ns.length > 1 ? "de los acumulativos" : "del tema",
+      alEmpezar, alElegir
+    });
+  };
+  caja.onchange = e => {
+    const i = e.target.closest("input"); if (!i) return;
+    i.checked ? sel.add(+i.value) : sel.delete(+i.value);
+    if (!sel.size) { sel.add(+i.value); i.checked = true; }
+    lanza();
+  };
+  lanza();
 }
 
 function prueba(view, cfg) {
@@ -697,6 +734,7 @@ function prueba(view, cfg) {
   let ultima = store.get("tnum:" + key, Math.min(20, N));
 
   const elegir = () => {
+    cfg.alElegir?.();
     const prev = cfg.hist;
     view.innerHTML = `
     <div class="res tst">
@@ -718,6 +756,7 @@ function prueba(view, cfg) {
   };
 
   const empezar = cuantas => {
+    cfg.alEmpezar?.();
     ultima = cuantas; store.set("tnum:" + key, cuantas);
     // Las preguntas reales de examen mantienen el orden de sus opciones (hay respuestas tipo «A y B son correctas»).
     const qs = mezcla(banco).slice(0, cuantas).map(x => ({ ...x, ord: esReal(x) ? x.o.map((_, i) => i) : mezcla(x.o.map((_, i) => i)) }));
