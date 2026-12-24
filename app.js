@@ -187,7 +187,7 @@ function abierta(id, porDefecto = false) { const a = abiertas(); return a ? a.in
 function tarjeta(s) {
   return `
       <details class="subj" data-f="s-${s.id}" style="--sc:${SUBJC[s.id] || "#1d4b8f"}"${abierta("s-" + s.id) ? " open" : ""}>
-        <summary><div class="shead"><h3>${esc(s.nombre)}</h3>${(m => m == null ? "" : `<span class="media${notaCls(m)}" title="Media de todos tus test de la asignatura"><small>Media</small>${fmt(m)}<small>${plural(notasAsig(s).length, "test", "test")}</small></span>`)(mediaAsig(s))}</div>
+        <summary><div class="shead"><h3>${esc(s.nombre)}</h3><span class="medias">${(m => m == null ? "" : `<span class="media${notaCls(m)}" title="Media de tus test de varios temas"><small>Varios temas</small>${fmt(m)}<small>${plural(notasVarios(s).length, "test", "test")}</small></span>`)(media(notasVarios(s).map(r => r.n)))}${(m => m == null ? "" : `<span class="media${notaCls(m)}" title="Media de todos tus test de la asignatura"><small>Media</small>${fmt(m)}<small>${plural(notasAsig(s).length, "test", "test")}</small></span>`)(mediaAsig(s))}</span></div>
         <p class="meta">${s.temas.length} temas preparados</p></summary>
         <div class="sbody">
         ${s.temas.map(t => `
@@ -675,6 +675,7 @@ const media = a => a.length ? a.reduce((x, y) => x + y, 0) / a.length : null;
 const hoy = () => new Date().toISOString().slice(0, 10);
 const notasTema = (sid, n) => notas()[sid + "-" + n] || [];
 const notasAsig = s => [...s.temas.flatMap(t => notasTema(s.id, t.n)), ...(notas()[s.id + "-acum"] || [])];
+const notasVarios = s => notas()[s.id + "-acum"] || [];
 const mediaTema = (sid, n) => media(notasTema(sid, n).map(r => r.n));
 const mediaAsig = s => media(notasAsig(s).map(r => r.n));
 const notaCls = n => n == null ? "" : n >= 5 ? " aprob" : " susp";
@@ -709,7 +710,7 @@ function test(view, s, t, banco) {
     }
     const b = ns.flatMap(n => TST[s.id + "-" + n].map(q => ({ ...q, tema: n })));
     const nom = ns.join(", ");
-    nota.textContent = ns.length > 1 ? "Con varios temas, la nota se guarda en «Acumulativos»." : "";
+    nota.textContent = ns.length > 1 ? "Con varios temas, la nota cuenta solo en la media de la asignatura («Varios temas»), no en la de cada tema." : "";
     prueba(sub, {
       key: ns.length > 1 ? s.id + "-acum" : s.id + "-" + ns[0], banco: b, temas: ns.length > 1 ? ns : undefined,
       titulo: ns.length > 1 ? `Temas ${nom}` : `Test del tema ${nom}`,
