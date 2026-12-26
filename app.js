@@ -194,9 +194,9 @@ function tarjeta(s) {
         <p class="meta">${s.temas.length} temas preparados</p></summary>
         <div class="sbody">
         ${s.temas.map(t => `
-          <div class="tema">${(m => m == null ? "" : `<span class="tmedia${notaCls(m)}" title="Media de tus test de este tema">Media ${fmt(m)} · ${plural(notasTema(s.id, t.n).length, "test", "test")}</span>`)(mediaTema(s.id, t.n))}
+          <div class="tema" data-tn="${t.n}">${(m => m == null ? "" : `<span class="tmedia${notaCls(m)}" title="Media de tus test de este tema">Media ${fmt(m)} · ${plural(notasTema(s.id, t.n).length, "test", "test")}</span>`)(mediaTema(s.id, t.n))}
             <button class="num" data-go="${s.id}-${t.n}-${t.mapa ? "mapa" : "test"}" aria-label="Abrir tema ${t.n}">${t.n}</button>
-            <span><b>${esc(t.titulo)}</b><span>${esc(t.resumen)}</span>
+            <span class="tcab" role="button" tabindex="0" aria-expanded="false"><b>${esc(t.titulo)}</b><span class="tdesc">${esc(t.resumen)}</span>
               <span class="go3">
                 ${t.mapa ? `<button data-go="${s.id}-${t.n}-mapa">Mapa mental</button>` : ""}
                 ${t.linea && t.linea.length ? `<button data-go="${s.id}-${t.n}-linea">Línea de tiempo</button>` : ""}
@@ -290,6 +290,7 @@ function tema(s, t, v) {
     </div>
   </div>
   <div id="view"></div>
+  ${v !== "test" ? `<div class="finbar"><button class="tomap alt" id="arriba">⬆ Volver arriba</button>${TST[s.id + "-" + t.n] ? `<button class="tomap" data-go="${s.id}-${t.n}-test">📝 Hacer el test del tema ${t.n}</button>` : ""}</div>` : ""}
   <nav class="pager">
     ${prev ? `<button data-go="${s.id}-${prev.n}-${v}">← Tema ${prev.n}: ${esc(prev.titulo)}</button>` : "<span></span>"}
     ${next ? `<button data-go="${s.id}-${next.n}-${v}">Tema ${next.n}: ${esc(next.titulo)} →</button>` : ""}
@@ -1000,9 +1001,18 @@ function linea(view, s, t) {
 
 // ---------- navegación ----------
 document.addEventListener("click", e => {
+  if (e.target.closest("#arriba")) { scrollTo(0, 0); return; }
   const go = e.target.closest("[data-go]");
-  if (go) { location.hash = go.dataset.go; }
+  if (go) { location.hash = go.dataset.go; return; }
+  // En la tarjeta de la asignatura, tocar un tema despliega solo ese (los demás quedan con el título).
+  const tema = e.target.closest(".subj .tema");
+  if (tema) {
+    const abrir = !tema.classList.contains("open");
+    tema.closest(".sbody").querySelectorAll(".tema.open").forEach(x => { x.classList.remove("open"); x.querySelector(".tcab")?.setAttribute("aria-expanded", "false"); });
+    if (abrir) { tema.classList.add("open"); tema.querySelector(".tcab")?.setAttribute("aria-expanded", "true"); }
+  }
 });
+document.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.classList?.contains("tcab")) { e.preventDefault(); e.target.click(); } });
 document.getElementById("back").addEventListener("click", () => { location.hash = "inicio"; });
 async function actualizar(btn) {
   if (btn) { btn.disabled = true; btn.textContent = "Actualizando…"; }
