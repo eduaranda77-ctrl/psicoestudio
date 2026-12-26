@@ -681,7 +681,8 @@ const fmt = n => n.toFixed(2).replace(".", ",");
 const media = a => a.length ? a.reduce((x, y) => x + y, 0) / a.length : null;
 const hoy = () => new Date().toISOString().slice(0, 10);
 const notasTema = (sid, n) => notas()[sid + "-" + n] || [];
-const notasAsig = s => [...s.temas.flatMap(t => notasTema(s.id, t.n)), ...(notas()[s.id + "-acum"] || [])];
+// Las notas de tema con v:1 salen de un test de varios temas: cuentan en la media del tema, pero no se suman otra vez en la de la asignatura (ya está la nota global del test).
+const notasAsig = s => [...s.temas.flatMap(t => notasTema(s.id, t.n).filter(r => !r.v)), ...(notas()[s.id + "-acum"] || [])];
 const notasVarios = s => notas()[s.id + "-acum"] || [];
 const mediaTema = (sid, n) => media(notasTema(sid, n).map(r => r.n));
 const mediaAsig = s => media(notasAsig(s).map(r => r.n));
@@ -717,7 +718,7 @@ function test(view, s, t, banco) {
     }
     const b = sinRepetir(ns.flatMap(n => TST[s.id + "-" + n].map(q => ({ ...q, tema: n }))));
     const nom = ns.join(", ");
-    nota.textContent = ns.length > 1 ? "Con varios temas, la nota cuenta solo en la media de la asignatura («Varios temas»), no en la de cada tema." : "";
+    nota.textContent = ns.length > 1 ? "Con varios temas tendrás dos notas: la global (media de la asignatura, «Varios temas») y la de las preguntas de cada tema (media de ese tema)." : "";
     prueba(sub, {
       key: ns.length > 1 ? s.id + "-acum" : s.id + "-" + ns[0], banco: b, temas: ns.length > 1 ? ns : undefined,
       titulo: ns.length > 1 ? `Temas ${nom}` : `Test del tema ${nom}`,
@@ -806,12 +807,25 @@ function prueba(view, cfg) {
       const reg = { n: Math.round(r.pts * 100) / 100, q: qs.length, d: hoy(), src: "app" };
       if (temas) reg.t = temas;
       guardaNota(key, reg);
+      // Test de varios temas: además, una nota por tema con sus preguntas, para la media de cada tema.
+      const porTema = {};
+      if (temas && temas.length > 1) {
+        qs.forEach((x, i) => { if (typeof x.tema !== "number") return; (porTema[x.tema] = porTema[x.tema] || []).push(i); });
+        const sid = key.replace(/-acum$/, "");
+        for (const [tn, idx] of Object.entries(porTema)) {
+          const ok = idx.filter(i => resp[i] != null && resp[i] === qs[i].a).length;
+          const resta = idx.reduce((a, i) => a + (resp[i] != null && resp[i] !== qs[i].a ? 1 / (qs[i].o.length - 1) : 0), 0);
+          porTema[tn] = Math.max(0, (ok - resta) / idx.length * 10);
+          guardaNota(sid + "-" + tn, { n: Math.round(porTema[tn] * 100) / 100, q: idx.length, d: hoy(), src: "app", v: 1 });
+        }
+      }
       cfg.hist = notas()[key] || [];
       const m = media(cfg.hist.map(x => x.n));
       view.querySelectorAll(".opt").forEach(o => o.disabled = true);
       document.getElementById("final").innerHTML = `
         <div class="bignota${notaCls(r.pts)}"><span>Tu nota</span><b>${fmt(r.pts)}</b><small>sobre 10</small></div>
         <p>${r.ok} aciertos, ${r.ko} errores y ${r.bl} sin responder de ${qs.length} preguntas. Media ${cfg.etiqueta}: <b>${fmt(m)}</b> (${plural(cfg.hist.length, "test", "test")}).</p>
+        ${Object.keys(porTema).length ? `<p>Nota por tema (cuenta en la media de cada tema): ${Object.entries(porTema).map(([tn, n]) => `<span class="nota${notaCls(n)}">Tema ${tn}: <b>${fmt(n)}</b></span>`).join(" · ")}</p>` : ""}
         <button class="tomap" id="again">↻ Otro test igual (${qs.length} preguntas)</button> <button class="tomap alt" id="cambiar">Cambiar nº de preguntas</button>`;
       document.getElementById("fin").scrollIntoView({ block: "start", behavior: "smooth" });
     };
@@ -923,9 +937,9 @@ function misNotas(s) {
       <thead><tr><th>Tema</th><th>Test</th><th>Media</th><th>Notas</th></tr></thead>
       <tbody>${filas.map(f => { const a = all[f.key] || [], mm = media(a.map(r => r.n)); return `
         <tr><td>${esc(f.nom)}</td><td class="c">${a.length}</td><td class="c">${mm == null ? "—" : `<b class="nota${notaCls(mm)}">${fmt(mm)}</b>`}</td>
-        <td>${a.map((r, i) => `<span class="ch${notaCls(r.n)}" title="${esc(r.d)}${r.q ? " · " + r.q + " preguntas" : ""}${r.t ? " · temas " + r.t.join(", ") : ""}">${fmt(r.n)}${r.src === "psicomagnum" ? " <i>PM</i>" : ""}<button data-del="${f.key}|${i}" aria-label="Borrar esta nota">×</button></span>`).join("")}</td></tr>`; }).join("")}</tbody>
+        <td>${a.map((r, i) => `<span class="ch${notaCls(r.n)}" title="${esc(r.d)}${r.q ? " · " + r.q + " preguntas" : ""}${r.t ? " · temas " + r.t.join(", ") : ""}">${fmt(r.n)}${r.src === "psicomagnum" ? " <i>PM</i>" : ""}${r.v ? " <i>VT</i>" : ""}<button data-del="${f.key}|${i}" aria-label="Borrar esta nota">×</button></span>`).join("")}</td></tr>`; }).join("")}</tbody>
     </table>
-    <p class="note">PM = nota de Psicomagnum. Las notas se guardan en este dispositivo. Toca × para borrar una nota.</p>`;
+    <p class="note">PM = nota de Psicomagnum. VT = nota de las preguntas de ese tema dentro de un test de varios temas (cuenta en la media del tema, no se suma otra vez en la de la asignatura). Las notas se guardan en este dispositivo. Toca × para borrar una nota.</p>`;
   };
   pinta();
   app.onclick = e => {
@@ -1051,7 +1065,7 @@ function lineasProgreso() {
       const mm = media(a.map(r => r.n)), ap = a.filter(r => r.n >= 5).length;
       L.push(["h3", `${f.nom}`]);
       L.push(["p", `${plural(a.length, "test", "test")} · media ${fmt(mm)} · ${plural(ap, "aprobado", "aprobados")} · mejor ${fmt(Math.max(...a.map(r => r.n)))} · último el ${fechaES(a[a.length - 1].d)}`]);
-      L.push(["n", a.map(r => `${fechaES(r.d)}: ${fmt(r.n)}${r.q ? ` (${r.q} preg.)` : ""}${r.src === "psicomagnum" ? " PM" : ""}${r.t ? ` [temas ${r.t.join(", ")}]` : ""}`).join("   ·   ")]);
+      L.push(["n", a.map(r => `${fechaES(r.d)}: ${fmt(r.n)}${r.q ? ` (${r.q} preg.)` : ""}${r.src === "psicomagnum" ? " PM" : ""}${r.v ? " (de varios temas)" : ""}${r.t ? ` [temas ${r.t.join(", ")}]` : ""}`).join("   ·   ")]);
     }
     if (sin.length) L.push(["p", `Temas sin ningún test todavía: ${sin.join(", ")}.`]);
   }
