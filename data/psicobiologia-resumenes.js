@@ -42,7 +42,7 @@ window.RESUMENES["psicobiologia-1"] = {
         "En **1914**, **Knight Dunlap**, psicólogo estadounidense y __presidente de la American Psychological Association__, acuña el término en «**An Outline of Psychobiology**», una introducción para que los estudiantes de psicología sin cursos de biología adquirieran las bases morfológicas y fisiológicas.",
         {"clave": "La psicobiología mantiene el **E-O-R**, pero «carga de contenido» cada elemento: la O es el **SN fruto de la historia filogenética**, donde se procesa la información y ocurren los procesos mentales; **no una pizarra en blanco** ni un receptáculo."},
         "Historia de la revista de Dunlap:",
-        {"pasos": ["**1917** Psychobiology (Dunlap)", "**1921** + Journal of Animal Behavior (@{Robert Yerkes, 1911}) = Journal of Comparative Psychology", "**1942** Journal of Comparative and Physiological Psychology", "**1983** se divide: Journal of Comparative Psychology y **Behavioral Neuroscience** (descendiente directa)"]},
+        {"pasos": ["**1917** Psychobiology (Dunlap)", "**1921** + Journal of Animal Behavior (@{Robert Yerkes, 1911}) = Journal of Comparative Psychology", "**1947** Journal of Comparative and Physiological Psychology", "**1983** se divide: Journal of Comparative Psychology y **Behavioral Neuroscience** (descendiente directa)"]},
         "El objetivo de __Psychobiology__ era «publicar las investigaciones en ciencia básica que tengan en cuenta la interconexión de las funciones mentales y fisiológicas». En __1968__ empieza __Developmental Psychobiology__, sobre los factores epigenéticos en la etapa perinatal y la primera infancia.",
         "**Donald O. Hebb**, «**The Organization of Behavior: A Neuropsychological Theory**» (**1949**): en plena dominancia del __conductismo radical__ (@{Skinner, 1938}), propone que los constructos mentales (ideas, imágenes, recuerdos) tienen **base neurofisiológica** y concibe la psicología como ciencia biológica: «El problema para comprender el comportamiento es el problema de comprender la acción total del sistema nervioso, y viceversa». Su __teoría de la asamblea celular__ se inspiró en @{Lorente de Nó}, discípulo de Cajal, y supuso el auge de la __psicología fisiológica__."
       ],
@@ -215,7 +215,7 @@ window.RESUMENES["psicobiologia-2"] = {
       k: ["Brno, 1866", "Redescubrimiento 1900", "8 generaciones", "3:1 y 1:2:1", "9:3:3:1", "Cruzamiento prueba"],
       ojo: "El manual habla de dos leyes: segregación (primera) y combinación independiente (segunda); la F1 uniforme es la base de ambas. En exámenes antiguos aparece también la «ley de la uniformidad»: conócela con ese nombre.",
       ref: [
-        { t: "Apuntes NESA, Tema 2, págs. 3-4: cruces de Mendel (monohíbrido y dihíbrido)", u: "https://onedrive.live.com/?id=6b7e08ca-55cb-45e2-8854-e9241861bc59&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 2, págs. 3-4: cruces de Mendel (monohíbrido y dihíbrido)", u: "https://onedrive.live.com/?id=6b7e08ca-55cb-45e2-8854-e9241861bc59&cid=204ee998e5610979" }
       ]
     },
     {
@@ -227,12 +227,12 @@ window.RESUMENES["psicobiologia-2"] = {
         {"vs": [{"c": "#2b6fd6", "t": "Mitosis", "l": ["1 diploide → **2 idénticas**", "Anafase: se separan las **cromátidas**", "Células somáticas (**2n = 46**)"]}, {"c": "#c2416b", "t": "Meiosis", "l": ["1 diploide → **4 haploides** (**n = 23**)", "Meiosis I: **sobrecruzamiento**; anafase I separa **homólogos**", "Meiosis II: separa **cromátidas** (ya no idénticas)"]}]},
         "**Mitosis**: de una célula diploide salen **dos idénticas**. Interfase (se duplica el ADN) → profase → metafase (los cromosomas se alinean en el huso por el centrómero) → **anafase (se separan las cromátidas)** → telofase y citocinesis.",
         "**Meiosis**: de una diploide salen **cuatro haploides**. **Meiosis I** (reduccional): profase I con **sobrecruzamiento**; anafase I separa los **homólogos**. **Meiosis II**: sin duplicar el ADN; anafase II separa las **cromátidas** (ya no idénticas). Analogía de las dos flores fotocopiadas, cortadas y mezcladas.",
-        "Los guisantes de Mendel tienen **n = 7** (gametos) y **2n = 14**. Cada gen tiene un **locus** fijo: el de la **β-globina** está siempre en el **brazo corto del cromosoma 11**. La secuenciación del genoma humano se terminó en **2000**: unos **20.000 genes**, de los que solo se conoce un **10-15 %**; **3.100 millones de pares de bases** en total, desde **250 millones** (cromosomas **1 y 2**) hasta **50 millones** (cromosoma **21**)."
+        "Los guisantes de Mendel tienen **n = 7** (gametos) y **2n = 14**. Cada gen tiene un **locus** fijo: el de la **β-globina** está siempre en el **brazo corto del cromosoma 11**. La secuenciación del genoma humano se presentó en borrador en **2000-2001** y se dio por terminada en **2003**: unos **20.000 genes**, de los que solo se conoce un **10-15 %**; **3.100 millones de pares de bases** en total, desde **250 millones** (cromosomas **1 y 2**) hasta **50 millones** (cromosoma **21**)."
       ],
       k: ["2n = 46", "n = 23", "Mitosis: cromátidas", "Meiosis I: homólogos", "Nägeli 1842", "Sutton y Boveri 1902", "20.000 genes"],
       ojo: "Meiosis I separa homólogos; meiosis II y mitosis separan cromátidas.",
       ref: [
-        { t: "Apuntes NESA, Tema 2, págs. 8-10: mitosis y meiosis", u: "https://onedrive.live.com/?id=6b7e08ca-55cb-45e2-8854-e9241861bc59&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 2, págs. 8-10: mitosis y meiosis", u: "https://onedrive.live.com/?id=6b7e08ca-55cb-45e2-8854-e9241861bc59&cid=204ee998e5610979" }
       ]
     },
     {
@@ -241,7 +241,7 @@ window.RESUMENES["psicobiologia-2"] = {
       p: ["En la **profase I**, los homólogos se aparean (**sinapsis**) formando **bivalentes o tétradas** e intercambian trozos de ADN (**crossing over**). El punto de cruce en forma de X es el **quiasma**.", "**Recombinación génica**: aparecen en un mismo cromosoma alelos del padre y de la madre. **Nº de gametos distintos = 2 elevado al nº de loci heterocigotos**. Cada persona tiene unos **3.350 loci heterocigotos**, así que puede formar **2^3.350** gametos distintos, más que átomos hay en el universo.", "**Ligamiento**: cuanto **más juntos** están dos loci, **menos** probable es el sobrecruzamiento entre ellos. Si la recombinación es casi nula, están ligados y **no se combinan de forma independiente**. El **% de recombinación refleja la distancia física**. Así, el ligamiento **enmascara** la ley de la combinación independiente."],
       k: ["Quiasma", "Bivalentes", "2^n gametos", "Ligamiento"],
       ref: [
-        { t: "Apuntes NESA, Tema 2, págs. 9: sobrecruzamiento y quiasma", u: "https://onedrive.live.com/?id=6b7e08ca-55cb-45e2-8854-e9241861bc59&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 2, págs. 9: sobrecruzamiento y quiasma", u: "https://onedrive.live.com/?id=6b7e08ca-55cb-45e2-8854-e9241861bc59&cid=204ee998e5610979" }
       ]
     },
     {
@@ -274,7 +274,7 @@ window.RESUMENES["psicobiologia-2"] = {
       k: ["Garrod 1909", "Beadle y Tatum 1941", "Crick 1970", "Promotor", "Calcitonina/CGRP", "UAA, UAG, UGA", "AUG"],
       ojo: "Las diapositivas dicen que el ARNm madura en el citoplasma; el manual dice que en el núcleo. El manual fecha el dogma central de Crick en 1970 (aunque Crick lo formuló por primera vez en 1958, en examen vale la fecha del manual).",
       ref: [
-        { t: "Apuntes NESA, Tema 2, págs. 13-15: dogma central, transcripción y traducción", u: "https://onedrive.live.com/?id=6b7e08ca-55cb-45e2-8854-e9241861bc59&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 2, págs. 13-15: dogma central, transcripción y traducción", u: "https://onedrive.live.com/?id=6b7e08ca-55cb-45e2-8854-e9241861bc59&cid=204ee998e5610979" }
       ]
     },
     {
@@ -313,7 +313,7 @@ window.RESUMENES["psicobiologia-2"] = {
         "**Genómicas** (cambia el número): la aneuploidía más frecuente es la **trisomía**; las únicas compatibles con la vida son las **sexuales** y la del **21**. **Poliploidía**: en humanos, aborto. **Turner (45,X)**: la **única monosomía compatible con la vida**. Infertilidad, sin caracteres sexuales secundarios, ovarios poco desarrollados, **baja estatura** (gen **SHOX**). **Inteligencia verbal normal**, pero **espacial y numérica** bajas; problemas para reconocer **emociones** y relacionarse (posible alteración de la **amígdala**).",
         "Trisomías sexuales (por **no disyunción** en un gameto; complementarias de Turner): **47,XXX** (mujer casi normal, algo más alta, CI quizá **una desviación típica** por debajo, **dos corpúsculos de Barr**); **47,XXY, Klinefelter** (hombre **infértil**, más alto, **ginecomastia**, inhibición social, **TDAH**, **CI ≈ 90**, problemas de lenguaje; **con** corpúsculo de Barr); **47,XYY** (antes «supermacho»: más alto, dificultades verbales, hiperactividad e impulsividad; la idea de que abundaban entre **criminales violentos** está **descartada**; **sin** corpúsculo de Barr). Los altos lo son por **3 copias de SHOX**.",
         {"tabla": {"cab": ["Síndrome", "Cariotipo", "Rasgos clave", "Corpúsculos de Barr"], "filas": [["**Turner**", "45,X", "Única monosomía viable; baja estatura (SHOX); verbal normal, espacial y numérica bajas", "0"], ["**Triple X**", "47,XXX", "Casi normal, algo más alta", "2"], ["**Klinefelter**", "47,XXY", "Hombre infértil, alto, ginecomastia, CI ≈ 90", "1"], ["**XYY**", "47,XYY", "Más alto, impulsividad; mito criminal **descartado**", "0"], ["**Down**", "47,+21", "1/800; edad materna; CI ≈ 55; 3 copias de APP", "según sexo"]]}},
-        "**Down (trisomía 21)**: lo describió **John Langdon Down** en **1866** («mongolismo»); a finales de los **50** se vio que la causa es un **cromosoma 21 extra**, por **no disyunción meiótica**. Incidencia **1 de cada 800** nacidos vivos. Principal factor de riesgo: la **edad de la madre** (**0,05 %** a los 20 años, **0,9 %** a los 35 y **2 %** a los 45), quizá por pérdida de la **selección materna**. Casi siempre es de origen materno, pero un **5-6 %** es **paterno**. **CI medio ≈ 55**; cardiopatías; degeneración de las vías **colinérgicas** del cerebro basal anterior y **corteza prefrontal** menor. Tienen **3 copias del gen APP** (proteína precursora del amiloide, ligado al **Alzheimer**); los ratones trisómicos con solo 2 copias de App no se degeneran. Hay un síndrome parecido en **chimpancés**.",
+        "**Down (trisomía 21)**: lo describió **John Langdon Down** en **1866** («mongolismo»); a finales de los **50** se vio que la causa es un **cromosoma 21 extra**, por **no disyunción meiótica**. Incidencia **1 de cada 800** nacidos vivos. Principal factor de riesgo: la **edad de la madre** (alrededor del **0,07 %** a los 20 años, **0,3 %** a los 35, **1 %** a los 40 y **3 %** a los 45), quizá por pérdida de la **selección materna**. Casi siempre es de origen materno, pero un **5-6 %** es **paterno**. **CI medio ≈ 55**; cardiopatías; degeneración de las vías **colinérgicas** del cerebro basal anterior y **corteza prefrontal** menor. Tienen **3 copias del gen APP** (proteína precursora del amiloide, ligado al **Alzheimer**); los ratones trisómicos con solo 2 copias de App no se degeneran. Hay un síndrome parecido en **chimpancés**.",
         "**Down familiar**: alrededor del **5 %** tiene **46** cromosomas por **traslocación robertsoniana 14/21** (unión por el centrómero de los brazos largos de dos cromosomas **acrocéntricos**, con pérdida de los cortos). El portador es normal con **45** cromosomas, pero puede dar gametos con el 14/21 más un 21 libre.",
         "**Corpúsculo de Barr**: en las hembras de mamífero un X se inactiva al azar (**hipótesis de Lyon, 1961**) por el gen **XIST**, cuyo ARN se queda en el núcleo y cubre el X. Iguala la **dosis génica** y hace a las mujeres **mosaicos**: retina de portadoras de daltonismo con zonas daltónicas; **gatos barcinos**, siempre **hembras** (salvo Klinefelter). Nº de corpúsculos = **nº de X − 1**, sea cual sea el sexo. Un **15 %** del X inactivo escapa, incluido **SHOX** en la zona **pseudoautosómica** (la que se aparea con el Y en la meiosis I). En mamíferos el macho es heterogamético; en las **aves**, al revés."
       ],
@@ -336,16 +336,16 @@ window.RESUMENES["psicobiologia-2"] = {
       m: "0.8",
       p: [
         "Herencia **monogénica** (un gen, rasgos mendelianos) o **poligénica** (altura, inteligencia). En humanos no se hacen cruces: se estudian **pedigrís**.",
-        "**Autosómica dominante**: si un hijo está enfermo, un progenitor lo está. Ejemplo estrella: **FOXP2** y el lenguaje, descrito en **2001** en la **familia KE** (Reino Unido): **dispraxia verbal** (problemas motores orofaciales y de lenguaje) por una mutación **sin sentido**. FOXP2 (**7q31**) codifica un **factor de transcripción**; está en aves y todos los mamíferos; **3** aminoácidos de diferencia entre ratón y humano y solo **1** entre ratón y chimpancé: gen muy **conservado** (selección estabilizadora) que cambió muy rápido hace menos de **200.000 años** (los **neandertales** tienen la misma variante, con una diferencia en un intrón). No hay homocigotos KE. Otros: **fase adelantada del sueño**, **insomnio familiar fatal**, **Huntington**.",
+        "**Autosómica dominante**: si un hijo está enfermo, un progenitor lo está. Ejemplo estrella: **FOXP2** y el lenguaje, descrito en **2001** en la **familia KE** (Reino Unido): **dispraxia verbal** (problemas motores orofaciales y de lenguaje) por una mutación **de cambio de sentido** (*missense*: un solo aminoácido, arginina por histidina en la posición 553, R553H). FOXP2 (**7q31**) codifica un **factor de transcripción**; está en aves y todos los mamíferos; **3** aminoácidos de diferencia entre ratón y humano y solo **1** entre ratón y chimpancé: gen muy **conservado** (selección estabilizadora) que cambió muy rápido hace menos de **200.000 años** (los **neandertales** tienen la misma variante, con una diferencia en un intrón). No hay homocigotos KE. Otros: **fase adelantada del sueño**, **insomnio familiar fatal**, **Huntington**.",
         "**Autosómica recesiva**: solo enferman los homocigotos; los heterocigotos son **portadores** y mantienen el alelo en la población; la **consanguinidad** aumenta el riesgo. **Fenilcetonuria (PKU)**: gen en el **cromosoma 12**; la enzima **fenilalanina-hidroxilasa** (**451 aminoácidos**; por ejemplo, **triptófano en vez de arginina en la posición 408**) no convierte fenilalanina en **tirosina**; se acumula tras el nacimiento (antes la metaboliza la madre) y daña la **mielina**: **CI ≈ 50** sin tratamiento. Se evita con **dieta sin fenilalanina** hasta pasada la adolescencia. **1 de cada 10.000** nacimientos; **1 de cada 50** es portador. Es recesiva porque la mitad de enzima normal basta.",
-        "**Ligada al sexo**: el **Y** pasa solo de padre a hijo; el X del varón viene siempre de la **madre**. El X tiene unos **1.000 genes**; el varón es **hemicigótico** (no hay dominancia ni recesividad en él). Mujer enferma XaXa, portadora XAXa, hombre enfermo XaY. **Daltonismo**: **8 %** de varones y **0,04 %** de mujeres; falta un pigmento de los conos (**protanopo**, rojo; **deuteranopo**, verde); **test de Ishihara**. **Hemofilia A**: falta el **factor VIII**; pedigrí de la **reina Victoria**.",
+        "**Ligada al sexo**: el **Y** pasa solo de padre a hijo; el X del varón viene siempre de la **madre**. El X tiene unos **1.000 genes**; el varón es **hemicigótico** (no hay dominancia ni recesividad en él). Mujer enferma XaXa, portadora XAXa, hombre enfermo XaY. **Daltonismo**: **8 %** de varones y en torno al **0,5 %** de mujeres (necesitan los dos X afectados, así que es mucho más raro); falta un pigmento de los conos (**protanopo**, rojo; **deuteranopo**, verde); **test de Ishihara**. **Hemofilia A**: falta el **factor VIII**; pedigrí de la **reina Victoria**.",
         "**X frágil**: **segunda causa de discapacidad intelectual** en varones tras el Down; **1/1.250 varones** y **1/2.500 mujeres** (las portadoras tienen síntomas leves). Rotura en **Xq27.3**. El triplete **CGG** se repite **6-54** veces en la población normal, **55-200** en la premutación (sin síndrome, pero inestable) y **más de 200** en el síndrome, lo que **hipermetila** el gen **FMR-1** y bloquea su transcripción. Tres cuartas partes de los varones: habla repetitiva, evitan la mirada, conducta autista. Los ratones **knockout** del gen equivalente aprenden peor.",
         "Truco para pedigrís: 1) ¿ligada al X? (si una hija está enferma, el padre también; si la madre lo está, todos los hijos varones); 2) ¿dominante? (cada enfermo tiene un progenitor enfermo); 3) si no, **recesiva**.",
         {"tabla": {"cab": ["Herencia", "Pista en el pedigrí", "Ejemplos"], "filas": [["**Autosómica dominante**", "Cada enfermo tiene un progenitor enfermo", "FOXP2 (familia KE), Huntington, insomnio familiar fatal"], ["**Autosómica recesiva**", "Padres sanos portadores; consanguinidad", "Fenilcetonuria (PKU)"], ["**Ligada al X**", "Hija enferma → padre enfermo; madre enferma → todos los hijos varones", "Daltonismo, hemofilia A, X frágil"]]}}
       ],
       k: ["FOXP2: familia KE (2001)", "PKU: cromosoma 12", "Daltonismo 8 %", "Hemofilia: factor VIII", "X frágil: CGG > 200"],
       ref: [
-        { t: "Apuntes NESA, Tema 2, págs. 24-26: símbolos y ejemplos de pedigrí", u: "https://onedrive.live.com/?id=6b7e08ca-55cb-45e2-8854-e9241861bc59&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 2, págs. 24-26: símbolos y ejemplos de pedigrí", u: "https://onedrive.live.com/?id=6b7e08ca-55cb-45e2-8854-e9241861bc59&cid=204ee998e5610979" }
       ]
     },
     {
@@ -400,7 +400,7 @@ window.RESUMENES["psicobiologia-3"] = {
       k: ["Nilsson-Ehle 1908", "Dosis génica", "Valor aditivo", "Valor genotípico", "2n + 1"],
       ojo: "En un cruce A1A2 × A1A2 con alelos aditivos la proporción fenotípica es 1:2:1 (no 3:1), porque el heterocigoto es intermedio.",
       ref: [
-        { t: "Apuntes NESA, Tema 3, págs. 1-2: herencia aditiva (trigo de Nilsson-Ehle)", u: "https://onedrive.live.com/?id=d2d0782b-a480-4edb-b2c7-5d081956d4e5&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 3, págs. 1-2: herencia aditiva (trigo de Nilsson-Ehle)", u: "https://onedrive.live.com/?id=d2d0782b-a480-4edb-b2c7-5d081956d4e5&cid=204ee998e5610979" }
       ]
     },
     {
@@ -933,7 +933,7 @@ window.RESUMENES["psicobiologia-6"] = {
       ],
       k: ["Soma", "Nissl", "Neurofilamentos", "Espinas dendríticas", "Cono axónico", "Botones terminales"],
       ref: [
-        { t: "Apuntes NESA, Tema 6, págs. 4-6: partes de la neurona", u: "https://onedrive.live.com/?id=4ad934cb-b78d-46d2-a806-0f3624a04720&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 6, págs. 4-6: partes de la neurona", u: "https://onedrive.live.com/?id=4ad934cb-b78d-46d2-a806-0f3624a04720&cid=204ee998e5610979" }
       ]
     },
     {
@@ -994,7 +994,7 @@ window.RESUMENES["psicobiologia-6"] = {
       ],
       k: ["Ganglios", "Nervios", "Somático", "Autónomo", "Simpático", "Parasimpático"],
       ref: [
-        { t: "Apuntes NESA, Tema 6, págs. 11: divisiones del sistema nervioso", u: "https://onedrive.live.com/?id=4ad934cb-b78d-46d2-a806-0f3624a04720&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 6, págs. 11: divisiones del sistema nervioso", u: "https://onedrive.live.com/?id=4ad934cb-b78d-46d2-a806-0f3624a04720&cid=204ee998e5610979" }
       ]
     },
     {
@@ -1004,7 +1004,7 @@ window.RESUMENES["psicobiologia-6"] = {
       k: ["Rostro-caudal", "Dorso-ventral", "60°", "Sagital", "Horizontal", "Coronal", "Ipsilateral"],
       ojo: "Truco: en el encéfalo anterior las direcciones son como en la rata.",
       ref: [
-        { t: "Apuntes NESA, Tema 6, págs. 11-12: ejes y planos de corte", u: "https://onedrive.live.com/?id=4ad934cb-b78d-46d2-a806-0f3624a04720&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 6, págs. 11-12: ejes y planos de corte", u: "https://onedrive.live.com/?id=4ad934cb-b78d-46d2-a806-0f3624a04720&cid=204ee998e5610979" }
       ]
     },
     {
@@ -1021,7 +1021,7 @@ window.RESUMENES["psicobiologia-6"] = {
       ],
       k: ["Rolando", "Silvio", "Ínsula", "Límbico", "Cíngulo", "Cuerpo calloso"],
       ref: [
-        { t: "Apuntes NESA, Tema 6, págs. 13-14: lóbulos y cisuras", u: "https://onedrive.live.com/?id=4ad934cb-b78d-46d2-a806-0f3624a04720&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 6, págs. 13-14: lóbulos y cisuras", u: "https://onedrive.live.com/?id=4ad934cb-b78d-46d2-a806-0f3624a04720&cid=204ee998e5610979" }
       ]
     },
     {
@@ -1030,7 +1030,7 @@ window.RESUMENES["psicobiologia-6"] = {
       p: ["El **diencéfalo** ocupa una posición **central** entre los hemisferios (que lo cubren) y el tronco. Se organiza **bajo los ventrículos laterales y alrededor del III ventrículo** (ene 2025). Tiene **cuatro componentes**: **tálamo, hipotálamo, subtálamo y epitálamo**.", "**Tálamo**: la zona **más dorsal**; dos estructuras **ovoides** (balón de rugby) a cada lado del III ventrículo, unidas por la **masa intermedia**.", "**Hipotálamo**: **ventral** al tálamo, desde la **lámina terminal** hasta los **cuerpos mamilares**. Su parte ventral forma el **tuber cinereum**, que se estrecha en la **eminencia media** y se prolonga en el **tallo hipofisario**, del que cuelga la **hipófisis** (glándula que almacena, sintetiza y libera hormonas **bajo control del hipotálamo**) (feb 2026). En la cara ventral se ve también el **quiasma óptico** (nervio II).", "**Epitálamo**: posterior y dorsal, en el techo del III ventrículo; destaca la **glándula pineal**, impar, entre los colículos superiores.", "**Subtálamo**: bajo el tálamo y detrás del hipotálamo, hasta el mesencéfalo."],
       k: ["Tálamo", "Hipotálamo", "Hipófisis", "Eminencia media", "Pineal", "III ventrículo"],
       ref: [
-        { t: "Apuntes NESA, Tema 6, págs. 14-15: diencéfalo", u: "https://onedrive.live.com/?id=4ad934cb-b78d-46d2-a806-0f3624a04720&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 6, págs. 14-15: diencéfalo", u: "https://onedrive.live.com/?id=4ad934cb-b78d-46d2-a806-0f3624a04720&cid=204ee998e5610979" }
       ]
     },
     {
@@ -1039,7 +1039,7 @@ window.RESUMENES["psicobiologia-6"] = {
       p: ["El **tronco del encéfalo** es pequeño pero vital (genera el **ritmo respiratorio**) y es un **centro de comunicación**. Solo se ve en la **cara ventral**, como un tronco blanquecino flanqueado por los nervios craneales. Tres partes:", "**Mesencéfalo**: la **división más pequeña** del encéfalo. Ventral: **pedúnculos cerebrales**. Dorsal: **colículos superiores e inferiores** (tubérculos cuadrigéminos).", "**Puente o protuberancia**: abultamiento **transversal** en la cara ventral (envía muchos axones al cerebelo). Dorsal: bajo el **IV ventrículo**, flanqueado por los **pedúnculos cerebelosos**.", "**Bulbo raquídeo**: del surco bulbopontino a la médula. **Ventral**: dos **pirámides** centrales (sustancia **blanca**; en ellas está la **decusación piramidal**, ene 2024) y dos **olivas** laterales (sustancia **gris**) (ene 2023). **Dorsal**: **columnas blancas dorsales** (fascículos **delgado y cuneiforme**) que acaban en los **núcleos de las columnas dorsales**. La **decusación piramidal** marca el **límite caudal del bulbo** (y del tronco) con la médula.", "**Cerebelo** («cerebro pequeño»): **un 10 % del volumen** del encéfalo, la segunda división en tamaño. Dos hemisferios unidos en el centro, en la parte posterior. Se une al tronco por los **pedúnculos cerebelosos superior, medio e inferior**. Pliegues llamados **folia** (hojas); desplegado mediría unos **2 metros**. **Tres lóbulos**: **anterior y posterior** (cara dorsal) y **floculonodular** (cara ventral: **nódulo** central y **flóculos** laterales) (feb 2024). Funcionalmente: zona **medial (vermis)**, **intermedia** y **lateral**."],
       k: ["Mesencéfalo", "Colículos", "Puente", "Pirámides", "Olivas", "Floculonodular", "Vermis"],
       ref: [
-        { t: "Apuntes NESA, Tema 6, págs. 15-17: tronco del encéfalo y cerebelo", u: "https://onedrive.live.com/?id=4ad934cb-b78d-46d2-a806-0f3624a04720&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 6, págs. 15-17: tronco del encéfalo y cerebelo", u: "https://onedrive.live.com/?id=4ad934cb-b78d-46d2-a806-0f3624a04720&cid=204ee998e5610979" }
       ]
     },
     {
@@ -1049,7 +1049,7 @@ window.RESUMENES["psicobiologia-6"] = {
       k: ["12 craneales", "VII facial mixto", "X vago", "31 espinales", "8-12-5-5-1", "Raíz dorsal sensorial", "Raíz ventral motora"],
       ojo: "Nervio mixto, craneal, que inerva la musculatura facial = facial (VII), no trigémino (V).",
       ref: [
-        { t: "Apuntes NESA, Tema 6, págs. 18-20: nervios craneales y médula espinal", u: "https://onedrive.live.com/?id=4ad934cb-b78d-46d2-a806-0f3624a04720&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 6, págs. 18-20: nervios craneales y médula espinal", u: "https://onedrive.live.com/?id=4ad934cb-b78d-46d2-a806-0f3624a04720&cid=204ee998e5610979" }
       ]
     },
     {
@@ -1066,7 +1066,7 @@ window.RESUMENES["psicobiologia-6"] = {
       ],
       k: ["Duramadre", "Aracnoides", "Piamadre", "Monro", "Silvio", "Plexos coroideos", "Granulaciones aracnoideas"],
       ref: [
-        { t: "Apuntes NESA, Tema 6, págs. 21-22: meninges, ventrículos y LCR", u: "https://onedrive.live.com/?id=4ad934cb-b78d-46d2-a806-0f3624a04720&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 6, págs. 21-22: meninges, ventrículos y LCR", u: "https://onedrive.live.com/?id=4ad934cb-b78d-46d2-a806-0f3624a04720&cid=204ee998e5610979" }
       ]
     },
     {
@@ -1082,7 +1082,7 @@ window.RESUMENES["psicobiologia-6"] = {
       ],
       k: ["2 % masa, 20 % oxígeno", "Carótidas internas", "Vertebrales y basilar", "Comunicantes posteriores", "Willis"],
       ref: [
-        { t: "Apuntes NESA, Tema 6, págs. 23-24: circulación y polígono de Willis", u: "https://onedrive.live.com/?id=4ad934cb-b78d-46d2-a806-0f3624a04720&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 6, págs. 23-24: circulación y polígono de Willis", u: "https://onedrive.live.com/?id=4ad934cb-b78d-46d2-a806-0f3624a04720&cid=204ee998e5610979" }
       ]
     },
     {
@@ -1118,7 +1118,7 @@ window.RESUMENES["psicobiologia-7"] = {
       ],
       k: ["K+ dentro", "Na+ fuera", "A- (aspartato)", "Gradiente electroquímico", "Canales", "Bombas", "Capacitancia"],
       ref: [
-        { t: "Apuntes NESA, Tema 7, págs. 2-3: reparto de iones", u: "https://onedrive.live.com/?id=a62982d4-e861-4073-b980-f114123ce192&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 7, págs. 2-3: reparto de iones", u: "https://onedrive.live.com/?id=a62982d4-e861-4073-b980-f114123ce192&cid=204ee998e5610979" }
       ]
     },
     {
@@ -1139,7 +1139,7 @@ window.RESUMENES["psicobiologia-7"] = {
       ],
       k: ["ATPasa Na+/K+", "3 Na+ fuera, 2 K+ dentro", "ATP", "Electrogénica", "70 % del ATP"],
       ref: [
-        { t: "Apuntes NESA, Tema 7, págs. 4: bomba de sodio-potasio", u: "https://onedrive.live.com/?id=a62982d4-e861-4073-b980-f114123ce192&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 7, págs. 4: bomba de sodio-potasio", u: "https://onedrive.live.com/?id=a62982d4-e861-4073-b980-f114123ce192&cid=204ee998e5610979" }
       ]
     },
     {
@@ -1157,7 +1157,7 @@ window.RESUMENES["psicobiologia-7"] = {
       k: ["Hodgkin y Huxley", "Calamar", "Umbral -55 mV", "+50 mV", "Todo o nada", "Na+ entra", "K+ sale", "Nobel 1963"],
       ojo: "Si bloqueas los canales de K+ dependientes de voltaje, la repolarización se retrasa y el potencial se alarga (reserva, ene 2026).",
       ref: [
-        { t: "Apuntes NESA, Tema 7, págs. 6-7: potencial de acción y canales", u: "https://onedrive.live.com/?id=a62982d4-e861-4073-b980-f114123ce192&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 7, págs. 6-7: potencial de acción y canales", u: "https://onedrive.live.com/?id=a62982d4-e861-4073-b980-f114123ce192&cid=204ee998e5610979" }
       ]
     },
     {
@@ -1187,7 +1187,7 @@ window.RESUMENES["psicobiologia-7"] = {
       ],
       k: ["Forma activa", "Nódulos de Ranvier", "1 mm", "Potenciales locales", "Conducción saltatoria", "10 veces"],
       ref: [
-        { t: "Apuntes NESA, Tema 7, págs. 9-10: conducción en axones con y sin mielina", u: "https://onedrive.live.com/?id=a62982d4-e861-4073-b980-f114123ce192&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 7, págs. 9-10: conducción en axones con y sin mielina", u: "https://onedrive.live.com/?id=a62982d4-e861-4073-b980-f114123ce192&cid=204ee998e5610979" }
       ]
     },
     {
@@ -1217,7 +1217,7 @@ window.RESUMENES["psicobiologia-7"] = {
       k: ["Canales de Ca2+", "Tipos L, N y P", "Fusión de vesículas", "Degradación enzimática", "Recaptación"],
       ojo: "El ion que permite la fusión de las vesículas es el Ca2+, no el Na+.",
       ref: [
-        { t: "Apuntes NESA, Tema 7, págs. 13-14: sinapsis química paso a paso", u: "https://onedrive.live.com/?id=a62982d4-e861-4073-b980-f114123ce192&cid=204ee998e5610979" }
+        { t: "Apuntes de clase, Tema 7, págs. 13-14: sinapsis química paso a paso", u: "https://onedrive.live.com/?id=a62982d4-e861-4073-b980-f114123ce192&cid=204ee998e5610979" }
       ]
     },
     {
@@ -1253,7 +1253,7 @@ window.RESUMENES["psicobiologia-7"] = {
     {
       h: "Acetilcolina y aminas biógenas",
       m: "0.8.0",
-      p: ["Hay **cuatro grandes clases**: **acetilcolina, aminas biógenas, aminoácidos y neuropéptidos** (además de gases y endocannabinoides). Una neurona puede liberar varios.", "**Acetilcolina (ACh)**: **el primer neurotransmisor identificado**. **Suele ser excitadora** (inhibe en el corazón). Se sintetiza en núcleos del **encéfalo anterior**: **núcleos septales** y **núcleo basal de Meynert**, y proyecta a todo el encéfalo (**no** en el rafe: afirmación incorrecta de feb 2023). En el **SNP**: neurotransmisor de la **unión neuromuscular**, de los **ganglios autónomos** (simpáticos y parasimpáticos) y de **todas las neuronas parasimpáticas**; en el simpático, solo de las **preganglionares**.", "**Receptores colinérgicos**: **nicotínicos** (tabaco) y **muscarínicos** (seta **Amanita muscaria**). Su estructura se conoce gracias a la raya y el **pez torpedo**: **cinco subunidades** (alfa, beta, gamma, delta). Los apuntes de NESA dicen que ambos son ionotrópicos; en realidad solo lo son los **nicotínicos** y los **muscarínicos** van con **proteína G**. Si cae, fíjate en cómo lo plantea el manual.", "**Aminas biógenas**. **Catecolaminas** (ene 2026): **dopamina**, **noradrenalina** y **adrenalina**. **Dopamina**: se sintetiza en el **área tegmental ventral** y la **sustancia negra** (mesencéfalo) y proyecta sobre todo al encéfalo anterior (prefrontal). **Mucha → esquizofrenia** (antipsicóticos la reducen); **poca en la sustancia negra → Parkinson**. Las drogas de abuso liberan dopamina. **Noradrenalina**: en el **locus coeruleus** (tronco), proyecta a todo el encéfalo. **Adrenalina**: a partir de la noradrenalina, en terminales del SNC y en la **médula adrenal**.", "**Serotonina (5-HT)**: en los **núcleos del rafe** del tronco del encéfalo.", "**Receptores de aminas**: **casi todos metabotrópicos**: **5 dopaminérgicos** (D1-D5), **5 noradrenérgicos** (α1, α2, β1, β2, β3) y **7 serotoninérgicos** (5-HT1 a 5-HT7) (feb 2024 sobre dopamina). El **rafe** y el **locus coeruleus** forman el **sistema activador ascendente**: la NA y la 5-HT mantienen la **vigilia**.", "**Colocalización**: muchos **neuropéptidos coexisten** en la misma neurona con otros neurotransmisores. Antes se creía que cada neurona liberaba **un solo** neurotransmisor; hoy se sabe que pueden liberarse varios, en **proporciones distintas** según el terminal."],
+      p: ["Hay **cuatro grandes clases**: **acetilcolina, aminas biógenas, aminoácidos y neuropéptidos** (además de gases y endocannabinoides). Una neurona puede liberar varios.", "**Acetilcolina (ACh)**: **el primer neurotransmisor identificado**. **Suele ser excitadora** (inhibe en el corazón). Se sintetiza en núcleos del **encéfalo anterior**: **núcleos septales** y **núcleo basal de Meynert**, y proyecta a todo el encéfalo (**no** en el rafe: afirmación incorrecta de feb 2023). En el **SNP**: neurotransmisor de la **unión neuromuscular**, de los **ganglios autónomos** (simpáticos y parasimpáticos) y de **todas las neuronas parasimpáticas**; en el simpático, solo de las **preganglionares**.", "**Receptores colinérgicos**: **nicotínicos** (tabaco) y **muscarínicos** (seta **Amanita muscaria**). Su estructura se conoce gracias a la raya y el **pez torpedo**: **cinco subunidades** (alfa, beta, gamma, delta). Los apuntes de clase dicen que ambos son ionotrópicos; en realidad solo lo son los **nicotínicos** y los **muscarínicos** van con **proteína G**. Si cae, fíjate en cómo lo plantea el manual.", "**Aminas biógenas**. **Catecolaminas** (ene 2026): **dopamina**, **noradrenalina** y **adrenalina**. **Dopamina**: se sintetiza en el **área tegmental ventral** y la **sustancia negra** (mesencéfalo) y proyecta sobre todo al encéfalo anterior (prefrontal). **Mucha → esquizofrenia** (antipsicóticos la reducen); **poca en la sustancia negra → Parkinson**. Las drogas de abuso liberan dopamina. **Noradrenalina**: en el **locus coeruleus** (tronco), proyecta a todo el encéfalo. **Adrenalina**: a partir de la noradrenalina, en terminales del SNC y en la **médula adrenal**.", "**Serotonina (5-HT)**: en los **núcleos del rafe** del tronco del encéfalo.", "**Receptores de aminas**: **casi todos metabotrópicos**: **5 dopaminérgicos** (D1-D5), **5 noradrenérgicos** (α1, α2, β1, β2, β3) y **7 serotoninérgicos** (5-HT1 a 5-HT7) (feb 2024 sobre dopamina). El **rafe** y el **locus coeruleus** forman el **sistema activador ascendente**: la NA y la 5-HT mantienen la **vigilia**.", "**Colocalización**: muchos **neuropéptidos coexisten** en la misma neurona con otros neurotransmisores. Antes se creía que cada neurona liberaba **un solo** neurotransmisor; hoy se sabe que pueden liberarse varios, en **proporciones distintas** según el terminal."],
       k: ["ACh", "Septales y Meynert", "Nicotínicos", "Muscarínicos", "DA: tegmental y negra", "NA: locus coeruleus", "5-HT: rafe"],
       ojo: "ACh NO se sintetiza en el rafe (eso es la serotonina)."
     },

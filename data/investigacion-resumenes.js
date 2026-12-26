@@ -1,7 +1,7 @@
 // Resúmenes de Fundamentos de Investigación, redactados con el manual como base (Quintanilla et al., 2.ª ed., 2020),
-// los apuntes de Nessa T. (2021/22) y las preguntas de exámenes oficiales (2017-2026).
+// los apuntes de clase y las preguntas de exámenes oficiales (2017-2026).
 // Norma: cubrir TODOS los conocimientos mínimos del tema y todos los datos que han salido en exámenes oficiales (definiciones literales, autores, fechas, ejemplos).
-// Clave: "<asignatura>-<tema>". Cada sección: h (título que dice la idea), m (rama del mapa mental), p (párrafos), k (términos clave), ojo (aviso), ref (enlaces a las imágenes de los apuntes NESA en OneDrive).
+// Clave: "<asignatura>-<tema>". Cada sección: h (título que dice la idea), m (rama del mapa mental), p (párrafos), k (términos clave), ojo (aviso), ref (enlaces a las imágenes de los apuntes de clase en OneDrive).
 // En el texto, **así** se muestra en negrita.
 window.RESUMENES = window.RESUMENES || {};
 
@@ -31,7 +31,7 @@ window.RESUMENES["investigacion-1"] = {
     {
       h: "La investigación es un ciclo: la pregunta guía todo y las conclusiones abren nuevas preguntas",
       m: "0.0",
-      ref: [{ t: "Apuntes NESA, Tema 1, pág. 2: ciclo investigador y sus fases (Figura 1.1)", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }],
+      ref: [{ t: "Apuntes de clase, Tema 1, pág. 2: ciclo investigador y sus fases (Figura 1.1)", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }],
       p: [
         "La investigación científica es un proceso **sistemático y dinámico** con fases secuenciales (Figura 1.1): **pregunta de investigación → planificación del estudio empírico → realización del estudio / recogida de datos → análisis de datos y conclusiones → conocimiento / teoría**. Las fases son interdependientes: los **primeros pasos** (identificar el problema) determinan en buena medida todos los siguientes. Es un proceso de pasos ordenados pero **global e integrado**, y se representa **circular** porque las conclusiones mejoran el conocimiento del problema y generan nuevas preguntas.",
         {"pasos": ["**Pregunta** de investigación", "**Planificación** del estudio empírico", "**Realización** / recogida de datos", "**Análisis** de datos y conclusiones", "**Conocimiento / teoría** (y nuevas preguntas)"]},
@@ -84,7 +84,7 @@ window.RESUMENES["investigacion-1"] = {
     {
       h: "El método abarca todo el proceso, la técnica una etapa, y el diseño está en medio",
       m: "0.3",
-      ref: [{ t: "Apuntes NESA, Tema 1, pág. 5: relación inclusiva de métodos, diseños y técnicas (Figura 1.2)", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }],
+      ref: [{ t: "Apuntes de clase, Tema 1, pág. 5: relación inclusiva de métodos, diseños y técnicas (Figura 1.2)", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }],
       p: [
         "Los **métodos particulares** son «expresiones concretas del procedimiento general que constituye el método científico» (**Moreno, 1983**, p. 11). **Los métodos hacen referencia a todo el proceso de investigación**, adoptando una estrategia general que condiciona el desarrollo de cada etapa, para mantener su **coherencia interna**.",
         "Las **técnicas** son «modos específicos o procedimientos para realizar diferentes **etapas particulares** que, como dispositivos auxiliares, posibilitan la aplicación de los métodos»: técnicas de **documentación, muestreo, control, recogida de datos y análisis de datos**. La diferencia con los métodos está en su **amplitud**, y su relación es de **parte-todo** (Figura 1.2). Un método se apoya en varias técnicas, y una técnica (un muestreo, un cuestionario, un test) puede servir en métodos distintos. Por eso los procedimientos para **seleccionar a los participantes** son **técnicas**.",
@@ -113,7 +113,7 @@ window.RESUMENES["investigacion-1"] = {
     {
       h: "En las estrategias manipulativas el investigador introduce la causa y controla lo demás",
       m: "0.5",
-      ref: [{ t: "Apuntes NESA, Tema 1, pág. 8: estrategias manipulativas y no manipulativas", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }],
+      ref: [{ t: "Apuntes de clase, Tema 1, pág. 8: estrategias manipulativas y no manipulativas", u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979" }],
       p: [
         "La estrategia más potente de la investigación cuantitativa es la **experimentación**, cuyo objetivo fundamental es estudiar **relaciones causales**. **John Stuart Mill** (1806-1873), en su sistematización de la lógica inductiva y deductiva (**Mill, 1843/1912**), estableció que hay relación causa-efecto si: **a) la causa precede al efecto**, **b) el efecto está relacionado con la causa** y **c) se pueden desechar otras posibles explicaciones** del efecto distintas de la causa. Un estudio sacará mejores conclusiones causales cuanto mejor garantice estas condiciones.",
         "En un experimento: **a) manipulamos** (introducimos y variamos) lo que suponemos causa, la **variable independiente (VI)**; **b) observamos** cómo sus variaciones se asocian (**covarían**) con cambios en el efecto, la **variable dependiente (VD)**; **c) controlamos** que no interfieran **variables extrañas** cuya influencia podría confundirse con la de la causa (explicaciones alternativas). La característica fundamental es estudiar relaciones causales mediante la **manipulación directa de las VI**, la **medida de sus efectos en las VD** y el **control de las variables extrañas**.",
@@ -186,7 +186,7 @@ window.RESUMENES["investigacion-2"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 2, págs. 11-12: las fases de la investigación",
+          t: "Apuntes de clase, Tema 2, págs. 11-12: las fases de la investigación",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         }
       ]
@@ -279,15 +279,15 @@ window.RESUMENES["investigacion-2"] = {
       ojo: "Clásicos de examen: haber vivido una experiencia traumática (no se manipula) = variable **predictora** o asignada (feb. 2025); una variable que cambia la fuerza o el signo de la relación según su valor = **moderadora** (ene. 2026); ejercicio y salud mental que covarían por una tercera variable = **correlación espuria** (ene. 2025).",
       ref: [
         {
-          t: "Apuntes NESA, Tema 2, pág. 15: escalas de medida de Stevens",
+          t: "Apuntes de clase, Tema 2, pág. 15: escalas de medida de Stevens",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
-          t: "Apuntes NESA, Tema 2, pág. 16: tabla de tipos de variables y nivel de medida",
+          t: "Apuntes de clase, Tema 2, pág. 16: tabla de tipos de variables y nivel de medida",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
-          t: "Apuntes NESA, Tema 2, págs. 17-18: variables espurias, mediadoras y moderadoras",
+          t: "Apuntes de clase, Tema 2, págs. 17-18: variables espurias, mediadoras y moderadoras",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -332,7 +332,7 @@ window.RESUMENES["investigacion-2"] = {
       ojo: "Lo más preguntado del tema: **afijación óptima** = proporción + heterogeneidad del estrato (feb. 2022, feb. 2023, feb. 2026); **proporcional** = azar con la restricción del peso de cada estrato (ene. 2023, feb. 2025); **cuotas** es NO probabilístico (sep. 2022, feb. 2026); población oculta o difícil de encontrar = **bola de nieve** (feb. 2024).",
       ref: [
         {
-          t: "Apuntes NESA, Tema 2, págs. 18-20: técnicas de muestreo",
+          t: "Apuntes de clase, Tema 2, págs. 18-20: técnicas de muestreo",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -416,7 +416,7 @@ window.RESUMENES["investigacion-2"] = {
       ojo: "Engaño → informar **lo antes posible** y permitir retirar los datos. Grabación en lugar público sin daño → **no** hace falta consentimiento. El consentimiento debe incluir los **derechos** del participante (negarse y retirarse).",
       ref: [
         {
-          t: "Apuntes NESA, Tema 2, págs. 23-27: ética en la investigación",
+          t: "Apuntes de clase, Tema 2, págs. 23-27: ética en la investigación",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -467,7 +467,7 @@ window.RESUMENES["investigacion-3"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 3, pág. 28: componentes de la validez",
+          t: "Apuntes de clase, Tema 3, pág. 28: componentes de la validez",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -538,7 +538,7 @@ window.RESUMENES["investigacion-3"] = {
       ojo: "Pistas rápidas: «seleccionados por puntuaciones extremas» → **regresión a la media**; «abandonan más en un grupo» → **pérdida de participantes**, validez **interna**; «un hecho externo en el centro de un grupo» → **historia (local)**; «niños que crecen» o «se cansan» → **maduración**.",
       ref: [
         {
-          t: "Apuntes NESA, Tema 3, pág. 32: cuadro de principales amenazas a la validez interna",
+          t: "Apuntes de clase, Tema 3, pág. 32: cuadro de principales amenazas a la validez interna",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -703,11 +703,11 @@ window.RESUMENES["investigacion-4"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 4, pág. 44: componentes de la varianza total",
+          t: "Apuntes de clase, Tema 4, pág. 44: componentes de la varianza total",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
-          t: "Apuntes NESA, Tema 4, pág. 46: tabla de procedimientos del principio MAX-MIN-CON",
+          t: "Apuntes de clase, Tema 4, pág. 46: tabla de procedimientos del principio MAX-MIN-CON",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -748,7 +748,7 @@ window.RESUMENES["investigacion-4"] = {
       ojo: "Selección aleatoria de la muestra → validez **externa**; asignación aleatoria a los grupos → validez **interna** (equivalencia inicial). Es de lo más preguntado.",
       ref: [
         {
-          t: "Apuntes NESA, Tema 4, pág. 47: cuadro de técnicas de control según el tipo de diseño",
+          t: "Apuntes de clase, Tema 4, pág. 47: cuadro de técnicas de control según el tipo de diseño",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -774,7 +774,7 @@ window.RESUMENES["investigacion-4"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 4, pág. 52: cuadro de clasificación de los diseños experimentales",
+          t: "Apuntes de clase, Tema 4, pág. 52: cuadro de clasificación de los diseños experimentales",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -811,7 +811,7 @@ window.RESUMENES["investigacion-4"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 4, págs. 53-59: diseños unifactoriales intergrupos (esquemas y tablas)",
+          t: "Apuntes de clase, Tema 4, págs. 53-59: diseños unifactoriales intergrupos (esquemas y tablas)",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -847,7 +847,7 @@ window.RESUMENES["investigacion-4"] = {
       ojo: "Número de secuencias en el contrabalanceo completo = **n!** (3 → 6, 4 → 24, 5 → 120). En el aleatorio, tantas secuencias como **participantes**; en el cuadrado latino, tantas como **tratamientos**.",
       ref: [
         {
-          t: "Apuntes NESA, Tema 4, págs. 60-62: contrabalanceo (figuras y cuadro resumen)",
+          t: "Apuntes de clase, Tema 4, págs. 60-62: contrabalanceo (figuras y cuadro resumen)",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -885,11 +885,11 @@ window.RESUMENES["investigacion-4"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 4, pág. 63: tabla de condiciones de un diseño factorial",
+          t: "Apuntes de clase, Tema 4, pág. 63: tabla de condiciones de un diseño factorial",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
-          t: "Apuntes NESA, Tema 4, pág. 65: gráficos con y sin interacción",
+          t: "Apuntes de clase, Tema 4, pág. 65: gráficos con y sin interacción",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -961,7 +961,7 @@ window.RESUMENES["investigacion-5"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 5, pág. 67: cuadro de orígenes de los diseños de caso único",
+          t: "Apuntes de clase, Tema 5, pág. 67: cuadro de orígenes de los diseños de caso único",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         }
       ]
@@ -990,7 +990,7 @@ window.RESUMENES["investigacion-5"] = {
       ojo: "Si la línea base es inestable o con altibajos, **no** se empieza el tratamiento: se **sigue registrando** hasta lograr la estabilidad.",
       ref: [
         {
-          t: "Apuntes NESA, Tema 5, pág. 69: formas de la línea base",
+          t: "Apuntes de clase, Tema 5, pág. 69: formas de la línea base",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1021,7 +1021,7 @@ window.RESUMENES["investigacion-5"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 5, pág. 70: patrones de cambio de nivel y de tendencia",
+          t: "Apuntes de clase, Tema 5, pág. 70: patrones de cambio de nivel y de tendencia",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1122,7 +1122,7 @@ window.RESUMENES["investigacion-5"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 5, págs. 75-76: diseño de línea base múltiple",
+          t: "Apuntes de clase, Tema 5, págs. 75-76: diseño de línea base múltiple",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         }
       ]
@@ -1169,7 +1169,7 @@ window.RESUMENES["investigacion-6"] = {
       ojo: "Trampas frecuentes: un cuasiexperimento **sí manipula la VI** (puede tener más de dos VI) y **sí puede tener grupo de control**; lo que NO hace es **asignar al azar**. La «principal amenaza» es la **selección diferencial** y lo que no puede controlar es la **varianza sistemática secundaria**.",
       ref: [
         {
-          t: "Apuntes NESA, Tema 6, pág. 76: características de los diseños cuasiexperimentales",
+          t: "Apuntes de clase, Tema 6, pág. 76: características de los diseños cuasiexperimentales",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1199,7 +1199,7 @@ window.RESUMENES["investigacion-6"] = {
       ojo: "Ha caído literal: «el símbolo **X con una línea encima** designa: **retirada del tratamiento**».",
       ref: [
         {
-          t: "Apuntes NESA, Tema 6, pág. 77: notación",
+          t: "Apuntes de clase, Tema 6, pág. 77: notación",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1230,7 +1230,7 @@ window.RESUMENES["investigacion-6"] = {
       ojo: "«Los diseños que no tienen grupo control **pueden ser preexperimentales o cuasiexperimentales**». No confundas: sin grupo de control también hay cuasiexperimentos (retirada, tratamiento repetido, serie temporal simple).",
       ref: [
         {
-          t: "Apuntes NESA, Tema 6, págs. 77-78: clasificación y diseños preexperimentales",
+          t: "Apuntes de clase, Tema 6, págs. 77-78: clasificación y diseños preexperimentales",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1262,7 +1262,7 @@ window.RESUMENES["investigacion-6"] = {
       ojo: "La **selección diferencial** es la amenaza propia de los diseños **con grupo de control no equivalente** y la **principal** de los cuasiexperimentales.",
       ref: [
         {
-          t: "Apuntes NESA, Tema 6, págs. 79-80: grupo de control no equivalente",
+          t: "Apuntes de clase, Tema 6, págs. 79-80: grupo de control no equivalente",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1292,7 +1292,7 @@ window.RESUMENES["investigacion-6"] = {
       ojo: "En el básico, **las dos medidas no son pre y post del mismo grupo**: una es de la **cohorte control** y otra de la **cohorte experimental**.",
       ref: [
         {
-          t: "Apuntes NESA, Tema 6, pág. 80: diseño de cohortes",
+          t: "Apuntes de clase, Tema 6, pág. 80: diseño de cohortes",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1324,7 +1324,7 @@ window.RESUMENES["investigacion-6"] = {
       ojo: "Si preguntan «¿cuál permite establecer con mayores garantías relaciones causales?» o «¿en cuál se conoce la regla de asignación?», la respuesta es **discontinuidad en la regresión**.",
       ref: [
         {
-          t: "Apuntes NESA, Tema 6, pág. 81: discontinuidad en la regresión",
+          t: "Apuntes de clase, Tema 6, pág. 81: discontinuidad en la regresión",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1355,7 +1355,7 @@ window.RESUMENES["investigacion-6"] = {
       ojo: "Retirada: O1-O2 **opuesta** a O3-O4. Tratamiento repetido: O1-O2 y O3-O4 **en la misma dirección**. No los mezcles.",
       ref: [
         {
-          t: "Apuntes NESA, Tema 6, págs. 82-83: retirada del tratamiento y tratamiento repetido",
+          t: "Apuntes de clase, Tema 6, págs. 82-83: retirada del tratamiento y tratamiento repetido",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1387,7 +1387,7 @@ window.RESUMENES["investigacion-6"] = {
       ojo: "«Los diseños de series temporales **pueden tener, o no, grupo de control**». Y en el simple, la amenaza principal es la **historia**, no la maduración (que precisamente se detecta con la serie previa).",
       ref: [
         {
-          t: "Apuntes NESA, Tema 6, págs. 83-84: series temporales interrumpidas",
+          t: "Apuntes de clase, Tema 6, págs. 83-84: series temporales interrumpidas",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1433,7 +1433,7 @@ window.RESUMENES["investigacion-7"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 7, pág. 85: introducción",
+          t: "Apuntes de clase, Tema 7, pág. 85: introducción",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1465,7 +1465,7 @@ window.RESUMENES["investigacion-7"] = {
       ojo: "Si un enunciado dice que los sujetos **no se asignan aleatoriamente** y la VI **no se manipula** (es una característica previa), la respuesta es **ex post facto**, no cuasiexperimento (en el cuasi sí se manipula la VI).",
       ref: [
         {
-          t: "Apuntes NESA, Tema 7, págs. 85-86: características",
+          t: "Apuntes de clase, Tema 7, págs. 85-86: características",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1493,7 +1493,7 @@ window.RESUMENES["investigacion-7"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 7, pág. 87: técnicas de control",
+          t: "Apuntes de clase, Tema 7, pág. 87: técnicas de control",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1524,7 +1524,7 @@ window.RESUMENES["investigacion-7"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 7, págs. 87-88: clasificación y grupo único",
+          t: "Apuntes de clase, Tema 7, págs. 87-88: clasificación y grupo único",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1557,7 +1557,7 @@ window.RESUMENES["investigacion-7"] = {
       ojo: "«¿En qué retrospectivo se puede emplear el emparejamiento?» → **casos y controles**. «¿Cuál tiene menor validez interna?» → **retrospectivo simple**.",
       ref: [
         {
-          t: "Apuntes NESA, Tema 7, pág. 89: diseños retrospectivos",
+          t: "Apuntes de clase, Tema 7, pág. 89: diseños retrospectivos",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1588,7 +1588,7 @@ window.RESUMENES["investigacion-7"] = {
       ojo: "«El prospectivo complejo **necesariamente** tiene más de **una VI**» y «un prospectivo factorial requiere, al menos, **dos grupos**» (cuidado: dos grupos es el mínimo que se pregunta en esa formulación).",
       ref: [
         {
-          t: "Apuntes NESA, Tema 7, págs. 89-90: prospectivos simple y complejo",
+          t: "Apuntes de clase, Tema 7, págs. 89-90: prospectivos simple y complejo",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1622,7 +1622,7 @@ window.RESUMENES["investigacion-7"] = {
       ojo: "Longitudinal → riesgo de **efectos históricos**; transversal → riesgo de **efecto de cohorte**; secuencial → **estudia el efecto de cohorte**. Es lo que más cae del tema.",
       ref: [
         {
-          t: "Apuntes NESA, Tema 7, págs. 90-91: diseños evolutivos y sus ventajas y limitaciones",
+          t: "Apuntes de clase, Tema 7, págs. 90-91: diseños evolutivos y sus ventajas y limitaciones",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1654,7 +1654,7 @@ window.RESUMENES["investigacion-7"] = {
       ojo: "No confundas el **diseño evolutivo transversal** (analítico, VI = edad) con el **diseño transversal o de prevalencia** (descriptivo, epidemiológico).",
       ref: [
         {
-          t: "Apuntes NESA, Tema 7, págs. 91-93: aplicaciones, epidemiología y prevalencia",
+          t: "Apuntes de clase, Tema 7, págs. 91-93: aplicaciones, epidemiología y prevalencia",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1702,7 +1702,7 @@ window.RESUMENES["investigacion-8"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 8, pág. 94: definición de la metodología de encuestas",
+          t: "Apuntes de clase, Tema 8, pág. 94: definición de la metodología de encuestas",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1733,7 +1733,7 @@ window.RESUMENES["investigacion-8"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 8, pág. 95: tipos de encuesta",
+          t: "Apuntes de clase, Tema 8, pág. 95: tipos de encuesta",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1765,7 +1765,7 @@ window.RESUMENES["investigacion-8"] = {
       ojo: "Caso típico: «actitud hacia el profesorado de **una misma muestra** de alumnos a lo largo de la carrera» → **panel**, porque estudia los cambios de cada alumno.",
       ref: [
         {
-          t: "Apuntes NESA, Tema 8, pág. 96: encuestas longitudinales",
+          t: "Apuntes de clase, Tema 8, pág. 96: encuestas longitudinales",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1793,7 +1793,7 @@ window.RESUMENES["investigacion-8"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 8, págs. 97-98: fases y objetivo de la encuesta",
+          t: "Apuntes de clase, Tema 8, págs. 97-98: fases y objetivo de la encuesta",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1825,7 +1825,7 @@ window.RESUMENES["investigacion-8"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 8, pág. 99: principios y reglas de redacción",
+          t: "Apuntes de clase, Tema 8, pág. 99: principios y reglas de redacción",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1860,7 +1860,7 @@ window.RESUMENES["investigacion-8"] = {
       ojo: "«Preguntas de control» = **misma pregunta con otra redacción**. No las confundas con las **filtro**, que dirigen al encuestado a un bloque.",
       ref: [
         {
-          t: "Apuntes NESA, Tema 8, pág. 100: tipos de preguntas",
+          t: "Apuntes de clase, Tema 8, pág. 100: tipos de preguntas",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1888,7 +1888,7 @@ window.RESUMENES["investigacion-8"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 8, págs. 101-102: prueba piloto, recogida y explotación",
+          t: "Apuntes de clase, Tema 8, págs. 101-102: prueba piloto, recogida y explotación",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1917,7 +1917,7 @@ window.RESUMENES["investigacion-8"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 8, pág. 102: calidad de la encuesta",
+          t: "Apuntes de clase, Tema 8, pág. 102: calidad de la encuesta",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1963,7 +1963,7 @@ window.RESUMENES["investigacion-9"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 9, pág. 103: introducción y características",
+          t: "Apuntes de clase, Tema 9, pág. 103: introducción y características",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -1993,7 +1993,7 @@ window.RESUMENES["investigacion-9"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 9, págs. 104-105: estructuración, participación y fases",
+          t: "Apuntes de clase, Tema 9, págs. 104-105: estructuración, participación y fases",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2024,7 +2024,7 @@ window.RESUMENES["investigacion-9"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 9, pág. 105: instrumentos de observación",
+          t: "Apuntes de clase, Tema 9, pág. 105: instrumentos de observación",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2053,7 +2053,7 @@ window.RESUMENES["investigacion-9"] = {
       ojo: "Exhaustividad = **que no falte ninguna conducta relevante**; mutua exclusividad = **que ninguna conducta encaje en dos categorías**. La validez de los datos se relaciona con la **relevancia de las categorías** y la **exhaustividad**.",
       ref: [
         {
-          t: "Apuntes NESA, Tema 9, págs. 105-106: sistema de categorías y condición EME",
+          t: "Apuntes de clase, Tema 9, págs. 105-106: sistema de categorías y condición EME",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2086,7 +2086,7 @@ window.RESUMENES["investigacion-9"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 9, págs. 106-108: muestreo",
+          t: "Apuntes de clase, Tema 9, págs. 106-108: muestreo",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2116,7 +2116,7 @@ window.RESUMENES["investigacion-9"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 9, págs. 109-110: procedimiento de registro",
+          t: "Apuntes de clase, Tema 9, págs. 109-110: procedimiento de registro",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2145,7 +2145,7 @@ window.RESUMENES["investigacion-9"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 9, pág. 110: medidas de la observación",
+          t: "Apuntes de clase, Tema 9, pág. 110: medidas de la observación",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2180,7 +2180,7 @@ window.RESUMENES["investigacion-9"] = {
       ojo: "La **reactividad** es error **del sujeto**; la **deriva** y las **expectativas** son errores **del observador**. Preguntado muchas veces.",
       ref: [
         {
-          t: "Apuntes NESA, Tema 9, págs. 111-115: control de calidad, fiabilidad y fuentes de error",
+          t: "Apuntes de clase, Tema 9, págs. 111-115: control de calidad, fiabilidad y fuentes de error",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2209,7 +2209,7 @@ window.RESUMENES["investigacion-9"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 9, págs. 115-116: diseños y análisis de datos",
+          t: "Apuntes de clase, Tema 9, págs. 115-116: diseños y análisis de datos",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2257,7 +2257,7 @@ window.RESUMENES["investigacion-10"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 10, págs. 116-117: introducción y características",
+          t: "Apuntes de clase, Tema 10, págs. 116-117: introducción y características",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2288,7 +2288,7 @@ window.RESUMENES["investigacion-10"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 10, págs. 117-118: fases: reflexión y planificación",
+          t: "Apuntes de clase, Tema 10, págs. 117-118: fases: reflexión y planificación",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2321,7 +2321,7 @@ window.RESUMENES["investigacion-10"] = {
       ojo: "Saturación ≠ muchos participantes: la **adecuación** se refiere a la **cantidad de datos**, y se alcanza cuando los nuevos datos ya **no aportan nada nuevo**.",
       ref: [
         {
-          t: "Apuntes NESA, Tema 10, págs. 119-121: entrada, recogida, retirada e informe",
+          t: "Apuntes de clase, Tema 10, págs. 119-121: entrada, recogida, retirada e informe",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2353,7 +2353,7 @@ window.RESUMENES["investigacion-10"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 10, pág. 122: la etnografía",
+          t: "Apuntes de clase, Tema 10, pág. 122: la etnografía",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2385,7 +2385,7 @@ window.RESUMENES["investigacion-10"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 10, págs. 123-124: investigación-acción y sus características",
+          t: "Apuntes de clase, Tema 10, págs. 123-124: investigación-acción y sus características",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2418,7 +2418,7 @@ window.RESUMENES["investigacion-10"] = {
       ojo: "Caso de examen: un caso que llega al investigador y se estudia «porque **es interesante**» → **intrínseco**; varios casos para conocer mejor la teoría → **colectivo**.",
       ref: [
         {
-          t: "Apuntes NESA, Tema 10, págs. 124-125: estudio de caso",
+          t: "Apuntes de clase, Tema 10, págs. 124-125: estudio de caso",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2450,7 +2450,7 @@ window.RESUMENES["investigacion-10"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 10, págs. 126-129: técnicas cualitativas",
+          t: "Apuntes de clase, Tema 10, págs. 126-129: técnicas cualitativas",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2496,7 +2496,7 @@ window.RESUMENES["investigacion-11"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 11, pág. 130: introducción, función y guías de estilo",
+          t: "Apuntes de clase, Tema 11, pág. 130: introducción, función y guías de estilo",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2526,7 +2526,7 @@ window.RESUMENES["investigacion-11"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 11, pág. 131: recomendaciones de redacción",
+          t: "Apuntes de clase, Tema 11, pág. 131: recomendaciones de redacción",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2558,7 +2558,7 @@ window.RESUMENES["investigacion-11"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 11, págs. 132-134: estructura, título, autores y resumen",
+          t: "Apuntes de clase, Tema 11, págs. 132-134: estructura, título, autores y resumen",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2590,7 +2590,7 @@ window.RESUMENES["investigacion-11"] = {
       ojo: "Cita correcta típica: «… (Menec et al., 2019)» o varios trabajos en orden alfabético con punto y coma. Incorrecto: poner iniciales del nombre en el paréntesis o usar «&» fuera del paréntesis.",
       ref: [
         {
-          t: "Apuntes NESA, Tema 11, pág. 135: introducción",
+          t: "Apuntes de clase, Tema 11, pág. 135: introducción",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2620,7 +2620,7 @@ window.RESUMENES["investigacion-11"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 11, págs. 136-137: método y resultados",
+          t: "Apuntes de clase, Tema 11, págs. 136-137: método y resultados",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2649,7 +2649,7 @@ window.RESUMENES["investigacion-11"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 11, pág. 137: discusión",
+          t: "Apuntes de clase, Tema 11, pág. 137: discusión",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2680,7 +2680,7 @@ window.RESUMENES["investigacion-11"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 11, págs. 138-139: referencias bibliográficas y apéndices",
+          t: "Apuntes de clase, Tema 11, págs. 138-139: referencias bibliográficas y apéndices",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {
@@ -2711,7 +2711,7 @@ window.RESUMENES["investigacion-11"] = {
       ],
       ref: [
         {
-          t: "Apuntes NESA, Tema 11, págs. 139-142: casos especiales, aspectos formales y tipos de informe",
+          t: "Apuntes de clase, Tema 11, págs. 139-142: casos especiales, aspectos formales y tipos de informe",
           u: "https://onedrive.live.com/?id=98d9cb90-c282-42cb-87a3-88e62410cb18&cid=204ee998e5610979"
         },
         {

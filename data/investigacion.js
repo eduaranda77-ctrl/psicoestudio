@@ -1,6 +1,6 @@
 // Fundamentos de Investigación: contenido de los temas 1 a 11 (mapa mental y línea de tiempo).
 // Fuentes: manual «Fundamentos de investigación en Psicología» (Quintanilla, García Gallego, Rodríguez Fernández,
-// Fontes de Gracia y Sarriá, 2.ª ed., UNED, 2020), apuntes de Nessa T. (2021/22) y preguntas de exámenes oficiales (2017-2026).
+// Fontes de Gracia y Sarriá, 2.ª ed., UNED, 2020), apuntes de clase y preguntas de exámenes oficiales (2017-2026).
 // Nodo del mapa: { t: título, d: detalle, n: true si es pregunta frecuente de examen, x: true si es ampliación (no viene en el manual), c: [hijos] }
 // Evento de la línea: { y: año para ordenar, l: etiqueta, t, d, g: grupo, n, x }
 window.ASIGNATURAS = window.ASIGNATURAS || [];
@@ -12,7 +12,7 @@ window.ASIGNATURAS.push({
   fuente: "del manual",
   marca: "Examen",
   marcaLarga: "pregunta frecuente de examen",
-  nota: "Resumen redactado a partir del manual (Quintanilla et al., 2020), los apuntes de Nessa T. y las preguntas de exámenes oficiales. El examen tiene 30 preguntas de 3 opciones: unas 10 sobre un estudio que hay que leer (el «diseño»), unas 17 teóricas en el orden de los 11 temas, 2 de la PEC y 1 de reserva.",
+  nota: "Resumen redactado a partir del manual (Quintanilla et al., 2020), los apuntes de clase y las preguntas de exámenes oficiales. El examen tiene 30 preguntas de 3 opciones: unas 10 sobre un estudio que hay que leer (el «diseño»), unas 17 teóricas en el orden de los 11 temas, 2 de la PEC y 1 de reserva.",
   temas: [
     {
       n: 1,

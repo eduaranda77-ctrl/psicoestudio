@@ -569,7 +569,7 @@ window.ASIGNATURAS.push({
         { y: 1966, l: "1961–66", t: "Se descifra el código genético", d: "Nirenberg, Severo Ochoa y Khorana: codones de tres nucleótidos, 64 combinaciones.", g: "Molecular" },
         { y: 1969, t: "Ratones obesos ob y db", d: "Coleman: a los ob/ob les falta una hormona (la leptina) y a los db/db, su receptor.", g: "Conducta", n: true },
         { y: 1970, t: "Dogma central", d: "Francis Crick: ADN → ARN → proteína. Es la fecha del manual; Crick ya lo había esbozado en 1958.", g: "Molecular", n: true },
-        { y: 2000, t: "Genoma humano secuenciado", d: "Unos 20.000 genes y 3.100 millones de pares de bases.", g: "Molecular" },
+        { y: 2000, t: "Genoma humano: primer borrador", d: "Borrador presentado en 2000 y publicado en 2001; se dio por terminado en 2003. Unos 20.000 genes y 3.100 millones de pares de bases.", g: "Molecular" },
         { y: 2001, t: "FOXP2 y la familia KE", d: "Mutación dominante de FOXP2 que causa dispraxia verbal y problemas de lenguaje.", g: "Conducta" },
         { y: 2006, t: "Nobel por el ARN de interferencia", d: "Craig Mello y Andrew Fire: el ARNi bloquea la expresión de genes con gran especificidad.", g: "Molecular" }
       ]

@@ -195,10 +195,10 @@ function tarjeta(s) {
         <div class="sbody">
         ${s.temas.map(t => `
           <div class="tema">${(m => m == null ? "" : `<span class="tmedia${notaCls(m)}" title="Media de tus test de este tema">Media ${fmt(m)} · ${plural(notasTema(s.id, t.n).length, "test", "test")}</span>`)(mediaTema(s.id, t.n))}
-            <button class="num" data-go="${s.id}-${t.n}-mapa" aria-label="Abrir tema ${t.n}">${t.n}</button>
+            <button class="num" data-go="${s.id}-${t.n}-${t.mapa ? "mapa" : "test"}" aria-label="Abrir tema ${t.n}">${t.n}</button>
             <span><b>${esc(t.titulo)}</b><span>${esc(t.resumen)}</span>
               <span class="go3">
-                <button data-go="${s.id}-${t.n}-mapa">Mapa mental</button>
+                ${t.mapa ? `<button data-go="${s.id}-${t.n}-mapa">Mapa mental</button>` : ""}
                 ${t.linea && t.linea.length ? `<button data-go="${s.id}-${t.n}-linea">Línea de tiempo</button>` : ""}
                 ${RES[s.id + "-" + t.n] ? `<button data-go="${s.id}-${t.n}-resumen">Resumen</button>` : ""}
                 ${EJ[s.id + "-" + t.n] ? `<button data-go="${s.id}-${t.n}-ejercicios">Ejercicios</button>` : ""}
@@ -268,6 +268,8 @@ document.addEventListener("toggle", e => {
 
 // ---------- tema ----------
 function tema(s, t, v) {
+  // Un tema puede tener solo test (sin mapa todavía): si la vista pedida no existe, abre el test.
+  if (!t.mapa && (v === "mapa" || (v === "linea" && !(t.linea && t.linea.length)) || (v === "resumen" && !RES[s.id + "-" + t.n]) || (v === "ejercicios" && !EJ[s.id + "-" + t.n]))) v = "test";
   hdr.classList.add("inner");
   crumb.textContent = `${s.corto} · Tema ${t.n}`;
   document.title = `Tema ${t.n}: ${t.titulo} · Psicoestudio`;
@@ -280,7 +282,7 @@ function tema(s, t, v) {
       <p>${esc(t.resumen)}</p>
     </div>
     <div class="tabs" role="tablist">
-      <button role="tab" aria-selected="${v === "mapa"}" data-go="${s.id}-${t.n}-mapa">Mapa mental</button>
+      ${t.mapa ? `<button role="tab" aria-selected="${v === "mapa"}" data-go="${s.id}-${t.n}-mapa">Mapa mental</button>` : ""}
       ${t.linea && t.linea.length ? `<button role="tab" aria-selected="${v === "linea"}" data-go="${s.id}-${t.n}-linea">Línea de tiempo</button>` : ""}
       ${RES[s.id + "-" + t.n] ? `<button role="tab" aria-selected="${v === "resumen"}" data-go="${s.id}-${t.n}-resumen">Resumen</button>` : ""}
       ${EJ[s.id + "-" + t.n] ? `<button role="tab" aria-selected="${v === "ejercicios"}" data-go="${s.id}-${t.n}-ejercicios">Ejercicios</button>` : ""}
@@ -299,7 +301,8 @@ function tema(s, t, v) {
   else if (v === "test" && TST[s.id + "-" + t.n]) test(view, s, t, TST[s.id + "-" + t.n]);
   else if (v === "ejercicios" && EJ[s.id + "-" + t.n]) ejercicios(view, s, t, EJ[s.id + "-" + t.n]);
   else if (t.linea && t.linea.length) linea(view, s, t);
-  else mapa(view, s, t);
+  else if (t.mapa) mapa(view, s, t);
+  else if (TST[s.id + "-" + t.n]) test(view, s, t, TST[s.id + "-" + t.n]);
 }
 
 // ---------- mapa mental ----------
@@ -711,7 +714,7 @@ function test(view, s, t, banco) {
       nota.textContent = "Marca otros temas si quieres mezclarlos en el mismo test.";
       return prueba(sub, { ...cfgTema(), alEmpezar, alElegir });
     }
-    const b = ns.flatMap(n => TST[s.id + "-" + n].map(q => ({ ...q, tema: n })));
+    const b = sinRepetir(ns.flatMap(n => TST[s.id + "-" + n].map(q => ({ ...q, tema: n }))));
     const nom = ns.join(", ");
     nota.textContent = ns.length > 1 ? "Con varios temas, la nota cuenta solo en la media de la asignatura («Varios temas»), no en la de cada tema." : "";
     prueba(sub, {
@@ -846,6 +849,8 @@ function cabAsig(s, que) {
   document.title = `${que} · ${s.nombre} · Psicoestudio`;
   scrollTo(0, 0);
 }
+// Algunas preguntas de examen están en dos temas: en un test de varios temas salen una sola vez.
+const sinRepetir = qs => { const vistas = new Set(); return qs.filter(q => { const k = q.q + "|" + q.o.join("|"); if (vistas.has(k)) return false; vistas.add(k); return true; }); };
 const temasConTest = s => s.temas.filter(t => TST[s.id + "-" + t.n]);
 
 function acumulativo(s) {
@@ -876,7 +881,7 @@ function acumulativo(s) {
     const sel = lee();
     if (!sel.length) { view.innerHTML = `<p class="note">Marca al menos un tema.</p>`; return; }
     store.set("acumsel:" + s.id, sel);
-    const banco = sel.flatMap(n => n === "pec" ? pec.qs.map(q => ({ ...q, tema: "PEC" })) : TST[s.id + "-" + n].map(q => ({ ...q, tema: n })));
+    const banco = sinRepetir(sel.flatMap(n => n === "pec" ? pec.qs.map(q => ({ ...q, tema: "PEC" })) : TST[s.id + "-" + n].map(q => ({ ...q, tema: n }))));
     const nom = sel.map(n => n === "pec" ? "caso práctico" : n).join(", ");
     prueba(view, {
       key: s.id + "-acum", banco, temas: sel, titulo: `Acumulativo (temas ${nom})`,

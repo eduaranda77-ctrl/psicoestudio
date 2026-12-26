@@ -469,6 +469,13 @@ window.ASIGNATURAS.push({
         { y: 2005, l: "2005", g: "Logro", t: "Komarraju y Karau", d: "Logro y personalidad: responsabilidad, neuroticismo y apertura." },
         { y: 2016, l: "2016", g: "Logro", t: "Morán y Menezes", d: "Logro y los cinco grandes factores." }
       ]
-    }
+    },
+    // Temas 6-10: por ahora solo test (preguntas reales de examen). Sin mapa, línea ni resumen todavía;
+    // los títulos son descriptivos, sacados de lo que preguntan los exámenes.
+    { n: 6, titulo: "Teorías de la motivación", resumen: "Solo test por ahora: Darwin, la pulsión de Freud, la reducción del impulso, el incentivo y la motivación intrínseca." },
+    { n: 7, titulo: "Motivación y aprendizaje: premio y castigo", resumen: "Solo test por ahora: premio, demora y contraste, castigo y sus efectos, indefensión aprendida e imitación (con la Práctica 1)." },
+    { n: 8, titulo: "Motivación cognitiva", resumen: "Solo test por ahora: planes y metas, discrepancias meta-rendimiento, reto óptimo, atribuciones de Weiner y entrevista motivacional." },
+    { n: 9, titulo: "Técnicas de medida de la motivación", resumen: "Solo test por ahora: autoinformes, conducta instrumental y técnicas psicofisiológicas." },
+    { n: 10, titulo: "Aplicaciones de la motivación", resumen: "Solo test por ahora: consumo y publicidad, conductas adictivas y deporte (con la Práctica 2)." }
   ]
 });

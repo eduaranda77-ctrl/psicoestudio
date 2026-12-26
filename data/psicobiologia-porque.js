@@ -678,7 +678,7 @@ window.PORQUE = Object.assign(window.PORQUE || {}, {
   "sr7zbg": {"c": "Con q = 0,3 esperaríamos aa = 0,09, no 0,4: **no está en equilibrio**.", "m": {"0": "No se deduce de los datos.", "1": "No se deduce de los datos.", "2": "No se deduce."}},
   "1rrlv3s": {"c": "La Teoría Sintética integra **Genética, Zoología, Paleontología, Botánica**...", "m": {"1": "No tiene que ver con proteínas.", "2": "No es lamarckista.", "3": "Se basa en datos empíricos."}},
   "10n5tqw": {"c": "Para el equilibrio H-W los apareamientos deben ser **al azar** (panmícticos).", "m": {"0": "No debe haber mutación.", "2": "No debe haber selección.", "3": "No debe haber migración."}},
-  "fdxhtb": {"c": "Diversificación rápida al ocupar nichos vacíos: **radiación adaptativa**.", "m": {"1": "No es el término.", "2": "Es la división de un linaje, no este proceso.", "3": "Es la división de un linaje, no este proceso."}},
+  "svkwqm": {"c":"Diversificación rápida al ocupar nichos vacíos: **radiación adaptativa**.","m":{"1":"No es el término.","2":"Es la división de un linaje, no este proceso."}},
   "9u49dw": {"c": "El aislamiento estacional es **precigótico**.", "m": {"0": "Actúa antes del cigoto.", "1": "Es otro concepto.", "2": "Es otro tipo de aislamiento."}},
   "cujadf": {"c": "La simpátrica ocurre **sin separación física**.", "m": {"0": "Eso es la alopátrica.", "2": "Es un mecanismo, no un tipo de especiación.", "3": "No lo requiere."}},
   "11ci19l": {"c": "p² = 0,3² = **0,09**.", "m": {"0": "No.", "1": "No sale.", "3": "0,7 es q."}},
