@@ -88,7 +88,7 @@ window.RESUMENES["motivacion-1"] = {
       p: [
         "**Harold Kelley (1992)** señaló dos tipos: la **del sentido común** y la **científica**.",
         {"vs": [{"c": "#d9731a", "t": "Psicología del sentido común", "l": ["Fruto de las **experiencias cotidianas**", "Sin método científico"]}, {"c": "#2b6fd6", "t": "Psicología científica", "l": ["**Ciencia empírica**", "Contrasta sus proposiciones con los hechos", "Conocimientos **sistemáticos**"]}]},
-        "La psicología científica es una **ciencia empírica** que **contrasta sus proposiciones con los hechos**, combinando **conocimientos empíricos y racionales**, y ofrece conocimientos **sistemáticos**: **completos, explicativos, coherentes y sin contradicciones internas ni externas**.",
+        "La psicología científica es la ciencia que, **mediante métodos empíricos, sistemáticos y verificables**, **contrasta sus proposiciones con los hechos**, combinando **conocimientos empíricos y racionales**, y ofrece conocimientos **sistemáticos**: **completos, explicativos, coherentes y sin contradicciones internas ni externas**.",
         "Se distingue de las **demás psicologías** en que estas **no usan el método científico**, y de la **filosofía** en que esta tiene un carácter **racional, pero no científico**.",
         "**Conocimientos sistemáticos**: ordenados con un procedimiento determinado y adecuado que permite **relacionar los hechos entre sí**, sobre todo mediante **hipótesis, leyes, teorías y paradigmas**."
       ],
@@ -113,17 +113,16 @@ window.RESUMENES["motivacion-1"] = {
       ref: [{ t: "Manual, cap. 1, págs. 20: el método hipotético-deductivo", u: MOT_MANUAL }],
       m: "0.2.4",
       p: [
-        "El método de la psicología científica consiste en la **observación sistemática, la descripción rigurosa y la investigación experimental directa**, para reunir información y organizarla.",
+        "El método de la psicología científica consiste en la **observación sistemática**, la **descripción de los hechos** y el **procedimiento experimental**, para reunir la información, organizarla e **hipotetizar** con ella los hechos empíricos.",
         "Su principal representación es el **método hipotético-deductivo**, que combina dos métodos.",
         "**Inductivo** (de **lo particular a lo general**): solo se llega al conocimiento **a través de la experiencia**, observando la realidad para **acumular datos, ordenarlos y sacar conclusiones generales**.",
         "**Deductivo** (de **lo general a lo particular**): parte de **una ley general ya establecida**, a la que se llega **mediante la razón**, y **deduce o infiere sus consecuencias lógicas** aplicables a la realidad.",
         {"vs": [{"c": "#0f8f6e", "t": "Inductivo", "l": ["De lo **particular a lo general**", "A través de la **experiencia**"]}, {"c": "#2b6fd6", "t": "Deductivo", "l": ["De lo **general a lo particular**", "Parte de una **ley general**, mediante la **razón**"]}]},
         "📗 Manual nuevo (2026): el método consta de **cuatro fases**: 1) **Observación de un fenómeno**: se indagan hechos o situaciones que **generan preguntas** y que después se convierten en hipótesis. 2) **Planteamiento o formulación de hipótesis**: intenta **explicar el hecho observado**, proponiendo una **explicación tentativa** del fenómeno. 3) **Deducción de conclusiones en la experimentación**: se someten a prueba casos concretos de la hipótesis, se **infieren predicciones** o implicaciones lógicas y se hacen **experimentos** para comprobar si se cumplen. 4) **Verificación o contrastación de los resultados** de la experimentación, para **confirmar o refutar** la hipótesis.",
-        {"pasos": ["1. **Observación** de un fenómeno", "2. **Formulación de hipótesis**", "3. **Deducción** de conclusiones en la experimentación", "4. **Verificación**"]},
-        "📗 Manual nuevo (2026): dicho de otro modo, el método consiste en la **observación sistemática**, la **descripción de los hechos** y el **procedimiento experimental**, para reunir la información, organizarla e **hipotetizar** con ella los hechos empíricos."
+        {"pasos": ["1. **Observación** de un fenómeno", "2. **Formulación de hipótesis**", "3. **Deducción** de conclusiones en la experimentación", "4. **Verificación**"]}
       ],
       k: ["Hipotético-deductivo", "Inductivo: experiencia", "Deductivo: ley general", "4 fases: observación, hipótesis, deducción, verificación"],
-      ojo: "Las cuatro fases salen en los conocimientos mínimos de 2026 y el manual de 2019 no las enumera: apréndelas en orden (observación, hipótesis, deducción en la experimentación, verificación)."
+      ojo: "Las cuatro fases salen en los conocimientos mínimos: apréndelas en orden (observación, hipótesis, deducción en la experimentación, verificación)."
     },
     {
       h: "Tres normas: objetividad, exactitud y escepticismo",
@@ -157,8 +156,8 @@ window.RESUMENES["motivacion-1"] = {
       p: [
         "**Conductista**: se centra en la **conducta observable**, porque son los actos lo que hay que **entender, controlar y predecir**. **Rechaza las explicaciones mentalistas** y no tiene en cuenta **ni las emociones ni las raíces biológicas**. Analiza **los efectos del ambiente** que predicen el comportamiento.",
         "Para el conductismo, la conducta quedó reducida a una **red de conexiones sensomotoras entre estímulos y respuestas**, en términos **mecanicistas muy simples**, y el cerebro a **una mera centralita** que conecta receptores con músculos o glándulas. Influyó durante gran parte del **s. XX** por su **experimentación rigurosa** y la **estricta determinación de las variables**.",
-        "**Cognitivo**: se centra en el **pensamiento y los procesos cognitivos** (atender, pensar, recordar, comprender). La conducta está **solo en parte** determinada por los acontecimientos previos del entorno y las consecuencias de conductas anteriores. Estudia los **procesos mentales superiores** (pensamiento, memoria, lenguaje) y se interesa por **lo que ocurre en la mente**.",
-        "El **conductista** destaca por una **experimentación rigurosa** y por la **concreción de las variables experimentales**. 📗 Manual nuevo (2026): el **cognitivo** estudia los **procesos mentales superiores** que intervienen en la **adquisición, el procesamiento y el uso del conocimiento** (atender, pensar, recordar, comprender)."
+        "**Cognitivo**: se centra en el **pensamiento y los procesos cognitivos** (atender, pensar, recordar, comprender). La conducta está **solo en parte** determinada por los acontecimientos previos del entorno y las consecuencias de conductas anteriores. Estudia los **procesos mentales superiores** que intervienen en la **adquisición, el procesamiento y el uso del conocimiento**, y se interesa por **lo que ocurre en la mente**.",
+        "El **conductista** destaca por una **experimentación rigurosa** y por la **concreción de las variables experimentales**."
       ],
       k: ["Conducta observable", "Centralita", "E-R mecanicista", "Pensamiento", "Solo en parte"],
       ojo: "«Centralita» y «red sensomotora» = conductismo. «Solo en parte determinada por el entorno» = cognitivo."
@@ -234,8 +233,7 @@ window.RESUMENES["motivacion-1"] = {
         "**Psicología básica**: la parte que estudia **los conocimientos básicos y fundamentales necesarios para que pueda actuar la aplicada**; abarca **los procesos psicológicos básicos**. Definición: estudia **la naturaleza y el funcionamiento** de la conducta y de los procesos mentales.",
         "**Psicología aplicada**: se ocupa de **la funcionalidad** de la conducta y los procesos mentales en los distintos ambientes, de forma individual y colectiva, **incluida su dimensión patológica**. Tres grandes bloques: **clínica, educativa y del trabajo**.",
         {"vs": [{"c": "#2b6fd6", "t": "Psicología básica", "l": ["Conocimientos **básicos y fundamentales**", "**Procesos psicológicos básicos**", "Sinónimo de **experimental**"]}, {"c": "#0f8f6e", "t": "Psicología aplicada", "l": ["La **funcionalidad** en los distintos ambientes", "Incluye la dimensión **patológica**", "Debe basarse en la básica"]}]},
-        "La básica se considera sinónimo de **experimental** (en EE. UU. y para la APA).",
-        "El término **psicología básica** es **sinónimo de psicología experimental** (el manual de 2019 lo matiza: así ocurre en EE. UU.; el resumen del manual nuevo lo da como sinónimo sin más). Es la parte que usa el **método experimental**, haciendo hincapié en los **procesos psicológicos básicos**."
+        "El término **psicología básica** es **sinónimo de psicología experimental**. Es la parte que usa el **método experimental**, haciendo hincapié en los **procesos psicológicos básicos**."
       ],
       k: ["Complementarias", "Naturaleza y funcionamiento", "Funcionalidad", "Clínica, educativa, trabajo"],
       ojo: "Naturaleza y funcionamiento = básica. Funcionalidad y dimensión patológica = aplicada."
@@ -321,11 +319,10 @@ window.RESUMENES["motivacion-2"] = {
       ref: [{ t: "Manual, cap. 2, págs. 33-34: motivación, proceso y conducta motivada", u: MOT_MANUAL }],
       m: "0.0.12",
       p: [
-        "**Motivación**: el proceso básico, **constructo hipotético** que explica la consecución de objetivos ligados a la **supervivencia** del organismo. **Proceso motivacional**: la **interacción entre el individuo y su medio** que termina en una conducta dirigida a una meta. **Conducta motivada**: esa conducta concreta.",
+        "**Motivación**: el proceso básico que hace referencia al **constructo hipotético que activa y dirige la conducta hacia un objetivo o meta**. **Proceso motivacional**: la **secuencia dinámica de fases que explican cómo surge, se mantiene y se regula** la motivación. **Conducta motivada**: su **consecuencia o resultado**.",
         "Ejemplo del manual: una niña ve un ratón, **se sube a una silla y da saltos**. La **motivación** es el **miedo a los ratones**; el **proceso motivacional**, subirse a la silla y saltar; la **conducta motivada**, **ponerse a salvo** del ratón.",
         "**Ferguson (2000)**. **Estado motivacional**: proceso **dinámico y transitorio**, en una situación temporal concreta (estamos motivados para disfrutar de **un partido de fútbol**). **Rasgo motivacional**: **predisposición** individual estable, como la personalidad (una persona **melancólica** está menos motivada que una **alegre** para ir a bailar).",
-        {"vs": [{"c": "#2b6fd6", "t": "Estado motivacional", "l": ["**Dinámico y transitorio**", "Situación concreta (un partido de fútbol)"]}, {"c": "#7a4fc4", "t": "Rasgo motivacional", "l": ["**Predisposición** individual **estable**, como la personalidad"]}]},
-        "📗 Manual nuevo (2026): cambian las definiciones del resumen: la **motivación** es el proceso básico que hace referencia al **constructo hipotético que activa y dirige la conducta hacia un objetivo o meta**; el **proceso motivacional** es la **secuencia dinámica de fases que explican cómo surge, se mantiene y se regula** la motivación; la **conducta motivada**, su consecuencia o resultado. (El manual de 2019 decía: motivación = constructo que explica la consecución de objetivos de **supervivencia**; proceso = **interacción** individuo-medio)."
+        {"vs": [{"c": "#2b6fd6", "t": "Estado motivacional", "l": ["**Dinámico y transitorio**", "Situación concreta (un partido de fútbol)"]}, {"c": "#7a4fc4", "t": "Rasgo motivacional", "l": ["**Predisposición** individual **estable**, como la personalidad"]}]}
       ],
       k: ["Proceso motivacional", "Conducta motivada", "Estado", "Rasgo", "Ferguson (2000)"],
       ojo: "Ferguson: «dinámico y transitorio» o «situación» = estado; «predisposición» o «personalidad» = rasgo."
@@ -442,7 +439,7 @@ window.RESUMENES["motivacion-2"] = {
         "**Individual**: los factores que influyen en **la conducta personal de un individuo** (McClelland, logro; Bandura, imitación). **Social**: por qué las personas se comportan **de manera distinta en grupo** (Asch, conformidad). La diferencia entre ambos está en lo que pretende cada análisis.",
         "**Filosófico**: usa **argumentos filosóficos** más que deducciones experimentales, **difíciles de probar**. **Freud**: la **pulsión** como motor de las acciones, una **tensión creciente** que desemboca en una **distensión** con angustia o dolor; la «**pulsión de muerte**». **Rogers y Maslow** fueron cuestionados por basarse en argumentos filosóficos y no en datos empíricos.",
         {"tabla": {"cab": ["Nivel", "Qué estudia"], "filas": [["**Fisiológico**", "Estructuras cerebrales y neurotransmisores"], ["**Individual**", "Conducta personal (McClelland, Bandura)"], ["**Social**", "Por qué se actúa distinto en grupo"], ["**Filosófico**", "Argumentos filosóficos, difíciles de probar (Freud)"]]}},
-        "📗 Manual nuevo (2026): el resumen dice que **«debemos rechazar este nivel de análisis (filosófico) porque sus planteamientos no son científicos»**. Es más tajante que el manual de 2019."
+        "📗 Manual nuevo (2026): **«debemos rechazar este nivel de análisis (filosófico) porque sus planteamientos no son científicos»**."
       ],
       k: ["Neurotransmisores", "Olds y Milner (1954)", "Individual vs social", "Pulsión de muerte"]
     },
@@ -484,7 +481,7 @@ window.RESUMENES["motivacion-3"] = {
     "El proceso motivacional tiene dos aspectos esenciales: la **activación** (aspecto **energético, cuantitativo o de intensidad**) y la **dirección** (aspecto **cualitativo**: hacia qué objetivo se dirige la acción). Su función es **aumentar la probabilidad de adaptación** del organismo a su entorno.",
     "**Ferguson (2000)**: la motivación es un **proceso dinámico interno que energiza y dirige las tendencias de acción**. Dinámico = **cambio o variabilidad**.",
     "Activación: **Lacey** (tres niveles: **electrocortical, fisiológico y motor**), **Cannon** (SNA), **Petri y Govern** (inicia, persistencia, intensidad), **Thayer** (**energética** y **tensa**) y **Yerkes-Dodson** (**U invertida**). Es **necesaria pero no suficiente**.",
-    "**Determinantes internos**: herencia, homeostasis, crecimiento potencial y procesos cognitivos. **Externos**: aprendizaje, **hedonismo** (el más aceptado) e interacción social.",
+    "**Determinantes internos**: herencia, homeostasis, crecimiento personal y procesos cognitivos. **Externos**: aprendizaje, **hedonismo** (el más aceptado) e interacción social.",
     "El proceso según **Reeve** (4 fases), **Deckers** (elección, conducta instrumental, conducta consumatoria), **Fernández-Abascal** (la **intención**) y **Palmero** (decisión y control del resultado)."
   ],
   secciones: [
@@ -586,23 +583,22 @@ window.RESUMENES["motivacion-3"] = {
         "Cuando la dirección es **única** (una sola alternativa) no resulta relevante y es **fácil predecir** la conducta. Cuando hay **varias posibilidades de elección**, es **más difícil predecir** y la dirección adquiere una función importante: **predecir la conducta motivada**.",
         "**Fernández-Abascal**: la **direccionalidad** abarca los **objetivos determinados genéticamente** y las **metas típicas del comportamiento humano**.",
         "Conseguir un objetivo depende del **esfuerzo, la persistencia, la dedicación**, su **relevancia** y la disposición. **Palmero**: dos variables: la **expectativa de consecución** (según la proximidad o lejanía del objetivo) y el **grado de atracción** (cuanto más atractivo, más motivación).",
-        "Todos los organismos están en un estado de **continua motivación**. 📗 Manual nuevo (2026): conseguir un objetivo depende del **esfuerzo, la persistencia y la dedicación**, de su **relevancia** y de lo **dispuesto** que esté el individuo."
+        "Todos los organismos están en un estado de **continua motivación**."
       ],
       k: ["Aspecto cualitativo", "Predecir", "Direccionalidad", "Expectativa", "Atracción"]
     },
     {
-      h: "Determinantes internos: herencia, homeostasis, crecimiento potencial (personal) y cognición",
+      h: "Determinantes internos: herencia, homeostasis, crecimiento personal y cognición",
       m: "0.3.0",
       p: [
         "Los **determinantes** son **los factores o mecanismos causantes de que se produzca la motivación**. Hay dos grandes grupos: **internos** (dentro del organismo) y **externos**.",
         "**Herencia**: el **principal** determinante interno; factores genéticos programados. **Enfoque instintivo**: la energía **se acumula** y origina un estado motivado. **Enfoque fisiológico**: **circuitos cerebrales vigilan** el estado del cuerpo y activan conductas al detectar cambios. Ambos coinciden en que **un estímulo ambiental desencadena** la motivación.",
         "**Homeostasis**: hay un **nivel óptimo** ligado al **equilibrio fisiológico** (equilibrio homeostático); tendencia natural a buscar el equilibrio. Es **autorregulación** para mantener las constantes; la motivación nace de la **variación y la búsqueda del equilibrio**. Los **mecanismos receptores** vigilan y producen motivación ante el desequilibrio.",
-        "**Crecimiento potencial**: el ser humano está motivado para alcanzar su **pleno potencial** físico, psicológico y emocional. La **motivación de efecto o causalidad personal** es la necesidad de **controlar o influir en el ambiente**.",
-        "**Procesos cognitivos**: la **información que recibimos y cómo la procesamos** (el pensamiento).",
-        {"tabla": {"cab": ["Determinantes internos", "Determinantes externos"], "filas": [["**Herencia** (el principal)", "**Aprendizaje** (el principal)"], ["**Homeostasis**", "**Hedonismo** (el más aceptado)"], ["**Crecimiento personal**", "**Interacción social**"], ["**Procesos cognitivos**", "—"]]}},
-        "📗 Manual nuevo (2026): el «crecimiento potencial» pasa a llamarse **crecimiento personal**: el **impulso natural** del ser humano por **desarrollarse, aprender, superar desafíos** y alcanzar su máximo potencial físico, psicológico y emocional. Los **procesos cognitivos** que nos motivan son las **expectativas, las atribuciones, la autoeficacia, el valor subjetivo de los objetivos** y los procesos de **toma de decisiones**; el procesamiento cognitivo influye en el **tipo y la forma** del comportamiento."
+        "**Crecimiento personal**: el **impulso natural** del ser humano por **desarrollarse, aprender, superar desafíos** y alcanzar su **máximo potencial** físico, psicológico y emocional. La **motivación de efecto o causalidad personal** es la necesidad de **controlar o influir en el ambiente**.",
+        "**Procesos cognitivos**: las **expectativas**, las **atribuciones**, la **autoeficacia**, el **valor subjetivo de los objetivos** y los procesos de **toma de decisiones**; el procesamiento cognitivo influye en el **tipo y la forma** del comportamiento.",
+        {"tabla": {"cab": ["Determinantes internos", "Determinantes externos"], "filas": [["**Herencia** (el principal)", "**Aprendizaje** (el principal)"], ["**Homeostasis**", "**Hedonismo** (el más aceptado)"], ["**Crecimiento personal**", "**Interacción social**"], ["**Procesos cognitivos**", "—"]]}}
       ],
-      k: ["Herencia", "Homeostasis", "Crecimiento potencial", "Motivación de efecto", "Procesos cognitivos"]
+      k: ["Herencia", "Homeostasis", "Crecimiento personal", "Motivación de efecto", "Procesos cognitivos"]
     },
     {
       h: "Determinantes externos: aprendizaje, hedonismo e interacción social",
@@ -611,7 +607,6 @@ window.RESUMENES["motivacion-3"] = {
         "Se originan **fuera del organismo**. **Aprendizaje**: el **principal** determinante externo; muchas conductas motivadas se adquieren, desarrollan y mantienen gracias a él. **Clark Hull (1943)** formuló una teoría sobre las **interrelaciones del aprendizaje y la motivación** en la producción de conductas. Intervienen el condicionamiento clásico, el operante y el aprendizaje observacional (**Bandura, 1977**: algunos motivos se aprenden por **observación**).",
         "**Hedonismo**: el **más aceptado** por los investigadores. **Placer y dolor** son dos potentes determinantes: tendencia a **acercarse a lo que da placer** y **evitar lo que da dolor**. Es externo porque lo producen estímulos del ambiente (comida, bebida; ruido, frío). No explica bien las **conductas autodestructivas**.",
         "**Interacción social**: la interacción entre personas **tiene un efecto motivador**.",
-        "Los determinantes **actúan solos o juntos**. Sobre los motivos **innatos** influyen sobre todo **herencia, homeostasis y hedonismo**; sobre los **adquiridos (secundarios)**, **aprendizaje, interacción social, crecimiento potencial y procesos cognitivos**.",
         "📗 Manual nuevo (2026): el aprendizaje funciona en la motivación porque está **mediado por factores sociales, institucionales y ambientales** que influyen en el deseo de aprender. Los determinantes **pueden actuar solos o conjuntamente**, pero no pesan igual: en los motivos **innatos** mandan **herencia, homeostasis y hedonismo**; en los **adquiridos**, **aprendizaje, interacción social, crecimiento personal y procesos cognitivos**."
       ],
       k: ["Aprendizaje", "Hedonismo", "Interacción social", "Innatos vs adquiridos"],
@@ -621,7 +616,7 @@ window.RESUMENES["motivacion-3"] = {
       h: "Reeve: anticipación, activación y dirección, conducta activa y resultado",
       m: "0.4.0",
       p: [
-        "**Denominador común** de todos los modelos: el proceso motivacional es **dinámico** y su función principal es **aumentar la probabilidad de adaptación del organismo a su entorno**. Es adaptativo porque se liga a la **supervivencia de la especie** y al **crecimiento potencial** del individuo, incluida su dimensión social.",
+        "**Denominador común** de todos los modelos: el proceso motivacional es **dinámico** y su función principal es **aumentar la probabilidad de adaptación del organismo a su entorno**. Es adaptativo porque se liga a la **supervivencia de la especie** y al **crecimiento personal** del individuo, incluida su dimensión social.",
         "**Reeve**, cuatro fases: 1) **Anticipación**: el individuo tiene **expectativas de la emergencia y/o satisfacción de un motivo**. 2) **Activación y dirección**: un **estímulo activa el motivo** y lo **dirige** hacia un objetivo. 3) **Conducta activa y retroalimentación del rendimiento**: hace conductas hacia el objetivo y se acerca o aleja según la información de sus resultados. 4) **Resultado**: se sienten las **consecuencias de la satisfacción** del motivo.",
         {"pasos": ["1. **Anticipación**", "2. **Activación y dirección**", "3. **Conducta activa** y retroalimentación", "4. **Resultado**"]},
         "📗 Manual nuevo (2026): el resumen sigue citando a **Reeve**: el proceso es un **ciclo dinámico y continuo** en el que factores **internos y externos interactúan** para **generar, dirigir y sostener** la conducta, en **cuatro fases**: anticipación, activación y dirección, conducta activa y retroalimentación del rendimiento, y resultado. (En el índice nuevo Reeve no tiene apartado propio.)"
@@ -800,12 +795,12 @@ window.RESUMENES["motivacion-4"] = {
       h: "El sueño restaura y protege; su privación produce efecto rebote",
       m: "0.4.4",
       p: [
-        "Funciones principales: **restauradora** (repara el desgaste físico y psíquico) y de **supervivencia y adaptación** (inmóviles, los animales pasan desapercibidos; no responder cuando no hace falta). Investigaciones recientes: **sueño y recuerdo**; se recuerdan mejor las imágenes **emocionales** tras dormir. **Hartmann (1973)**: además de restaurar, el sueño **MOR** recupera los procesos **atencionales y emocionales** (tras días de estrés y aprendizaje intenso hay más MOR). **Hoss y Feinstein (2006)**: los sueños tienen función de **aprendizaje y consolidación**; la privación de sueño causa **alucinaciones visuales y auditivas**, interferencias en **aprendizaje y memoria**, pérdida de la capacidad de hacer **asociaciones**, dificultad en tareas de **atención focalizada**, **irritabilidad y suspicacia**. **Carlson (2002)**: el sueño **restaura el desgaste** de la vigilia.",
+        "Funciones principales: **restauradora** (repara el desgaste físico y psíquico) y de **supervivencia y adaptación** (inmóviles, los animales pasan desapercibidos; no responder cuando no hace falta). Investigaciones recientes: **sueño y recuerdo**; se recuerdan mejor los elementos **emocionales negativos** tras dormir. **Hartmann (1973)**: además de restaurar, el sueño **MOR** recupera los procesos **atencionales y emocionales** (tras días de estrés y aprendizaje intenso hay más MOR). **Hoss y Feinstein (2006)**: los sueños tienen función de **aprendizaje y consolidación**; la privación de sueño causa **alucinaciones visuales y auditivas**, interferencias en **aprendizaje y memoria**, pérdida de la capacidad de hacer **asociaciones**, dificultad en tareas de **atención focalizada**, **irritabilidad y suspicacia**. **Carlson (2002)**: el sueño **restaura el desgaste** de la vigilia.",
         "**Privación total**: **24 h**: necesidad imperiosa de dormir, fatiga, ardor y sequedad de ojos. **2-5 días**: alteraciones de la visión, sueños en vigilia, problemas de lectura y escritura. **5 días**: más sueños en vigilia, **aparente recuperación de la fatiga**, posibles alucinaciones y delirios paranoides. Cognitivamente: **más tiempo de reacción**, **déficit en tareas psicomotoras** y cálculo más lento.",
         {"pasos": ["**24 h**: necesidad imperiosa de dormir, fatiga", "**2-5 días**: alteraciones visuales, sueños en vigilia", "**5 días**: aparente recuperación, posibles alucinaciones y delirios"]},
         "**Privación selectiva**: un **ruido** saca de la fase **sin despertar**, cuando el EEG anuncia esa fase. **Fase IV**: **fenómeno de rebote** (se entra más y antes en esa fase), malestar físico, a veces cansancio y depresión. **MOR**: **rebote**, menos acceso a recuerdos emocionales, peor adaptación a estímulos ansiosos, **peor retención** de lo aprendido y, tras **tres días**, se entra **directamente en MOR**.",
         "**Stickgold (2015)**: no dormir afecta al **SNC** (apetito, emociones, memoria), al **sistema inmunitario** y al **endocrino** (menos sensibilidad a la **insulina**: riesgo de obesidad); quien no duerme acaba «enfermo, obeso, desmemoriado y deprimido». **Palmero et al. (2008)** y **Wagner y Diekelmann (2012)**: función adaptativa y de reestructuración física y psíquica.",
-        "**Hu et al. (2006)**: con imágenes **neutras** (muebles) y **emocionales** (accidentes), dormir mejoró el recuerdo **solo de las emocionales**, no de las neutras. 📗 Manual nuevo (2026): el resumen lo concreta en **elementos emocionales negativos**, y lo explica porque **procesamos las escenas angustiosas al soñar**."
+        "**Hu et al. (2006)**: con imágenes **neutras** (muebles) y **emocionales** (accidentes), dormir mejoró el recuerdo de los **elementos emocionales negativos**, no el de los neutros, porque **procesamos las escenas angustiosas al soñar**."
       ],
       k: ["Restauradora", "Privación total", "Fenómeno de rebote", "Stickgold (2015)"],
       ojo: "El efecto común a la privación de fase IV y de MOR es el fenómeno de rebote."
@@ -836,7 +831,7 @@ window.RESUMENES["motivacion-4"] = {
 
 window.RESUMENES["motivacion-5"] = {
   clave: [
-    "Los motivos **adquiridos** (sociales o **secundarios**) se **aprenden** y se relacionan con el **crecimiento potencial**. Los principales: **logro, afiliación y poder**.",
+    "Los motivos **adquiridos** (sociales o **secundarios**) se **aprenden** y se relacionan con el **crecimiento personal**. Los principales: **logro, afiliación y poder**.",
     "**Maslow**: pirámide de necesidades (fisiológicas, seguridad, sociales, estima, autorrealización); en **1970** añadió estéticas, cognitivas y autotrascendencia. **Alderfer**: **ERC** sin jerarquía estricta. **McClelland**: **logro, afiliación y poder**.",
     "**Logro**: Murray (TAT), McClelland (estándar de excelencia; entrenamiento temprano en la independencia), **Atkinson** (esperanza de éxito y temor al fracaso) y los **estilos directo, instrumental y relacional**.",
     "**Afiliación e intimidad** (McAdams). **Poder**: Winter, McClelland (activación simpática), etapas de **Franken**, líderes de **Chóliz**, agresión. **Autorrealización**: Maslow y Goldstein."
@@ -847,7 +842,7 @@ window.RESUMENES["motivacion-5"] = {
       m: "0.0",
       ref: [{ t: "Manual, cap. 5, págs. 106-108: motivos adquiridos", u: MOT_MANUAL }, { t: "Tu resumen del Tema 5 (RESUMENES)", u: MOT_RES[5] }],
       p: [
-        "Los **innatos** cubren necesidades **biológicas**; los **adquiridos** satisfacen otras necesidades **aprendidas**. Son motivaciones que, **tras un aprendizaje**, se relacionan con el **crecimiento potencial** (en el manual nuevo, **crecimiento personal**). El ser humano **no se realiza solo cubriendo necesidades básicas**.",
+        "Los **innatos** cubren necesidades **biológicas**; los **adquiridos** satisfacen otras necesidades **aprendidas**. Son motivaciones que, **tras un aprendizaje**, se relacionan con el **crecimiento personal**. El ser humano **no se realiza solo cubriendo necesidades básicas**.",
         "Tienen **origen social** y los determinan el **ambiente y la cultura**: se llaman también **motivaciones sociales** (o secundarias). Común a todos: una **necesidad** impulsa a conseguir algo que **no se tiene** o a **mantener** lo que se tiene. Los principales: **logro, afiliación y poder**.",
         "El ser humano requiere necesidades **biológicas, psicológicas y sociales**, que surgen de tres niveles del desarrollo filogenético y ontogenético. **Biológico**: responder a lo que afecta a la **supervivencia**. **Psicológico**: relación entre los **objetos del medio** y las **necesidades**. **Social**: asimila la **conciencia social y la cultura**; ahí está la **diferencia cualitativa** entre el psiquismo animal y el humano. Los niveles se influyen entre sí; la motivación humana es **principalmente social**.",
         "📗 Manual nuevo (2026): innatos y adquiridos se diferencian por su **origen**, su **base biológica** y la **forma en que se aprenden**. Los innatos son **comunes y relativamente estables** en toda la especie; los adquiridos, **mucho más variables y no comunes a todos**. Los adquiridos son tendencias **no innatas** que se desarrollan por **interacción social y aprendizaje**: **refuerzo social, modelado, cultura, experiencias educativas y expectativas del entorno**. Características: **aprendidos, sociales, variables, dirigen conductas complejas y flexibles**."
@@ -876,7 +871,7 @@ window.RESUMENES["motivacion-5"] = {
         "**Clayton Alderfer** remodeló a Maslow con la **teoría ERC**: **Existencia** (requerimientos materiales y fisiológicos; equivale a las **fisiológicas y de seguridad**), **Relación** (mantener relaciones interpersonales; equivale a **afiliación y estima externa**) y **Crecimiento** (el **componente interno de la estima** y la **autorrealización**).",
         {"tabla": {"cab": ["Alderfer (ERC)", "Equivale en Maslow a…"], "filas": [["**Existencia**", "Fisiológicas y de seguridad"], ["**Relación**", "Afiliación y estima externa"], ["**Crecimiento**", "Componente interno de la estima y autorrealización"]]}},
         "Pueden actuar **varias necesidades a la vez** y en un **orden distinto**. Principal diferencia con Maslow: **evitó la jerarquización estricta**. **No funciona en todas las culturas** y organizaciones.",
-        "📗 Manual nuevo (2026): cuando se **frustra** un nivel de necesidad **mayor**, surge una necesidad de **menor nivel**: es el **principio de frustración-regresión** (también en el manual de 2019)."
+        "📗 Manual nuevo (2026): cuando se **frustra** un nivel de necesidad **mayor**, surge una necesidad de **menor nivel**: es el **principio de frustración-regresión**."
       ],
       k: ["ERC", "Existencia", "Relación", "Crecimiento", "Sin jerarquía estricta"]
     },
@@ -908,11 +903,11 @@ window.RESUMENES["motivacion-5"] = {
       h: "Atkinson: el logro es un conflicto entre esperanza de éxito y temor al fracaso",
       m: "0.2.3",
       p: [
-        "**Atkinson (1964)** creó una **teoría matemática**: el **modelo de afán de logro de preferencias de riesgo**, que permite **predecir** conductas. La conducta de logro es un **conflicto emocional entre las esperanzas de éxito (orgullo) y los temores al fracaso (vergüenza)**. Tendencia al logro = tendencia a alcanzar el éxito + tendencia a evitar el fracaso.",
+        "**Atkinson (1964)** creó una **teoría matemática**, el **modelo de expectativa-valor**, que permite **predecir** conductas: la tendencia a realizar una conducta (**T**) depende de las **expectativas de éxito (Ps)** y del **valor del incentivo (Is)**: **T = Ps x Is**. La conducta de logro es un **conflicto emocional entre las esperanzas de éxito (orgullo) y los temores al fracaso (vergüenza)**. Tendencia al logro = tendencia a alcanzar el éxito + tendencia a evitar el fracaso.",
         "La **magnitud del orgullo** está **inversamente relacionada con la dificultad subjetiva** de la tarea. El **valor incentivo del éxito** depende de la **probabilidad de éxito**.",
         "Quien tiene **alta tendencia al éxito** prefiere tareas de **dificultad intermedia**; quien se mueve por **evitar el fracaso** elige tareas **muy fáciles o muy difíciles**. La motivación de éxito es un **rasgo de personalidad** bastante estable.",
         {"vs": [{"c": "#0f8f6e", "t": "Alta esperanza de éxito", "l": ["Prefiere tareas de **dificultad intermedia**"]}, {"c": "#c2416b", "t": "Alto temor al fracaso", "l": ["Elige tareas **muy fáciles o muy difíciles**"]}]},
-        "📗 Manual nuevo (2026): el resumen lo llama **modelo de expectativa-valor**: la tendencia a realizar una conducta (**T**) depende de las **expectativas de éxito (Ps)** y del **valor del incentivo (Is)**: **T = Ps x Is**. A **mayor necesidad de logro**, mayor motivación general y **menor atracción por las tareas extremas**. **Solo consiguió demostrar** la preferencia por tareas de **dificultad intermedia**."
+        "📗 Manual nuevo (2026): a **mayor necesidad de logro**, mayor motivación general y **menor atracción por las tareas extremas**. Atkinson **solo consiguió demostrar** la preferencia por tareas de **dificultad intermedia**."
       ],
       k: ["Preferencias de riesgo", "Orgullo / vergüenza", "Dificultad intermedia"]
     },
@@ -946,7 +941,7 @@ window.RESUMENES["motivacion-5"] = {
       m: "0.4",
       p: [
         "**Poder**: relación en la que una persona **controla la conducta de otra**; interés por **dominar y controlar**. **Murray** lo mencionó primero, con dos acepciones: **miedo a perder o sufrir el poder** y **atracción hacia el poder**. **Winter (1973)**: **preocupación por influir en los demás** (con validez discriminante: no correlaciona con logro, afiliación ni intimidad). **De Santamaría**: **deseo de controlar los medios para influir**.",
-        "**McClelland**: funciones **energizante, orientadora y selectiva** de la conducta; distingue **poder personal** y **poder social**. Se manifiesta en la familia, el trabajo o incluso dominando países, y se relaciona con el **sexo**, la **clase social** y la **maduración**. **Correlato fisiológico** (McClelland, Maddocks y McAdams, 1985): **activación crónica del simpático**, presión alta y **catecolaminas**. Recuerdan más experiencias de impacto emocional.",
+        "**McClelland**: funciones **energizante, orientadora y selectiva** de la conducta; distingue **poder personal** y **poder socializado**. Se manifiesta en la familia, el trabajo o incluso dominando países, y se relaciona con el **sexo**, la **clase social** y la **maduración**. **Correlato fisiológico** (McClelland, Maddocks y McAdams, 1985): **activación crónica del simpático**, presión alta y **catecolaminas**. Recuerdan más experiencias de impacto emocional.",
         "**Debe ser aprendido**: primero la **familia**, después la **escuela**. **Franken (2002)**, cuatro etapas: **adquisición** (metas materiales), **autonomía**, **asertividad** (controlar la emotividad; **configura el liderazgo**) y **pertenencia** (aportar a la sociedad).",
         {"pasos": ["**Adquisición**", "**Autonomía**", "**Asertividad**", "**Pertenencia**"]},
         "📝 Diapositivas de la tutora (con autores que el manual no cita aquí): las personas con alto poder **discuten más y presionan** para que otros cambien de opinión (**Veroff, 1957**); tienen **símbolos de estatus** (**Winter, 1973**); recuerdan más experiencias de **impacto emocional** (**McAdams, 1982**) y hechos de **temática de poder** (**McAdams y McClelland, 1983**); reconocen más **impulsos agresivos** (**McClelland, 1975**), y eligen amigos **dependientes y poco populares** (**Fodor et al., 1979**). Según **Chóliz**, tienen **más activación fisiológica** (simpático crónico, presión alta, catecolaminas).",
@@ -976,7 +971,6 @@ window.RESUMENES["motivacion-5"] = {
         "**Maslow**: el motivo **más elevado**; la tendencia a **convertirse en lo que uno puede llegar a ser**. Lo definió como **«la realización de las potencialidades de la persona, para llegar a ser todo lo que uno puede conseguir»**, para ser plenamente humano.",
         "**Goldstein**: el **motivo principal**, el **único real y verdadero** del organismo: el impulso a **realizarse a sí mismo** tanto como sea posible.",
         "Es **difícil de describir** porque varía mucho entre personas. Incluye desarrollar las propias capacidades y motivos como **creatividad, altruismo, verdad, belleza, orden y justicia**. El máximo nivel es la **necesidad de trascendencia**.",
-        "📝 Diapositivas de la tutora: la **Teoría de la Autodeterminación** da un marco para entender cómo se sostiene la autorrealización.",
         "📗 Manual nuevo (2026): la autorrealización se entiende mejor como un **constructo multidimensional**: dimensión **existencial**, **adaptativa** y **socio-expresiva**. Su relación con el bienestar debe verse dentro de la **salud psicológica**. La **Teoría de la Autodeterminación** explica cómo se apoya y sostiene. Un alto nivel en el trabajo correlaciona con **mayor satisfacción laboral**, y hay **varios cuestionarios** para medirla."
       ],
       k: ["Maslow", "Goldstein", "Trascendencia"]

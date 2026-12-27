@@ -47,7 +47,7 @@ window.ASIGNATURAS.push({
           ]},
           { t: "Psicología científica", c: [
             { t: "Kelley (1992)", n: true, d: "Solo hay dos tipos de psicología: la del sentido común (experiencia cotidiana) y la científica (fruto del método científico)." },
-            { t: "Qué es", d: "Ciencia empírica que contrasta sus proposiciones con los hechos, combinando conocimientos empíricos y racionales. Ofrece conocimientos sistemáticos, completos, explicativos, coherentes y sin contradicciones." },
+            { t: "Qué es", d: "Ciencia que, mediante métodos empíricos, sistemáticos y verificables, contrasta sus proposiciones con los hechos, combinando conocimientos empíricos y racionales. Ofrece conocimientos sistemáticos, completos, explicativos, coherentes y sin contradicciones." },
             { t: "En qué se distingue", d: "De otras psicologías: no usan el método científico. De la filosofía: es racional pero no científica. Del arte y del saber popular: tratan conocimientos no sistemáticos." },
             { t: "La ciencia", d: "Zimmy (1961): conjunto organizado de conocimientos adquiridos con un método científico. Manual: «conjunto sistemático de hechos empíricos integrados u ordenados de una manera específica».", c: [
               { t: "Objetivo 1", d: "Describir y clasificar los hechos empíricos según sus características." },
@@ -79,7 +79,7 @@ window.ASIGNATURAS.push({
             { t: "La aplicada depende de la básica", n: true, d: "Para ser científica, la aplicada debe basarse en los conocimientos de la básica (ejemplos del cirujano y del niño con miedo a la oscuridad)." },
             { t: "Psicología básica", d: "«La parte de la psicología científica que estudia la naturaleza y el funcionamiento de la conducta y de los procesos mentales». Investigación pura." },
             { t: "Psicología aplicada", d: "«Se ocupa de la funcionalidad de la conducta y de los procesos mentales en los distintos ambientes [...], incluyendo su dimensión patológica». Tres bloques: clínica, educativa y del trabajo." },
-            { t: "Sinónimo: experimental", d: "En EE. UU. psicología básica y experimental son sinónimos; la APA distingue la experimental (básica) del resto de materias aplicadas." },
+            { t: "Sinónimo: experimental", d: "Psicología básica es sinónimo de psicología experimental: usa el método experimental, con hincapié en los procesos psicológicos básicos." },
             { t: "Dorsch (1982)", n: true, d: "La psicología básica es la base de toda la psicología, como ciencia experimental independiente. Usa el método experimental." }
           ]},
           { t: "Procesos psicológicos básicos", n: true, d: "Representan la mayoría de los procesos mentales. Cada uno tiene una misión específica que permite desarrollar las actividades psicológicas.", c: [
@@ -126,7 +126,7 @@ window.ASIGNATURAS.push({
             { t: "Extrínseca e intrínseca", n: true, d: "Extrínseca: la actividad es un medio para un fin (el alumno atento para lograr un elogio). Intrínseca: por la propia satisfacción de hacerla (el cocinero que disfruta creando un plato)." },
             { t: "Motivación y cognición", d: "Se relaciona de dos maneras: interactúa con los demás procesos básicos (aprendizaje, atención, memoria…) y tiene sus propios determinantes cognitivos, que relacionan a la persona con su ambiente mediante el pensamiento." },
             { t: "Motivación y emoción", n: true, d: "Ambos son procesos activadores. Lograr metas produce emociones positivas y no lograrlas, negativas; las emociones actúan como refuerzos o castigos de la conducta motivada." },
-            { t: "Motivación, proceso y conducta", d: "Motivación: el constructo que explica la conducta (el miedo al ratón). Proceso motivacional: la interacción individuo-medio (subirse a la silla y saltar). Conducta motivada: el resultado (ponerse a salvo)." },
+            { t: "Motivación, proceso y conducta", d: "Motivación: el constructo hipotético que activa y dirige la conducta hacia un objetivo o meta (el miedo al ratón). Proceso motivacional: la secuencia dinámica de fases que explican cómo surge, se mantiene y se regula (subirse a la silla y saltar). Conducta motivada: su consecuencia o resultado (ponerse a salvo)." },
             { t: "Estado y rasgo (Ferguson)", n: true, d: "Ferguson (2000). Estado motivacional: proceso dinámico y transitorio, ligado a una situación concreta (ir a ver un partido). Rasgo motivacional: predisposición individual estable, como la personalidad (la persona melancólica, menos motivada para ir a bailar)." }
           ]},
           { t: "Cómo se define", c: [
@@ -277,18 +277,18 @@ window.ASIGNATURAS.push({
             { t: "Palmero: dos variables", n: true, d: "La expectativa de consecución (proximidad o lejanía del objetivo) y el grado de atracción (más atractivo, más motivación)." }
           ]},
           { t: "Determinantes", d: "Los factores causantes de que se produzca la motivación. Pueden actuar solos o juntos.", c: [
-            { t: "Internos", n: true, d: "Herencia, homeostasis, crecimiento potencial y procesos cognitivos.", c: [
+            { t: "Internos", n: true, d: "Herencia, homeostasis, crecimiento personal y procesos cognitivos.", c: [
               { t: "Herencia", d: "El principal determinante interno. Enfoque instintivo: la energía se acumula y origina el estado motivado. Enfoque fisiológico: circuitos cerebrales vigilan el cuerpo y activan conductas. Ambos: un estímulo ambiental desencadena la motivación." },
               { t: "Homeostasis", d: "Nivel óptimo y equilibrio fisiológico; autorregulación. Los receptores vigilan y motivan cuando hay desequilibrio." },
-              { t: "Crecimiento potencial (personal)", d: "En el manual nuevo (2026) se llama «crecimiento personal»: impulso natural a desarrollarse, aprender, superar desafíos y alcanzar el máximo potencial físico, psicológico y emocional. Motivación de efecto o causalidad personal: necesidad de controlar o influir en el ambiente." },
-              { t: "Procesos cognitivos", d: "La información que recibimos y cómo la procesamos (el pensamiento). Manual 2026: expectativas, atribuciones, autoeficacia, valor subjetivo de los objetivos y toma de decisiones." }
+              { t: "Crecimiento personal", d: "Impulso natural a desarrollarse, aprender, superar desafíos y alcanzar el máximo potencial físico, psicológico y emocional. Motivación de efecto o causalidad personal: necesidad de controlar o influir en el ambiente." },
+              { t: "Procesos cognitivos", d: "Expectativas, atribuciones, autoeficacia, valor subjetivo de los objetivos y toma de decisiones; influyen en el tipo y la forma del comportamiento." }
             ]},
             { t: "Externos", n: true, d: "Aprendizaje, hedonismo e interacción social.", c: [
               { t: "Aprendizaje", d: "El principal determinante externo: muchas conductas motivadas se adquieren y mantienen por aprendizaje." },
               { t: "Hedonismo", n: true, d: "El más aceptado por los investigadores: acercarse al placer y evitar el dolor, por estímulos externos. No explica bien las conductas autodestructivas." },
               { t: "Interacción social", d: "La interacción entre personas tiene un efecto motivador." }
             ]},
-            { t: "Por tipo de motivo", n: true, d: "Motivos innatos: herencia, homeostasis y hedonismo. Motivos adquiridos: aprendizaje, interacción social, crecimiento potencial y procesos cognitivos." }
+            { t: "Por tipo de motivo", n: true, d: "Motivos innatos: herencia, homeostasis y hedonismo. Motivos adquiridos: aprendizaje, interacción social, crecimiento personal y procesos cognitivos." }
           ]},
           { t: "El proceso motivacional", c: [
             { t: "Reeve: cuatro fases", n: true, d: "1) Anticipación: expectativas de emergencia o satisfacción de un motivo. 2) Activación y dirección: un estímulo activa el motivo y lo dirige a un objetivo. 3) Conducta activa y retroalimentación del rendimiento. 4) Resultado: se sienten las consecuencias de la satisfacción." },
@@ -377,7 +377,7 @@ window.ASIGNATURAS.push({
             ]},
             { t: "Lento y paradójico", n: true, d: "Lento (NMOR): ojos quietos o lentos, EEG sincronizado, tono moderado, parasimpático, ensoñaciones racionales. Paradójico (MOR): movimientos rápidos, EEG desincronizado, sin tono muscular, simpático, activa la amígdala, ensoñaciones perceptuales y emocionales." },
             { t: "Hobson y Maquet", d: "Hobson: sueños MOR visuales, extraños, delirantes, sin autocrítica, discontinuos, muy emocionales, sin control voluntario. Maquet et al. (1996): en MOR se activa la amígdala y el sistema límbico (memoria emocional)." },
-            { t: "Funciones", d: "Restauradora y de supervivencia y adaptación (quedarse inmóvil ante depredadores). El sueño favorece el recuerdo, sobre todo de imágenes emocionales." },
+            { t: "Funciones", d: "Restauradora y de supervivencia y adaptación (quedarse inmóvil ante depredadores). El sueño favorece el recuerdo de los elementos emocionales negativos, no de los neutros." },
             { t: "Privación total", n: true, d: "24 h: sueño imperioso, fatiga, ojos secos. 2-5 días: alteraciones visuales, sueños en vigilia, problemas de lectura y escritura. 5 días: más sueños en vigilia, aparente recuperación de la fatiga, alucinaciones. Cognitivo: más tiempo de reacción, déficit psicomotor, cálculo más lento." },
             { t: "Privación selectiva", n: true, d: "Ruido que saca de la fase sin despertar. Fase IV y MOR: fenómeno de rebote. MOR además: menos acceso a recuerdos emocionales, peor retención y, tras 3 días, entrada directa en MOR." },
             { t: "Stickgold (2015)", d: "No dormir afecta al SNC (apetito, emociones, memoria), al sistema inmunitario y al endocrino (menos sensibilidad a la insulina: riesgo de obesidad). Palmero et al. (2008) y Wagner y Diekelmann (2012): función adaptativa y de reestructuración." }
@@ -412,7 +412,7 @@ window.ASIGNATURAS.push({
         d: "Capítulo 5 del manual. Lo que más cae: pirámide de Maslow, ERC de Alderfer, las tres necesidades de McClelland, Atkinson, estilos de logro, intimidad de McAdams, etapas de Franken, líderes de Chóliz y relaciones del poder con la agresión y con otros motivos.",
         c: [
           { t: "Introducción", c: [
-            { t: "Qué son", n: true, d: "Motivaciones que, tras un aprendizaje, se relacionan con el crecimiento potencial (personal, en el manual 2026). Origen social; determinadas por el ambiente y la cultura. También llamadas sociales o secundarias. Hay una necesidad que impulsa a conseguir algo que no se tiene o mantener lo que se tiene." },
+            { t: "Qué son", n: true, d: "Motivaciones que, tras un aprendizaje, se relacionan con el crecimiento personal. Origen social; determinadas por el ambiente y la cultura. También llamadas sociales o secundarias. Hay una necesidad que impulsa a conseguir algo que no se tiene o mantener lo que se tiene." },
             { t: "Los principales", n: true, d: "Logro, afiliación y poder." },
             { t: "Tres niveles", d: "Necesidades biológicas, psicológicas y sociales. Nivel biológico: supervivencia. Psicológico: relación de los objetos con las necesidades. Social: conciencia social y cultura; ahí está la diferencia cualitativa entre psiquismo animal y humano. La motivación humana es principalmente social." }
           ]},
@@ -430,7 +430,7 @@ window.ASIGNATURAS.push({
             { t: "Definición", n: true, d: "McClelland: afán por lograr un estándar o norma de excelencia. McClelland (1961): impulso de superación en situaciones de rendimiento. McClelland et al. (1985): hacer las cosas lo mejor posible por la propia satisfacción. Chóliz (2004): buscar el éxito y evitar el fracaso cuando se evalúa el desempeño. Heckhausen: demostrar la capacidad ante lo difícil." },
             { t: "Murray", n: true, d: "El primero en hablar de necesidad de logro: hacer algo difícil, dominar, superar obstáculos, rivalizar. La concibió como necesidad generalizada. Creó el TAT (Test de Apercepción Temática)." },
             { t: "McClelland", n: true, d: "Su aportación clave: la conducta dirigida a la meta. Se aprende en la infancia por las prácticas de socialización: entrenamiento temprano en la independencia, nivel de aspiración de los padres y autoestima que transmiten. Correlación positiva con el desarrollo económico de los países; programas de entrenamiento con Winter." },
-            { t: "Atkinson (1964)", n: true, d: "Modelo de afán de logro de preferencias de riesgo, teoría matemática. Conflicto entre esperanza de éxito (orgullo) y temor al fracaso (vergüenza). El orgullo se relaciona inversamente con la dificultad subjetiva. Quien busca el éxito prefiere tareas intermedias; quien teme el fracaso, muy fáciles o muy difíciles." },
+            { t: "Atkinson (1964)", n: true, d: "Modelo de expectativa-valor, teoría matemática: T = Ps x Is (expectativas de éxito por valor del incentivo). A mayor necesidad de logro, menos atracción por las tareas extremas; solo demostró la preferencia por la dificultad intermedia. Conflicto entre esperanza de éxito (orgullo) y temor al fracaso (vergüenza). El orgullo se relaciona inversamente con la dificultad subjetiva. Quien busca el éxito prefiere tareas intermedias; quien teme el fracaso, muy fáciles o muy difíciles." },
             { t: "Adquisición", n: true, d: "Winterbottom: enseñar independencia pronto aumenta el logro. McClelland et al. (1972): se adquiere en la infancia y es estable. Chóliz: entre los 3 y 4 años, en la familia. Mateos y Arana: al entrar en la escuela. La mayoría: primera infancia, entrenamiento en la independencia." },
             { t: "Estilos de logro", n: true, d: "Lipman-Blumen, Handley-Isaksen y Leavitt (1983). Directo: por sus propios medios (intrínseco, competitivo y orientado al poder). Instrumental: manipulando a otros (personal, social y basado en la confianza). Relacional: a partir de la relación con otros (colaboración, contribución y vicario)." },
             { t: "Personalidad", d: "Morán y Menezes (2016): neuroticismo, extraversión, apertura, amabilidad y responsabilidad. Komarraju y Karau (2005): responsabilidad, neuroticismo y apertura." }
@@ -442,7 +442,7 @@ window.ASIGNATURAS.push({
           ]},
           { t: "Poder", c: [
             { t: "Definiciones", n: true, d: "Interés por controlar la conducta de otros. Murray lo mencionó primero, con dos acepciones: miedo a perder o sufrir el poder, y atracción hacia el poder. Winter (1973): preocupación por influir en los demás (no correlaciona con logro ni afiliación). De Santamaría: deseo de controlar los medios para influir." },
-            { t: "McClelland", n: true, d: "Funciones energizante, orientadora y selectiva. Poder personal y poder social (manual 2026: «poder socializado», para el bien del grupo). Correlato fisiológico (McClelland, Maddocks y McAdams, 1985): activación crónica del simpático, presión alta y catecolaminas." },
+            { t: "McClelland", n: true, d: "Funciones energizante, orientadora y selectiva. Poder personal (dominar, controlar, imponer) y poder socializado (influir para el bien del grupo). Correlato fisiológico (McClelland, Maddocks y McAdams, 1985): activación crónica del simpático, presión alta y catecolaminas." },
             { t: "Adquisición", n: true, d: "Se aprende: empieza en la familia y después en la escuela. Franken (2002): etapas de adquisición (metas materiales), autonomía, asertividad (configura el liderazgo; control de la ira) y pertenencia." },
             { t: "Liderazgo", n: true, d: "Chóliz: líder socioemocional (clima de armonía) y líder de tarea (que las actividades se hagan bien). Reeve: el motivo de liderazgo es una variante del de poder: alto poder, baja afiliación y alta inhibición de actividad. Así son muchos políticos y directivos." },
             { t: "Agresión", n: true, d: "Relación comprobada. Boyatzis: más impulsos agresivos, agresión verbal y negociación explotadora. Mason y Blankenship (1987): los varones con alto poder, ante el estrés, abusan de su pareja. El poder correlaciona débil y negativamente con la afiliación y no significativamente con el logro." }
@@ -455,7 +455,7 @@ window.ASIGNATURAS.push({
         { y: 1943, l: "1943", g: "Necesidades", n: true, t: "Maslow: pirámide de necesidades", d: "Fisiológicas, seguridad, sociales, estima y autorrealización." },
         { y: 1953, l: "1953", g: "Logro", t: "McClelland, Atkinson, Clark y Lowell", d: "«The achievement motive»." },
         { y: 1961, l: "1961", g: "Logro", n: true, t: "McClelland: logro y economía", d: "Impulso de superación; correlación con el desarrollo económico." },
-        { y: 1964, l: "1964", g: "Logro", n: true, t: "Atkinson: preferencias de riesgo", d: "Esperanza de éxito frente a temor al fracaso." },
+        { y: 1964, l: "1964", g: "Logro", n: true, t: "Atkinson: modelo de expectativa-valor", d: "T = Ps x Is. Esperanza de éxito frente a temor al fracaso." },
         { y: 1969, l: "1969", g: "Logro", t: "McClelland y Winter", d: "Programas de entrenamiento en motivación de logro." },
         { y: 1970, l: "1970", g: "Necesidades", n: true, t: "Maslow: pirámide rectificada", d: "Estéticas, cognitivas y autotrascendencia." },
         { y: 1972, l: "1972", g: "Necesidades", n: true, t: "Alderfer: teoría ERC", d: "Clayton Alderfer (Univ. de Yale) remodela la pirámide de Maslow: existencia, relación y crecimiento." },
