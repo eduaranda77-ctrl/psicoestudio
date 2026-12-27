@@ -470,12 +470,306 @@ window.ASIGNATURAS.push({
         { y: 2016, l: "2016", g: "Logro", t: "Morán y Menezes", d: "Logro y los cinco grandes factores." }
       ]
     },
-    // Temas 6-10: por ahora solo test (preguntas reales de examen). Sin mapa, línea ni resumen todavía;
-    // los títulos son descriptivos, sacados de lo que preguntan los exámenes.
-    { n: 6, titulo: "Teorías de la motivación", resumen: "Solo test por ahora: Darwin, la pulsión de Freud, la reducción del impulso, el incentivo y la motivación intrínseca." },
-    { n: 7, titulo: "Motivación y aprendizaje: premio y castigo", resumen: "Solo test por ahora: premio, demora y contraste, castigo y sus efectos, indefensión aprendida e imitación (con la Práctica 1)." },
-    { n: 8, titulo: "Motivación cognitiva", resumen: "Solo test por ahora: planes y metas, discrepancias meta-rendimiento, reto óptimo, atribuciones de Weiner y entrevista motivacional." },
-    { n: 9, titulo: "Técnicas de medida de la motivación", resumen: "Solo test por ahora: autoinformes, conducta instrumental y técnicas psicofisiológicas." },
-    { n: 10, titulo: "Aplicaciones de la motivación", resumen: "Solo test por ahora: consumo y publicidad, conductas adictivas y deporte (con la Práctica 2)." }
+    // Temas 6-10: manual de 2019 + conocimientos mínimos + exámenes. Pendientes de contrastar con el manual nuevo (2026).
+    {
+      n: 6,
+      titulo: "Motivación y conducta adaptativa",
+      resumen: "La motivación desde la biología (Lamarck, Darwin, etología), del instinto al motivo (McDougall, Freud, conductismo) y su papel en el aprendizaje (Pavlov, Thorndike, Skinner, Hull y la devaluación del reforzador). Pendiente de contrastar con el manual de 2026.",
+      mapa: {
+        t: "Motivación y conducta adaptativa",
+        d: "Capítulo 6 del manual (2019). Pendiente de contrastar con el manual nuevo (2026). Lo que más cae: Lamarck y Darwin, patrón de acción modal, troquelado, pulsión de Freud, Pavlov, Thorndike, Skinner y Hull.",
+        c: [
+          { t: "Introducción", c: [
+            { t: "Función", n: true, d: "Energizadora para satisfacer necesidades fisiológicas básicas; fin último: asegurar la supervivencia." },
+            { t: "Y el aprendizaje", n: true, d: "La motivación es responsable de lo que se aprende y se ejecuta." }
+          ]},
+          { t: "Evolucionismo", c: [
+            { t: "Fijismo", d: "Las especies siempre iguales; el hombre con «alma». En el s. XVIII, origen natural y no divino." },
+            { t: "Lamarck", n: true, d: "Herencia de caracteres adquiridos. Factores ecológicos y genéticos. Principio de la perfección (mecanismo motivador). Uso y desuso: la necesidad crea el órgano." },
+            { t: "Darwin", n: true, d: "Selección natural del más apto. Continuidad de las formas de vida; hay que adaptarse. Lucha por la supervivencia, variaciones al azar. Lo instintivo es lo más elemental." },
+            { t: "Hoy", n: true, d: "La selección natural puede actuar a corto plazo. Algunas conductas motivadas podrían estar determinadas genéticamente." }
+          ]},
+          { t: "Etología", c: [
+            { t: "Filogenia y ontogenia", n: true, d: "Cambios de la especie frente a cambios del individuo." },
+            { t: "Lorenz", n: true, d: "Cambia «innato» por «origen del patrón» (adaptación filogenética). Aísla al animal." },
+            { t: "Patrón de acción modal", n: true, d: "Instinto común a la especie que, una vez desencadenado, se completa. Estímulo índice, MDI, respuesta consumatoria, modelo de energía.", c: [
+              { t: "Acciones en vacío", n: true, d: "Se ejecuta sin el estímulo índice." },
+              { t: "Frente al reflejo", n: true, d: "Motivado; no se condiciona; puede ser espontáneo." }
+            ]},
+            { t: "Troquelado", n: true, d: "Impronta: seguir a la primera figura al nacer, en el periodo crítico. Si desaparece: miedo y búsqueda. También impronta sexual y alimentaria." }
+          ]},
+          { t: "Del instinto al motivo", c: [
+            { t: "McDougall", n: true, d: "Instintos como fuentes irracionales y apremiantes; base subjetiva de llegar a una meta. Unos 6.000 instintos: explicación circular." },
+            { t: "Freud: la pulsión", n: true, d: "Fuente, esfuerzo, meta (acabar con la tensión) y objeto. Vida y muerte. Sistema hidráulico. Motivaciones inconscientes." },
+            { t: "Conductismo", d: "Análisis científico con variables objetivas y manipulables; impulsos ligados a necesidades biológicas." }
+          ]},
+          { t: "Condicionamiento clásico", c: [
+            { t: "Pavlov", n: true, d: "Modelo E-E por contigüidad. EI = polvo de carne. La RC es menos intensa que la RI." },
+            { t: "Tipos", n: true, d: "Apetitivo y de defensa; inhibitorio (señal de ausencia del EI); de segundo orden." },
+            { t: "Fuerza del EC (Reeve)", n: true, d: "Número, consistencia, que destaque, intensidad e intervalo óptimo." },
+            { t: "Propiedades motivacionales", n: true, d: "Respuesta emocional condicionada, seguimiento de señales, aversión al sabor (un solo ensayo, intervalo largo)." }
+          ]},
+          { t: "Modelo E-R", c: [
+            { t: "Thorndike", n: true, d: "Caja problema, ley del efecto; el impulso energiza, orienta y selecciona." },
+            { t: "Skinner", n: true, d: "Condicionamiento operante: el sujeto opera sobre el ambiente; contingencia. Ley del refuerzo." },
+            { t: "Reforzadores", n: true, d: "Primarios (innatos) y secundarios (por condicionamiento clásico): magnitud, emparejamientos, tiempo." }
+          ]},
+          { t: "Función activadora: Hull", c: [
+            { t: "Reducción del impulso", n: true, d: "Lo que reduce una necesidad biológica se aprende." },
+            { t: "E = H x D x I", n: true, d: "D por horas de privación; H por número de ensayos; I añadido con Spence (valor de la meta, demora, intensidad)." },
+            { t: "Respuestas fraccionarias", n: true, d: "Cadena de respuestas anticipatorias de meta (rm)." },
+            { t: "Críticas", n: true, d: "Animales en privación forzosa; refuerzo sin reducción; sobre todo, la función activadora e inespecífica de los impulsos." }
+          ]},
+          { t: "Función informativa", c: [
+            { t: "El incentivo tira", d: "Bindra (1968) y Konorski (1967)." },
+            { t: "Devaluación del reforzador", n: true, d: "Asociar el reforzador o el EI a un estímulo contrario: baja la respuesta. Hay representaciones cognitivas." },
+            { t: "Entrenamiento largo", n: true, d: "Con muchos ensayos la conducta se automatiza y le afectan menos los cambios de motivación." }
+          ]}
+        ]
+      },
+      linea: [
+        { y: 1809, l: "1809", g: "Biología", n: true, x: true, t: "Lamarck: herencia de los caracteres adquiridos", d: "Año de su «Filosofía zoológica». Principio de la perfección y uso y desuso. El manual da sus fechas de vida: 1744-1829." },
+        { y: 1859, l: "1859", g: "Biología", n: true, x: true, t: "Darwin: selección natural", d: "«El origen de las especies». Continuidad de la vida y adaptación. Charles Darwin, 1809-1882 en el manual." },
+        { y: 1898, l: "1898", g: "Aprendizaje", n: true, x: true, t: "Thorndike: caja problema", d: "Gato hambriento; condicionamiento instrumental. Thorndike, 1874-1949 en el manual." },
+        { y: 1903, l: "1903", g: "Aprendizaje", n: true, x: true, t: "Pavlov: reflejo condicionado", d: "Condicionamiento clásico, modelo E-E. Iván P. Pavlov, 1849-1936 en el manual." },
+        { y: 1908, l: "1908", g: "Instinto", n: true, x: true, t: "McDougall: los instintos", d: "Fuentes irracionales y apremiantes de la conducta; el defensor más acérrimo de los instintos." },
+        { y: 1911, l: "1911", g: "Aprendizaje", n: true, t: "Thorndike: ley del efecto", d: "Las consecuencias agradables aumentan la conducta." },
+        { y: 1915, l: "1915", g: "Instinto", n: true, x: true, t: "Freud: la pulsión", d: "Fuente, esfuerzo, meta y objeto. Sigmund Freud, 1856-1939 en el manual." },
+        { y: 1918, l: "1918", g: "Impulso", t: "Woodworth: el impulso", d: "Ligado a las necesidades biológicas." },
+        { y: 1938, l: "1938", g: "Aprendizaje", n: true, x: true, t: "Skinner: condicionamiento operante", d: "Caja de Skinner y ley del refuerzo. B. F. Skinner, 1904-1990 en el manual." },
+        { y: 1943, l: "1943", g: "Impulso", n: true, x: true, t: "Hull: reducción del impulso", d: "E = H x D; después, con Spence, E = H x D x I. Clark L. Hull, 1884-1952 en el manual." },
+        { y: 1935, l: "1935", g: "Etología", n: true, x: true, t: "Lorenz: patrón de acción modal e impronta", d: "Origen del patrón; troquelado en el periodo crítico. Konrad Lorenz, 1903-1989 en el manual." },
+        { y: 1967, l: "1967", g: "Incentivo", t: "Konorski", d: "Las señales adquieren propiedades motivadoras de incentivo." },
+        { y: 1968, l: "1968", g: "Incentivo", t: "Bindra", d: "Incentivo e información sensorial del estímulo." },
+        { y: 2004, l: "2004", g: "Incentivo", t: "Vega, Vila y Rosas", d: "Los cambios en el reforzador afectan a la respuesta ya adquirida." },
+        { y: 2005, l: "2005", g: "Incentivo", n: true, t: "López y Cantora: devaluación del reforzador", d: "Baja el valor del EI o del incentivo." }
+      ]
+    },
+    {
+      n: 7,
+      titulo: "Motivación y aprendizaje",
+      resumen: "El incentivo, cómo influyen la contingencia, la cantidad y la demora del premio, los estímulos aversivos (escape, evitación, castigo, indefensión), la extinción, Premack y el aprendizaje observacional de Bandura, con la Práctica 1. Pendiente de contrastar con el manual de 2026.",
+      mapa: {
+        t: "Motivación y aprendizaje",
+        d: "Capítulo 7 del manual (2019). Pendiente de contrastar con el manual nuevo (2026). Lo que más cae: incentivo, programas de refuerzo, contraste, demora, castigo, Premack, Bandura y la Práctica 1.",
+        c: [
+          { t: "El incentivo", c: [
+            { t: "Qué es", n: true, d: "Aspecto motivador del reforzador: atrae hacia la meta. Aprendido, precede a la ejecución, no causa la conducta." },
+            { t: "Motivación de incentivo", n: true, d: "Basada en anticipar las propiedades del reforzador." },
+            { t: "Clásico y operante", n: true, d: "Clásico: propiedades hedónicas o aversivas. Operante: respuestas voluntarias para acceder o huir." }
+          ]},
+          { t: "Recompensa, castigo, incentivo", c: [
+            { t: "Recompensa", d: "Agradable, al final, aumenta la conducta." },
+            { t: "Castigo", d: "Desagradable, al final, la reduce; se opone al refuerzo." },
+            { t: "Diferencia", n: true, d: "Reforzador e incentivo difieren en el momento de aparición y en cómo motivan." }
+          ]},
+          { t: "Contingencia", c: [
+            { t: "Razón", n: true, d: "Según el número de respuestas: más respuestas. Pica; tragaperras = razón variable." },
+            { t: "Intervalo", n: true, d: "Según el tiempo: pausas tras el premio." }
+          ]},
+          { t: "Cantidad de premio", c: [
+            { t: "Contraste positivo", n: true, d: "Elación: se aumenta el premio y la conducta sube de forma exagerada." },
+            { t: "Contraste negativo", n: true, d: "Depresión: se reduce el premio y responde menos o peor." },
+            { t: "Aprendizaje latente", d: "Ejecución escasa que se dispara al reforzarse." },
+            { t: "Superstición", n: true, d: "Emparejamiento accidental: expectativas falsas, sin contingencia." }
+          ]},
+          { t: "Demora", c: [
+            { t: "Descuento de la demora", n: true, d: "La demora reduce el valor de incentivo." },
+            { t: "Mazur", n: true, d: "El valor crece en proporción creciente al acercarse el premio." },
+            { t: "Margen de vulnerabilidad", n: true, d: "Se pasa a preferir lo inmediato: reacciones impulsivas." },
+            { t: "Estímulos marca", d: "Reforzadores secundarios que salvan la demora." }
+          ]},
+          { t: "Estímulos aversivos", c: [
+            { t: "Escape y evitación", n: true, d: "Dos factores (clásico + operante); defensas de la especie; expectativas; estímulos discriminativos." },
+            { t: "Castigo", n: true, d: "Intensidad máxima desde el principio, duración, contingencia, sin demora, respuesta alternativa." },
+            { t: "Efectos (Reeve)", n: true, d: "Primario, físico, social y 6 secundarios." },
+            { t: "Indefensión aprendida", n: true, d: "Expectativas de incontrolabilidad." }
+          ]},
+          { t: "Extinción", c: [
+            { t: "Al principio", d: "Más respuestas y frustración." },
+            { t: "Resistencia", n: true, d: "Refuerzo parcial, varios ambientes, entrenamiento largo y demoras variadas la aumentan." }
+          ]},
+          { t: "La actividad refuerza", c: [
+            { t: "Premack", n: true, d: "Lo más probable refuerza lo menos probable; siempre hay un motivo para aprender." },
+            { t: "Privación de la respuesta", n: true, d: "Lo poco frecuente también refuerza si está restringido; caso de la distribución conductual." }
+          ]},
+          { t: "Aprendizaje observacional", c: [
+            { t: "Nombres", d: "Social, modelado, vicario, sin ensayo." },
+            { t: "Explicaciones", n: true, d: "Instintivistas, clásico (contigüidad), operante (imitación generalizada), Bandura." },
+            { t: "Cuatro procesos", n: true, d: "Atención, retención, reproducción motora y motivación." },
+            { t: "Funciones del incentivo", n: true, d: "Informativa, motivacional (autoincentivo) y acrecentamiento del estímulo. Influencia antecedente." }
+          ]},
+          { t: "Práctica 1", c: [
+            { t: "Crespi (1942)", n: true, d: "Más premio, más velocidad: relación directa; más motivación, no más aprendizaje." },
+            { t: "Procedimiento", n: true, d: "Ratas al 75 % del peso, amansamiento, 3 fases; en la 3.ª sin premio." }
+          ]}
+        ]
+      },
+      linea: [
+        { y: 1942, l: "1942", g: "Premio", n: true, t: "Crespi: cantidad de premio y contraste", d: "Base de la Práctica 1." },
+        { y: 1959, l: "1959", g: "Actividad", n: true, t: "Premack: probabilidad condicionada", d: "La actividad más probable refuerza a la menos probable." },
+        { y: 1965, l: "1965", g: "Aversivos", n: true, t: "Seligman: indefensión aprendida", d: "Perros con descargas de las que no podían escapar." },
+        { y: 1974, l: "1974", g: "Actividad", n: true, t: "Timberlake y Allison: privación de la respuesta", d: "Lo poco frecuente refuerza si está restringido." },
+        { y: 1977, l: "1977", g: "Observacional", n: true, x: true, t: "Bandura: aprendizaje social", d: "Atención, retención, reproducción motora y motivación." },
+        { y: 2001, l: "2001", g: "Demora", n: true, t: "Mazur: descuento de la demora", d: "Margen de vulnerabilidad y elección impulsiva." },
+        { y: 2003, l: "2003", g: "Demora", t: "Myerson", d: "Más estudios sobre el descuento de la demora." }
+      ]
+    },
+    {
+      n: 8,
+      titulo: "Motivación y cognición",
+      resumen: "Planes y metas, Lewin y Tolman, expectativas, indefensión, atribución y disonancia; motivación intrínseca y extrínseca, autoeficacia, autodeterminación, flujo y entrevista motivacional. Pendiente de contrastar con el manual de 2026.",
+      mapa: {
+        t: "Motivación y cognición",
+        d: "Capítulo 8 del manual (2019). Pendiente de contrastar con el manual nuevo (2026). Lo que más cae: discrepancias meta-rendimiento, Lewin, Tolman, Weiner, MI, evaluación cognitiva, flujo y entrevista motivacional.",
+        c: [
+          { t: "Introducción", c: [
+            { t: "Variables intermedias", d: "Entre E y R: los procesos cognitivos." },
+            { t: "Componente subjetivo", n: true, d: "La apetencia por alguna meta o reforzador." }
+          ]},
+          { t: "Planes y metas", c: [
+            { t: "Plan (Miller, Galanter y Pribram)", n: true, d: "Secuencia jerárquica; discrepancia entre estado inicial e ideal = incongruencia motivadora. Modelo TOTE." },
+            { t: "Reducción de discrepancias", n: true, d: "Motivación correctiva, reactiva, basada en el plan." },
+            { t: "Creación de discrepancias", n: true, d: "Proactiva: crecimiento personal." },
+            { t: "Eficacia de la meta (Reeve)", n: true, d: "Implicación, retroalimentación, credibilidad, dificultad, metas específicas y desafiantes. Además: entrenamiento, habilidades y recursos." }
+          ]},
+          { t: "Lewin y Tolman", c: [
+            { t: "Lewin", n: true, d: "Campo de fuerzas; espacio vital; C = f(P,A); valencia; tensión; distancia psicológica." },
+            { t: "Tolman", n: true, d: "Mapas cognitivos; propositividad; cogniciones y propósitos; demanda y expectativa." }
+          ]},
+          { t: "Expectativas e indefensión", c: [
+            { t: "Expectativas", n: true, d: "De resultados y de eficacia (antecedentes, observación, información verbal, estados fisiológicos)." },
+            { t: "Indefensión aprendida", n: true, d: "Seligman: pasividad y expectativas de incontrolabilidad. Reeve: contingencia, cogniciones y comportamiento." }
+          ]},
+          { t: "Atribución y consistencia", c: [
+            { t: "Heider", n: true, d: "Teoría ingenua de la conducta (1958)." },
+            { t: "Weiner", n: true, d: "Locus, estabilidad y controlabilidad." },
+            { t: "Ediciones anteriores", x: true, d: "Jones y Davis, Kelley, sesgo de autocomplacencia." },
+            { t: "Disonancia cognitiva", n: true, d: "Inconsistencia entre conducta y cognición; cuatro motivos. Pinillos." }
+          ]},
+          { t: "MI y extrínseca", c: [
+            { t: "Intrínseca", n: true, d: "Por el valor de la propia actividad; curiosidad; correlaciona con aprendizaje, logro y competencia; menos ansiedad." },
+            { t: "White y De Charms", n: true, d: "Competencia (proactiva). Causación personal: origen o peón." },
+            { t: "Paradoja del incentivo", n: true, d: "Sobrejustificación y costo oculto de la recompensa." },
+            { t: "Autoeficacia (Bandura)", n: true, d: "Historia de reforzamientos, evaluaciones previas, información sobre estrategias." },
+            { t: "Ediciones anteriores", x: true, d: "Rotter, Herzberg, Baumeister y Leary, James, Fishbein y Ajzen." }
+          ]},
+          { t: "Autodeterminación", c: [
+            { t: "Deci y Ryan", n: true, d: "Tendencia innata; conducta volitiva en grados. Cuatro microteorías." },
+            { t: "Evaluación cognitiva", n: true, d: "Informativo (sube la MI) frente a controlador (la baja): relación inversa." },
+            { t: "Integración orgánica", n: true, d: "Desmotivación, MI y extrínseca: regulación externa, introyectada, identificada e integrada." },
+            { t: "Reto óptimo y flujo", n: true, d: "Dificultad = habilidades; sin esfuerzo; seis condiciones." },
+            { t: "Recompensas", n: true, d: "Reducen la MI si son esperadas, tangibles y salientes." }
+          ]},
+          { t: "Motivación y acción", c: [
+            { t: "Elección de tareas", d: "MI: dificultad moderada y creatividad. Extrínseca: tareas fáciles." }
+          ]},
+          { t: "Motivación y cambio", c: [
+            { t: "Entrevista motivacional", n: true, d: "No directiva; autodeterminación y autoeficacia; MI." },
+            { t: "Modelo transteórico", n: true, d: "Prochaska y DiClemente: precontemplación, contemplación, preparación, acción, mantenimiento y recaída." }
+          ]}
+        ]
+      },
+      linea: [
+        { y: 1932, l: "1932", g: "Cognitivo", n: true, x: true, t: "Tolman: conducta propositiva", d: "Mapas cognitivos; cogniciones y propósitos." },
+        { y: 1935, l: "1935", g: "Cognitivo", n: true, x: true, t: "Lewin: teoría del campo", d: "Espacio vital, valencia, C = f(P,A)." },
+        { y: 1957, l: "1957", g: "Consistencia", n: true, x: true, t: "Festinger: disonancia cognitiva", d: "Inconsistencia entre conducta y cognición." },
+        { y: 1958, l: "1958", g: "Atribución", n: true, t: "Heider: teoría ingenua de la conducta", d: "La primera teoría atribucional." },
+        { y: 1959, l: "1959", g: "Intrínseca", n: true, x: true, t: "White: motivación de competencia", d: "Necesidad de sentirse competente." },
+        { y: 1960, l: "1960", g: "Cognitivo", n: true, t: "Miller, Galanter y Pribram: los planes", d: "Modelo TOTE." },
+        { y: 1965, l: "1965", g: "Expectativas", n: true, t: "Seligman: indefensión aprendida", d: "Expectativas de incontrolabilidad." },
+        { y: 1968, l: "1968", g: "Intrínseca", x: true, t: "De Charms: causación personal", d: "Origen o peón." },
+        { y: 1973, l: "1973", g: "Intrínseca", n: true, t: "Lepper, Greene y Nisbett: sobrejustificación", d: "Los premios externos minan el interés intrínseco." },
+        { y: 1975, l: "1975", g: "Intrínseca", n: true, t: "Csikszentmihalyi: el flujo", d: "Reto óptimo entre habilidad y desafío." },
+        { y: 1977, l: "1977", g: "Expectativas", n: true, x: true, t: "Bandura: autoeficacia", d: "Expectativas de eficacia y de resultados." },
+        { y: 1982, l: "1982", g: "Cambio", n: true, t: "Prochaska y DiClemente: modelo transteórico", d: "Rueda del cambio en seis fases." },
+        { y: 1985, l: "1985", g: "Intrínseca", n: true, x: true, t: "Deci y Ryan: autodeterminación", d: "Evaluación cognitiva e integración orgánica." },
+        { y: 1986, l: "1986", g: "Atribución", n: true, x: true, t: "Weiner: dimensiones de la atribución", d: "Locus, estabilidad y controlabilidad." }
+      ]
+    },
+    {
+      n: 9,
+      titulo: "Técnicas de medida de la psicología de la motivación",
+      resumen: "Por qué y cómo se mide la motivación: técnicas de conducta instrumental, respuestas fisiológicas (electrodermal y cardiovascular) y autoinformes, con sus limitaciones. Pendiente de contrastar con el manual de 2026.",
+      mapa: {
+        t: "Técnicas de medida",
+        d: "Capítulo 9 del manual (2019). Pendiente de contrastar con el manual nuevo (2026). Lo que más cae: aciertos y errores, TR, psicofisiología, electrodermal, cardiovascular y críticas a los autoinformes.",
+        c: [
+          { t: "Introducción", c: [
+            { t: "Necesidad de medición", n: true, d: "Técnicas válidas y fiables." },
+            { t: "Niveles", n: true, d: "Fisiológico, individual, social y filosófico: metodologías distintas." },
+            { t: "Tres grupos", n: true, d: "Conducta instrumental, respuestas fisiológicas y estados subjetivos." }
+          ]},
+          { t: "Conducta instrumental", c: [
+            { t: "Origen", n: true, d: "Psicología del aprendizaje; la motivación se infiere de la conducta observable; fuerza motriz activadora." },
+            { t: "Técnicas", n: true, d: "Tasa de respuesta (frecuencia), aciertos y errores (exactitud), libre elección, TR (tiempo de ejecución)." },
+            { t: "Persistencia y esfuerzo", n: true, d: "Si son altos, motivación alta." },
+            { t: "Limitaciones", n: true, d: "Gran variabilidad; difícil definir acierto o error; VD como juicio." }
+          ]},
+          { t: "Respuestas fisiológicas", c: [
+            { t: "Psicología fisiológica", n: true, d: "Interviene en el SN; animales; hambre y sed." },
+            { t: "Psicofisiología", n: true, d: "Sin intervenir; medidas indirectas; SNA." },
+            { t: "Electrodermal", n: true, d: "Glándulas ecrinas. Exosomática (resistencia, conductancia: la más usada) y endosomática (potencial, sin corriente)." },
+            { t: "Cardiovascular", n: true, d: "Frecuencia (arritmia sinusal respiratoria), flujo (pletismográficos), presión (sistólica/diastólica)." },
+            { t: "Con alta motivación", n: true, d: "Más ritmo cardiaco, menos flujo periférico, más presión sistólica." },
+            { t: "Limitaciones", n: true, d: "Indirectas, correlatos, significado cuestionable: varias medidas y registro continuo." }
+          ]},
+          { t: "Autoinformes", c: [
+            { t: "Qué son", n: true, d: "Teoría del test; introspección; el procedimiento más antiguo." },
+            { t: "Finalidades (Mateos)", n: true, d: "Estructura motivacional básica, interacción sujeto-ambiente, mecanismos mediadores." },
+            { t: "Críticas", n: true, d: "Validez limitada; deseabilidad social y autodecepción; escalas de mentira." }
+          ]}
+        ]
+      },
+      linea: [
+
+      ]
+    },
+    {
+      n: 10,
+      titulo: "Ámbitos de aplicación de la psicología de la motivación",
+      resumen: "La motivación aplicada al deporte (antecedentes, modelos, abandono y desmotivación), a las adicciones (fases, motivos, condicionamiento) y a la publicidad y el consumo (crear necesidades, tipos de producto, condicionamiento clásico), con la Práctica 2. Pendiente de contrastar con el manual de 2026.",
+      mapa: {
+        t: "Ámbitos de aplicación",
+        d: "Capítulo 10 del manual (2019). Pendiente de contrastar con el manual nuevo (2026). Lo que más cae: antecedentes del deporte, modelos, abandono, adicciones, tipos de producto y la Práctica 2.",
+        c: [
+          { t: "Introducción", c: [
+            { t: "Investigación aplicada", d: "Junto a la necesidad de medición." },
+            { t: "Tres ámbitos", n: true, d: "Deporte, adicciones, publicidad y consumo." }
+          ]},
+          { t: "Deporte", c: [
+            { t: "Definiciones", n: true, d: "Actividad física (Cantón et al.): movimiento con objetivo motor. Deporte: reglas, competición, repetición, mejora y comparación." },
+            { t: "Europa del Este", n: true, d: "Murray, Atkinson, McClelland; vinculación al campo práctico." },
+            { t: "Norteamérica", n: true, d: "Arousal, reducción del impulso, Yerkes-Dodson, TR." },
+            { t: "Modelos", n: true, d: "Metas individuales; modificación de conducta; logro (dificultad intermedia), atribución (ganadores estables, internas, controlables) y autodeterminación." },
+            { t: "Abandono", n: true, d: "Carácter competitivo; desmotivación (Vallerand: sin propósito). La MI predice la continuidad." }
+          ]},
+          { t: "Adicciones", c: [
+            { t: "Papel de la motivación", n: true, d: "Inicio, mantenimiento y consolidación; recompensas inmediatas." },
+            { t: "Motivos de inicio", n: true, d: "Inadaptación social, problemas emocionales, hedonismo, dolencias. Se estudian con autoinformes." },
+            { t: "Cuatro fases", n: true, d: "Esporádico, abuso, mantenimiento (hábito) y postadicción." },
+            { t: "Condicionamiento", n: true, d: "Respuesta compensatoria: tolerancia y abstinencia condicionada. Refuerzo positivo y negativo." },
+            { t: "Hoy", n: true, d: "El incentivo, componente motivador del refuerzo." }
+          ]},
+          { t: "Publicidad", c: [
+            { t: "Crear necesidades", n: true, d: "Primarios: sexual, evitación del dolor. Cognitivos: información. Sociales: afiliación, pertenencia." },
+            { t: "Motivo de compra", n: true, d: "Continuo funcionales (racionales) - psicológicos." },
+            { t: "Productos (Woods)", n: true, d: "Prestigio (liderazgo), estatus (clase social), madurez, reducen la angustia, hedonistas, funcionales." },
+            { t: "Berger", n: true, d: "Recompensas emocionales." },
+            { t: "Aprendizaje", n: true, d: "Clásico (el más usado en TV), operante y observacional. Extinción, generalización y discriminación." }
+          ]},
+          { t: "Práctica 2", c: [
+            { t: "Instrumento", n: true, d: "Cuestionario de regulación conductual en el deporte, 36 ítems, 1-7." },
+            { t: "Fases", n: true, d: "Fase 1: perfil (más alta, regulación integrada). Fase 2: entrevista motivacional; sube la MI." }
+          ]}
+        ]
+      },
+      linea: [
+        { y: 1960, l: "1960", g: "Publicidad", n: true, t: "Woods: tipos de producto", d: "Clasificación clásica por propiedades psicológicas." },
+        { y: 1995, l: "1995", g: "Deporte", n: true, t: "Cantón et al.: actividad física", d: "Movimiento con un objetivo motor." },
+        { y: 2012, l: "2012", g: "Publicidad", t: "Valderrama y Ulloa", d: "Parámetros fisiológicos para detectar emociones." },
+        { y: 2015, l: "2015", g: "Publicidad", n: true, t: "Berger: recompensas emocionales", d: "Las marcas alteran la percepción del producto." }
+      ]
+    }
   ]
 });

@@ -473,7 +473,9 @@ window.RESUMENES["motivacion-2"] = {
 const MOT_RES = {
   3: "https://onedrive.live.com/?id=dd62eaa8-b607-4acb-99cb-73dc69a460f3&cid=204ee998e5610979",
   4: "https://onedrive.live.com/?id=dfd1fd44-6d92-465f-b969-b233dc191049&cid=204ee998e5610979",
-  5: "https://onedrive.live.com/?id=0d4689c1-bf84-4be7-8623-98bd4a4aad93&cid=204ee998e5610979"
+  5: "https://onedrive.live.com/?id=0d4689c1-bf84-4be7-8623-98bd4a4aad93&cid=204ee998e5610979",
+  6: "https://onedrive.live.com/?id=08a2c3dd-d1e5-4a7e-b37e-f7078a662fc7&cid=204ee998e5610979",
+  7: "https://onedrive.live.com/?id=c031d196-56f1-4c96-b9a0-3c4c59c1823f&cid=204ee998e5610979"
 };
 
 window.RESUMENES["motivacion-3"] = {
@@ -982,5 +984,602 @@ window.RESUMENES["motivacion-5"] = {
     "**Winterbottom**: independencia temprana. **Murray**: TAT y primera mención de logro y poder.",
     "Poder: **activación simpática** crónica; correlación **débil y negativa** con afiliación.",
     "Algunas preguntas del banco de este tema son de otros capítulos (Herzberg, Locke, Elliot): están en el test por cómo las etiqueta la web."
+  ]
+};
+
+// Temas 6-10: hechos con el manual de 2019, los conocimientos mínimos y los exámenes. PENDIENTES de contrastar con el manual nuevo (2026).
+window.RESUMENES["motivacion-6"] = {
+  clave: [
+    "La motivación es **energizadora** para satisfacer las **necesidades fisiológicas básicas** y su fin último es **asegurar la supervivencia**. Es la responsable de **lo que se aprende y lo que se ejecuta**.",
+    "**Lamarck**: herencia de los **caracteres adquiridos** (factores **ecológicos y genéticos**; **principio de la perfección** como mecanismo motivador; **uso y desuso**). **Darwin**: **selección natural** del más apto; **continuidad** de las formas de vida; la conducta **instintiva** es la más elemental.",
+    "**Etología** (**Lorenz**): el **patrón de acción modal** (estímulo índice, mecanismo desencadenador innato, modelo de energía, acciones en vacío) y el **troquelado** o impronta (periodo crítico).",
+    "Del instinto al motivo: **McDougall** (instintos), **Freud** (la **pulsión**: fuente, esfuerzo, meta y objeto; vida y muerte; sistema hidráulico) y el **conductismo** (impulsos ligados a necesidades biológicas).",
+    "Aprendizaje: **Pavlov** (condicionamiento clásico, modelo **E-E**, contigüidad), **Thorndike** (caja problema, **ley del efecto**), **Skinner** (condicionamiento **operante**, reforzadores primarios y secundarios) y **Hull** (**E = H x D**, luego **E = H x D x I**; teoría de la **reducción del impulso**).",
+    "Hoy la motivación se ve como **función informativa**: el **incentivo** «tira» del organismo. La **devaluación del reforzador** demuestra que el sujeto guarda **representaciones cognitivas** de las consecuencias."
+  ],
+  secciones: [
+    {
+      h: "La motivación asegura la supervivencia y decide lo que se aprende",
+      m: "0.0",
+      ref: [{ t: "Manual, cap. 6, págs. 134-136: introducción", u: MOT_MANUAL }, { t: "Diapositivas de tu tutora, Tema 6 (RESUMENES)", u: MOT_RES[6] }],
+      p: [
+        {"ojo": "⏳ **Pendiente de contrastar con el manual nuevo (2026).** Este tema está hecho con el manual de 2019, los conocimientos mínimos y los exámenes oficiales. Cuando me mandes las fotos del «Resumen» del tema 6, dejo solo lo que diga el de 2026 donde choquen."},
+        "El estudio de la motivación ha ido ligado a su consideración como **energizadora** para la satisfacción de las **necesidades fisiológicas básicas**: es un proceso fundamental que **asegura la supervivencia** (su fin último).",
+        "Los animales actúan conforme les dictan sus **respuestas instintivas**; conforme se asciende en la escala evolutiva, el **aprendizaje** gana peso. La motivación es la **responsable de lo que se aprende y de lo que se ejecuta**: es determinante para la **adquisición de comportamientos**.",
+        "Los estudios de motivación animal (con la **mosca del vinagre** y con **ratas**) buscan los **mecanismos subyacentes de los motivos** para actuar de una forma o saciar una necesidad, y han dado luz sobre el **aprendizaje y la regulación motivacional** de la conducta."
+      ],
+      k: ["Energizadora", "Supervivencia", "Lo que se aprende y se ejecuta"]
+    },
+    {
+      h: "Del fijismo al evolucionismo: Lamarck y Darwin",
+      m: "0.1",
+      ref: [{ t: "Manual, cap. 6, págs. 136-140: impacto del evolucionismo", u: MOT_MANUAL }],
+      p: [
+        "Durante siglos imperó el **fijismo**: las especies fueron siempre las mismas y el hombre, con **«alma»**, tenía una naturaleza distinta. En el **siglo XVIII** surge la idea del **origen natural y no divino** de los seres vivos; la ciencia se podía extender desde la **física y las matemáticas** hasta la **biología** y las ciencias del hombre.",
+        {"vs": [{"c": "Lamarck (1744-1829)", "t": "Herencia de los caracteres adquiridos", "l": ["Factores determinantes de la evolución: **ecológicos y genéticos**.", "**Principio de la perfección**: impulso **innato** de las especies a perfeccionarse; es el **mecanismo motivador** y el **motor de la acción** (lo que menos claro queda).", "**Uso y desuso**: «la **necesidad crea el órgano**»; lo usado se desarrolla y contribuye a la adaptación, lo no usado se **atrofia**.", "Las características adquiridas se **transmiten genéticamente**.", "Los cambios del entorno **modifican las necesidades** del sujeto."]}, {"c": "Darwin (1809-1882)", "t": "Selección natural del más apto", "l": ["Hay una **continuidad** en las formas de vida, de la más baja a la más alta.", "Para sobrevivir **hay que adaptarse al medio**.", "Postulados: **lucha por la supervivencia** (demasiada población para el alimento), **variaciones al azar** y aparición de individuos **más dotados y mejor adaptados**.", "El comportamiento **más elemental** en la lucha por la supervivencia es el **instintivo**.", "Paso clave: **no hay diferencias** (salvo de grado, por evolución) entre las facultades mentales humanas y las de los **animales superiores**."]}]},
+        "Lamarck fue rechazado porque **no se puede transmitir un cambio estructural** a la siguiente generación.",
+        "Presiones del entorno que debe afrontar un grupo: condiciones **climáticas y geográficas**, la **flora y fauna** para alimentarse, **otras especies** con las que competir y la **agresividad** de esa flora y fauna. En la adaptación son importantes el **instinto, la inteligencia, el aprendizaje y la motivación**. La conducta motivada **obedece a las necesidades** del organismo.",
+        "**Hoy**: la selección natural puede actuar a **corto plazo** y con cambios bruscos. Se ponderan explicaciones del surgimiento de especies **sin aislamiento** y de las formas de **reconocer a la pareja** adecuada. Algunas pautas de conducta son **comunes a todos los humanos** por su utilidad para la supervivencia: ciertas conductas motivadas podrían estar **determinadas genéticamente**."
+      ],
+      k: ["Lamarck", "Principio de la perfección", "Uso y desuso", "Darwin", "Selección natural", "Corto plazo"],
+      ojo: "En los conocimientos mínimos aparece por error «es inexistente la idea de que para sobrevivir haya que adaptarse»: lo correcto (y lo que puntúa en el examen) es que **es necesaria la adaptación al medio**."
+    },
+    {
+      h: "La etología: patrón de acción modal y troquelado",
+      m: "0.2",
+      ref: [{ t: "Manual, cap. 6, págs. 140-145: enfoque etológico", u: MOT_MANUAL }],
+      p: [
+        "La **etología** es la parte de la **biología** que estudia el **comportamiento animal**, sobre todo con **estudios de campo** (en el medio natural; ethos = costumbre). Intenta diferenciar las conductas **innatas** de las **adquiridas**.",
+        "**Filogenia** (cambios de la **especie**: le dan una especie más adaptada y evolucionada) frente a **ontogenia** (cambios del **organismo individual** a lo largo de su vida: mejor adaptación a su entorno inmediato).",
+        "**Konrad Lorenz (1903-1989)** sustituye «innato» por **«origen del patrón»** (la **adaptación filogenética**) y lo estudia **aislando** al animal de sus congéneres. Desde la biología, el **instinto** es una **pauta heredada de comportamientos complejos, común a una especie y con finalidad adaptativa**.",
+        "El **patrón de acción modal** es un **instinto** que incide en los aspectos **modificables** de la conducta. Rasgos: está presente en **todos los miembros de la especie** y, una vez desencadenado, se realiza **completo hasta consumarse**.",
+        {"pasos": ["**Estímulo índice**: desencadena la respuesta; muy **específico**", "**Mecanismo desencadenador innato (MDI)**: provoca la conducta en la **secuencia correcta**", "**Respuesta consumatoria**: la parte **observable** del patrón"]},
+        "**Modelo de energía**: hay una **tensión interna específica** para cada patrón. Si se acumula, aparecen **acciones en vacío**: el comportamiento se ejecuta **sin el estímulo índice**.",
+        {"tabla": {"cab": ["Patrón de acción modal", "Reflejo"], "filas": [["El animal está **motivado** al realizarlo", "Respuesta **automática**"], ["**No se puede condicionar**", "**Sí** se puede condicionar"], ["Puede darse **espontáneamente** (acciones en vacío)", "Necesita el estímulo"]], "cap": "Diferencias que caen en el examen"}},
+        "La respuesta consumatoria **puede variar con la experiencia**. Aportación de la etología: las **adaptaciones filogenéticas** determinan el comportamiento de los animales y, en cierta medida, **también el del hombre**.",
+        "**Troquelado o impronta**: seguir a la **primera figura** que se percibe al nacer. Se establece en el **periodo crítico** (el nacimiento) y garantiza el **aprendizaje de conductas propias de la especie**. Si la figura desaparece surgen **conductas de miedo y de búsqueda** (explicación de miedo-reducción del miedo). Se ha explicado desde lo **aprendido** o desde lo **innato**. Hay además impronta de **preferencia sexual** y de **preferencia alimentaria**."
+      ],
+      k: ["Lorenz", "Origen del patrón", "Patrón de acción modal", "Estímulo índice", "MDI", "Acciones en vacío", "Troquelado", "Periodo crítico"]
+    },
+    {
+      h: "Del instinto al motivo: McDougall, Freud y el conductismo",
+      m: "0.3",
+      ref: [{ t: "Manual, cap. 6, págs. 145-150: la conducta motivada humana", u: MOT_MANUAL }],
+      p: [
+        "El objetivo de la conducta instintiva es **satisfacer de forma rápida** las necesidades fundamentales para la supervivencia.",
+        "**McDougall**: los instintos son **fuentes irracionales y apremiantes** de la conducta, **esfuerzos intencionales o pulsiones**. Además de regular la conducta, eran la **base subjetiva de llegar a una meta**. Problema: se llegaron a contar **cerca de 6.000 instintos** y la explicación era **circular** (la causa explicaba el efecto y el efecto justificaba la causa).",
+        "**Freud**: el motor de la motivación es la **pulsión**, que incita cualquier comportamiento para **satisfacer las necesidades corporales**.",
+        {"pasos": ["**Fuente**: la necesidad corporal", "**Esfuerzo**: la fuerza o energía", "**Meta**: **acabar con la tensión inicial**", "**Objeto**: aquello con lo que se satisface"]},
+        "Dos tipos: **pulsión de vida** (supervivencia y reproducción) y **pulsión de muerte** (destructivas). Funcionan como un **sistema hidráulico** que reparte la energía de una parte de la psique a otra (parecido al **modelo de energía de Lorenz**). El conflicto surge entre los **impulsos del ello** y la **estructura del yo**. Aporte del psicoanálisis: pone en primer plano las **motivaciones inconscientes** como **determinantes psíquicos fundamentales**.",
+        "**Conductismo**: surge como **reacción** a la psicología imperante y pretende un **análisis científico** de la conducta, buscando **variables objetivas y manipulables** para su control. En esta tradición, los **impulsos** estaban ligados a las **necesidades biológicas**."
+      ],
+      k: ["McDougall", "6.000 instintos", "Pulsión", "Fuente, esfuerzo, meta, objeto", "Sistema hidráulico", "Motivaciones inconscientes"]
+    },
+    {
+      h: "Condicionamiento clásico: Pavlov y el modelo E-E",
+      m: "0.4",
+      ref: [{ t: "Manual, cap. 6, págs. 150-157: factores motivacionales del condicionamiento clásico", u: MOT_MANUAL }],
+      p: [
+        "**Pavlov**, influido por el evolucionismo, estudió las **leyes de adquisición y desaparición de los reflejos**. El **reflejo condicionado** conecta un **estímulo nuevo** (campana) con un **reflejo ya existente** (salivar ante la comida). Los estímulos que no controlamos pueden guiar nuestra conducta por los **estados emocionales** que nos suscitan.",
+        "Condicionamiento **apetitivo** (el estímulo es **agradable**) y **de defensa** (estímulos **desagradables**).",
+        {"tabla": {"cab": ["Elemento", "Qué es"], "filas": [["EI", "El **polvo de carne**: provoca efectos predecibles, una respuesta **no aprendida** y medible"], ["RI", "Respuesta **incondicionada** (no aprendida): salivar"], ["EN → EC", "Estímulo **neutro** que antecede y acompaña al EI (campana) y acaba provocando la RC"], ["RC", "Respuesta **condicionada** (aprendida): **no es exactamente igual** a la RI y es **menos intensa**"]]}},
+        "Es un modelo **E-E** (asociación entre estímulos). La relación más importante es la **contigüidad** EC-EI. Los hechos son **independientes** de la conducta del sujeto y se condicionan **respuestas reflejas**.",
+        "**Inhibitorio**: el sujeto aprende a **retener o inhibir una RC**, porque un estímulo **señala la ausencia del EI**. **De segundo orden**: se usa como EI un **EC de un condicionamiento anterior** para establecer uno nuevo.",
+        "Factores de **Reeve** para la fuerza del EC: el **número** de asociaciones EC-EI; la **consistencia** (probabilidad de que aparezcan juntos frente a las veces que aparece solo el EC); que el EC **destaque** de otros estímulos; su **intensidad**; y un **intervalo óptimo** entre ambos.",
+        "**Propiedades motivacionales del EC**: se aprende a **anticipar** estímulos y el **valor motivacional** de los estímulos (acercamiento o alejamiento). Tres situaciones:",
+        {"vs": [{"c": "Respuesta emocional condicionada", "t": "El miedo suprime", "l": ["Rata que aprieta una palanca por comida; aparte, un tono se asocia a descarga.", "El tono acaba **suprimiendo** la respuesta de palanca: el **miedo condicionado** altera el resto de conductas.", "Los **cambios emocionales provocan cambios motivacionales** («me he quedado helado»)."]}, {"c": "Seguimiento de señales", "t": "Acercarse a la señal", "l": ["Acercarse y **contactar con los estímulos que señalan** la comida, en vez de con la comida.", "Es **adaptativo**: ayuda a encontrar alimento o pareja; las claves sexuales pueden inducir la propia motivación sexual."]}, {"c": "Aversión al sabor", "t": "Agua dulce + malestar", "l": ["EC = solución **dulce**; EI = droga que da **malestar**.", "Se aprende **desde el primer emparejamiento**.", "Funciona aunque el **intervalo EC-EI sea muy largo**.", "Ej.: aversiones en el tratamiento del **cáncer**."]}]}
+      ],
+      k: ["Pavlov", "Modelo E-E", "Contigüidad", "Polvo de carne", "Inhibitorio", "Segundo orden", "Reeve", "Respuesta emocional condicionada", "Seguimiento de señales", "Aversión al sabor"],
+      ojo: "En los conocimientos mínimos la aversión al sabor sale con EI y EC cambiados: el **EC es el agua con azúcar** y el **EI la droga** que produce malestar."
+    },
+    {
+      h: "Modelo E-R: Thorndike y Skinner",
+      m: "0.5",
+      ref: [{ t: "Manual, cap. 6, págs. 157-162: la motivación en el modelo E-R", u: MOT_MANUAL }],
+      p: [
+        "**Thorndike (1874-1949)**: la **caja problema**, con un **gato hambriento** dentro y la comida fuera. Con la repetición, el animal hacía menos conductas inútiles. Usó **impulso** (lo que lleva al animal a actuar) en vez de motivo: los gatos **con más necesidad** eran los más activos. Cuantas más veces se repite y **más intensa la satisfacción**, más se fortalece la relación: **condicionamiento instrumental** (asociación **E-R**, con la recompensa como refuerzo).",
+        "**Ley del efecto**: «las consecuencias que tenga una conducta determinarán su repetición: si son **agradables** la conducta aumentará; si son **desagradables**, disminuirá».",
+        {"pasos": ["El impulso **energiza** la conducta", "**Orienta** hacia el objetivo", "**Selecciona** las respuestas que conducen al éxito"]},
+        "**Skinner (1904-1990)**, conductista radical: asociación entre la **respuesta y el reforzador** (no entre la situación y la respuesta). Se pasa de la **ley del efecto** (con elementos mentalistas: placer) a la **ley del refuerzo** (solo lo observable). **Caja de Skinner**: la rata puede emitir la respuesta **muchas veces**. **Condicionamiento operante**: el sujeto **opera sobre el ambiente** y emite la respuesta **voluntariamente** para obtener premios o evitar castigos. Lo que importa es la **contingencia** (probabilidad de ocurrencia), no la contigüidad.",
+        {"tabla": {"cab": ["Clásico", "Operante"], "filas": [["Asocia dos **estímulos** (E-E)", "Asocia **respuesta y reforzador** (E-R)"], ["Asociación **involuntaria**", "Respuesta **voluntaria**, el sujeto está motivado"], ["Respuesta independiente de la conducta", "Depende de la **contingencia**"]]}},
+        "**Componentes**: la **respuesta operante** (la que se desea adquirir y el sujeto está motivado a realizar; a veces hay que descomponerla, como al aprender a nadar); el **estímulo reforzador** (cualquier estímulo que **aumente la probabilidad** de la respuesta; es el **elemento motivador** del condicionamiento); y la **situación** (clave contextual).",
+        "**Primarios**: características **innatas**, reducen un impulso o necesidad. **Secundarios**: adquieren su valor **por condicionamiento clásico** al asociarse a uno primario (elogios del profesor). Su fuerza depende de la **magnitud** del primario, el **número de emparejamientos** y el **tiempo** entre ambos (a más distancia, más débil).",
+        "Antes de usar un reforzador hay que **comprobar que actúa como tal**: depende de la **historia del sujeto** y de sus **necesidades biológicas y motivacionales** (el caramelo tras la piñata no motiva). **Edad, sexo e historia previa** determinan su eficacia. Mal uso: coger en brazos al niño en plena **rabieta** la refuerza."
+      ],
+      k: ["Thorndike", "Caja problema", "Ley del efecto", "Skinner", "Respuesta operante", "Estímulo reforzador", "Primarios y secundarios", "Contingencia"]
+    },
+    {
+      h: "La motivación como función activadora: Hull",
+      m: "0.6",
+      ref: [{ t: "Manual, cap. 6, págs. 162-165: la motivación como función activadora", u: MOT_MANUAL }],
+      p: [
+        "**Woodworth (1918)**: el impulso está ligado a las **necesidades biológicas** que empujan a aprender lo necesario para sobrevivir. La motivación empieza como **reacción ante una necesidad biológica** y su meta es **reducir esa presión** (homeostasis).",
+        "**Clark L. Hull (1884-1952)** hizo el **intento más elaborado** de explicación empíricamente demostrable de la motivación humana: la **teoría de la reducción del impulso**. La reacción que reduce una necesidad biológica **se aprende** y se repetirá ante la misma necesidad. El aprendizaje no es por contigüidad sino por el **refuerzo** que supone reducir el impulso.",
+        {"tabla": {"cab": ["Elemento", "Qué es en Hull"], "filas": [["**D** (drive, impulso)", "Función de la necesidad fisiológica; **energiza y activa** pero es **inespecífico** (no dirige). Se define operacionalmente por las **horas de privación**"], ["**H** (hábito)", "Consecuencia del **aprendizaje**, que depende del **refuerzo**; función **directiva**. Se mide por el **número de ensayos**"], ["**I** (incentivo)", "Añadido con **Spence**: el aspecto **motivador del reforzador**, las **propiedades motivadoras de la meta**; **externo**"], ["**E**", "**Potencial de excitación**: fuerza de la conducta ante un estímulo"]], "cap": "E = H x D y después E = H x D x I"}},
+        "El impulso es **interno** (necesidades que se regulan **homeostáticamente**) y el incentivo, **externo**. El drive es **activación general**; el hábito, **función directiva**. En el incentivo halló tres componentes independientes: el **valor de la meta**, la **demora del reforzador** y la **intensidad del estímulo**. Al ser **multiplicativos**, si uno vale cero no hay respuesta.",
+        "La conducta tiene **mecanismos aprendidos** y **componentes motivacionales**: la gran aportación de Hull es que **la motivación tiene tanta importancia como el aprendizaje**.",
+        "Problema: cómo se reduce la necesidad si el premio llega al final. Solución: se aprende una **cadena de respuestas fraccionarias anticipatorias de meta (rm)**, condicionadas clásicamente por contigüidad. Ejemplo: con sed (boca seca, sudor: **estímulos de impulso interno**) vemos una fuente, giramos el grifo (respuesta fraccionaria) y bebemos (respuesta meta).",
+        "Críticas: explicó conductas complejas con **animales sometidos a privaciones forzosas** (Barberá, 2002); quizá solo vale para las situaciones para las que se creó (Mateos, 2004); puede haber **refuerzo sin reducción de la necesidad** (seguimos comiendo pasteles saciados). La **principal**: la **función activadora e inespecífica** que daba a los impulsos (hambre y sed activaban estados intercambiables). Hoy se cree que los impulsos crean **disposiciones específicas**."
+      ],
+      k: ["Hull", "Reducción del impulso", "E = H x D x I", "Horas de privación", "Respuestas fraccionarias anticipatorias", "Woodworth"]
+    },
+    {
+      h: "Función informativa y devaluación del reforzador",
+      m: "0.7",
+      ref: [{ t: "Manual, cap. 6, págs. 164-165: función informativa y devaluación del reforzador", u: MOT_MANUAL }],
+      p: [
+        "Tras las críticas, la interpretación se hace **más cognitiva** y el **incentivo** pasa al centro: las características de la meta **«tiran»** del organismo y lo atraen. **Bindra (1968)**: además del incentivo influye la **información sensorial** del estímulo que calma la necesidad. **Konorski (1967)**: las señales del ambiente adquieren por condicionamiento **propiedades motivadoras de incentivo**.",
+        "Trabajos recientes (**Vega, Vila y Rosas, 2004**): cambios posteriores en el reforzador o el EI afectan a la respuesta motivada **aunque ya esté adquirida**. Hoy la investigación (con **animales**) se centra en las **representaciones cognitivas** que se forman en las asociaciones.",
+        "**Devaluación del reforzador** (López y Cantora, 2005): «la **disminución del valor motivacional del EI** una vez conseguido el condicionamiento clásico y la **reducción del valor de incentivo del reforzador** en el operante». Se hace **asociando el reforzador o el EI con un estímulo de naturaleza contraria** (por ejemplo, una sustancia dañina).",
+        {"vs": [{"c": "En el clásico", "t": "El EC ya no da la RC", "l": ["El EI (agua o carne) se empareja después con algo dañino.", "El EC deja de provocar la RC: el sujeto tiene **representaciones informativas de la asociación EC-EI**."]}, {"c": "En el operante", "t": "Baja la motivación", "l": ["El reforzador se asocia a una sustancia dañina.", "Como la ejecución depende del **conocimiento de las consecuencias**, la motivación para responder **disminuye**.", "El estado motivacional influye **a través del conocimiento de las propiedades de incentivo**, no directamente."]}]},
+        "La devaluación **debilita selectivamente** la respuesta entrenada con ese reforzador. Con **muchos ensayos** la conducta se **automatiza** y le afectan **menos** los cambios de motivación; con pocos ensayos, más."
+      ],
+      k: ["Incentivo", "Bindra", "Konorski", "Devaluación del reforzador", "Representaciones cognitivas", "Muchos ensayos"]
+    }
+  ],
+  examen: [
+    "Lo más preguntado: **Lamarck** (factores ecológicos y genéticos, principio de la perfección como mecanismo motivador), **Darwin** (continuidad y adaptación; lo instintivo es lo más elemental) y que la selección natural actúa **a corto plazo**.",
+    "**Patrón de acción modal** frente a **reflejo** (motivado, no condicionable, acciones en vacío), **estímulo índice**, **MDI**, **modelo de energía** y **troquelado** (periodo crítico).",
+    "**Freud**: los cuatro elementos de la pulsión (la **meta es acabar con la tensión**), vida y muerte, sistema hidráulico y las **motivaciones inconscientes**. **McDougall**: ~6.000 instintos.",
+    "**Pavlov**: EI = polvo de carne; la RC es **menos intensa** que la RI; **inhibitorio** = señal de ausencia del EI; factores de **Reeve**; **respuesta emocional condicionada**; **aversión al sabor**.",
+    "**Hull**: E = H x D (x I), D por **horas de privación**, respuestas fraccionarias, crítica principal a la **función activadora inespecífica**. **Devaluación del reforzador** y efecto del **entrenamiento largo**.",
+    "⏳ Tema pendiente de contrastar con el manual nuevo (2026)."
+  ]
+};
+
+window.RESUMENES["motivacion-7"] = {
+  clave: [
+    "El **incentivo** es el aspecto **motivador del reforzador**: atrae o «tira» del sujeto hacia la meta. Es **aprendido**, **precede** a la ejecución y **no causa la conducta**, pero afecta a la **probabilidad de que se repita**. La motivación basada en anticipar las propiedades del reforzador es la **motivación de incentivo**.",
+    "Ante un reforzador influyen la **contingencia** (programas de **razón** e **intervalo**), la **cantidad** (efectos de **contraste**: elación y depresión; aprendizaje latente), la **demora** (descuento de la demora, **Mazur**, margen de vulnerabilidad) y el **nivel de motivación**.",
+    "Estímulos aversivos: **escape/evitación** (teoría de los **dos factores**, estímulos **discriminativos**) y **castigo** (intensidad, duración, contingencia, demora, respuesta alternativa; efectos de **Reeve**). **Indefensión aprendida**: expectativas de **incontrolabilidad**.",
+    "**Extinción** y **resistencia a la extinción** (refuerzo parcial, ambientes, magnitud, demora). La actividad como reforzador: **Premack** (probabilidad condicionada) y **privación de la respuesta**.",
+    "**Aprendizaje observacional** (**Bandura**): procesos **atencionales, de retención, de reproducción motora y motivacionales**; el reforzador ejerce una influencia **antecedente**; funciones **informativa, motivacional (autoincentivo) y de acrecentamiento del estímulo**."
+  ],
+  secciones: [
+    {
+      h: "El incentivo: lo que atrae hacia la meta",
+      m: "0.0",
+      ref: [{ t: "Manual, cap. 7, págs. 166-168: introducción y la motivación en la conducta aprendida", u: MOT_MANUAL }, { t: "Diapositivas de tu tutora, Tema 7 (RESUMENES)", u: MOT_RES[7] }],
+      p: [
+        {"ojo": "⏳ **Pendiente de contrastar con el manual nuevo (2026).** Hecho con el manual de 2019, los conocimientos mínimos y los exámenes. Mándame las fotos del «Resumen» del tema 7 y dejo solo lo de 2026 donde choquen."},
+        "El **incentivo** es el aspecto **motivador del reforzador**: atrae al sujeto o tira de él hacia la meta. Para **Dickinson et al.**, la dirección hacia una meta es fruto de la **interacción entre estados emocionales y expectativas cognitivas** (entre las consecuencias de la conducta y su valor en ese momento para esa persona).",
+        "En el enfoque **cognitivo**, lo motivador **no está tanto en el objeto** como en las **expectativas que el propio sujeto se crea** sobre él; la motivación tiene un papel **fundamental**.",
+        "La motivación responde a **por qué actuamos, dejamos de actuar o seguimos actuando obstinadamente**. Que un objeto atraiga depende del sujeto: su **historia con el reforzador** y sus **expectativas**.",
+        {"vs": [{"c": "Condicionamiento clásico", "t": "Propiedades hedónicas", "l": ["Por asociación temporal, los objetos adquieren propiedades **hedónicas**: **agradables o aversivas**."]}, {"c": "Condicionamiento operante", "t": "Respuestas voluntarias", "l": ["El sujeto emite respuestas **voluntarias** para **acceder o huir** de esos estímulos según su carácter hedónico."]}]},
+        "La **motivación de incentivo** se basa en la **anticipación** de esas propiedades del reforzador. La experiencia hedónica de las propiedades sensoriales refuerza la **conducta motivada extrínsecamente**. La motivación **regulada por el ambiente** es fruto del **aprendizaje**: aprendemos las consecuencias y, según nuestras expectativas, los agentes externos nos motivan o no."
+      ],
+      k: ["Incentivo", "Motivación de incentivo", "Dickinson", "Propiedades hedónicas", "Expectativas"]
+    },
+    {
+      h: "Recompensa, castigo e incentivo no son lo mismo",
+      m: "0.1",
+      ref: [{ t: "Manual, cap. 7, págs. 168-170: niveles de motivación ante un reforzador", u: MOT_MANUAL }],
+      p: [
+        {"tabla": {"cab": ["Concepto", "Qué es"], "filas": [["**Recompensa**", "Objeto ambiental **agradable** que se da **al final** de una secuencia conductual para **incrementar** esa conducta"], ["**Castigo**", "Objeto ambiental **desagradable** al final de la secuencia para **reducir** la probabilidad de que se repita (se **opone al refuerzo**)"], ["**Incentivo**", "Valor **aprendido** que **precede** a la ejecución; **no causa** la conducta pero afecta a la **probabilidad** de que se repita"]], "cap": "Reforzador e incentivo difieren en su **momento de aparición** y en **cómo motivan** la conducta"}},
+        "Ejemplo: ratas que corren por un **corredor recto** a por una bolita de comida. Con los ensayos exploran menos y van más rápido; una correrá más que otra por el **valor del incentivo**."
+      ],
+      k: ["Recompensa", "Castigo", "Incentivo precede", "No causa la conducta"]
+    },
+    {
+      h: "Contingencia: programas de razón y de intervalo",
+      m: "0.2",
+      ref: [{ t: "Manual, cap. 7, págs. 170-171: contingencia premio-conducta motivada", u: MOT_MANUAL }],
+      p: [
+        "Cuando la conducta **no siempre** recibe el premio esperado hablamos de **refuerzo parcial**.",
+        {"vs": [{"c": "Razón", "t": "Según el número de respuestas", "l": ["Se manipula el **número de respuestas** necesarias para el premio.", "Se emiten **más respuestas**: recibir el reforzador **depende del sujeto**.", "Se usa para controlar la conducta de **pica**. Las **tragaperras** son de **razón variable**."]}, {"c": "Intervalo", "t": "Según el tiempo", "l": ["El premio llega tras un **periodo de tiempo**.", "Hay **pausas** tras cada premio: el sujeto aprende que, haga lo que haga, hasta que no pase el tiempo no lo obtendrá."]}]},
+        "Cada uno puede ser **fijo o variable**. Para fijar la cantidad óptima de premio hay que conocer la **historia previa del sujeto**."
+      ],
+      k: ["Refuerzo parcial", "Razón", "Intervalo", "Razón variable", "Pica"]
+    },
+    {
+      h: "La cantidad de premio: efectos de contraste",
+      m: "0.3",
+      ref: [{ t: "Manual, cap. 7, págs. 171-173: magnitud del premio y efectos de contraste", u: MOT_MANUAL }],
+      p: [
+        "**Efecto de contraste**: los cambios en la **magnitud o calidad** del premio durante la adquisición provocan **cambios exagerados** en la conducta motivada.",
+        {"vs": [{"c": "Contraste positivo", "t": "Efecto de elación", "l": ["Se entrena con una magnitud y luego se **aumenta**.", "El sujeto está más motivado: **más respuestas** y **menos tiempo** en emitirlas (aumento rápido y excesivo)."]}, {"c": "Contraste negativo", "t": "Efecto de depresión", "l": ["Se **disminuye** la magnitud.", "Menos motivación: responde **menos o peor**."]}]},
+        "Ambos efectos tienen que ver con las **reacciones emocionales** ante el **cambio de expectativas** sobre el incentivo. El **aprendizaje latente** es una situación de contraste: la ejecución es **escasa**, pero cuando la conducta pasa a reforzarse se emite **rápidamente**.",
+        "Luis y Juan: la profesora premia a Luis por los deberes y a Juan no; Luis va más rápido, pero si empieza a premiar a Juan, este se iguala. El premio **no influye tanto en el aprendizaje como en la ejecución**, que depende de la **motivación**.",
+        "**Conductas supersticiosas**: un emparejamiento **accidental** entre conducta y premio crea **expectativas falsas** que hacen repetir la respuesta. **No hay contingencia** (la respuesta no causa el premio), pero el sujeto los liga."
+      ],
+      k: ["Efecto de contraste", "Elación", "Depresión", "Aprendizaje latente", "Conducta supersticiosa", "Expectativas falsas"]
+    },
+    {
+      h: "La demora del premio reduce su valor",
+      m: "0.4",
+      ref: [{ t: "Manual, cap. 7, págs. 173-175: demora del premio", u: MOT_MANUAL }],
+      p: [
+        "La **demora** retarda la ejecución porque no se establece bien la asociación **conducta motivada-premio**: durante el retraso pueden premiarse **otras conductas** que interfieren. Los **estímulos marca** (de marcaje) actúan como **reforzadores secundarios** para que se emita la respuesta.",
+        "**Descuento de la demora**: la demora **reduce el valor de incentivo** del premio. Los reforzadores inmediatos valen más; lo que no está claro es cómo afecta el aplazamiento.",
+        "**Mazur**: el valor de incentivo de un reforzador demorado **aumenta en proporción creciente** por unidad de tiempo **conforme disminuye la demora**.",
+        "**Margen de vulnerabilidad**: el margen de tiempo en el que se **cambia de criterio** y se pasa a preferir el **reforzador más inmediato**; en él hay reacciones **más impulsivas y menos adaptativas**. Depende de la **magnitud y la demora** del reforzador y del **autocontrol e impulsividad** del sujeto.",
+        "**Nivel de motivación**: cuanto más intensa, **mejor ejecución** y más tarda en dejar de responder sin reforzador. Modulan esta relación el **dominio de la tarea** y la **percepción** de ese dominio."
+      ],
+      k: ["Estímulos marca", "Descuento de la demora", "Mazur", "Margen de vulnerabilidad", "Impulsivas"]
+    },
+    {
+      h: "Estímulos aversivos: escape, evitación y castigo",
+      m: "0.5",
+      ref: [{ t: "Manual, cap. 7, págs. 175-180: conducta motivada ante estímulos aversivos", u: MOT_MANUAL }],
+      p: [
+        "Con la **retirada de un estímulo agradable**, el valor del incentivo hace que no se ejecute la conducta para que no se retire: el objetivo es **suprimir una conducta**. Con estímulos **desagradables** caben dos situaciones: **escape/evitación** y **castigo**.",
+        "**Teoría de los dos factores**: el escape se adquiere por una fase de **condicionamiento clásico** y otra de **operante**. No se puede condicionar **cualquier** respuesta de escape: el organismo muestra **conductas defensivas propias de la especie**. La interpretación **cognitiva** dice que la evitación se debe a las **expectativas** de actuar. En la evitación se usan **estímulos discriminativos**.",
+        "Explicación completa de la evitación: el dualismo **clásico-operante** + las **reacciones defensivas** de la especie + las **expectativas**.",
+        {"tabla": {"cab": ["Variable del castigo", "Qué se sabe"], "filas": [["**Intensidad**", "Debe darse **desde el principio en su máxima intensidad**; si se empieza suave y se sube poco a poco, luego no funciona. El castigo **leve** tiene poco efecto y **transitorio**"], ["**Duración**", "Cuanto más prolongado (dentro de unos límites), **más supresión**"], ["**Contingencia**", "Siempre ante la conducta inadecuada; con castigo **intermitente** la conducta **persiste** más ensayos"], ["**Demora**", "Debe aplicarse **de inmediato**"], ["**Respuesta alternativa**", "**Aumenta enormemente** el efecto supresor"]]}},
+        "Vivir en un ambiente de castigo continuo hace que **uno también castigue** más y se vuelva **más agresivo**.",
+        "**Reeve**: cuatro efectos del castigo: **primario** (supresión de la conducta), **físico**, **social** y **secundarios**. Los seis secundarios:",
+        {"pasos": ["**Conductas emocionales** ligadas al castigo", "**Escape y huida**", "**Sustitución** por otra respuesta no deseada", "**Facilitación** de la respuesta (aumenta la castigada)", "**Supresión generalizada** de conductas semejantes", "**Modelamiento negativo**"]},
+        "**Indefensión aprendida**: no saber responder en otras situaciones; se crean **expectativas de incontrolabilidad**. Para Reeve se basa en la **contingencia respuesta-resultados**."
+      ],
+      k: ["Dos factores", "Estímulos discriminativos", "Castigo", "Reeve", "Efectos secundarios", "Indefensión aprendida", "Incontrolabilidad"]
+    },
+    {
+      h: "Extinción y resistencia a la extinción",
+      m: "0.6",
+      ref: [{ t: "Manual, cap. 7, págs. 180-182: los niveles de motivación en la extinción", u: MOT_MANUAL }],
+      p: [
+        "**Extinción**: desaparece el estímulo que mantenía la conducta. Es **tan adaptativa como la adquisición** (es más económico dejar de responder). Al principio el sujeto **aumenta** el número y la magnitud de respuestas y aparece **frustración** intensa, a veces **agresividad**.",
+        "**Resistencia a la extinción**: número de veces que se sigue respondiendo sin las consecuencias. Las variables se miden por su efecto en ella:",
+        {"tabla": {"cab": ["Variable", "Efecto"], "filas": [["**Contingencia**", "Con **refuerzo parcial** la extinción es **más lenta**; si se premió **siempre**, se extingue **más rápido**"], ["**Distintos ambientes**", "Si se aprendió en varios, la extinción es **más difícil** (más expectativas)"], ["**Magnitud**", "A igual magnitud, un **entrenamiento largo** da **más resistencia**"], ["**Demora**", "Haber usado **demoras diferentes** al aprender da más resistencia"]]}}
+      ],
+      k: ["Extinción", "Resistencia a la extinción", "Refuerzo parcial", "Frustración"]
+    },
+    {
+      h: "La actividad como reforzador: Premack y la privación de la respuesta",
+      m: "0.7",
+      ref: [{ t: "Manual, cap. 7, págs. 182-184: la actividad como motivadora de la conducta", u: MOT_MANUAL }],
+      p: [
+        "**Teoría de la probabilidad condicionada (Premack)**: puede actuar como reforzador **cualquier actividad cuya probabilidad de ocurrencia sea mayor** que la de la conducta exigida. La **más probable** refuerza a la **menos probable**, no al revés. Aporte: **siempre se puede encontrar un motivo** para aprender una conducta nueva.",
+        "**Hipótesis de la privación de la respuesta** (Timberlake y Allison, 1974): también refuerzan las conductas **menos frecuentes** si están **restringidas**. Una actividad poco probable puede reforzar a otra más frecuente. Es un caso particular de la **teoría de la distribución conductual**."
+      ],
+      k: ["Premack", "Probabilidad condicionada", "Privación de la respuesta", "Distribución conductual"]
+    },
+    {
+      h: "Aprendizaje observacional: Bandura",
+      m: "0.8",
+      ref: [{ t: "Manual, cap. 7, págs. 184-191: la motivación y el aprendizaje observacional", u: MOT_MANUAL }],
+      p: [
+        "Aprendizaje por **imitación** de conductas y modelos. No es solo humano: pájaros, ratas, gatos, delfines, perros y sobre todo **monos**. Relación **directa** entre nivel cognitivo e imitación: a mayor complejidad del sistema nervioso, más conductas imitativas, de más **calidad** y con más control. Vale por su **valor supervivencial** y su **economía**. Los modelos implantan conductas **ecológicamente válidas** y varían entre culturas.",
+        "Nombres: **observacional, social o modelado** (por la influencia del modelo), **vicario** (experiencia mediatizada por un modelo) y **sin ensayo** (no requiere realización motora).",
+        {"vs": [{"c": "Instintivistas", "t": "Primera explicación", "l": ["Imitar es una **tendencia innata**."]}, {"c": "Condicionamiento clásico", "t": "Contigüidad", "l": ["Basta la **contigüidad espacio-temporal** entre lo observado y la posibilidad de responder."]}, {"c": "Condicionamiento operante", "t": "Refuerzo", "l": ["Hace falta un sujeto **motivado al que se refuerce** y un observador; la conducta debe **ejecutarse** y la respuesta **existir ya en el repertorio**.", "**Imitación generalizada**: explica imitar sin refuerzo contingente (lo recibe el modelo).", "Fallo: no explica imitar cuando **nadie** recibe refuerzo."]}, {"c": "Aprendizaje social (Bandura)", "t": "Procesos simbólicos", "l": ["Mientras el modelo actúa surgen **procesos simbólicos**, sin respuesta ni reforzador.", "El refuerzo influye por **mediación cognitiva**: influencia **antecedente** más que consecuente."]}]},
+        "La teoría **social cognitiva** parte de las **interacciones recíprocas** (reciprocidad triádica), la distinción entre **aprendizaje y desempeño** y el aprendizaje **en acto y vicario**. Ver el reforzador del modelo **focaliza la atención**, crea **expectativas** y mejora la **retención** y la codificación.",
+        {"pasos": ["**Atencionales**: discriminar claves relevantes. Influyen el estímulo (tamaño, forma, color, intensidad, viveza, novedad), el **modelo** (competencia, prestigio, edad, sexo, estatus) y el **observador** (dificultad percibida, dependencia, autoestima, aptitudes, estatus)", "**Retención**: **mediación imaginativa** (imágenes) y **código de mediación verbal**; ayudan la **repetición** y el **repaso encubierto**", "**Reproducción motora**: usa las **representaciones simbólicas** para dirigir la ejecución real", "**Motivacionales**: transforman el **aprendizaje en ejecución**"]},
+        {"vs": [{"c": "Informativa", "t": "Hipótesis sobre qué funciona", "l": ["Se observan los resultados y se anticipa el futuro sin haberlo vivido."]}, {"c": "Motivacional", "t": "Autoincentivo", "l": ["Las consecuencias previstas se vuelven **motivaciones reales**; relacionada con las **expectativas** sobre las posibilidades de refuerzo."]}, {"c": "Acrecentamiento del estímulo", "t": "Discriminar", "l": ["Ver las consecuencias del modelo ayuda a discriminar lo apropiado en cada ambiente."]}]}
+      ],
+      k: ["Bandura", "Vicario", "Imitación generalizada", "Influencia antecedente", "Atención, retención, reproducción, motivación", "Autoincentivo", "Acrecentamiento del estímulo"]
+    },
+    {
+      h: "Práctica 1: niveles de motivación y cantidad de premio",
+      m: "0.9",
+      ref: [{ t: "Cuaderno de prácticas: Práctica 1 (cantidad de premio)", u: MOT_MANUAL }],
+      p: [
+        "En los exámenes caen **unas 4 preguntas de la práctica**. Base teórica: **Crespi (1942)**: la **velocidad media** de las ratas por el corredor era **mayor cuanto mayor la recompensa**; hay una **relación directa** entre magnitud del premio y ejecución. Con más recompensa los animales **no aprenden más**, sino que están **más motivados**: las diferencias de ejecución reflejan **cambios en el nivel motivacional**. Crespi llamó **efecto de contraste** al cambio brusco y planteó que el valor del premio **depende de las expectativas**.",
+        {"pasos": ["**Previa**: ratas al **75 % de su peso** con racionamiento diario y **sesiones de amansamiento** (para que se **habitúen al experimentador**)", "**Fase 1**: adquisición con distintas cantidades de premio", "**Fase 2**: se cambia la cantidad: cambian las **expectativas** hacia el premio", "**Fase 3**: se **eliminan las recompensas** a las tres ratas (sin alimento): la respuesta **desciende bruscamente**"]},
+        "Conclusiones que puntúan: los **niveles de motivación determinan las ejecuciones**; la respuesta **desaparece si se elimina el premio**; el efecto de contraste es **temporal**. El contraste estudiado con grupos a la vez es **simultáneo**."
+      ],
+      k: ["Crespi (1942)", "75 % del peso", "Amansamiento", "Fase 3: sin premio"],
+      ojo: "Las preguntas de «¿se produjo efecto de contraste?» o «¿cambió la conducta de dos o de tres ratas?» dependen de los datos de la práctica de cada curso: cuando hagas la tuya, mira tus resultados. En varios exámenes la respuesta fue que **no se produjo efecto de contraste** en la fase 3."
+    }
+  ],
+  examen: [
+    "Lo más repetido: el **incentivo precede** a la ejecución, **no causa** la conducta y difiere del reforzador en su **momento de aparición** y en **cómo motiva**.",
+    "**Pica** = programa de **razón**; **tragaperras** = **razón variable**. **Refuerzo parcial** = extinción más lenta.",
+    "**Demora**: reduce el valor de incentivo; **margen de vulnerabilidad** = reacciones **impulsivas** y menos adaptativas (Mazur).",
+    "**Evitación** = **estímulos discriminativos**; **dos factores** = clásico + operante. **Castigo**: siempre, de inmediato y fuerte; efectos secundarios de Reeve. **Indefensión** = **incontrolabilidad**.",
+    "**Premack**: siempre hay un motivo para aprender. **Bandura**: 4 procesos; **autoincentivo**; funciones informativa, motivacional y de acrecentamiento.",
+    "⏳ Tema pendiente de contrastar con el manual nuevo (2026)."
+  ]
+};
+
+window.RESUMENES["motivacion-8"] = {
+  clave: [
+    "La **motivación cognitiva** ya no es un impulso para cubrir una necesidad primaria: enfatiza las **estructuras mentales, las creencias y el procesamiento de la información**. Se centra en **planes, metas, expectativas y atribuciones**. El ser humano es un **agente activo**.",
+    "**Planes** (Miller, Galanter y Pribram; modelo **TOTE**): la discrepancia entre el estado **inicial** y el **ideal** crea una **incongruencia** con propiedades motivacionales. **Metas**: **reducción** de discrepancias (correctiva, reactiva) o **creación** de discrepancias (proactiva).",
+    "**Lewin** (campo de fuerzas, **espacio vital**, **valencia**, C = f(P, A)), **Tolman** (**mapas cognitivos**, cogniciones y propósitos), **expectativas** (de resultados y de eficacia), **indefensión aprendida**, **atribución** (Heider, **Weiner**: locus, estabilidad, controlabilidad) y **disonancia cognitiva**.",
+    "**Motivación intrínseca** (MI) frente a **extrínseca**: curiosidad, **White** (competencia), **De Charms** (origen o peón), **paradoja del incentivo**, **sobrejustificación** y **costo oculto de la recompensa**, **autoeficacia** (Bandura).",
+    "**Teoría de la autodeterminación** (**Deci y Ryan**): evaluación cognitiva (aspecto **informativo** frente a **controlador**), integración orgánica (regulación **externa, introyectada, identificada e integrada**), **reto óptimo** y **flujo**. **Entrevista motivacional** y modelo transteórico (**Prochaska y DiClemente**)."
+  ],
+  secciones: [
+    {
+      h: "Lo cognitivo entra entre el estímulo y la respuesta",
+      m: "0.0",
+      ref: [{ t: "Manual, cap. 8, págs. 192-194: introducción", u: MOT_MANUAL }],
+      p: [
+        {"ojo": "⏳ **Pendiente de contrastar con el manual nuevo (2026).** Hecho con el manual de 2019, los conocimientos mínimos y los exámenes. Mándame las fotos del «Resumen» del tema 8 y dejo solo lo de 2026 donde choquen."},
+        "Cuando se recurre a **variables intermedias** en el binomio E-R se tienen en cuenta los **procesos cognitivos**. El hombre se ve como poseedor de **metas y objetivos**, capaz de superar dificultades, aunque también dirigido por estímulos externos.",
+        "El **componente subjetivo** de la motivación es la **apetencia por alguna meta o reforzador**. Por las características subjetivas, distintas personas responden distinto ante la misma situación, e incluso la misma persona varía en circunstancias similares.",
+        "En la **motivación intrínseca** no hay estimulación exterior que cause la conducta: se hace **por puro placer**. Lo común a todas sus teorías es el interés por el **efecto de los premios externos** sobre la conducta intrínsecamente motivada."
+      ],
+      k: ["Variables intermedias", "Componente subjetivo", "Apetencia por una meta"]
+    },
+    {
+      h: "Planes y metas: la discrepancia mueve a actuar",
+      m: "0.1",
+      ref: [{ t: "Manual, cap. 8, págs. 194-198: motivación y pensamiento, planes y metas", u: MOT_MANUAL }],
+      p: [
+        "La **psicología cognitiva** estudia los procesos mentales del conocimiento en el individuo normal y maduro: cómo la experiencia sensorial afecta al procesamiento y cómo el **pensamiento regula** el comportamiento adaptativo. La motivación cognitiva se centra en **planes, metas, expectativas y atribuciones**.",
+        "**Miller, Galanter y Pribram (1960)**: un **plan** motiva para la acción. Es una **secuencia de procesos jerárquicos** que controla el orden de las acciones para lograr la meta. El modelo **TOTE** (test-operate-test-exit) operativiza el propósito y busca la **congruencia entre el estado actual y el ideal**.",
+        "La discrepancia entre **estado inicial** y **estado ideal** crea una **incongruencia** con **propiedades motivacionales** en sí misma: aporta la energía para resolverla, y el plan es el procedimiento para la transición. Antes se actuaba por necesidades fisiológicas; ahora se busca el **equilibrio cognitivo**. Los planes **no son estáticos**: se actualizan hasta lograr el objetivo (**motivación correctiva**: sujetos a revisiones y modificaciones).",
+        "La **meta** es la finalidad u objetivo que alguien traza. En el plan la discrepancia es entre estados; en la meta, entre la **meta y el rendimiento**.",
+        {"vs": [{"c": "Reducción de discrepancias", "t": "Motivación correctiva", "l": ["Basada en el **plan**.", "**Reactiva**, correctiva y reguladora de la deficiencia."]}, {"c": "Creación de discrepancias", "t": "Proactiva", "l": ["Vinculada a la **creación de metas**.", "**Proactiva**; busca el **crecimiento personal**."]}]},
+        "Quien se plantea metas **rinde más**. Según **Reeve**, la eficacia de una meta depende de: que la discrepancia provoque motivación correctiva o proactiva; que el sujeto esté **involucrado en establecerla** (mejor que impuesta); la **retroalimentación** de resultados; la **credibilidad** de quien la fija; la **dificultad** (dentro de unos límites, más dificultad, más motivación); y que sean **específicas, difíciles y desafiantes** (dirigen la atención, movilizan el esfuerzo, aumentan la persistencia y promueven estrategias).",
+        "Variables **no específicamente motivacionales**: el **entrenamiento**, las **propias habilidades** y los **recursos disponibles**."
+      ],
+      k: ["Miller, Galanter y Pribram", "TOTE", "Incongruencia", "Motivación correctiva", "Reducción y creación de discrepancias", "Reeve"]
+    },
+    {
+      h: "Lewin y Tolman: campo de fuerzas y mapas cognitivos",
+      m: "0.2",
+      ref: [{ t: "Manual, cap. 8, págs. 198-201: Lewin y Tolman", u: MOT_MANUAL }],
+      p: [
+        "**Lewin**: la conducta debe entenderse de forma **molar** (la situación en su totalidad). **Teoría del campo de fuerzas**. El **espacio vital** es la **totalidad de situaciones internas y externas** que determinan la conducta en ese momento (el mundo **tal como le afecta** al sujeto). Lo forman la persona y el ambiente: **C = f (P, A)**. Solo se puede predecir la conducta **considerando las circunstancias presentes**.",
+        "El ser humano es un **buscador de metas**: se acerca o se aleja de algo según sus necesidades y según lo que le atraigan los objetos; ese valor (utilidad o importancia de un objeto) es la **valencia**. Constructos: **tensión** (necesidad del organismo, impulso motivacional), **necesidad**, **valencia** y **fuerza**. La fuerza motivacional depende de la **distancia psicológica** entre sujeto y meta.",
+        "**Tolman**: la rata que corre por el pasillo llega a la meta **aunque se inunde**: no es una cadena E-R, sino un **mapa cognitivo** (representación mental que hace de **puente** entre la situación y la conducta). Hay **propositividad**: aprende claves que usa después en situaciones distintas. Entre E y R hay **cogniciones y propósitos**; las personas construyen **imágenes espaciales** que mejoran con la experiencia. Explicó la propositividad con la **demanda** y la **expectativa**. Para él, la psicología es una **ciencia objetiva de la conducta**."
+      ],
+      k: ["Lewin", "Espacio vital", "Valencia", "C = f (P, A)", "Distancia psicológica", "Tolman", "Mapas cognitivos", "Cogniciones y propósitos"]
+    },
+    {
+      h: "Expectativas e indefensión aprendida",
+      m: "0.3",
+      ref: [{ t: "Manual, cap. 8, págs. 201-203: expectativas e indefensión", u: MOT_MANUAL }],
+      p: [
+        "La **expectativa** es la **convicción de que un hecho acompañará a otro**: la representación de que emitiendo ciertas conductas se lograrán ciertos resultados; la estimación de la **probabilidad de lograr una meta**. Se crean para satisfacer una demanda.",
+        {"vs": [{"c": "De resultados", "t": "Conducta → resultado", "l": ["La que subyace a la **indefensión aprendida**."]}, {"c": "De eficacia", "t": "Puedo hacerlo", "l": ["Predicciones sobre la seguridad de poder realizar la conducta (Bandura).", "Influyen: **antecedentes personales**, **observar a otros**, **información verbal** y **estados fisiológicos**."]}]},
+        "**Indefensión aprendida** (Seligman, 1965, con perros y descargas inevitables): expectativa de que **no se puede hacer nada** ante una situación aversiva. Comportamiento **pasivo** aunque haya salida. Crea **expectativas de incontrolabilidad**: el sujeto deja de responder porque piensa que el medio **no está bajo su control**.",
+        "Componentes según **Reeve**: la **contingencia respuesta-resultados**, las **cogniciones** sobre la situación y el **propio comportamiento**."
+      ],
+      k: ["Expectativa", "De resultados", "De eficacia", "Indefensión aprendida", "Seligman", "Incontrolabilidad"]
+    },
+    {
+      h: "Atribución y consistencia cognitiva",
+      m: "0.4",
+      ref: [{ t: "Manual, cap. 8, págs. 203-207: atribución y disonancia", u: MOT_MANUAL }],
+      p: [
+        "**Atribución**: adjudicar un hecho o cualidad a alguien; el proceso con el que explicamos un hecho o conducta. Las teorías atribucionales se centran en las características **personales y ambientales**.",
+        "La primera: la **«teoría ingenua de la conducta»** de **Heider (1958)**: un hecho queda explicado cuando **se conoce su causa**; el resultado se debe a factores de la **persona** y del **ambiente**.",
+        "**Weiner**: los éxitos pasados reafirman la creencia en la propia capacidad y los fracasos la minan. Tres dimensiones de la causa: **locus**, **estabilidad** y **controlabilidad** (al principio solo **locus y estabilidad**). Una causa **temporal** y que puede variar es **inestable**. Los alumnos con **metas de aprendizaje** atribuyen sus éxitos a **causas internas**.",
+        "📚 De ediciones anteriores (sale en exámenes antiguos, no está en el manual de 2019): **Jones y Davis** (inferencia correspondiente: generalizar la conducta futura de alguien por sus atribuciones; **singularidad** = conductas poco habituales; **personalismo** = valorar a otros según nos afecta), **Kelley** (**covariación**: causa es lo que covaría con el efecto) y el **sesgo de autocomplacencia** (nos atribuimos los éxitos, no los fracasos).",
+        "**Consistencia cognitiva**: las cogniciones buscan integrar lo nuevo de forma **congruente** con lo existente. **Disonancia cognitiva** (Festinger): no hay correspondencia entre lo **conductual y lo cognitivo** (o dos cogniciones incompatibles a la vez); el impulso se dirige a **corregir la inconsistencia**. **Pinillos**: «una incómoda alteración de la armonía mental».",
+        {"pasos": ["**Elegir** entre dos opciones", "Dar una **justificación insuficiente** de la conducta", "Justificar en **exceso un esfuerzo** que no corresponde a la tarea", "Hacer algo que sabemos que tiene **consecuencias negativas**"]}
+      ],
+      k: ["Heider (1958)", "Teoría ingenua", "Weiner", "Locus, estabilidad, controlabilidad", "Disonancia cognitiva", "Festinger", "Pinillos"]
+    },
+    {
+      h: "Motivación intrínseca y extrínseca",
+      m: "0.5",
+      ref: [{ t: "Manual, cap. 8, págs. 207-212: motivación y necesidades psicológicas básicas", u: MOT_MANUAL }],
+      p: [
+        {"vs": [{"c": "Extrínseca", "t": "Por algo externo", "l": ["Las **contingencias externas** controlan la motivación.", "Dirige la conducta según los estímulos externos; regulada por el ambiente, fruto del **aprendizaje**.", "Sus primeros trabajos parten de la **teoría del incentivo**."]}, {"c": "Intrínseca", "t": "Por la propia actividad", "l": ["Implicarse en una actividad **por su propio valor**: la recompensa está en la tarea.", "Se manifiesta en la tendencia al **aprendizaje y la creatividad**.", "Surge **a contracorriente del conductismo**; se basa en **necesidades psicológicas**."]}]},
+        "Hoy se consideran **dos dimensiones separadas**. Los seres humanos son **activos** por su **curiosidad y competencia**. La **curiosidad** (deseo de saber sobre el entorno) tiene en su base una **disonancia conceptual** (conflicto que crece con la discrepancia). La MI ve al hombre como **agente causal** de su propia actividad: **autocompetencia, causación personal, autodeterminación y autoeficacia**.",
+        "**White**: necesidad vital de **sentirse competente** y actuar eficazmente; la conducta intrínseca tiene **carácter proactivo**. La MI correlaciona **positivamente** con el **aprendizaje**, el **motivo de logro** y la **percepción de competencia**, y con **menos ansiedad**.",
+        "Tipos de MI (**Carratalá**): hacia el **conocimiento**, hacia la **ejecución o logro** (expectativa de control y de eficacia) y hacia la **estimulación**.",
+        "**De Charms**: **causación personal**, conductas que uno inicia para cambiar el ambiente; es un **principio guía** sobre el que se construye el resto de motivos. El hombre como **«origen»** (elige) o como **«peón»** (marioneta de estímulos ajenos).",
+        "**Paradoja del incentivo**: los incentivos externos añadidos a actividades intrínsecamente motivadas **reducen la MI**. **Sobrejustificación** (Lepper, Greene y Nisbett, 1973): la percepción de las causas de la propia conducta influye en la motivación; el interés baja si la acción se vuelve **instrumento para una meta extrínseca**. **Costo oculto de la recompensa**: efecto del incentivo externo sobre una conducta ya intrínseca.",
+        "**Autoeficacia** (**Bandura**): la percepción de dominio de la tarea determina las **expectativas de éxito**. Depende de la **historia de reforzamientos**, las **evaluaciones previas** y la **información sobre estrategias**. Quien duda de sus capacidades evita la tarea, se esfuerza menos, no persiste y **rinde menos**.",
+        "📚 De ediciones anteriores (sale en exámenes antiguos, no está en el manual de 2019): **Rotter** (aprendizaje cognoscitivo: los modelos de comportamiento se aprenden en la interacción social; la **fuerza motivacional** depende de la **expectativa y el valor de refuerzo**), **Herzberg** (evitar la insatisfacción es un **factor higiénico**), **Baumeister y Leary** (**necesidad de pertenencia**), **William James** (**teoría ideomotriz**: las ideas originan la acción) y **Fishbein y Ajzen** (**acción razonada**: predecir la intención; la **norma subjetiva** es la presión de las personas influyentes)."
+      ],
+      k: ["Motivación intrínseca", "Curiosidad", "White", "De Charms", "Origen y peón", "Paradoja del incentivo", "Sobrejustificación", "Costo oculto", "Autoeficacia", "Carratalá"]
+    },
+    {
+      h: "Teoría de la autodeterminación: Deci y Ryan",
+      m: "0.6",
+      ref: [{ t: "Manual, cap. 8, págs. 212-217: grados de motivación y autodeterminación", u: MOT_MANUAL }],
+      p: [
+        "Es el **principal intento** de explicar todo el espectro de la conducta motivada. La **autodeterminación** es una **tendencia innata** a implicarse en lo que interesa y no en lo que obliga. Propuesta por **Deci y Ryan**, parte de **White** y **De Charms**. Los comportamientos son **volitivos en distintos grados**: el sujeto decide su conducta y su grado de implicación. La MI cambia por los **acontecimientos sociales y los incentivos**.",
+        "Microteorías: **evaluación cognitiva**, **integración orgánica**, **orientación de causalidad** y **necesidades** (básicas).",
+        "**Evaluación cognitiva**: su objetivo es especificar los factores que explican la **variabilidad de la MI**. Alude a la satisfacción innata de sentirse **autónomo y competente**; las **atribuciones** son centrales. Los estímulos externos influyen por un cambio en la **percepción de competencia y autonomía** y por un cambio en el **origen de la causa** de la conducta.",
+        {"vs": [{"c": "Aspecto informativo", "t": "Aumenta la MI", "l": ["Da **retroalimentación** de la competencia: «muy bien, se ve que te has esforzado»."]}, {"c": "Aspecto controlador", "t": "Reduce la MI", "l": ["Crea una **relación instrumental** entre ejecución y consecuencias: «muy bien, has estudiado como tus compañeros».", "**Daña la autodeterminación**."]}]},
+        "Mantienen una **relación inversa**. Si el sujeto se percibe **competente** sube su MI; si la información insiste en los **fallos**, baja. El profesor influye en las metas del alumno; un ambiente centrado en **resultados** reduce el interés y la autoestima; a lo largo del curso la competencia percibida baja por la exigencia.",
+        "**Integración orgánica**: los estímulos externos se van **interiorizando** poco a poco; son **conductas propositivas**. Añade la necesidad de **relacionarse** y pertenecer. Estados: **desmotivación**, **MI** y **motivación extrínseca**, con estas regulaciones:",
+        {"tabla": {"cab": ["Regulación", "Qué es"], "filas": [["**Externa**", "Por una **recompensa contingente**; depende de las consecuencias"], ["**Introyectada**", "Cierta internalización, pero **no se acepta como propia**"], ["**Identificada**", "Se identifica con la tarea por ser **significativa para uno**"], ["**Integrada**", "La extrínseca **más autodeterminada**: identificación plena, pero aún **instrumental**"]], "cap": "De menos a más autodeterminada"}},
+        "La interiorización depende de la **competencia percibida** y la favorecen los **apoyos sociales**. Los estudiantes regulados extrínsecamente mostraban **menos interés y esfuerzo**.",
+        "**Reto óptimo**: la dificultad de la tarea es **semejante a las habilidades**. Remite al **flujo** (Csikszentmihalyi): la tarea se hace **sin esfuerzo**; la motivación depende de la correspondencia entre actividad y recursos. Condiciones previas:",
+        {"pasos": ["**Unión efectiva** entre acción y pensamiento", "**Concentración** en la tarea", "Tarea y meta **claras y equilibradas**", "**Claridad de objetivos**", "**Retroalimentación inmediata**", "**Sensación de control**"]},
+        "Las recompensas externas **destruyen** la creatividad. Solo reducen la MI si son **esperadas**, **tangibles** (materiales afectan más; las **verbales informativas** la favorecen) y **salientes** (el premio a la vista o recordado constantemente baja el interés). Una recompensa **no esperada** no afecta."
+      ],
+      k: ["Deci y Ryan", "Autodeterminación", "Evaluación cognitiva", "Informativo y controlador", "Integración orgánica", "Regulación introyectada", "Reto óptimo", "Flujo", "Saliencia"]
+    },
+    {
+      h: "Motivación y acción",
+      m: "0.7",
+      ref: [{ t: "Manual, cap. 8, págs. 217-219: motivación y acción", u: MOT_MANUAL }],
+      p: [
+        "Si el sujeto **no** está intrínsecamente motivado, los premios externos pueden **al principio** aumentar su interés. Los intrínsecamente motivados eligen tareas de **dificultad moderada** y con **creatividad**; los extrínsecamente motivados son **menos creativos** y eligen tareas **fáciles**. Si la conducta se mantiene solo por la recompensa, **al cesar esta, cesa**.",
+        "Participar en una actividad **voluntaria y controlada** da una **MI elevada**. Los factores extrínsecos **informativos** aumentan la MI; los **controladores**, la disminuyen. Con MI mejoran los **procesos cognitivos**."
+      ],
+      k: ["Dificultad moderada", "Tareas fáciles", "Informativos aumentan"]
+    },
+    {
+      h: "Entrevista motivacional y modelo transteórico",
+      m: "0.8",
+      ref: [{ t: "Manual, cap. 8, págs. 219-222: motivación y cambio", u: MOT_MANUAL }],
+      p: [
+        "La **entrevista motivacional** (semiestructurada y **no directiva**) se basa en la **autodeterminación** y la **autoeficacia**, y en la **motivación intrínseca**. Empezó para pacientes que desean cambiar: el propio paciente se plantea el cambio. Objetivo: aumentar la **conciencia de los riesgos** y la **capacidad de hacer algo**.",
+        "Principios: aumentar la MI por la autodeterminación; estrategias **persuasivas** y no coercitivas; que sea el **sujeto** quien dé las razones; **resumir los puntos de vista** del paciente; **terapia centrada en el paciente** (empatía, aceptación incondicional, autenticidad); y el **modelo circular transteórico**. El deseo de consumir droga es **inversamente proporcional** a la autoeficacia.",
+        "Cómo se trabaja: plantear las **ambivalencias** sin insistir; trabajar las **resistencias** al cambio; y **elevar la autoeficacia** (que se lo crea), clave para la adherencia.",
+        "**Prochaska y DiClemente (1982)**: modelo **circular transteórico** (rueda del cambio); las etapas pueden **repetirse**:",
+        {"pasos": ["**Precontemplación**", "**Contemplación**: empieza a **tomar conciencia** del problema", "**Preparación** o determinación: quiere intentarlo", "**Acción**: pone en práctica la decisión", "**Mantenimiento**", "**Recaída**"]},
+        "Hoy se usa para **promover comportamientos saludables** y prevenir enfermedades, como intervención de los **profesionales de la salud**."
+      ],
+      k: ["Entrevista motivacional", "No directiva", "Prochaska y DiClemente", "Precontemplación", "Contemplación", "Preparación", "Recaída"]
+    }
+  ],
+  examen: [
+    "Muy repetido: **reducción** (correctiva) frente a **creación** de discrepancias (proactiva), características de la meta de **Reeve** y las variables **no motivacionales** (entrenamiento, habilidades, recursos).",
+    "**Lewin** (espacio vital, valencia, distancia psicológica), **Tolman** (mapas cognitivos; cogniciones y propósitos), **TOTE**, **Weiner** (locus, estabilidad, controlabilidad) y la **disonancia**.",
+    "**Indefensión**: expectativas **de resultados** e **incontrolabilidad**. **Autoeficacia**: historia de reforzamientos, evaluaciones previas e información.",
+    "**Evaluación cognitiva**: lo **informativo** facilita la MI y lo **controlador** la reduce (relación inversa); recompensas esperadas, tangibles y salientes; las verbales informativas favorecen la MI.",
+    "**Flujo** y **reto óptimo**; fases del modelo transteórico (la **contemplación** = tomar conciencia).",
+    "Algunas preguntas antiguas tratan autores que ya no están en el manual de 2019 (Rotter, Kelley, Jones y Davis, Fishbein y Ajzen, Herzberg): van marcados 📚.",
+    "⏳ Tema pendiente de contrastar con el manual nuevo (2026)."
+  ]
+};
+
+window.RESUMENES["motivacion-9"] = {
+  clave: [
+    "El estudio científico de la motivación conlleva desde sus inicios la **necesidad de medición**, con **métodos y técnicas válidos y fiables**. La motivación abarca cuatro niveles: **fisiológico, individual, social y filosófico**, cada uno con su metodología.",
+    "Tres grupos de técnicas: las de **conducta instrumental, manifiesta u observable**; las de **respuestas fisiológicas**; y las de **estados subjetivos y sentimientos** (**autoinformes**).",
+    "Conducta: **tasa de respuesta**, **aciertos y errores** (exactitud, eficiencia), **libre elección** y **tiempo de reacción** (más persistencia y esfuerzo). Limitación: gran **variabilidad**.",
+    "Fisiológicas: **psicología fisiológica** (interviene en el SN; hambre y sed) frente a **psicofisiología** (sin intervenir, **medidas indirectas**): actividad **electrodermal** (exosomática: resistencia o **conductancia**, la más usada; endosomática: potencial) y **cardiovascular** (frecuencia, flujo, presión).",
+    "Autoinformes: el procedimiento **más antiguo**; tres finalidades según **Mateos**; críticas: **validez limitada** y distorsión por **deseabilidad social** y **autodecepción** (se corrige con **escalas de mentira**)."
+  ],
+  secciones: [
+    {
+      h: "Medir la motivación exige técnicas válidas y fiables",
+      m: "0.0",
+      ref: [{ t: "Manual, cap. 9, págs. 223-225: introducción y técnicas de medida", u: MOT_MANUAL }],
+      p: [
+        {"ojo": "⏳ **Pendiente de contrastar con el manual nuevo (2026).** Hecho con el manual de 2019, los conocimientos mínimos y los exámenes. Mándame las fotos del «Resumen» del tema 9 y dejo solo lo de 2026 donde choquen."},
+        "La motivación no siempre ha recibido la importancia que merece por la **dificultad metodológica** de investigarla y **medirla objetivamente**. En psicología básica, su estudio científico ha conllevado desde el principio la **necesidad de medición**.",
+        "Preocupación constante: tener **métodos y técnicas válidos y fiables**, que midan lo que pretenden medir y den **los mismos resultados** sea quien sea quien los aplique.",
+        "Las limitaciones impuestas desde el paradigma (conductista) hicieron que la motivación no recibiera el tratamiento necesario; aun así, desde los condicionamientos, el **paradigma hulliano del impulso** abrió caminos útiles. La **personalidad**, las **diferencias individuales**, el **contexto social** y el **registro de respuestas fisiológicas** despertaron un gran interés por medir los motivos.",
+        "Niveles de análisis: **fisiológico, individual, social y filosófico**. Esto se plasma en la **diversidad de posturas teóricas** y en que cada nivel use **metodologías distintas**.",
+        {"vs": [{"c": "Grupo 1", "t": "Conducta instrumental", "l": ["Manifiesta u observable."]}, {"c": "Grupo 2", "t": "Respuestas fisiológicas", "l": ["Psicología fisiológica y psicofisiología."]}, {"c": "Grupo 3", "t": "Estados subjetivos", "l": ["Sentimientos: **autoinformes**."]}]}
+      ],
+      k: ["Necesidad de medición", "Válidos y fiables", "Cuatro niveles", "Tres grupos"]
+    },
+    {
+      h: "Técnicas basadas en la conducta instrumental",
+      m: "0.1",
+      ref: [{ t: "Manual, cap. 9, págs. 225-227: conducta instrumental, manifiesta u observable", u: MOT_MANUAL }],
+      p: [
+        "Desarrolladas en la **psicología del aprendizaje**. Asumen que la conducta la realiza el sujeto **de forma espontánea**; su presupuesto es que la motivación se puede **inferir de la conducta públicamente observable**. La motivación se considera una **fuerza motriz activadora** del comportamiento. La **privación de comida** ha sido la variable más usada para motivar en experimentación básica.",
+        {"tabla": {"cab": ["Técnica", "Qué mide"], "filas": [["**Tasa de respuesta**", "Veces que se emite una respuesta en un periodo: la **frecuencia**. Con condiciones iguales, más veces = más motivación"], ["**Aciertos y errores**", "Medida de **exactitud**: el grado de **eficiencia** en la tarea; alto = alta motivación"], ["**Libre elección**", "Hay varias opciones y se elige una libremente"], ["**Tiempo de reacción (TR)**", "Indicador de **intensidad**; se ve más como **tiempo de ejecución** (lo que tarda en contestar o resolver). **TR pequeños = alta motivación**"]]}},
+        "Medidas asociadas al tiempo de ejecución: la **persistencia** y el **esfuerzo**; si ambas son altas, la motivación es **alta**.",
+        "Gran **rigor metodológico**, pero limitaciones: **gran variabilidad** (variables situacionales o del sujeto; sobre todo en los **TR**), es difícil definir qué es un **acierto o error**, y muchas veces la VD es un **juicio o preferencia** (sin respuesta clara)."
+      ],
+      k: ["Psicología del aprendizaje", "Tasa de respuesta", "Aciertos y errores", "Libre elección", "Tiempo de reacción", "Persistencia y esfuerzo", "Variabilidad"]
+    },
+    {
+      h: "Técnicas basadas en respuestas fisiológicas",
+      m: "0.2",
+      ref: [{ t: "Manual, cap. 9, págs. 227-233: respuestas fisiológicas", u: MOT_MANUAL }],
+      p: [
+        "Se usan en el **laboratorio** y responden a dos disciplinas de la **psicobiología** interesadas en las **bases biológicas** de la motivación:",
+        {"vs": [{"c": "Psicología fisiológica", "t": "Interviene en el SN", "l": ["Manipula el **sistema nervioso** para explicar los cambios del organismo durante una conducta.", "Qué estructuras o sistemas **median** la conducta motivada (mecanismos endocrinos y neuronales).", "Variables fisiológicas = **VI**; conducta = **VD**. Sobre todo con **animales**.", "Sistemas más estudiados: **hambre y sed**."]}, {"c": "Psicofisiología", "t": "Sin intervenir en el SN", "l": ["Qué **cambios fisiológicos** se producen ante ciertas situaciones.", "**Medidas indirectas**: registro de la actividad nerviosa.", "Se **provoca una conducta** o proceso (VI) y se miden las reacciones fisiológicas (VD).", "Destacan la actividad **electrodermal** y las medidas **cardiovasculares**, que dependen del **SNA**."]}]},
+        "**Actividad electrodermal**: refleja la actividad **presecretora de las glándulas sudoríparas ecrinas** ante un estímulo. Dos técnicas:",
+        {"tabla": {"cab": ["Registro", "Cómo"], "filas": [["**Exosomático**", "Se hace pasar una **corriente** por la piel. Intensidad constante = **resistencia**; voltaje constante = **conductancia** (la **más usada**: más fácil de interpretar, distribución más normal y más ligada a las glándulas)"], ["**Endosomático**", "Mide el **potencial de la piel** (palma frente a un punto neutro, como el antebrazo). **Sin corriente externa**; más difícil de interpretar, uso más restringido"]]}},
+        "**Medidas cardiovasculares**:",
+        {"tabla": {"cab": ["Medida", "Detalle"], "filas": [["**Frecuencia o tasa cardiaca**", "Ritmo del corazón; se mide junto con la tarea. Varía con la respiración: **arritmia sinusal respiratoria**"], ["**Flujo o volumen sanguíneo**", "Actividad vascular **periférica** (dilatación y contracción); con **transductores pletismográficos**"], ["**Presión arterial**", "Fuerza de la sangre por las arterias: **sistólica** (punto más alto) y **diastólica** (más bajo). Con esfigmomanómetro (valores discretos) o con **registro automatizado continuo** (el más útil)"]]}},
+        {"clave": "Con **alta motivación**: **más frecuencia cardiaca**, **menos flujo sanguíneo periférico** y **más presión arterial**, sobre todo la **sistólica**."},
+        "Útiles para **validar conceptos teóricos** y rigurosas, pero: son **medidas indirectas**, son **correlatos** de varios procesos y su **significado psicológico es cuestionable** (depende del contexto). Solución: usar **más de una medida** y hacer **mediciones continuadas**."
+      ],
+      k: ["Psicología fisiológica", "Psicofisiología", "Medidas indirectas", "Electrodermal", "Conductancia", "Endosomática", "Arritmia sinusal respiratoria", "Pletismográficos", "Sistólica"]
+    },
+    {
+      h: "Autoinformes: estados subjetivos y sentimientos",
+      m: "0.3",
+      ref: [{ t: "Manual, cap. 9, págs. 233-236: estados subjetivos y sentimientos", u: MOT_MANUAL }],
+      p: [
+        "Se llaman **autoinformes** porque son informes del sujeto sobre su **propia actividad**. Se construyen según la **teoría del test** y se basan en la **autoobservación o introspección**. Se usan para lo que **no se puede conocer ni manipular directamente**. Son el procedimiento **más antiguo** y pueden evaluar **repertorios generales de motivos o motivaciones concretas**.",
+        {"pasos": ["**Identificar la estructura motivacional básica** de la personalidad: los motivos que **comparten todos** los seres humanos", "Ver cómo **interactúan** las disposiciones motivacionales con las **variables situacionales** (cómo difieren las personas)", "Identificar los **mecanismos mediadores** de los fenómenos investigados"]},
+        "Son un procedimiento **rápido**, pero tienen limitaciones: además de las de la propia **prueba** (formato, orden, redacción, ítems), **no tienen total validez** como indicadores de estados internos (una persona puede dar distintos nombres a un mismo estado, y distintas personas usar nombres distintos) y pueden **distorsionarse**:",
+        {"vs": [{"c": "Deseabilidad social", "t": "Quedar bien", "l": ["Deseo de **causar buena impresión** o aceptar las demandas del experimentador."]}, {"c": "Autodecepción", "t": "Verse bien", "l": ["Uno se ve de la **mejor forma posible** y le cuesta admitir ciertas cosas."]}]},
+        "Se corrigen con **escalas de mentira o deseabilidad**, pruebas complementarias y procedimientos de control. Aun así son técnicas **útiles, rápidas y eficaces**."
+      ],
+      k: ["Autoinformes", "Introspección", "Mateos", "Deseabilidad social", "Autodecepción", "Escalas de mentira"]
+    }
+  ],
+  examen: [
+    "Lo que más cae: **aciertos y errores** = exactitud o eficiencia; **tasa de respuesta** = frecuencia; **TR** con gran variabilidad (TR pequeño = alta motivación); persistencia y esfuerzo.",
+    "**Psicología fisiológica** (interviene en el SN) frente a **psicofisiología** (medidas **indirectas**, sin intervenir).",
+    "**Endosomática** = potencial, sin corriente externa; **conductancia** = la más usada. **Flujo** con transductores **pletismográficos**.",
+    "Alta motivación: **ritmo cardiaco acelerado**, **menos flujo periférico** y **más presión sistólica**. Solución a las limitaciones: **mediciones continuadas** y varias medidas.",
+    "**Mateos**: identificar la estructura motivacional básica. Críticas: **validez limitada**, **deseabilidad social** y **autodecepción**.",
+    "⏳ Tema pendiente de contrastar con el manual nuevo (2026)."
+  ]
+};
+
+window.RESUMENES["motivacion-10"] = {
+  clave: [
+    "Además de medir, la psicología básica se ha preocupado por la **investigación aplicada**. Tres ámbitos: **actividad física y deporte**, **adicciones** y **publicidad y conducta del consumidor**.",
+    "**Deporte**: antecedentes en **Europa del Este** (Murray, Atkinson, McClelland; **vinculación al campo práctico**) y **Norteamérica** (**arousal**, reducción del impulso, **Yerkes-Dodson**, el **TR** como medida). Modelos: **metas** individuales, **modificación de conducta** y cognitivos (**logro**, **atribución**, **autodeterminación**). **Abandono** y **desmotivación**.",
+    "**Adicciones**: la motivación interviene en el **inicio, mantenimiento y consolidación**; lo que motiva son las **recompensas inmediatas**. Cuatro fases; **respuesta compensatoria** (tolerancia y abstinencia condicionada); refuerzo **positivo** y **negativo**; hoy se estudia el **incentivo**.",
+    "**Publicidad**: motivos **primarios** (impulso **sexual**, **evitación del dolor**), **cognitivos** (información) y **sociales**; continuo **funcionales-psicológicos**; productos de **Woods (1960)**; **Berger** (recompensas emocionales); el **condicionamiento clásico** es el más usado en televisión.",
+    "**Práctica 2**: cuestionario de **regulación conductual en el deporte** (36 ítems, escala **1 a 7**) y entrevista motivacional en la fase 2."
+  ],
+  secciones: [
+    {
+      h: "La motivación también se investiga para aplicarla",
+      m: "0.0",
+      ref: [{ t: "Manual, cap. 10, págs. 237-238: introducción", u: MOT_MANUAL }],
+      p: [
+        {"ojo": "⏳ **Pendiente de contrastar con el manual nuevo (2026).** Hecho con el manual de 2019, los conocimientos mínimos y los exámenes. Mándame las fotos del «Resumen» del tema 10 y dejo solo lo de 2026 donde choquen."},
+        "Disponer de técnicas válidas y fiables no ha sido la única preocupación: también lo ha sido la **investigación aplicada**, es decir, conocer las **aplicaciones** de los conocimientos básicos sobre motivación.",
+        {"vs": [{"c": "Ámbito 1", "t": "Actividad física y deporte", "l": ["Motivación del deportista, abandono y desmotivación."]}, {"c": "Ámbito 2", "t": "Adicciones", "l": ["Inicio, mantenimiento y consolidación."]}, {"c": "Ámbito 3", "t": "Publicidad y consumo", "l": ["Crear necesidades y cambiar actitudes."]}]}
+      ],
+      k: ["Investigación aplicada", "Tres ámbitos"]
+    },
+    {
+      h: "Motivación, actividad física y deporte",
+      m: "0.1",
+      ref: [{ t: "Manual, cap. 10, págs. 238-244: actividad física y deporte", u: MOT_MANUAL }],
+      p: [
+        "La práctica físico-deportiva tiene un papel **social, económico y cultural** y la **motivación** es su **componente dinamizador**. Rasgos de este ámbito: **voluntariedad**, **esfuerzo continuado**, adaptación a condiciones cambiantes, afrontar presiones, **disciplina** y, sobre todo, **concentración bajo gran ansiedad y estrés**.",
+        "**Actividad física** (Cantón et al., 1995): «**actividad expresada a través del movimiento y que persigue un objetivo motor**»; más amplia que deporte. **Deporte**: actividad con **presencia de reglas**, **competición**, **repetición de tareas**, movimientos hacia la **mejora** y **comparación** con otros.",
+        "El interés pasó de la **motivación del deportista** al análisis de los elementos de su desarrollo y práctica.",
+        {"vs": [{"c": "Europa (sobre todo del Este)", "t": "Necesidad y logro", "l": ["Basada en **Murray, Atkinson y McClelland**.", "Rasgo clave: su **vinculación al campo práctico**."]}, {"c": "Norteamérica", "t": "Arousal", "l": ["Papel del **arousal**; aplica la **reducción del impulso** y la ley de **Yerkes-Dodson**.", "Centrada en el **aprendizaje motor y el rendimiento**; usaba el **TR** como medida."]}]},
+        "Hoy hay nuevas líneas: ejercicio y **salud**, **lesiones**, **trastornos alimentarios**, poblaciones especiales y **abandono**; se pasa de lo general a aspectos **concretos**.",
+        {"tabla": {"cab": ["Modelo", "Qué dice en el deporte"], "filas": [["**Establecimiento de metas**", "Las metas deben ser **concretas, específicas e individuales** para cada deportista"], ["**Modificación de conducta**", "Priman el **refuerzo** y el **castigo**"], ["**Motivación de logro**", "Alto logro = **alto rendimiento**; prefieren riesgos de **dificultad intermedia**"], ["**Atribución**", "Los **ganadores** hacen atribuciones **más estables, internas y controlables** que los perdedores; los seguidores atribuyen éxitos a causas internas y fracasos a externas"], ["**Autodeterminación**", "Relación **directa** entre **MI** y autodeterminación"]]}},
+        "**Abandono deportivo**: el cese de la motivación para seguir en situaciones competitivas de logro. Razón principal (en jóvenes, con autoinformes): el **carácter muy competitivo** y el énfasis en **ganar a cualquier precio**. Desde la autodeterminación, es la **desmotivación** (falta de intención de actuar) la que lleva al abandono. **Vallerand**: los desmotivados practican **sin propósito**.",
+        "**MI** en el deporte: compromiso por **disfrute y placer**, la actividad es un **fin en sí misma**; la **extrínseca** pone motivos externos. La MI cambia por los acontecimientos sociales y por los **premios que dan sensación de competencia**. Hallazgos: la MI se relaciona con más **compromiso y persistencia**, es **fuerte predictor de la continuidad**, y quien entrena más tiempo tiene **más MI y menos desmotivación**. Si la práctica depende de expectativas externas que no se cumplen, llega la desmotivación y el abandono."
+      ],
+      k: ["Cantón et al. (1995)", "Presencia de reglas", "Europa del Este", "Norteamérica", "Arousal", "Yerkes-Dodson", "Abandono", "Desmotivación", "Vallerand"],
+      ojo: "En los conocimientos mínimos pone «ausencia de reglas»: el manual dice **presencia de reglas**."
+    },
+    {
+      h: "Motivación y adicciones",
+      m: "0.2",
+      ref: [{ t: "Manual, cap. 10, págs. 244-249: adicciones", u: MOT_MANUAL }],
+      p: [
+        "La motivación es central porque interviene en el **inicio, mantenimiento y consolidación** de la conducta adictiva. **Adicción**: conductas **apetitivas** cuyo rasgo es la aproximación a un objeto o situación asociado a la satisfacción de necesidades o deseos. Las hay **físicas y conductuales**; las más estudiadas y prototipo, las de **alcohol y drogas**.",
+        "Psicológicamente es una **alteración de los procesos motivacionales** y del **control voluntario** de la conducta. La motivan las **recompensas inmediatas**; se caracteriza por la **pérdida de control** y la búsqueda **compulsiva**. En algunos casos hay **vulnerabilidad genética**; todas las adicciones afectan de forma semejante al cerebro y producen trastornos del sueño (**insomnio**).",
+        {"pasos": ["**Inadaptación social**: desacuerdo con el contexto sociocultural", "**Problemas emocionales** y adaptación a grupos o condiciones sociales (laborales)", "Tendencia **hedonista y experimentadora**", "Necesidades por **dolencias físicas o psicológicas**"]},
+        "Los motivos concretos se estudian con **autoinformes** (cuestionarios y encuestas): salen factores **intrapersonales, biológicos, familiares, grupales, sociolaborales y culturales**. Influyen el **contexto social** y la **vulnerabilidad individual**.",
+        {"pasos": ["**Inicial**: consumo **controlado y esporádico**", "Consumo **más frecuente** y **abuso**", "**Desarrollo y mantenimiento** de la adicción: se vuelve **hábito**", "**Cambio o postadicción**: ya no hay conducta adictiva"]},
+        "Mecanismos **cognitivos y conductuales**; la **imitación** y la **curiosidad** pesan mucho; los **procesos de aprendizaje** explican sobre todo el inicio y el mantenimiento.",
+        "**Condicionamiento de la respuesta compensatoria** (caso especial de clásico): se aprende una respuesta que **compensa a la RI**. Explica la **tolerancia conductual** y el **síndrome de abstinencia condicionada**.",
+        {"vs": [{"c": "Refuerzo positivo", "t": "Buscar el efecto", "l": ["Consumir para sentir el efecto buscado."]}, {"c": "Refuerzo negativo", "t": "Evitar el displacer", "l": ["Buscar la droga para evitar el malestar de su ausencia.", "Ya desarrollada la adicción, la motivación principal es **acabar con la abstinencia** más que el placer: cada dosis refuerza la búsqueda."]}]},
+        "Hoy se insiste en analizar a fondo el **componente motivador del refuerzo**: el **incentivo**."
+      ],
+      k: ["Inicio, mantenimiento y consolidación", "Recompensas inmediatas", "Autoinformes", "Cuatro fases", "Respuesta compensatoria", "Tolerancia", "Refuerzo negativo", "Incentivo"]
+    },
+    {
+      h: "Motivación, publicidad y comportamiento del consumidor",
+      m: "0.3",
+      ref: [{ t: "Manual, cap. 10, págs. 249-257: publicidad y consumo", u: MOT_MANUAL }],
+      p: [
+        "La **publicidad** busca **modificar las actitudes** hacia los objetos de consumo para que se compren. Aquí la motivación es un **estado de tensión** que activa, dirige y mantiene la conducta hacia una meta que la reduce.",
+        {"vs": [{"c": "Aproximación 1", "t": "El producto satisface", "l": ["El producto **en sí** satisface necesidades ya existentes."]}, {"c": "Aproximación 2", "t": "Crear necesidades", "l": ["El producto se **presenta** de modo que **genere la activación y dirección** de la acción: **crea necesidades** (primarias y secundarias)."]}]},
+        "Motivos **primarios** usados: el **impulso sexual** y la **evitación del dolor** (miedo a las consecuencias). **Cognitivos**: **necesidades de información**. **Sociales**: **afiliación, pertenencia, autonomía e individualidad**.",
+        "**Continuo del motivo de compra**: de los **funcionales** (racionales) a los **psicológicos**. Hoy las **propiedades psicológicas** del producto son muy importantes; hay que tener en cuenta los **ámbitos de consumo**.",
+        {"tabla": {"cab": ["Producto (Woods, 1960)", "Qué implica"], "filas": [["**De prestigio**", "**Liderazgo**: son parte de lo que representan"], ["**De estatus**", "Quien los consume tiene una **clase social** (Armani, Chanel)"], ["**Que revelan madurez**", "Los que los jóvenes no pueden tener"], ["**Que reducen la angustia**", "Para disminuir un supuesto peligro"], ["**Hedonistas**", "Producen **placer**"], ["**Funcionales**", "Los menos estudiados: frutas, verduras"]]}},
+        "**Berger (2015)**: las marcas logran que veamos sus productos como valiosos relacionándolos con **recompensas emocionales**; la etiqueta funciona como **marco**.",
+        "El cambio de actitud se logra con **aprendizaje**: **clásico, operante y observacional**. En **televisión** el más usado es el **condicionamiento clásico**, teniendo en cuenta, además de la adquisición:",
+        {"tabla": {"cab": ["Proceso", "Qué es"], "filas": [["**Extinción**", "Presentar el EC repetido **sin el EI**"], ["**Generalización**", "Estímulos **parecidos** al EC también provocan la RC"], ["**Discriminación**", "Responder a un EC concreto **y no a otro similar**: evita que las reacciones afectivas se transfieran a la competencia"]]}},
+        "Hoy interesa detectar decisiones de compra con modelos basados en el **agrado** que suscitan los **estímulos visuales** (por ejemplo, con EEG: Valderrama y Ulloa, 2012)."
+      ],
+      k: ["Crear necesidades", "Impulso sexual", "Evitación del dolor", "Funcionales y psicológicos", "Woods (1960)", "Berger (2015)", "Condicionamiento clásico", "Discriminación"]
+    },
+    {
+      h: "Práctica 2: medir la motivación deportiva con autoinformes",
+      m: "0.4",
+      ref: [{ t: "Cuaderno de prácticas: Práctica 2 (motivación deportiva)", u: MOT_MANUAL }],
+      p: [
+        "Objetivo: **mostrar cómo se mide la motivación en el deporte** con autoinformes y obtener el **perfil motivacional**. Instrumento: el **cuestionario de regulación conductual en el deporte**, versión de **36 ítems**, con respuestas de **1 a 7**.",
+        "Subescalas, de menos a más autodeterminada: **desmotivación**, regulación **externa** (la menos autodeterminada de las extrínsecas), **introyectada**, identificada, **integrada** y, en lo más alto, la **motivación intrínseca**.",
+        {"pasos": ["**Fase 1**: se pasa el cuestionario: la puntuación más alta fue la **regulación integrada** y las más bajas, la **desmotivación** y las regulaciones **externa e introyectada**", "**Fase 2**: intervención con **entrevista motivacional**", "Resultado: aumentó su **motivación intrínseca**"]}
+      ],
+      k: ["36 ítems", "De 1 a 7", "Regulación integrada", "Entrevista motivacional"],
+      ojo: "Los datos concretos de cada fase dependen del caso de la práctica de cada curso: revisa los de la tuya."
+    }
+  ],
+  examen: [
+    "Lo que más cae: **Europa del Este** = **vinculación al campo práctico**; **Norteamérica** = **arousal**, reducción del impulso, Yerkes-Dodson y **TR**.",
+    "Deporte: metas **individuales y concretas**; logro = dificultad **intermedia**; ganadores con atribuciones **estables, internas y controlables**; el abandono por el **carácter competitivo**; la **MI** predice la continuidad.",
+    "Adicciones: **inicio, mantenimiento y consolidación**; motivos con **autoinformes**; **tolerancia conductual** por respuesta compensatoria; hoy, el **componente motivador del refuerzo**.",
+    "Publicidad: **impulso sexual**, **evitación del dolor**, **información**; funcionales (racionales) frente a **psicológicos**; **Woods**; **Berger** (recompensas emocionales); **clásico** el más usado.",
+    "**Práctica 2**: unas 4 preguntas por examen (cuestionario de 36 ítems, 1-7, regulaciones, entrevista motivacional).",
+    "⏳ Tema pendiente de contrastar con el manual nuevo (2026)."
   ]
 };
