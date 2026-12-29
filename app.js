@@ -440,6 +440,12 @@ function lateral(x) {
     ${(x.ref || []).map(f => `<a class="aref" href="${esc(f.u)}" target="_blank" rel="noopener">📎 Ver la imagen original · ${esc(f.t)}</a>`).join("")}
   </aside>`;
 }
+// Apartados con el título (t) y el número (n) del manual; h es la idea clave. Sin t (formato antiguo) se numera por orden y se titula con h.
+const numAp = (x, i) => x.t === undefined ? String(i + 1) : x.n || "";
+const titAp = x => x.t === undefined ? x.h : x.t;
+const subAp = q => { const [n, tt] = q.sub; return n
+  ? `<div class="sub" data-voz="Apartado ${esc(n)}. ${esc(tt)}."><h4${n.split(".").length > 3 ? ' class="hondo"' : ""}><span class="n">${esc(n)}</span><span>${esc(tt)}</span></h4>${q.h ? `<p class="idea">${md(q.h)}</p>` : ""}</div>`
+  : `<div class="sub suelto" data-voz="${esc(tt)}."><h5>${esc(tt)}</h5></div>`; };
 function resumen(view, s, t, r) {
   const imp = clavesDe(r);
   view.innerHTML = `
@@ -460,13 +466,15 @@ function resumen(view, s, t, r) {
       <ul>${r.clave.map(c => `<li>${md(c)}</li>`).join("")}</ul>
     </section>
     <nav class="toc scroll" aria-label="Apartados">
-      ${r.secciones.map((x, i) => `<a href="#${s.id}-${t.n}-resumen" data-jump="r${i}">${i + 1}. ${esc(x.h)}</a>`).join("")}
+      ${r.secciones.map((x, i) => `<a href="#${s.id}-${t.n}-resumen" data-jump="r${i}">${numAp(x, i) ? numAp(x, i) + ". " : ""}${esc(titAp(x))}</a>`).join("")}
     </nav>
-    ${r.secciones.map((x, i) => `
+    ${s.id === "psicobiologia" && r.secciones[0].t !== undefined ? `<p class="avnum">Los títulos y su orden son los del manual. Como el manual no numera sus apartados, el número solo indica el orden.</p>` : ""}
+    ${r.secciones.map((x, i) => `${(x.g || []).map(([n, tt]) => `<h3 class="grupo"><span class="n">${esc(n)}</span><span>${esc(tt)}</span></h3>`).join("")}
       <section class="rs" id="r${i}"><div class="rmain">
-        <h3><span class="n">${i + 1}</span><span>${esc(x.h)}</span></h3>
-        ${x.p.map((q, k) => typeof q === "string" ? `<p${k === 0 ? ' class="lead"' : ""}>${niveles(md(q), imp)}</p>` : bloque(q, imp)).join("")}
-        ${(x.fig || []).map(f => `<figure class="esq"><a href="${esc(f)}" target="_blank" rel="noopener"><img src="${esc(f)}" alt="Esquema: ${esc(x.h)}" loading="lazy"></a><figcaption>Toca el esquema para verlo en grande</figcaption></figure>`).join("")}
+        <h3 data-tit="${esc(titAp(x))}">${numAp(x, i) ? `<span class="n">${esc(numAp(x, i))}</span>` : ""}<span>${esc(titAp(x))}</span></h3>
+        ${x.t !== undefined && x.h ? `<p class="idea">${md(x.h)}</p>` : ""}
+        ${x.p.map((q, k) => typeof q === "string" ? `<p${k === 0 ? ' class="lead"' : ""}>${niveles(md(q), imp)}</p>` : q.sub ? subAp(q) : bloque(q, imp)).join("")}
+        ${(x.fig || []).map(f => `<figure class="esq"><a href="${esc(f)}" target="_blank" rel="noopener"><img src="${esc(f)}" alt="Esquema: ${esc(titAp(x))}" loading="lazy"></a><figcaption>Toca el esquema para verlo en grande</figcaption></figure>`).join("")}
         </div>${lateral(x)}
         <div class="rfoot">
           ${x.m ? `<button class="tomap" data-map="${esc(x.m)}">Ver en el mapa mental →</button>` : ""}
@@ -507,13 +515,14 @@ function lector(view, clave) {
   lectorParar?.();
   const ss = window.speechSynthesis;
   if (!ss || !window.SpeechSynthesisUtterance) return;
-  const secs = [...view.querySelectorAll(".rs")];
+  const secs = [...view.querySelectorAll(".rs")], numSec = x => x.querySelector("h3 .n")?.textContent || "";
   const unidades = []; // {el, sec, txt}
   secs.forEach((sec, i) => {
     const h = sec.querySelector("h3");
-    unidades.push({ el: h, sec: i, txt: `Apartado ${i + 1}. ${h.textContent.replace(/^\d+/, "")}` });
-    sec.querySelectorAll(".rmain > p, .rmain > .caja, .rmain > .vs, .rmain > .flujo, .rmain > .dtab, .rmain > .ejr, .rmain > .fml").forEach(el => {
-      let t = el.matches(".flujo") ? [...el.querySelectorAll(".fp")].map(x => x.textContent).join(". Después: ")
+    unidades.push({ el: h, sec: i, txt: numSec(sec) ? `Apartado ${numSec(sec)}. ${h.dataset.tit}` : h.dataset.tit });
+    sec.querySelectorAll(".rmain > p, .rmain > .sub, .rmain > .caja, .rmain > .vs, .rmain > .flujo, .rmain > .dtab, .rmain > .ejr, .rmain > .fml").forEach(el => {
+      let t = el.matches(".sub") ? el.dataset.voz + " " + (el.querySelector(".idea")?.textContent || "")
+        : el.matches(".flujo") ? [...el.querySelectorAll(".fp")].map(x => x.textContent).join(". Después: ")
         : el.matches(".vs") ? [...el.querySelectorAll(".vsc")].map(c => [...c.children].map(x => x.textContent).join(". ")).join(". En cambio, ")
         : el.matches(".dtab") ? [...el.querySelectorAll("tr")].map(tr => [...tr.children].map(x => x.textContent).join(", ")).join(". ")
         : el.textContent;
@@ -527,7 +536,7 @@ function lector(view, clave) {
     <button id="lprev" aria-label="Párrafo anterior">⏮</button><button id="lnext" aria-label="Párrafo siguiente">⏭</button><button id="lstop" aria-label="Parar">⏹</button>
     <button id="lconf" aria-label="Voz y velocidad" aria-expanded="false">⚙️</button>
     <div class="lconf" hidden>
-      <label>Empezar en <select id="lsec">${secs.map((x, i) => `<option value="${i}">${i + 1}. ${esc(x.querySelector("h3").textContent.replace(/^\d+/, "").slice(0, 60))}</option>`).join("")}</select></label>
+      <label>Empezar en <select id="lsec">${secs.map((x, i) => `<option value="${i}">${numSec(x) ? numSec(x) + ". " : ""}${esc(x.querySelector("h3").dataset.tit.slice(0, 60))}</option>`).join("")}</select></label>
       <label>Voz <select id="lvoz"></select></label>
       <label>Velocidad <select id="lvel">${[0.8, 0.9, 1, 1.1, 1.2, 1.35, 1.5].map(v => `<option value="${v}">${String(v).replace(".", ",")}×</option>`).join("")}</select></label>
       <p class="lnota">Mantiene la pantalla encendida mientras lee: baja el brillo y bloquea los toques si lo llevas en el bolsillo.</p>
@@ -630,7 +639,7 @@ function buscador(view) {
     lista.innerHTML = marcas.map((mk, i) => {
       const sec = mk.closest(".rs, .esencial, .examen");
       const nom = sec?.classList.contains("esencial") ? "Lo esencial" : sec?.classList.contains("examen") ? "Para el examen" : (sec?.querySelector("h3")?.textContent || "").replace(/^(\d+)/, "$1. ");
-      const bloque = mk.closest("p, li, figcaption, .kw span, h3") || mk.parentElement;
+      const bloque = mk.closest("p, li, figcaption, .kw span, h3, h4, h5") || mk.parentElement;
       const t = bloque.textContent, off = textoAntes(bloque, mk);
       const a = Math.max(0, off - 45), b = Math.min(t.length, off + mk.textContent.length + 45);
       return `<li><button data-hit="${i}"><small>${esc(nom)}</small>${a > 0 ? "…" : ""}${esc(t.slice(a, off))}<mark>${esc(t.substr(off, mk.textContent.length))}</mark>${esc(t.slice(off + mk.textContent.length, b))}${b < t.length ? "…" : ""}</button></li>`;
